@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JR Pass Calculator — Is the Japan Rail Pass Worth It?</title>
+<meta name="description" content="Compare regular JR train fares with the 7, 14 and 21-day Japan Rail Pass price and see whether the pass saves you money.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:#f6f4ef;color:#1d2733;line-height:1.55}
+.wrap{max-width:780px;margin:0 auto;padding:20px 16px 48px}
+header{padding:28px 0 8px}
+.kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#b03a2e;font-weight:700}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:8px 0}
+.lede{color:#46545f;font-size:17px;margin:0 0 8px}
+.card{background:#fff;border:1px solid #e3ddd0;border-radius:14px;padding:18px;margin:16px 0;box-shadow:0 1px 3px rgba(30,30,20,.05)}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+input,select{width:100%;padding:11px 12px;font-size:16px;border:1px solid #c9c2b2;border-radius:9px;background:#fff;color:#1d2733}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+button{font-size:15px;font-weight:600;border:0;border-radius:9px;padding:11px 16px;cursor:pointer;background:#b03a2e;color:#fff;margin:14px 8px 0 0}
+button.secondary{background:#ece7da;color:#1d2733}
+button.small{padding:7px 11px;font-size:13px;margin:0}
+.result{background:#fdf6ec;border:1px solid #ecd9ae;border-radius:12px;padding:16px;margin-top:16px}
+.result .big{font-size:26px;font-weight:800;line-height:1.25}
+.good{color:#1e7a3c}.bad{color:#b03a2e}.warn{color:#9a6a00}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+td,th{padding:8px 6px;border-bottom:1px solid #eee5d3;text-align:left}
+td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.row{display:grid;grid-template-columns:2fr 1fr .6fr auto;gap:8px;align-items:end;margin-top:10px}
+@media(max-width:560px){.row{grid-template-columns:1fr 1fr}.row .rm{grid-column:span 2}}
+.note{font-size:13.5px;color:#5b6a75}
+.cta{background:#1d2733;color:#f2efe8;border-radius:14px;padding:20px;margin:22px 0}
+.cta h2{margin:0 0 6px;font-size:20px}
+.cta a{display:inline-block;background:#e8b64c;color:#1d2733;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:9px;margin-top:10px}
+.tools a{display:block;background:#fff;border:1px solid #e3ddd0;border-radius:14px;padding:18px;margin:12px 0;text-decoration:none;color:#1d2733}
+.tools a strong{font-size:18px;display:block;margin-bottom:4px}
+.tools a span{color:#5b6a75;font-size:15px}
+footer{font-size:13px;color:#7a8794;margin-top:28px}
+a{color:#b03a2e}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="kicker">Free tool · Japan trip planning</div>
+<h1>JR Pass Calculator: Is It Worth It?</h1>
+<p class="lede">Enter the train trips you plan to take. We compare the regular fares with the pass price and tell you plainly whether the Japan Rail Pass saves you money.</p>
+</header>
+
+<section class="card">
+<h2>1. Your train trips (regular fares)</h2>
+<p class="note">Add each JR trip you plan to take, with the regular one-way fare. Preset fares are estimates for a reserved seat (checked December 16, 2026) — edit them if you have exact prices. Count a round trip as quantity 2.</p>
+<div id="rows"></div>
+<div class="grid">
+<div><label for="preset">Add a common route</label>
+<select id="preset">
+<option value="">Choose a route…</option>
+<option value="Tokyo → Kyoto|14170">Tokyo → Kyoto — ¥14,170</option>
+<option value="Tokyo → Shin-Osaka|14720">Tokyo → Shin-Osaka — ¥14,720</option>
+<option value="Tokyo → Nagoya|11300">Tokyo → Nagoya — ¥11,300</option>
+<option value="Tokyo → Sendai|11410">Tokyo → Sendai — ¥11,410</option>
+<option value="Shin-Osaka → Hiroshima|10150">Shin-Osaka → Hiroshima — ¥10,150</option>
+<option value="Kyoto → Osaka|580">Kyoto → Osaka — ¥580</option>
+<option value="Tokyo → Hakata (Fukuoka)|22950">Tokyo → Hakata (Fukuoka) — ¥22,950</option>
+<option value="Shin-Osaka → Hakata (Fukuoka)|16100">Shin-Osaka → Hakata (Fukuoka) — ¥16,100</option>
+</select></div>
+<div><label>&nbsp;</label><button type="button" class="secondary" id="addPreset" style="margin-top:0">Add route</button>
+<button type="button" class="secondary" id="addBlank" style="margin-top:0">Add blank row</button></div>
+</div>
+</section>
+<section class="card">
+<h2>2. The pass</h2>
+<div class="grid">
+<div><label for="duration">Pass duration</label>
+<select id="duration"><option value="7">7 days</option><option value="14">14 days</option><option value="21">21 days</option></select></div>
+<div><label for="pclass">Class</label>
+<select id="pclass"><option value="ordinary">Ordinary</option><option value="green">Green Car (first class)</option></select></div>
+<div><label for="passPrice">Pass price per person (¥, editable)</label>
+<input id="passPrice" type="number" min="0" step="10" value="50000"></div>
+<div><label for="travelers">Travelers</label>
+<input id="travelers" type="number" min="1" step="1" value="1"></div>
+</div>
+<p class="note">Default prices are the official Japan Rail Pass prices (estimate, checked December 16, 2026). Since October 2026, overseas agencies may charge more — for example about ¥53,000 for a 7-day Ordinary pass — so enter the price you would actually pay. The pass covers JR lines nationwide; Nozomi and Mizuho shinkansen need an extra ticket, and private railways/subways are not covered.</p>
+<div class="result" id="result" aria-live="polite"></div>
+</section>
+
+
+<section class="cta">
+<h2>More than one booking to track?</h2>
+<p>Japan's hardest tickets go on sale on fixed dates — the 10th of the previous month, 14 days ahead at midnight, three months ahead by lottery. The <strong>Japan Trip Booking-Deadline Planner</strong> ($19) puts every on-sale date, lottery deadline and free-cancellation date for your trip in one spreadsheet, so nothing sells out while you sleep.</p>
+<a href="https://seisaku3.gumroad.com" rel="noopener">See the planner on Gumroad</a>
+</section>
+
+
+<footer>
+<p>Free tool by Tomyum Seisaku. General information only — not an official site, not a booking service, and not personal travel advice. Prices and rules are estimates checked on December 16, 2026; always confirm the latest details on the official website before you buy.</p>
+<p><a href="index.html">All free Japan trip calculators</a> · <a href="https://seisaku3.gumroad.com" rel="noopener">Gumroad shop</a></p>
+</footer>
+
+</div>
+<script>
+
+var PASS_PRICES = {ordinary:{7:50000,14:80000,21:100000}, green:{7:70000,14:110000,21:140000}};
+function totalFares(rows){ return rows.reduce(function(s,r){ return s + (Number(r.fare)||0) * (Number(r.qty)||0); }, 0); }
+function jrVerdict(faresPerPerson, passPrice){
+  var diff = faresPerPerson - passPrice;
+  return {diff: diff, worth: diff > 0, breakEven: diff === 0};
+}
+function yen(n){ return "¥" + Math.round(n).toLocaleString("en-US"); }
+if (typeof document !== "undefined") {
+  var rowsEl = document.getElementById("rows");
+  function addRow(name, fare, qty){
+    var div = document.createElement("div"); div.className = "row";
+    div.innerHTML = '<div><label>Route</label><input class="rname" type="text"></div>' +
+      '<div><label>One-way fare (¥)</label><input class="rfare" type="number" min="0" step="10"></div>' +
+      '<div><label>Trips</label><input class="rqty" type="number" min="0" step="1"></div>' +
+      '<div class="rm"><button type="button" class="secondary small">Remove</button></div>';
+    div.querySelector(".rname").value = name;
+    div.querySelector(".rfare").value = fare;
+    div.querySelector(".rqty").value = qty;
+    div.querySelector("button").addEventListener("click", function(){ div.remove(); calc(); });
+    div.addEventListener("input", calc);
+    rowsEl.appendChild(div);
+  }
+  function readRows(){
+    return Array.prototype.map.call(rowsEl.querySelectorAll(".row"), function(d){
+      return {fare: d.querySelector(".rfare").value, qty: d.querySelector(".rqty").value};
+    });
+  }
+  function calc(){
+    var fares = totalFares(readRows());
+    var pass = Number(document.getElementById("passPrice").value) || 0;
+    var travelers = Math.max(1, Number(document.getElementById("travelers").value) || 1);
+    var v = jrVerdict(fares, pass);
+    var headline, cls;
+    if (v.breakEven) { headline = "Exactly break-even"; cls = "warn"; }
+    else if (v.worth) { headline = "The pass saves you " + yen(v.diff) + " per person"; cls = "good"; }
+    else { headline = "Skip the pass — regular tickets are " + yen(-v.diff) + " cheaper per person"; cls = "bad"; }
+    document.getElementById("result").innerHTML =
+      '<div class="big ' + cls + '">' + headline + '</div>' +
+      '<table><tr><td>Regular fares (per person)</td><td>' + yen(fares) + '</td></tr>' +
+      '<tr><td>Pass price (per person)</td><td>' + yen(pass) + '</td></tr>' +
+      '<tr><td>Regular fares × ' + travelers + ' traveler(s)</td><td>' + yen(fares * travelers) + '</td></tr>' +
+      '<tr><td>Passes × ' + travelers + ' traveler(s)</td><td>' + yen(pass * travelers) + '</td></tr></table>' +
+      '<p class="note">Remember the pass also buys flexibility: unlimited JR rides inside its validity window, including airport trains on JR lines and local JR trains in cities. If you are close to break-even, that convenience can tip the decision.</p>';
+  }
+  function syncPrice(){
+    var d = document.getElementById("duration").value, c = document.getElementById("pclass").value;
+    document.getElementById("passPrice").value = PASS_PRICES[c][d]; calc();
+  }
+  document.getElementById("duration").addEventListener("change", syncPrice);
+  document.getElementById("pclass").addEventListener("change", syncPrice);
+  document.getElementById("passPrice").addEventListener("input", calc);
+  document.getElementById("travelers").addEventListener("input", calc);
+  document.getElementById("addBlank").addEventListener("click", function(){ addRow("", 0, 1); calc(); });
+  document.getElementById("addPreset").addEventListener("click", function(){
+    var v = document.getElementById("preset").value; if (!v) return;
+    var parts = v.split("|"); addRow(parts[0], Number(parts[1]), 1); calc();
+  });
+  addRow("Tokyo → Kyoto", 14170, 2);
+  addRow("Kyoto → Osaka", 580, 2);
+  calc();
+}
+if (typeof module !== "undefined") module.exports = {PASS_PRICES:PASS_PRICES, totalFares:totalFares, jrVerdict:jrVerdict};
+
+</script>
+</body>
+</html>

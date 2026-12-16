@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan Ticket Booking Start Date Calculator</title>
+<meta name="description" content="Find when tickets go on sale for the Ghibli Museum, Pokémon Café, Nintendo Museum and SHIBUYA SKY, with a live countdown in your time zone.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:#f6f4ef;color:#1d2733;line-height:1.55}
+.wrap{max-width:780px;margin:0 auto;padding:20px 16px 48px}
+header{padding:28px 0 8px}
+.kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#b03a2e;font-weight:700}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:8px 0}
+.lede{color:#46545f;font-size:17px;margin:0 0 8px}
+.card{background:#fff;border:1px solid #e3ddd0;border-radius:14px;padding:18px;margin:16px 0;box-shadow:0 1px 3px rgba(30,30,20,.05)}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+input,select{width:100%;padding:11px 12px;font-size:16px;border:1px solid #c9c2b2;border-radius:9px;background:#fff;color:#1d2733}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+button{font-size:15px;font-weight:600;border:0;border-radius:9px;padding:11px 16px;cursor:pointer;background:#b03a2e;color:#fff;margin:14px 8px 0 0}
+button.secondary{background:#ece7da;color:#1d2733}
+button.small{padding:7px 11px;font-size:13px;margin:0}
+.result{background:#fdf6ec;border:1px solid #ecd9ae;border-radius:12px;padding:16px;margin-top:16px}
+.result .big{font-size:26px;font-weight:800;line-height:1.25}
+.good{color:#1e7a3c}.bad{color:#b03a2e}.warn{color:#9a6a00}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+td,th{padding:8px 6px;border-bottom:1px solid #eee5d3;text-align:left}
+td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.row{display:grid;grid-template-columns:2fr 1fr .6fr auto;gap:8px;align-items:end;margin-top:10px}
+@media(max-width:560px){.row{grid-template-columns:1fr 1fr}.row .rm{grid-column:span 2}}
+.note{font-size:13.5px;color:#5b6a75}
+.cta{background:#1d2733;color:#f2efe8;border-radius:14px;padding:20px;margin:22px 0}
+.cta h2{margin:0 0 6px;font-size:20px}
+.cta a{display:inline-block;background:#e8b64c;color:#1d2733;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:9px;margin-top:10px}
+.tools a{display:block;background:#fff;border:1px solid #e3ddd0;border-radius:14px;padding:18px;margin:12px 0;text-decoration:none;color:#1d2733}
+.tools a strong{font-size:18px;display:block;margin-bottom:4px}
+.tools a span{color:#5b6a75;font-size:15px}
+footer{font-size:13px;color:#7a8794;margin-top:28px}
+a{color:#b03a2e}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="kicker">Free tool · Japan trip planning</div>
+<h1>Booking Start Date Calculator</h1>
+<p class="lede">Japan's best tickets sell out in minutes — on a schedule you can know in advance. Pick an attraction and your visit date to see the exact moment booking opens.</p>
+</header>
+
+<section class="card">
+<h2>When do tickets go on sale?</h2>
+<p>Many of Japan's most popular attractions release tickets on a fixed schedule — and the good time slots can sell out in minutes. Pick an attraction (or enter your own rule), add the date you want to visit, and see exactly when booking opens.</p>
+<label for="preset">Attraction / booking rule</label>
+<select id="preset">
+<option value="ghibli">Ghibli Museum — 10th of the previous month, 10:00 JST</option>
+<option value="pokemon">Pokémon Café — 1st of the previous month, 18:00 JST</option>
+<option value="nintendo">Nintendo Museum — lottery about 3 months ahead</option>
+<option value="shibuya">SHIBUYA SKY — 14 days before, 00:00 JST</option>
+<option value="custom">Custom rule — N days before</option>
+</select>
+<div class="grid">
+<div><label for="visitDate">Date you want to visit</label><input id="visitDate" type="date"></div>
+<div id="customWrap" style="display:none">
+<label for="customDays">Days before visit that booking opens</label>
+<input id="customDays" type="number" min="0" step="1" value="30">
+<label for="customTime">Opening time (JST)</label>
+<input id="customTime" type="time" value="10:00">
+</div>
+</div>
+<div class="result" id="result" aria-live="polite"></div>
+<p class="note">Rules summarized as general information, checked December 16, 2026. Venues change their systems — always confirm on the official website. This tool only calculates dates; it does not book tickets for you.</p>
+</section>
+
+
+<section class="cta">
+<h2>More than one booking to track?</h2>
+<p>Japan's hardest tickets go on sale on fixed dates — the 10th of the previous month, 14 days ahead at midnight, three months ahead by lottery. The <strong>Japan Trip Booking-Deadline Planner</strong> ($19) puts every on-sale date, lottery deadline and free-cancellation date for your trip in one spreadsheet, so nothing sells out while you sleep.</p>
+<a href="https://seisaku3.gumroad.com" rel="noopener">See the planner on Gumroad</a>
+</section>
+
+
+<footer>
+<p>Free tool by Tomyum Seisaku. General information only — not an official site, not a booking service, and not personal travel advice. Prices and rules are estimates checked on December 16, 2026; always confirm the latest details on the official website before you buy.</p>
+<p><a href="index.html">All free Japan trip calculators</a> · <a href="https://seisaku3.gumroad.com" rel="noopener">Gumroad shop</a></p>
+</footer>
+
+</div>
+<script>
+
+var JST_OFFSET_MS = 9 * 3600 * 1000;
+function jstToUtc(y, m, d, hh, mm){ return new Date(Date.UTC(y, m, d, hh, mm) - JST_OFFSET_MS); }
+function parseDate(s){ var p = s.split("-").map(Number); return {y:p[0], m:p[1]-1, d:p[2]}; }
+function bookingStart(preset, visitDateStr, customDays, customTime){
+  var v = parseDate(visitDateStr);
+  if (preset === "ghibli")  return jstToUtc(v.y, v.m - 1, 10, 10, 0);
+  if (preset === "pokemon") return jstToUtc(v.y, v.m - 1, 1, 18, 0);
+  if (preset === "nintendo") return jstToUtc(v.y, v.m - 3, 1, 0, 0);
+  if (preset === "shibuya") return jstToUtc(v.y, v.m, v.d - 14, 0, 0);
+  var t = (customTime || "10:00").split(":").map(Number);
+  return jstToUtc(v.y, v.m, v.d - (Number(customDays) || 0), t[0] || 0, t[1] || 0);
+}
+var PRESET_NOTES = {
+  ghibli: "Ghibli Museum tickets for a given month go on sale on the 10th of the previous month at 10:00 Japan time, and popular dates sell out fast.",
+  pokemon: "Pokémon Café reservations for a given month open on the 1st of the previous month at 18:00 Japan time and are usually gone within minutes.",
+  nintendo: "Nintendo Museum tickets are allocated by lottery roughly three months ahead. The date shown is the approximate start of the entry window (1st of the month, three months before your visit month) — check the official site for the exact entry period and results date.",
+  shibuya: "SHIBUYA SKY tickets open 14 days before the visit date at 00:00 Japan time. Sunset slots can sell out within minutes.",
+  custom: "Your custom rule: booking opens the set number of days before your visit, at the time you entered (Japan time)."
+};
+function fmtCountdown(ms){
+  if (ms <= 0) return null;
+  var s = Math.floor(ms / 1000);
+  var d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600),
+      m = Math.floor(s % 3600 / 60), sec = s % 60;
+  return d + "d " + h + "h " + m + "m " + sec + "s";
+}
+if (typeof document !== "undefined") {
+  var timer = null;
+  function calc(){
+    var preset = document.getElementById("preset").value;
+    document.getElementById("customWrap").style.display = preset === "custom" ? "" : "none";
+    var visit = document.getElementById("visitDate").value;
+    var el = document.getElementById("result");
+    if (timer) { clearInterval(timer); timer = null; }
+    if (!visit) { el.innerHTML = '<p class="note">Choose your visit date to see when booking opens.</p>'; return; }
+    var start = bookingStart(preset, visit,
+      document.getElementById("customDays").value, document.getElementById("customTime").value);
+    var jstStr = start.toLocaleString("en-US", {timeZone:"Asia/Tokyo", dateStyle:"full", timeStyle:"short"}) + " JST";
+    var localStr = start.toLocaleString("en-US", {dateStyle:"full", timeStyle:"short"});
+    function render(){
+      var diff = start.getTime() - Date.now();
+      var status = diff > 0
+        ? '<div class="big warn">Booking opens in ' + fmtCountdown(diff) + '</div>'
+        : '<div class="big good">Booking should already be open</div><p class="note">If tickets are sold out, check the official site for cancellations — slots sometimes come back.</p>';
+      el.innerHTML = status +
+        '<table><tr><td>Booking opens (Japan time)</td><td>' + jstStr + '</td></tr>' +
+        '<tr><td>That is, in your time zone</td><td>' + localStr + '</td></tr></table>' +
+        '<p class="note">' + PRESET_NOTES[preset] + '</p>';
+      if (diff <= 0 && timer) { clearInterval(timer); timer = null; }
+    }
+    render();
+    if (start.getTime() > Date.now()) timer = setInterval(render, 1000);
+  }
+  ["preset","visitDate","customDays","customTime"].forEach(function(id){
+    document.getElementById(id).addEventListener("input", calc);
+    document.getElementById(id).addEventListener("change", calc);
+  });
+  calc();
+}
+if (typeof module !== "undefined") module.exports = {bookingStart:bookingStart, fmtCountdown:fmtCountdown};
+
+</script>
+</body>
+</html>

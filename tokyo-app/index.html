@@ -127,6 +127,23 @@ details.fold .sub{color:var(--mut);font-size:14px}
 .alt .tag-closed{font-size:11px;font-weight:800;color:#b00}
 .free-mini{background:#eef7ee;color:#177245;font-size:11px;font-weight:800;padding:2px 7px;border-radius:999px}
 .spot .acts{display:flex;flex-direction:column;gap:6px;flex:none}
+.day-spots{min-height:10px}
+.spot .grip{flex:none;align-self:stretch;display:flex;align-items:center;padding:0 1px;color:#c9c5bc;font-size:17px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;letter-spacing:-2px}
+.spot .rm{align-self:flex-start}
+.drive-row{display:flex;align-items:center;gap:7px;margin-left:36px;padding:4px 0 4px 10px;border-left:2px dashed #d8d4cc;color:var(--mut);font-size:13px;font-weight:600}
+.day-drive{font-size:13px;color:var(--mut);font-weight:700;margin:10px 0 0}
+.addbtn{width:100%;margin-top:12px;padding:13px;border:2px dashed #cfccc4;border-radius:12px;background:#fff;font-size:15px;font-weight:800;color:var(--red-d);cursor:pointer;font-family:inherit}
+.drag-ph{border:2px dashed var(--red);border-radius:12px;background:#fff5f5;margin:6px 0}
+.spot.floating{position:fixed;z-index:80;background:#fff;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.28);padding:12px 8px;margin:0;pointer-events:none}
+#trash{position:fixed;left:16px;right:16px;bottom:96px;z-index:70;background:#fff;border:2px dashed #d66;border-radius:14px;padding:14px;text-align:center;font-weight:800;color:#b00;display:none;max-width:528px;margin:0 auto}
+#trash.hot{background:#fde2e2;border-style:solid}
+.sortchips{display:flex;gap:8px;margin:6px 0 4px}
+.fgroup{margin:10px 0}
+.flabel{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+.fchip{padding:7px 12px;font-size:13px}
+.daypref-row{display:flex;align-items:center;gap:7px;margin:7px 0;flex-wrap:wrap}
+.daypref-row .dl{font-weight:800;font-size:14px;min-width:122px}
+.daypref-row .chip{padding:8px 12px;font-size:14px}
 .hidden{display:none!important}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;z-index:50;display:none;max-width:90vw;text-align:center}
 </style>
@@ -143,6 +160,7 @@ details.fold .sub{color:var(--mut);font-size:14px}
   <div id="sheet" role="dialog" aria-modal="true"></div>
 </div>
 <div class="toast" id="toast"></div>
+<div id="trash">🗑 Drop here to remove</div>
 <footer id="actionbar"><button id="cta" type="button">Next →</button></footer>
 
 <script>
@@ -408,6 +426,15 @@ function haversineKm(a, b) {
   const h = Math.sin(dLat/2) ** 2 + Math.cos(a.lat * t) * Math.cos(b.lat * t) * Math.sin(dLng/2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(h));
 }
+/* ---------- driving estimates (straight-line distance -> road time) ---------- */
+function driveInfo(a, b) {
+  if (!a || !b || a.lat == null || b.lat == null) return null;
+  const kmRoad = haversineKm(a, b) * 1.35; // straight line -> typical road distance
+  const speed = kmRoad < 3 ? 18 : kmRoad < 10 ? 27 : kmRoad < 30 ? 40 : 55; // km/h, city -> intercity
+  return { km: kmRoad, min: Math.max(3, Math.round(kmRoad / speed * 60)) };
+}
+function dayDriveMin(spots) { let t = 0; for (let i = 1; i < spots.length; i++) { const d = driveInfo(spots[i - 1], spots[i]); if (d) t += d.min; } return t; }
+function fmtMins(min) { if (min < 60) return min + " min"; const h = Math.floor(min / 60), m = min % 60; return m ? h + " h " + m + " min" : h + " h"; }
 function scoreSpot(spot, wanted) {
   let s = 0;
   spot._cuisines.forEach((c) => { if (wanted.has(c)) s += 3; });
@@ -416,38 +443,34 @@ function scoreSpot(spot, wanted) {
   return s;
 }
 function buildPlan(state) {
-  const pool = poolFor(state.pref).slice();
   const wanted = new Set(state.cuisines);
   const notes = [];
   const days = [];
   const used = new Set();
   const dates = [];
   for (let i = 0; i < state.days; i++) dates.push(addDays(state.start, i));
-  // candidates sorted by score; user picks come first, closed-day conflicts resolved by day assignment below
   const pickSet = new Set(state.picks || []);
   const pickOrder = new Map((state.picks || []).map((k, i) => [k, i]));
-  const cand = pool.map((s) => ({ s, sc: scoreSpot(s, wanted) + (pickSet.has(s._key) ? 10000 - (pickOrder.get(s._key) || 0) : 0) })).sort((a, b) => b.sc - a.sc).map((x) => x.s);
   const perDay = dates.map(() => []);
   const dayMin = dates.map(() => 0);
-  // first pass: place each candidate on the earliest day it is open, max 3/day, <= 7.5h
-  for (const spot of cand) {
-    let placed = false;
-    for (let d = 0; d < dates.length; d++) {
-      const wd = parseD(dates[d]).getUTCDay();
+  // each day draws from its own prefecture's pool (Day 1 Tokyo, Day 2 Kyoto, ...)
+  dates.forEach((date, d) => {
+    const slug = dayPref(d);
+    const pool = poolFor(slug);
+    const wd = parseD(date).getUTCDay();
+    const cand = pool.filter((s) => !used.has(s._key))
+      .map((s) => ({ s, sc: scoreSpot(s, wanted) + (pickSet.has(s._key) ? 10000 - (pickOrder.get(s._key) || 0) : 0) }))
+      .sort((a, b) => b.sc - a.sc).map((x) => x.s);
+    for (const spot of cand) {
+      if (perDay[d].length >= 3) break;
       if (spot._closed.has(wd)) continue;
-      if (perDay[d].length >= 3) continue;
       if (dayMin[d] + (spot.durationMin || 60) > 450 && perDay[d].length >= 2) continue;
-      perDay[d].push(spot); dayMin[d] += (spot.durationMin || 60); used.add(spot._key); placed = true; break;
+      perDay[d].push(spot); dayMin[d] += (spot.durationMin || 60); used.add(spot._key);
     }
-    if (!placed) {
-      // was it blocked only by a closed day?
-      const blocked = dates.every((dt) => spot._closed.has(parseD(dt).getUTCDay()));
-      if (blocked && scoreSpot(spot, wanted) >= 3 && notes.length < 3) {
-        notes.push(esc(spot.name) + " is closed on your travel days — left out of this plan.");
-      }
-    }
-  }
-  // route order within each day: nearest-neighbour from the first spot; note closed-day moves
+    const blockedTop = cand.find((s) => !used.has(s._key) && s._closed.has(wd) && scoreSpot(s, wanted) >= 3);
+    if (blockedTop && notes.length < 3) notes.push(esc(blockedTop.name) + " is closed on " + WD[wd] + "s — left out of Day " + (d + 1) + ".");
+  });
+  // route order within each day: nearest-neighbour from the first spot
   dates.forEach((date, d) => {
     let list = perDay[d];
     if (list.length > 1) {
@@ -461,23 +484,17 @@ function buildPlan(state) {
     }
     days.push({ date, spots: list });
   });
-  // closed-day move notes: top pick that landed on a later day because of closure
-  for (const spot of cand.slice(0, 6)) {
-    if (!used.has(spot._key)) continue;
-    const di = days.findIndex((dy) => dy.spots.includes(spot));
-    if (di > 0 && spot._closed.has(parseD(dates[0]).getUTCDay()) && notes.length < 3) {
-      notes.push(esc(spot.name) + " is closed on " + WD[parseD(dates[0]).getUTCDay()] + "s — moved to " + fmtD(dates[di]) + ".");
-    }
-  }
   // user-picked spots that could not be placed get an explicit note (never silently dropped)
   for (const key of (state.picks || [])) {
-    const spot = pool.find((s) => s._key === key);
+    const spot = allSpots.find((s) => s._key === key);
     if (!spot || used.has(key)) continue;
-    const closedAll = dates.length > 0 && dates.every((dt) => spot._closed.has(parseD(dt).getUTCDay()));
-    if (notes.length < 5) notes.unshift("★ " + esc(spot.name) + (closedAll ? " is closed on all your travel days, so it couldn't be added — try different dates." : " didn't fit — your days are full. Swap something out to make room."));
+    const matchDays = dates.map((dt, d) => (dayPref(d) === spot._pref ? d : -1)).filter((d) => d >= 0);
+    const closedAll = matchDays.length > 0 && matchDays.every((d) => spot._closed.has(parseD(dates[d]).getUTCDay()));
+    if (notes.length < 5) notes.unshift("★ " + esc(spot.name) + (closedAll ? " is closed on all your " + esc(spot._prefName || "") + " days, so it couldn't be added — try different dates." : " didn't fit — the " + esc(spot._prefName || "") + " day(s) are full. Swap something out to make room."));
   }
+  const poolSize = [...new Set(dates.map((dt, d) => dayPref(d)))].reduce((a, slug) => a + poolFor(slug).length, 0);
   const overflow = dates.length > 0 && days.some((dy) => dy.spots.length === 0);
-  return { days, notes, overflow, poolSize: pool.length };
+  return { days, notes, overflow, poolSize };
 }
 function mapsUrl(day) {
   const pts = day.spots.filter((s) => s.lat != null);
@@ -490,14 +507,50 @@ function mapsUrl(day) {
 }
 
 /* ---------- wizard state ---------- */
-let W = { step: 1, pref: "", start: addDays(todayJST(), 28), days: 2, cuisines: [], picks: [], plan: null, swaps: {} };
+let W = { step: 1, pref: "", dayPrefs: [], start: addDays(todayJST(), 28), days: 2, cuisines: [], picks: [], plan: null, swaps: {} };
 try {
   const saved = JSON.parse(localStorage.getItem(LS.wiz) || "null");
   if (saved && saved.pref) W = { ...W, ...saved, step: 1, plan: null };
   const h = location.hash.slice(1);
-  if (h) { const q = new URLSearchParams(h); if (q.get("p")) { W.pref = q.get("p"); W.start = q.get("s") || W.start; W.days = Number(q.get("d") || 2); W.cuisines = (q.get("c") || "").split(",").filter(Boolean); } }
+  if (h) { const q = new URLSearchParams(h); if (q.get("p")) { W.pref = q.get("p"); W.start = q.get("s") || W.start; W.days = Number(q.get("d") || 2); W.cuisines = (q.get("c") || "").split(",").filter(Boolean); const dp = (q.get("dp") || "").split(",").filter(Boolean); if (dp.length) { W.dayPrefs = dp; W.days = dp.length; W.pref = dp[0]; } } }
 } catch(e) {}
-function saveW() { try { localStorage.setItem(LS.wiz, JSON.stringify({ pref: W.pref, start: W.start, days: W.days, cuisines: W.cuisines, picks: W.picks || [] })); } catch(e) {} }
+function saveW() { try { localStorage.setItem(LS.wiz, JSON.stringify({ pref: W.pref, dayPrefs: W.dayPrefs || [], start: W.start, days: W.days, cuisines: W.cuisines, picks: W.picks || [], planEdit: W.planEdit || null })); } catch(e) {} }
+/* ---------- per-day prefectures ---------- */
+function availablePrefs() {
+  const out = [];
+  for (const s of PREF_ORDER) if (poolFor(s).length) out.push(s);
+  for (const s of Object.keys(prefMeta)) if (!out.includes(s) && poolFor(s).length) out.push(s);
+  return out;
+}
+function dayPref(i) { return (Array.isArray(W.dayPrefs) && W.dayPrefs[i]) || W.pref || ""; }
+function syncDayPrefs() {
+  if (!Array.isArray(W.dayPrefs)) W.dayPrefs = [];
+  if (!W.pref && !W.dayPrefs.length) return; // nothing picked yet — leave empty
+  const av = availablePrefs();
+  const def = W.pref || av[0] || "";
+  for (let i = 0; i < W.days; i++) {
+    if (!W.dayPrefs[i] || !poolFor(W.dayPrefs[i]).length) W.dayPrefs[i] = (i > 0 && W.dayPrefs[i - 1]) || def;
+  }
+  W.dayPrefs.length = W.days;
+  if (W.dayPrefs[0]) W.pref = W.dayPrefs[0];
+}
+/* ---------- manual plan arrangement (drag / add / remove), kept across reloads ---------- */
+function planSig() { return [(W.dayPrefs || []).join(","), W.start, W.days].join("|"); }
+function saveArrangement() {
+  if (!W.plan) return;
+  W.planEdit = { sig: planSig(), days: W.plan.days.map((dy) => dy.spots.map((s) => s._key)) };
+  saveW();
+}
+function applyArrangement() {
+  const pe = W.planEdit;
+  if (!pe || pe.sig !== planSig() || !W.plan || !Array.isArray(pe.days)) return false;
+  if (pe.days.length !== W.plan.days.length) return false;
+  const byKey = new Map(allSpots.map((s) => [s._key, s]));
+  const days = pe.days.map((keys, i) => ({ date: W.plan.days[i].date, spots: (keys || []).map((k) => byKey.get(k)).filter(Boolean) }));
+  if (!days.reduce((a, d) => a + d.spots.length, 0)) return false;
+  W.plan.days = days;
+  return true;
+}
 function setStep(n) {
   W.step = n;
   document.querySelectorAll(".dot").forEach((el, i) => el.classList.toggle("on", i < n));
@@ -517,19 +570,67 @@ function cuisineLabel(spot) {
   if (tag) return String(tag).replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
   return spot.cat ? String(spot.cat).replace(/\b\w/g, (c) => c.toUpperCase()) : "Restaurant";
 }
+/* ---------- detailed filters (cuisine / area / budget / booking, multi-select) ---------- */
+const BUDGET_BANDS = [["u1500", "Under ¥1,500"], ["b1500", "¥1,500–3,000"], ["b3000", "¥3,000–6,000"], ["o6000", "Over ¥6,000"]];
+const BOOKING_OPTS = [["none", "No booking needed"], ["recommended", "Booking recommended"], ["required", "Booking required"]];
+function emptyFilters() { return { cuisines: new Set(), areas: new Set(), budgets: new Set(), booking: new Set() }; }
+function areaOf(s) { return String(s.area || "").split(",")[0].trim(); }
+function budgetBand(s) { const b = s.budgetJPY || 0; return b < 1500 ? "u1500" : b < 3000 ? "b1500" : b < 6000 ? "b3000" : "o6000"; }
+function bookingLevel(s) { return (s.reservation || {}).level || "none"; }
+function spotPasses(s, f) {
+  if (f.cuisines.size && !s._cuisines.some((c) => f.cuisines.has(c))) return false;
+  if (f.areas.size && !f.areas.has(areaOf(s))) return false;
+  if (f.budgets.size && !f.budgets.has(budgetBand(s))) return false;
+  if (f.booking.size && !f.booking.has(bookingLevel(s))) return false;
+  return true;
+}
+function filtersActive(f) { return f.cuisines.size + f.areas.size + f.budgets.size + f.booking.size; }
+function filtersHtml(pool, f) {
+  const chip = (g, v, label) => '<button type="button" class="chip fchip' + (f[g].has(v) ? " sel" : "") + '" data-fg="' + g + '" data-fv="' + esc(v) + '">' + esc(label) + '</button>';
+  const cuis = CUISINES.filter((c) => pool.some((s) => s._cuisines.includes(c.id)));
+  const areas = [...new Set(pool.map(areaOf).filter(Boolean))].sort();
+  let h = '<div class="fgroup"><span class="flabel">🍽 Food & sights</span><div class="chips">' + cuis.map((c) => chip("cuisines", c.id, c.label)).join("") + '</div></div>';
+  if (areas.length > 1) h += '<div class="fgroup"><span class="flabel">📍 Area</span><div class="chips">' + areas.map((a) => chip("areas", a, a)).join("") + '</div></div>';
+  h += '<div class="fgroup"><span class="flabel">💴 Budget per person</span><div class="chips">' + BUDGET_BANDS.map(([v, l]) => chip("budgets", v, l)).join("") + '</div></div>';
+  h += '<div class="fgroup"><span class="flabel">📅 Booking</span><div class="chips">' + BOOKING_OPTS.map(([v, l]) => chip("booking", v, l)).join("") + '</div></div>';
+  h += '<button type="button" class="btn" data-fclear="1">Clear all filters</button>';
+  return h;
+}
+function bindFilters(root, f, onChange) {
+  if (!root) return;
+  root.querySelectorAll("[data-fg]").forEach((b) => b.addEventListener("click", () => {
+    const g = b.dataset.fg, v = b.dataset.fv;
+    if (f[g].has(v)) f[g].delete(v); else f[g].add(v);
+    b.classList.toggle("sel");
+    onChange();
+  }));
+  const cl = root.querySelector("[data-fclear]");
+  if (cl) cl.addEventListener("click", () => {
+    Object.values(f).forEach((s) => s.clear());
+    root.querySelectorAll("[data-fg]").forEach((b) => b.classList.remove("sel"));
+    onChange();
+  });
+}
+let listFilters = emptyFilters();
+let listFilterOpen = false;
 function renderSpotList() {
   const el = $("spot-list");
   if (!el) return;
-  if (!W.pref) { el.innerHTML = ""; return; }
-  const pool = poolFor(W.pref);
-  if (!pool.length) { el.innerHTML = ""; return; }
-  const name = (prefMeta[W.pref] || {}).name || "";
-  const freeN = pool.filter((s) => s._free).length;
+  const slug = dayPref(0);
+  if (!slug) { el.innerHTML = ""; return; }
+  const poolAll = poolFor(slug);
+  if (!poolAll.length) { el.innerHTML = ""; return; }
+  const pool = poolAll.filter((s) => spotPasses(s, listFilters));
+  const name = (prefMeta[slug] || {}).name || "";
+  const freeN = poolAll.filter((s) => s._free).length;
   const pickSet = new Set(W.picks || []);
-  const pickN = pool.filter((s) => pickSet.has(s._key)).length;
+  const pickN = poolAll.filter((s) => pickSet.has(s._key)).length;
+  const multiPref = (W.dayPrefs || []).some((s) => s && s !== slug);
   el.innerHTML =
-    '<div class="step-label">Shops & spots in ' + esc(name) + '</div>' +
-    '<p class="sub" style="color:var(--mut);font-size:14px;margin:0 0 10px">' + pool.length + ' places' + (freeN && freeN < pool.length ? ' (' + freeN + ' free)' : ' — all free to browse') + '. Tap a shop for full details, or tap "My pick" to choose it yourself — your picks go into the plan first.' + (pickN ? ' <strong>★ ' + pickN + ' picked.</strong>' : '') + '</p>' +
+    '<div class="step-label">Shops & spots in ' + esc(name) + (multiPref ? ' (Day 1)' : '') + '</div>' +
+    '<p class="sub" style="color:var(--mut);font-size:14px;margin:0 0 10px">' + poolAll.length + ' places' + (freeN && freeN < poolAll.length ? ' (' + freeN + ' free)' : ' — all free to browse') + '. Tap a shop for full details, or tap "My pick" to choose it yourself — your picks go into the plan first.' + (pickN ? ' <strong>★ ' + pickN + ' picked.</strong>' : '') + '</p>' +
+    '<details class="fold" id="list-filters"' + (listFilterOpen || filtersActive(listFilters) ? " open" : "") + '><summary>🔎 Filters — food, area, budget, booking' + (filtersActive(listFilters) ? ' (' + filtersActive(listFilters) + ' on)' : '') + '</summary>' + filtersHtml(poolAll, listFilters) + '</details>' +
+    (pool.length ? '<p class="sub" style="color:var(--mut);font-size:13px;margin:2px 0 8px">Showing ' + pool.length + ' of ' + poolAll.length + ' places</p>' : '<p class="sub" style="color:var(--mut);font-size:14px;margin:2px 0 8px">No places match those filters. Loosen a filter or clear them all.</p>') +
     '<div class="shops">' + pool.map((s) => {
       const picked = pickSet.has(s._key);
       return '<div class="shop' + (picked ? " picked" : "") + '" data-detail="' + esc(s._key) + '">' + imgTag(s) +
@@ -543,6 +644,11 @@ function renderSpotList() {
     }).join("") + '</div>';
   el.querySelectorAll("[data-detail]").forEach((card) => card.addEventListener("click", () => openSpotDetail(card.dataset.detail)));
   el.querySelectorAll("[data-pick]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); togglePick(b.dataset.pick); }));
+  const lf = $("list-filters");
+  if (lf) {
+    lf.addEventListener("toggle", () => { listFilterOpen = lf.open; });
+    bindFilters(lf, listFilters, () => renderSpotList());
+  }
 }
 
 /* ---------- step 1: where & when ---------- */
@@ -562,54 +668,87 @@ function renderStep1() {
     '<input type="date" id="start-date" value="' + esc(W.start) + '" min="' + todayJST() + '">' +
     '<div class="step-label">3 · How many days?</div><div class="chips" id="day-chips">' +
     [1,2,3,4,5].map((n) => '<button type="button" class="chip' + (W.days === n ? " sel" : "") + '" data-days="' + n + '">' + n + (n === 1 ? " day" : " days") + '</button>').join("") + '</div>' +
+    '<div class="step-label">4 · Which prefecture each day?</div><div id="day-prefs"></div>' +
     '<p class="echo" id="echo"></p>' +
     '<div id="spot-list"></div>' +
     '<button type="button" class="locked-strip" id="locked-strip">🔒 Also in the full app: <strong>' + LOCKED_NAMES.join(", ") + ' + 35 more prefectures</strong> — 100 spots each, from $12. Tap if you have a code.</button>';
+  const renderDayPrefs = () => {
+    const box = $("day-prefs");
+    if (!box) return;
+    if (!W.pref && !(W.dayPrefs || []).length) { box.innerHTML = '<p class="sub" style="color:var(--mut);font-size:14px;margin:0">Pick a place above first — then you can mix prefectures by day (Day 1 in Tokyo, Day 2 in Kyoto, and so on).</p>'; return; }
+    syncDayPrefs();
+    const av = availablePrefs();
+    box.innerHTML = W.dayPrefs.map((slug, i) =>
+      '<div class="daypref-row"><span class="dl">Day ' + (i + 1) + ' · ' + fmtD(addDays(W.start, i)) + '</span>' +
+      av.map((s) => '<button type="button" class="chip' + (slug === s ? " sel" : "") + '" data-dp="' + i + '" data-dpslug="' + s + '">' + esc((prefMeta[s] || {}).name || s) + '</button>').join("") + '</div>').join("");
+    box.querySelectorAll("[data-dp]").forEach((b) => b.addEventListener("click", () => {
+      W.dayPrefs[Number(b.dataset.dp)] = b.dataset.dpslug;
+      W.pref = W.dayPrefs[0];
+      saveW();
+      renderDayPrefs();
+      echo();
+    }));
+  };
   const echo = () => {
-    const name = W.pref ? (prefMeta[W.pref] || {}).name : "";
-    $("echo").innerHTML = W.pref && W.start
-      ? "<strong>" + fmtFull(W.start) + " – " + fmtD(addDays(W.start, W.days - 1)) + "</strong> · " + W.days + (W.days === 1 ? " day" : " days") + " in " + esc(name) + "."
-      : "Pick a place to continue.";
+    if (W.start && (W.dayPrefs || []).length) {
+      const allSame = W.dayPrefs.every((s) => s === W.dayPrefs[0]);
+      const perDay = W.dayPrefs.map((s, i) => "Day " + (i + 1) + " " + esc((prefMeta[s] || {}).name || s)).join(" · ");
+      $("echo").innerHTML = "<strong>" + fmtFull(W.start) + " – " + fmtD(addDays(W.start, W.days - 1)) + "</strong> · " +
+        (allSame ? W.days + (W.days === 1 ? " day" : " days") + " in " + esc((prefMeta[W.dayPrefs[0]] || {}).name || "") + "." : perDay + ".");
+    } else {
+      $("echo").textContent = "Pick a place to continue.";
+    }
     renderSpotList();
-    setCTA("Next →", goStep2, !(W.pref && W.start));
+    setCTA("Next →", goStep2, !((W.dayPrefs || [])[0] && W.start));
   };
   document.querySelectorAll("[data-pref]").forEach((b) => b.addEventListener("click", () => {
     if (W.pref !== b.dataset.pref) W.cuisines = [];
-    W.pref = b.dataset.pref; saveW();
+    W.pref = b.dataset.pref;
+    W.dayPrefs = Array.from({ length: W.days }, () => b.dataset.pref);
+    saveW();
     document.querySelectorAll("[data-pref]").forEach((x) => x.classList.toggle("sel", x === b));
+    renderDayPrefs();
     echo();
   }));
-  $("start-date").addEventListener("change", (e) => { W.start = e.target.value; saveW(); echo(); });
+  $("start-date").addEventListener("change", (e) => { W.start = e.target.value; saveW(); renderDayPrefs(); echo(); });
   document.querySelectorAll("[data-days]").forEach((b) => b.addEventListener("click", () => {
-    W.days = Number(b.dataset.days); saveW();
+    W.days = Number(b.dataset.days);
+    syncDayPrefs();
+    saveW();
     document.querySelectorAll("[data-days]").forEach((x) => x.classList.toggle("sel", x === b));
+    renderDayPrefs();
     echo();
   }));
   $("locked-strip").addEventListener("click", () => openUnlockSheet("all"));
+  renderDayPrefs();
   echo();
 }
 
 /* ---------- step 2: what you like ---------- */
-function cuisineCounts(slug) {
-  const pool = poolFor(slug);
+function cuisineCounts(slugs) {
+  const seen = new Set();
+  const pool = [];
+  for (const slug of slugs) for (const s of poolFor(slug)) if (!seen.has(s._key)) { seen.add(s._key); pool.push(s); }
   return CUISINES.map((c) => ({ ...c, spots: pool.filter((s) => s._cuisines.includes(c.id)) }))
     .filter((c) => c.spots.length > 0).sort((a, b) => b.spots.length - a.spots.length).slice(0, 8);
 }
 function goStep2() {
   track("pref_select");
-  const counts = cuisineCounts(W.pref);
+  syncDayPrefs();
+  const counts = cuisineCounts([...new Set(W.dayPrefs)]);
   if (!W.cuisines.length) W.cuisines = counts.slice(0, 2).map((c) => c.id);
   setStep(2);
-  const name = (prefMeta[W.pref] || {}).name || "";
+  const dayNames = [...new Set(W.dayPrefs)].map((s) => (prefMeta[s] || {}).name || s);
+  const name = dayNames.join(" & ");
   $("app").innerHTML =
-    '<h1>What are you craving in ' + esc(name) + '?</h1>' +
-    '<p class="lede">' + fmtD(W.start) + ' – ' + fmtD(addDays(W.start, W.days - 1)) + '. Tap what sounds good — we do the picking, the ordering and the deadline math.</p>' +
+    '<h1>What are you craving' + (dayNames.length === 1 ? ' in ' + esc(name) : '') + '?</h1>' +
+    '<p class="lede">' + fmtD(W.start) + ' – ' + fmtD(addDays(W.start, W.days - 1)) + (dayNames.length > 1 ? ' · ' + esc(dayNames.join(", ")) : '') + '. Tap what sounds good — we do the picking, the ordering and the deadline math.</p>' +
     '<div class="tiles">' + counts.map((c) => {
-      const photo = (c.spots.find((s) => s.photo) || {}).photo || PREF_PHOTO[W.pref];
+      const photo = (c.spots.find((s) => s.photo) || {}).photo || PREF_PHOTO[dayPref(0)];
       return '<button type="button" class="tile' + (W.cuisines.includes(c.id) ? " sel" : "") + '" data-cuisine="' + c.id + '" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url(\'' + esc(photo) + '\')">' +
         '<span>' + c.emoji + ' ' + esc(c.label) + '</span><span class="cnt">' + c.spots.length + ' spots</span></button>';
     }).join("") + '</div>' +
-    '<p class="echo">Nothing tapped? The two most popular are already picked for you.' + ((W.picks || []).filter((k) => poolFor(W.pref).some((s) => s._key === k)).length ? ' Your ★ picks from the shop list are kept and go into the plan first.' : '') + '</p>';
+    '<p class="echo">Nothing tapped? The two most popular are already picked for you.' + ((W.picks || []).filter((k) => allSpots.some((s) => s._key === k)).length ? ' Your ★ picks from the shop list are kept and go into the plan first (on the day you are in that prefecture).' : '') + '</p>';
   document.querySelectorAll("[data-cuisine]").forEach((b) => b.addEventListener("click", () => {
     const id = b.dataset.cuisine;
     W.cuisines = W.cuisines.includes(id) ? W.cuisines.filter((x) => x !== id) : W.cuisines.concat(id);
@@ -635,7 +774,9 @@ function savePrep() { try { localStorage.setItem(LS.prep, JSON.stringify([...pre
 function goStep3() {
   track("result_view");
   setStep(3);
+  syncDayPrefs();
   W.plan = buildPlan(W);
+  applyArrangement();
   renderPlan();
 }
 function deadlineRows() {
@@ -649,10 +790,12 @@ function deadlineRows() {
 }
 function renderPlan() {
   const name = (prefMeta[W.pref] || {}).name || "";
+  const dayNames = [...new Set((W.dayPrefs || []).filter(Boolean))].map((s) => (prefMeta[s] || {}).name || s);
   const rows = deadlineRows();
   let total = 0;
-  let html = '<h1>Your ' + esc(name) + ' plan</h1>' +
-    '<p class="lede">' + fmtFull(W.start) + ' – ' + fmtD(addDays(W.start, W.days - 1)) + ' · your route comes first, booking deadlines after. Tap any spot for full details — Swap for quick alternatives, or Choose to pick the replacement yourself.</p>';
+  let grandDrive = 0;
+  let html = '<h1>Your ' + (dayNames.length > 1 ? 'Japan' : esc(name)) + ' plan</h1>' +
+    '<p class="lede">' + fmtFull(W.start) + ' – ' + fmtD(addDays(W.start, W.days - 1)) + (dayNames.length > 1 ? ' · ' + esc(dayNames.join(" → ")) : '') + ' · your route comes first, booking deadlines after. Make it yours: drag ⠿ to reorder or move a spot to another day, ✕ to remove it, ＋ to add your own — drive times update as you go.</p>';
   let bookByHtml = "";
   if (rows.length) {
     bookByHtml = '<section class="box"><h2>⏰ Book by…</h2><p class="sub">Worked out from your dates. Red = act now.</p>' +
@@ -678,25 +821,40 @@ function renderPlan() {
     const areas = [...new Set(dy.spots.map((s) => String(s.area || "").split(",")[0]))].filter(Boolean);
     const dayTotal = dy.spots.reduce((a, s) => a + (s.budgetJPY || 0), 0);
     total += dayTotal;
-    html += '<section class="box"><div class="day-head"><h2>Day ' + (i + 1) + ' · ' + fmtD(dy.date) + '</h2><span class="areas">' + esc(areas.join(" → ")) + '</span>' +
+    const driveMin = dayDriveMin(dy.spots);
+    grandDrive += driveMin;
+    const dSlug = dayPref(i);
+    const dName = (prefMeta[dSlug] || {}).name || name;
+    html += '<section class="box"><div class="day-head"><h2>Day ' + (i + 1) + ' · ' + fmtD(dy.date) + ' · ' + esc(dName) + '</h2><span class="areas">' + esc(areas.join(" → ")) + '</span>' +
       (dy.spots.length ? '<span class="day-total">≈ ¥' + dayTotal.toLocaleString() + '</span>' : "") + '</div>';
+    html += '<div class="day-spots" data-day="' + i + '">';
     if (!dy.spots.length) {
-      html += '<p class="sub">Free picks for ' + esc(name) + ' ran out — here\'s the fix:</p>' +
-        '<p>🌿 Take a slow morning: revisit a favourite from an earlier day, or wander the area around your hotel.</p>' +
-        '<p><strong>Or fill this day properly:</strong> the full ' + esc(name) + ' pack has ' + (W.plan.poolSize ? "100" : "many more") + ' spots.</p>' +
-        '<button type="button" class="btn call" data-unlock="pref">Unlock ' + esc(name) + ' — $12</button>';
+      html += '<p class="sub">Nothing here yet — tap ＋ below to add spots yourself, or unlock the full pack.</p>' +
+        '<p>🌿 Or take a slow morning: revisit a favourite from an earlier day, or wander the area around your hotel.</p>' +
+        '<p><strong>Fill this day properly:</strong> the full ' + esc(dName) + ' pack has 100 spots.</p>' +
+        '<button type="button" class="btn call" data-unlock="pref">Unlock ' + esc(dName) + ' — $12</button>';
     } else {
-      html += dy.spots.map((s, j) => {
+      dy.spots.forEach((s, j) => {
+        if (j > 0) {
+          const dv = driveInfo(dy.spots[j - 1], s);
+          html += '<div class="drive-row"><span>🚗</span><span>' + (dv ? "~" + dv.min + " min drive · " + (dv.km < 10 ? dv.km.toFixed(1) : Math.round(dv.km)) + " km to the next stop" : "drive time n/a (no map pin for one of these)") + '</span></div>';
+        }
         const dl = deadlineFor(s, dy.date);
-        return '<div class="spot"><span class="num">' + (j + 1) + '</span><span data-detail="' + esc(s._key) + '">' + imgTag(s) + '</span>' +
+        html += '<div class="spot" data-key="' + esc(s._key) + '" data-day="' + i + '"><span class="grip" title="Drag to reorder or move days">⠿</span><span class="num">' + (j + 1) + '</span><span data-detail="' + esc(s._key) + '">' + imgTag(s) + '</span>' +
           '<span class="grow"><span class="nm" data-detail="' + esc(s._key) + '">' + esc(s.name) + ((W.picks || []).includes(s._key) ? '<span class="pick-badge">★ Your pick</span>' : '') + '</span><br><span class="order">' + esc(s.order || "") + '</span><br>' +
           '<span class="meta">' + esc(s.area || "") + ' · ≈ ¥' + (s.budgetJPY || 0).toLocaleString() + ' · ' + (s.durationMin || 60) + ' min' +
           (dl ? ' · <strong>Book by ' + fmtD(dl.bookBy) + '</strong>' : '') + '</span></span>' +
           '<span class="acts"><button type="button" class="btn swap" data-swap="' + esc(s._key) + '" data-day="' + i + '">Swap</button>' +
-          '<button type="button" class="btn" data-choose="' + esc(s._key) + '" data-day="' + i + '">Choose</button></span></div>';
-      }).join("") +
-      '<p style="margin:12px 0 0"><a class="btn" href="' + esc(mapsUrl(dy)) + '" target="_blank" rel="noopener">Open route in Google Maps →</a></p>';
+          '<button type="button" class="btn" data-choose="' + esc(s._key) + '" data-day="' + i + '">Choose</button>' +
+          '<button type="button" class="btn rm" data-rm="' + esc(s._key) + '" data-rm-day="' + i + '" title="Remove from plan">✕</button></span></div>';
+      });
     }
+    html += '</div>';
+    if (dy.spots.length) {
+      html += '<p class="day-drive">🚗 Driving between stops: ≈ ' + fmtMins(driveMin) + ' total today</p>' +
+        '<p style="margin:8px 0 0"><a class="btn" href="' + esc(mapsUrl(dy)) + '" target="_blank" rel="noopener">Open route in Google Maps →</a></p>';
+    }
+    html += '<button type="button" class="addbtn" data-add="' + i + '">＋ Add a spot to Day ' + (i + 1) + '</button>';
     html += '</section>';
     if (i === 0 && W.plan.days.length > 1) {
       html += '<section class="box paywall"><h2>Want more choice in ' + esc(name) + '?</h2>' +
@@ -706,7 +864,7 @@ function renderPlan() {
     }
   });
   html += bookByHtml;
-  html += '<section class="box"><h2>Total food budget</h2><p class="sub" style="margin:0">≈ <strong>¥' + total.toLocaleString() + ' per person</strong> for the spots above (food & entry only).</p></section>';
+  html += '<section class="box"><h2>Totals</h2><p class="sub" style="margin:0">Food & entry: ≈ <strong>¥' + total.toLocaleString() + ' per person</strong> for the spots above.<br>🚗 Driving between stops: ≈ <strong>' + fmtMins(grandDrive) + '</strong> in total across all days (estimated from map distance — traffic not included).</p></section>';
   html += '<details class="fold"><summary>🧳 Japan prep checklist — <span id="prep-progress">' + PREP_ITEMS.filter(([id]) => prepDone.has(id)).length + ' of ' + PREP_ITEMS.length + ' done</span></summary><p class="sub">Tap an item to tick it off — your ticks are saved on this device.</p>' +
     PREP_ITEMS.map(([id, t]) => '<label class="chk' + (prepDone.has(id) ? " done" : "") + '"><input type="checkbox" data-chk="' + id + '"' + (prepDone.has(id) ? " checked" : "") + '><span>' + t + '</span></label>').join("") + '</details>';
   html += '<div class="pagefoot">Photos show each spot\'s real food or place where available (sources kept with the data). Prices are planning estimates — always confirm with the venue.<br>' +
@@ -714,6 +872,9 @@ function renderPlan() {
   $("app").innerHTML = html;
   document.querySelectorAll("[data-swap]").forEach((b) => b.addEventListener("click", () => openSwap(Number(b.dataset.day), b.dataset.swap)));
   document.querySelectorAll("[data-choose]").forEach((b) => b.addEventListener("click", () => openPicker(Number(b.dataset.day), b.dataset.choose)));
+  document.querySelectorAll("[data-add]").forEach((b) => b.addEventListener("click", () => openAddSheet(Number(b.dataset.add))));
+  document.querySelectorAll("[data-rm]").forEach((b) => b.addEventListener("click", () => removeFromPlan(Number(b.dataset.rmDay), b.dataset.rm)));
+  initDrag();
   document.querySelectorAll("[data-chk]").forEach((cb) => cb.addEventListener("change", () => {
     if (cb.checked) { prepDone.add(cb.dataset.chk); track("prep_check"); } else { prepDone.delete(cb.dataset.chk); }
     savePrep();
@@ -729,7 +890,7 @@ function renderPlan() {
   setCTA("Share this plan 🔗", sharePlan, false);
 }
 async function sharePlan() {
-  const url = location.origin + location.pathname + "#p=" + encodeURIComponent(W.pref) + "&s=" + W.start + "&d=" + W.days + "&c=" + W.cuisines.join(",");
+  const url = location.origin + location.pathname + "#p=" + encodeURIComponent(W.pref) + "&s=" + W.start + "&d=" + W.days + "&c=" + W.cuisines.join(",") + "&dp=" + (W.dayPrefs || []).join(",");
   try { await navigator.clipboard.writeText(url); toast("Plan link copied — send it to your travel buddy"); }
   catch(e) { prompt("Copy your plan link:", url); }
   track("share_click");
@@ -755,7 +916,7 @@ function togglePick(key) {
   toast(wasPicked ? spot.name + " removed from your picks" : "★ " + spot.name + " added — it goes into your plan first");
   if (!wasPicked) track("spot_pick");
   renderSpotList();
-  if (W.step === 3) { W.plan = buildPlan(W); renderPlan(); }
+  if (W.step === 3) { W.planEdit = null; W.plan = buildPlan(W); saveW(); renderPlan(); }
   if (detailKey === key && $("sheet-wrap").classList.contains("open")) openSpotDetail(key);
 }
 function openSpotDetail(key) {
@@ -766,9 +927,11 @@ function openSpotDetail(key) {
   const picked = (W.picks || []).includes(key);
   const res = reservationText(spot);
   let tripLine = "";
-  if (spot._pref === W.pref && W.start) {
-    const dl = deadlineFor(spot, W.start);
-    if (dl) tripLine = '<div class="d-sec"><div class="d-label">For your trip</div><p>If you go on your first day (' + fmtD(W.start) + '), <strong>book by ' + fmtD(dl.bookBy) + '</strong>' + (dl.state === "late" ? " — that date has already passed, so book right now or use the phone booking service." : dl.state === "opens" ? " (booking opens " + fmtD(dl.opens) + ")." : ". The plan works out the exact day for you.") + '</p></div>';
+  const prefDayIdx = (W.dayPrefs || []).indexOf(spot._pref);
+  if (prefDayIdx >= 0 && W.start) {
+    const visit = addDays(W.start, prefDayIdx);
+    const dl = deadlineFor(spot, visit);
+    if (dl) tripLine = '<div class="d-sec"><div class="d-label">For your trip</div><p>On your ' + esc(spot._prefName || "") + ' day (' + fmtD(visit) + '), <strong>book by ' + fmtD(dl.bookBy) + '</strong>' + (dl.state === "late" ? " — that date has already passed, so book right now or use the phone booking service." : dl.state === "opens" ? " (booking opens " + fmtD(dl.opens) + ")." : ". The plan works out the exact day for you.") + '</p></div>';
     else tripLine = '<div class="d-sec"><div class="d-label">For your trip</div><p>No booking deadline for this one — just turn up.</p></div>';
   }
   openSheet(
@@ -799,10 +962,12 @@ function openSwap(dayIdx, key) {
   const day = W.plan.days[dayIdx];
   const cur = day.spots.find((s) => s._key === key);
   if (!cur) return;
+  const slug = dayPref(dayIdx);
+  const pool = poolFor(slug);
   const inPlan = new Set(W.plan.days.flatMap((d) => d.spots.map((s) => s._key)));
-  const alts = poolFor(W.pref).filter((s) => !inPlan.has(s._key))
+  const alts = pool.filter((s) => !inPlan.has(s._key))
     .sort((a, b) => (scoreSpot(b, new Set(W.cuisines)) - scoreSpot(a, new Set(W.cuisines))));
-  let html = '<h2>Swap ' + esc(cur.name) + '?</h2><p class="sub">' + fmtD(day.date) + ' · same day, no deadline surprises — we re-check closed days.</p>';
+  let html = '<h2>Swap ' + esc(cur.name) + '?</h2><p class="sub">' + fmtD(day.date) + ' · ' + esc((prefMeta[slug] || {}).name || "") + ' · same day, no deadline surprises — we re-check closed days.</p>';
   const ok = alts.filter((s) => !s._closed.has(parseD(day.date).getUTCDay())).slice(0, 5);
   if (ok.length) {
     html += ok.map((s) => '<button type="button" class="alt" data-alt="' + esc(s._key) + '">' + imgTag(s) +
@@ -811,19 +976,19 @@ function openSwap(dayIdx, key) {
     html += '<p>No free alternatives left for this day.</p>';
   }
   html += '<p style="margin:12px 0 0"><button type="button" class="btn" id="sheet-choose">See all spots — pick your own replacement →</button></p>';
-  const lockedCount = 100 - poolFor(W.pref).length;
+  const lockedCount = 100 - pool.length;
   if (lockedCount > 0) {
-    html += '<section class="box paywall"><h2>' + lockedCount + ' more spots in ' + esc((prefMeta[W.pref] || {}).name || "") + '</h2>' +
+    html += '<section class="box paywall"><h2>' + lockedCount + ' more spots in ' + esc((prefMeta[slug] || {}).name || "") + '</h2>' +
       '<p class="sub">The full pack opens all of them for swapping — and for longer trips.</p>' +
       '<button type="button" class="btn call" id="sheet-unlock">Unlock — $12</button></section>';
   }
   openSheet(html);
   document.querySelectorAll("[data-alt]").forEach((b) => b.addEventListener("click", () => {
-    const alt = poolFor(W.pref).find((s) => s._key === b.dataset.alt);
+    const alt = pool.find((s) => s._key === b.dataset.alt);
     const i = day.spots.indexOf(cur);
-    if (alt && i >= 0) { day.spots[i] = alt; closeSheet(); renderPlan(); toast("Swapped in " + alt.name); }
+    if (alt && i >= 0) { day.spots[i] = alt; saveArrangement(); closeSheet(); renderPlan(); toast("Swapped in " + alt.name); }
   }));
-  const su = $("sheet-unlock"); if (su) su.addEventListener("click", () => openUnlockSheet("pref"));
+  const su = $("sheet-unlock"); if (su) su.addEventListener("click", () => openUnlockSheet("pref", slug));
   const sc = $("sheet-choose"); if (sc) sc.addEventListener("click", () => openPicker(dayIdx, key));
 }
 
@@ -833,16 +998,20 @@ function openPicker(dayIdx, key) {
   const cur = day.spots.find((s) => s._key === key);
   if (!cur) return;
   track("picker_open");
-  const name = (prefMeta[W.pref] || {}).name || "";
+  const slug = dayPref(dayIdx);
+  const pool = poolFor(slug);
+  const name = (prefMeta[slug] || {}).name || "";
   const inPlan = new Set(W.plan.days.flatMap((d) => d.spots.map((s) => s._key)));
   const wd = parseD(day.date).getUTCDay();
   const wanted = new Set(W.cuisines);
-  const cands = poolFor(W.pref).filter((s) => !inPlan.has(s._key))
+  const cands = pool.filter((s) => !inPlan.has(s._key))
     .sort((a, b) => (scoreSpot(b, wanted) - scoreSpot(a, wanted)) || a.name.localeCompare(b.name));
-  const lockedCount = 100 - poolFor(W.pref).length;
+  const lockedCount = 100 - pool.length;
+  const pf = emptyFilters();
   openSheet(
     '<h2>Pick a replacement for ' + esc(cur.name) + '</h2>' +
     '<p class="sub">' + fmtD(day.date) + ' · all ' + cands.length + ' other loaded spots in ' + esc(name) + ' — tap the one you want. Spots closed that day are marked and can\'t be picked.</p>' +
+    '<details class="fold"><summary>🔎 Filters — food, area, budget, booking</summary><div id="pick-filters">' + filtersHtml(pool, pf) + '</div></details>' +
     '<input type="search" class="pick-search" id="pick-q" placeholder="Search by name, food or area…" aria-label="Search spots">' +
     '<div id="pick-list"></div>' +
     (lockedCount > 0 ? '<section class="box paywall"><h2>' + lockedCount + ' more spots in ' + esc(name) + '</h2>' +
@@ -850,9 +1019,10 @@ function openPicker(dayIdx, key) {
       '<button type="button" class="btn call" id="picker-unlock">See the packs — from $12</button></section>' : ""));
   const renderList = () => {
     const q = ($("pick-q").value || "").trim().toLowerCase();
-    const list = q ? cands.filter((s) => [s.name, s.ja || "", cuisineLabel(s), s.order || "", s.area || ""].join(" ").toLowerCase().includes(q)) : cands;
+    let list = cands.filter((s) => spotPasses(s, pf));
+    if (q) list = list.filter((s) => [s.name, s.ja || "", cuisineLabel(s), s.order || "", s.area || ""].join(" ").toLowerCase().includes(q));
     const box = $("pick-list");
-    if (!list.length) { box.innerHTML = '<p class="sub">No spots match that search.</p>'; return; }
+    if (!list.length) { box.innerHTML = '<p class="sub">No spots match that search / filters.</p>'; return; }
     box.innerHTML = list.map((s) => {
       const closed = s._closed.has(wd);
       return '<button type="button" class="alt' + (closed ? " closed-alt" : "") + '" data-pick-alt="' + esc(s._key) + '"' + (closed ? " disabled" : "") + '>' + imgTag(s) +
@@ -861,24 +1031,183 @@ function openPicker(dayIdx, key) {
         (closed ? '<br><span class="tag-closed">Closed on ' + WD[wd] + 's</span>' : "") + '</span></button>';
     }).join("");
     box.querySelectorAll("[data-pick-alt]").forEach((b) => b.addEventListener("click", () => {
-      const alt = poolFor(W.pref).find((s) => s._key === b.dataset.pickAlt);
+      const alt = pool.find((s) => s._key === b.dataset.pickAlt);
       const i = day.spots.indexOf(cur);
-      if (alt && i >= 0) { day.spots[i] = alt; closeSheet(); renderPlan(); track("picker_replace"); toast(alt.name + " is in — your pick"); }
+      if (alt && i >= 0) { day.spots[i] = alt; saveArrangement(); closeSheet(); renderPlan(); track("picker_replace"); toast(alt.name + " is in — your pick"); }
     }));
   };
+  bindFilters($("pick-filters"), pf, renderList);
   renderList();
   $("pick-q").addEventListener("input", renderList);
-  const pu = $("picker-unlock"); if (pu) pu.addEventListener("click", () => openUnlockSheet("pref"));
+  const pu = $("picker-unlock"); if (pu) pu.addEventListener("click", () => openUnlockSheet("pref", slug));
+}
+
+/* ---------- plan editing: remove / add sheet / drag ---------- */
+function removeFromPlan(dayIdx, key) {
+  const day = W.plan && W.plan.days[dayIdx];
+  if (!day) return;
+  const i = day.spots.findIndex((s) => s._key === key);
+  if (i < 0) return;
+  const gone = day.spots.splice(i, 1)[0];
+  saveArrangement();
+  renderPlan();
+  toast(gone.name + " removed — tap ＋ to add another");
+}
+function anchorFor(dayIdx) {
+  const days = W.plan.days;
+  const mine = days[dayIdx].spots;
+  if (mine.length) return mine[mine.length - 1];
+  for (let d = dayIdx - 1; d >= 0; d--) if (days[d].spots.length) return days[d].spots[days[d].spots.length - 1];
+  for (let d = dayIdx + 1; d < days.length; d++) if (days[d].spots.length) return days[d].spots[0];
+  return null;
+}
+let addSort = "rec";
+function openAddSheet(dayIdx) {
+  const day = W.plan && W.plan.days[dayIdx];
+  if (!day) return;
+  track("add_open");
+  const slug = dayPref(dayIdx);
+  const pool = poolFor(slug);
+  const name = (prefMeta[slug] || {}).name || "";
+  const inPlan = new Set(W.plan.days.flatMap((d) => d.spots.map((s) => s._key)));
+  const wd = parseD(day.date).getUTCDay();
+  const wanted = new Set(W.cuisines);
+  const anchor = anchorFor(dayIdx);
+  const all = pool.filter((s) => !inPlan.has(s._key));
+  const lockedCount = 100 - pool.length;
+  const af = emptyFilters();
+  openSheet(
+    '<h2>Add a spot to Day ' + (dayIdx + 1) + ' — ' + esc(name) + '</h2>' +
+    '<p class="sub">' + fmtD(day.date) + ' · ' + all.length + ' spots in ' + esc(name) + ' not in your plan yet. Sort by recommendation or by distance, filter, then tap to add.' + (anchor ? ' “Nearest” is measured from ' + esc(anchor.name) + '.' : '') + '</p>' +
+    '<div class="sortchips"><button type="button" class="chip" data-sort="rec">★ Recommended</button>' +
+    '<button type="button" class="chip" data-sort="near">📍 Nearest first</button></div>' +
+    '<details class="fold"><summary>🔎 Filters — food, area, budget, booking</summary><div id="add-filters">' + filtersHtml(pool, af) + '</div></details>' +
+    '<input type="search" class="pick-search" id="add-q" placeholder="Search by name, food or area…" aria-label="Search spots">' +
+    '<div id="add-list"></div>' +
+    (lockedCount > 0 ? '<section class="box paywall"><h2>' + lockedCount + ' more spots in ' + esc(name) + '</h2>' +
+      '<p class="sub">Unlock the full pack and every one of them can be added here.</p>' +
+      '<button type="button" class="btn call" id="add-unlock">See the packs — from $12</button></section>' : ""));
+  const renderList = () => {
+    document.querySelectorAll("[data-sort]").forEach((c) => c.classList.toggle("sel", c.dataset.sort === addSort));
+    let cands = all.filter((s) => spotPasses(s, af));
+    if (addSort === "near" && anchor) cands.sort((a, b) => haversineKm(anchor, a) - haversineKm(anchor, b));
+    else cands.sort((a, b) => (scoreSpot(b, wanted) - scoreSpot(a, wanted)) || a.name.localeCompare(b.name));
+    const q = ($("add-q").value || "").trim().toLowerCase();
+    if (q) cands = cands.filter((s) => [s.name, s.ja || "", cuisineLabel(s), s.order || "", s.area || ""].join(" ").toLowerCase().includes(q));
+    const box = $("add-list");
+    if (!cands.length) { box.innerHTML = '<p class="sub">No spots match that search / filters.</p>'; return; }
+    box.innerHTML = cands.map((s) => {
+      const closed = s._closed.has(wd);
+      const dv = anchor ? driveInfo(anchor, s) : null;
+      const nearTxt = dv ? ' · 🚗 ~' + dv.min + ' min from ' + esc(anchor.name) : "";
+      return '<button type="button" class="alt' + (closed ? " closed-alt" : "") + '" data-add-spot="' + esc(s._key) + '"' + (closed ? " disabled" : "") + '>' + imgTag(s) +
+        '<span><span class="nm">' + esc(s.name) + '</span>' + (s._free ? ' <span class="free-mini">FREE</span>' : "") + '<br>' +
+        '<span class="meta">' + esc(cuisineLabel(s)) + (s.order ? ' · ' + esc(s.order) : "") + ' · ≈ ¥' + (s.budgetJPY || 0).toLocaleString() + nearTxt + '</span>' +
+        (closed ? '<br><span class="tag-closed">Closed on ' + WD[wd] + 's</span>' : "") + '</span></button>';
+    }).join("");
+    box.querySelectorAll("[data-add-spot]").forEach((b) => b.addEventListener("click", () => {
+      const spot = pool.find((s) => s._key === b.dataset.addSpot);
+      if (!spot) return;
+      day.spots.push(spot);
+      saveArrangement();
+      closeSheet();
+      renderPlan();
+      track("plan_add");
+      toast(spot.name + " added to Day " + (dayIdx + 1));
+    }));
+  };
+  document.querySelectorAll("[data-sort]").forEach((c) => c.addEventListener("click", () => { addSort = c.dataset.sort; renderList(); }));
+  bindFilters($("add-filters"), af, renderList);
+  $("add-q").addEventListener("input", renderList);
+  renderList();
+  const au = $("add-unlock"); if (au) au.addEventListener("click", () => openUnlockSheet("pref", slug));
+}
+
+/* drag: pointer-based (mouse + touch), within a day, across days, or onto the trash zone */
+function initDrag() {
+  document.querySelectorAll(".spot .grip").forEach((g) => {
+    g.addEventListener("pointerdown", (e) => startDrag(e, g.closest(".spot")));
+  });
+}
+function startDrag(e, row) {
+  if (!row || !W.plan) return;
+  e.preventDefault();
+  const key = row.dataset.key;
+  const rect = row.getBoundingClientRect();
+  const ph = document.createElement("div");
+  ph.className = "drag-ph";
+  ph.style.height = Math.max(24, rect.height - 12) + "px";
+  row.parentElement.insertBefore(ph, row);
+  row.classList.add("floating");
+  row.style.width = rect.width + "px";
+  row.style.left = rect.left + "px";
+  row.style.top = rect.top + "px";
+  document.body.appendChild(row);
+  const trash = $("trash");
+  trash.style.display = "block";
+  const startY = e.clientY;
+  let overTrash = false;
+  function move(ev) {
+    row.style.top = (rect.top + ev.clientY - startY) + "px";
+    const tr = trash.getBoundingClientRect();
+    overTrash = ev.clientX >= tr.left && ev.clientX <= tr.right && ev.clientY >= tr.top && ev.clientY <= tr.bottom;
+    trash.classList.toggle("hot", overTrash);
+    if (overTrash) return;
+    const containers = document.querySelectorAll(".day-spots");
+    for (const c of containers) {
+      let placed = false;
+      const spots = c.querySelectorAll(".spot");
+      for (const sp of spots) {
+        const r = sp.getBoundingClientRect();
+        if (ev.clientY < r.top + r.height / 2) { c.insertBefore(ph, sp); placed = true; break; }
+      }
+      if (placed) break;
+      const cr = c.getBoundingClientRect();
+      if (ev.clientY >= cr.top - 30 && ev.clientY <= cr.bottom + 46) { c.appendChild(ph); break; }
+    }
+  }
+  function up() {
+    document.removeEventListener("pointermove", move);
+    document.removeEventListener("pointerup", up);
+    document.removeEventListener("pointercancel", up);
+    trash.style.display = "none";
+    trash.classList.remove("hot");
+    const fromDay = W.plan.days.findIndex((d) => d.spots.some((s) => s._key === key));
+    if (fromDay >= 0) {
+      const fi = W.plan.days[fromDay].spots.findIndex((s) => s._key === key);
+      const spot = W.plan.days[fromDay].spots.splice(fi, 1)[0];
+      if (overTrash) {
+        toast(spot.name + " removed — tap ＋ to add another");
+        track("plan_drag_remove");
+      } else {
+        const c = ph.parentElement;
+        const toDay = c ? Number(c.dataset.day) : fromDay;
+        let n = W.plan.days[toDay].spots.length;
+        if (c) { n = 0; for (const el of c.children) { if (el === ph) break; if (el.classList && el.classList.contains("spot")) n++; } }
+        W.plan.days[toDay].spots.splice(n, 0, spot);
+        track("plan_drag_move");
+        if (toDay !== fromDay) toast(spot.name + " moved to Day " + (toDay + 1));
+      }
+      saveArrangement();
+    }
+    row.remove();
+    ph.remove();
+    renderPlan();
+  }
+  document.addEventListener("pointermove", move);
+  document.addEventListener("pointerup", up);
+  document.addEventListener("pointercancel", up);
 }
 
 /* ---------- unlock sheet ---------- */
-function openUnlockSheet(scope) {
+function openUnlockSheet(scope, slugOpt) {
   track("locked_pref_click");
-  const name = (prefMeta[W.pref] || {}).name || "this prefecture";
+  const curSlug = slugOpt || W.pref;
+  const name = (prefMeta[curSlug] || {}).name || "this prefecture";
   openSheet(
     '<h2>Unlock more of Japan</h2>' +
     '<p class="sub">' + (scope === "pref" ? 'The full ' + esc(name) + ' pack: 100 spots, $12.' : 'One prefecture $12 · regional bundles $29–39 · all 47 prefectures $79.') + ' Pick a pack below — your unlock code arrives with the Gumroad download.</p>' +
-    packLinksHtml(W.pref) +
+    packLinksHtml(curSlug) +
     (unlockedUnits.size ? '<p class="sub">✓ Unlocked so far: ' + esc([...unlockedUnits.values()].join(", ")) + '</p>' : "") +
     '<div class="unlock-row"><input type="text" id="unlock-code" placeholder="Enter unlock code" autocomplete="off" aria-label="Unlock code">' +
     '<button class="btn call" type="button" id="unlock-btn">Unlock</button></div>' +

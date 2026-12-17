@@ -175,6 +175,98 @@
   .hidden{display:none!important}
   @media print{.sticky-bar,header .header-cta,.filter-toolbar,.filter-actions,.facets,.import-pack,.show-more{display:none}.wrap{padding-bottom:20px}}
 </style>
+<style>
+/* ===== v3 redesign (2026-12-17, Claude Opus-consulted): warm editorial look,
+   photo hero, 3-step flow, filters behind disclosure. Overrides v1/v2 CSS. ===== */
+  :root{
+    --bg:#faf5ec; --card:#fffdf8; --line:#e8ddcb; --ink:#221b14; --muted:#77664d;
+    --paper2:#f3ead9; --radius:20px;
+  }
+  body{background:var(--bg)}
+  .hero h1,.step-title,section.card>h2{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:.01em}
+  /* Photo hero */
+  .hero{position:relative;padding:0;min-height:min(76svh,560px);display:flex;align-items:flex-end;background:#221b14;border-radius:26px}
+  .hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,16,8,.16) 0%,rgba(24,16,8,.04) 42%,rgba(24,16,8,.84) 100%)}
+  .hero-in{position:relative;z-index:1;padding:72px 22px 26px;width:100%}
+  .hero .eyebrow{color:#f4c9a8;opacity:1}
+  .hero h1{margin:8px 0 10px;font-size:clamp(34px,8vw,56px);line-height:1.08;max-width:620px}
+  .hero p{font-size:clamp(15.5px,2.4vw,18px)}
+  .hero-cta{margin-top:18px;background:var(--red);color:#fff;font-size:16px;padding:14px 26px;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+  .hero-trust{margin-top:12px;font-size:13px;font-weight:700;color:rgba(255,255,255,.88)}
+  /* Step blocks */
+  .step-block{margin:30px 0 4px}
+  .step-eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:800;color:var(--red);margin:0 0 4px}
+  .step-title{font-size:clamp(26px,5.4vw,36px);margin:0 0 6px;line-height:1.15}
+  /* Step 1: prefecture photo cards */
+  .city-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(min-width:860px){.city-grid{grid-template-columns:repeat(4,1fr)}}
+  .city{position:relative;border:0;padding:0;border-radius:20px;overflow:hidden;aspect-ratio:4/5;cursor:pointer;color:#fff;text-align:left;box-shadow:var(--shadow);background:#8a7a63;font:inherit}
+  @media(max-width:640px){.city{aspect-ratio:3/4}}
+  .city img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .city::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.04) 42%,rgba(0,0,0,.74))}
+  .city-label{position:absolute;left:14px;right:14px;bottom:12px;z-index:1;display:block}
+  .city-label strong{display:block;font-size:23px;font-family:Georgia,"Hiragino Mincho ProN",serif;line-height:1.1}
+  .city-label small{opacity:.9;font-size:12px;line-height:1.35;display:block;margin-top:3px}
+  .city-free{position:absolute;top:10px;left:10px;z-index:1;background:var(--green);color:#fff;font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px;letter-spacing:.04em}
+  .city.chosen{outline:4px solid var(--red);outline-offset:2px}
+  .all47{margin-top:12px;width:100%;background:#fffdf8;border:1.5px dashed #d3ba84;color:var(--ink);border-radius:14px;padding:13px 16px;font-weight:800;cursor:pointer;text-align:left;font-size:15px}
+  .all47 span{color:var(--red);float:right}
+  /* Step 2: cuisine photo tiles */
+  .tiles{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+  @media(min-width:860px){.tiles{display:grid;grid-template-columns:repeat(5,1fr);overflow:visible}}
+  .tile{position:relative;flex:0 0 128px;aspect-ratio:1;border:0;border-radius:16px;overflow:hidden;cursor:pointer;color:#fff;padding:0;scroll-snap-align:start;background:#8a7a63;font:inherit}
+  .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .tile span{position:absolute;left:0;right:0;bottom:0;padding:24px 10px 8px;font-size:13.5px;font-weight:800;text-align:left;background:linear-gradient(180deg,transparent,rgba(0,0,0,.76))}
+  .tile.on{box-shadow:inset 0 0 0 3px var(--red)}
+  .tile.on::before{content:"✓";position:absolute;top:8px;right:8px;z-index:1;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:900}
+  .step2-foot{display:flex;align-items:center;gap:12px;margin-top:4px;flex-wrap:wrap}
+  .match-note{color:var(--muted);font-weight:700;font-size:14px}
+  /* Spots section declutter */
+  .step-tag{display:inline-block;background:var(--red);color:#fff;font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:999px;vertical-align:middle;margin-right:8px;letter-spacing:.07em;text-transform:uppercase;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+  .presets-light{margin:2px 0 10px;align-items:center}
+  .presets-label{font-weight:800;color:var(--muted);font-size:13.5px}
+  .preset{background:#fff;border:1.5px solid var(--line);color:var(--ink)}
+  .preset:hover{border-color:#cdbd97}
+  .more-filters{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:12px;background:#fffdf8}
+  .more-filters>summary{cursor:pointer;font-weight:900;list-style:none}
+  .more-filters>summary::-webkit-details-marker{display:none}
+  .more-filters[open]>summary{margin-bottom:12px}
+  .more-block{padding:0;overflow:hidden}
+  .more-block>summary{cursor:pointer;font-weight:900;font-size:20px;padding:20px;list-style:none;font-family:Georgia,"Hiragino Mincho ProN",serif}
+  .more-block>summary::-webkit-details-marker{display:none}
+  .more-block .more-note{display:block;font-size:13.5px;color:var(--muted);font-weight:600;margin-top:4px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+  .more-block section.card{box-shadow:none;border:0;border-top:1px solid var(--line);border-radius:0;margin:0}
+  /* Spot cards with photos */
+  .spot{padding:0;overflow:hidden;gap:0}
+  .spot-photo{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:var(--paper2)}
+  .spot.locked .spot-photo{filter:blur(3px);opacity:.55}
+  .spot-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .spot .tags{display:none}
+  .order{background:#faf1de}
+  .order b{color:#9a6206}
+  /* Sticky plan bar (dark, with totals) */
+  .sticky-bar{background:rgba(28,22,16,.97);color:#fff;border-top:0}
+  .sticky-in .count small{color:rgba(255,255,255,.65)}
+  .pb-stats{font-weight:800;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  @media(max-width:560px){.sticky-in .count small{display:none}.pb-stats{font-size:12.5px}}
+  footer .credits{margin-top:8px}
+  /* Foldable checklist blocks — start closed, tap the header to open */
+  details.fold-panel{padding:0;overflow:hidden}
+  details.fold-panel>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:9px;padding:18px}
+  details.fold-panel>summary::-webkit-details-marker{display:none}
+  details.fold-panel>summary h3{margin:0}
+  details.fold-panel>summary::after{content:"＋";margin-left:auto;color:var(--muted);font-weight:900;flex:0 0 auto}
+  details.fold-panel[open]>summary::after{content:"−"}
+  details.fold-panel .fold-body{padding:0 18px 18px}
+  .fold-note{color:var(--muted);font-size:13.5px;font-weight:700}
+  details.fold-list{margin-top:10px}
+  details.fold-list>summary{cursor:pointer;font-weight:900;list-style:none;display:flex;align-items:center;gap:8px;padding:6px 0}
+  details.fold-list>summary::-webkit-details-marker{display:none}
+  details.fold-list>summary::after{content:"＋";margin-left:auto;color:var(--muted)}
+  details.fold-list[open]>summary::after{content:"−"}
+  @media print{.city,.tile{break-inside:avoid}}
+</style>
 <script data-goatcounter="https://japantriplab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -190,70 +282,88 @@
 <div class="wrap">
 
   <div class="hero">
-    <div class="eyebrow" id="hero-eyebrow">Free: Hokkaido · Tokyo · Okinawa · Kyoto</div>
-    <h1>Know what your Japan day will cost before you go.</h1>
-    <p>Pick where, what and how much. See the real total, the best route and which spots need a reservation. Free to try.</p>
-    <div class="hero-steps"><span>1 · Set your date</span><span>2 · Pick spots</span><span>3 · Get your plan</span></div>
-    <button class="hero-cta" type="button" id="hero-cta">See my day&rsquo;s cost</button>
-    <div class="presets" id="presets" aria-label="One-tap presets">
+    <img class="hero-photo" src="https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="A sushi platter in Japan" onerror="imgFallback(this)">
+    <div class="hero-in">
+      <div class="eyebrow" id="hero-eyebrow">Free: Hokkaido · Tokyo · Kyoto · Okinawa</div>
+      <h1>Know what to order before you sit down.</h1>
+      <p>Pick the places you want to eat and see in Japan. For each one, we show the dish to get, what it costs per person, and whether you need to book — and how far ahead.</p>
+      <button class="hero-cta" type="button" id="hero-cta">Start with a city ↓</button>
+      <div class="hero-trust">48 free spots · No signup · Hokkaido · Tokyo · Kyoto · Okinawa</div>
+    </div>
+  </div>
+
+  <!-- Step 1: prefecture -->
+  <section class="step-block" id="step1">
+    <p class="step-eyebrow">Step 1 of 3 · Where</p>
+    <h2 class="step-title">Where are you going?</h2>
+    <p class="sub">Four prefectures are free — 12 hand-picked spots each. Tap one to start.</p>
+    <div class="city-grid">
+      <button type="button" class="city" data-city="hokkaido">
+        <img src="https://images.pexels.com/photos/31415757/pexels-photo-31415757.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Sapporo in the snow" loading="lazy" onerror="imgFallback(this)">
+        <span class="city-free">12 FREE</span>
+        <span class="city-label"><strong>Hokkaido</strong><small>Sapporo · ramen, soup curry, jingisukan lamb</small></span>
+      </button>
+      <button type="button" class="city" data-city="tokyo">
+        <img src="https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Tokyo Tower at night" loading="lazy" onerror="imgFallback(this)">
+        <span class="city-free">12 FREE</span>
+        <span class="city-label"><strong>Tokyo</strong><small>sushi, ramen, yakitori, tonkatsu</small></span>
+      </button>
+      <button type="button" class="city" data-city="kyoto">
+        <img src="https://images.pexels.com/photos/402028/pexels-photo-402028.jpeg?auto=compress&cs=tinysrgb&w=800" alt="A pagoda in Kyoto" loading="lazy" onerror="imgFallback(this)">
+        <span class="city-free">12 FREE</span>
+        <span class="city-label"><strong>Kyoto</strong><small>kaiseki, soba, tofu, temples</small></span>
+      </button>
+      <button type="button" class="city" data-city="okinawa">
+        <img src="https://images.pexels.com/photos/8582260/pexels-photo-8582260.jpeg?auto=compress&cs=tinysrgb&w=800" alt="The Okinawa coast" loading="lazy" onerror="imgFallback(this)">
+        <span class="city-free">12 FREE</span>
+        <span class="city-label"><strong>Okinawa</strong><small>Naha · Okinawa soba, markets, the sea</small></span>
+      </button>
+    </div>
+    <button type="button" class="all47" id="all47-btn">🗾 Going somewhere else? All 47 prefectures are in the paid packs <span>See packs ↓</span></button>
+  </section>
+
+  <!-- Step 2: cravings -->
+  <section class="step-block" id="step2">
+    <p class="step-eyebrow">Step 2 of 3 · Cravings</p>
+    <h2 class="step-title">What do you want to eat &amp; see?</h2>
+    <p class="sub">Tap a few — or skip straight to the spots. You can change these any time.</p>
+    <div class="tiles" id="cuisine-tiles">
+      <button type="button" class="tile" data-group="cuisine" data-value="ramen" aria-pressed="false"><img src="https://images.pexels.com/photos/884600/pexels-photo-884600.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Ramen</span></button>
+      <button type="button" class="tile" data-group="cuisine" data-value="sushi" aria-pressed="false"><img src="https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Sushi</span></button>
+      <button type="button" class="tile" data-group="cuisine" data-value="yakiniku" aria-pressed="false"><img src="https://images.pexels.com/photos/6542788/pexels-photo-6542788.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Yakiniku &amp; BBQ</span></button>
+      <button type="button" class="tile" data-group="cuisine" data-value="yakitori" aria-pressed="false"><img src="https://images.pexels.com/photos/30682903/pexels-photo-30682903.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Yakitori</span></button>
+      <button type="button" class="tile" data-group="cuisine" data-value="tempura" aria-pressed="false"><img src="https://images.pexels.com/photos/8953713/pexels-photo-8953713.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Tempura</span></button>
+      <button type="button" class="tile" data-group="cuisine" data-value="tonkatsu" aria-pressed="false"><img src="https://images.pexels.com/photos/37728811/pexels-photo-37728811.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Tonkatsu</span></button>
+      <button type="button" class="tile" data-group="cuisine" data-value="noodles" aria-pressed="false"><img src="https://images.pexels.com/photos/5745757/pexels-photo-5745757.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Soba &amp; udon</span></button>
+      <button type="button" class="tile" data-group="cuisine" data-value="kaiseki-fine" aria-pressed="false"><img src="https://images.pexels.com/photos/4253318/pexels-photo-4253318.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Kaiseki &amp; fine dining</span></button>
+      <button type="button" class="tile" data-group="cuisine" data-value="seafood" aria-pressed="false"><img src="https://images.pexels.com/photos/566345/pexels-photo-566345.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Seafood</span></button>
+      <button type="button" class="tile" data-group="cuisine" data-value="cafe-coffee" aria-pressed="false"><img src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Café &amp; coffee</span></button>
+      <button type="button" class="tile" data-group="interest" data-value="temples-shrines" aria-pressed="false"><img src="https://images.pexels.com/photos/1822605/pexels-photo-1822605.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Temples &amp; shrines</span></button>
+      <button type="button" class="tile" data-group="interest" data-value="history-castles" aria-pressed="false"><img src="https://images.pexels.com/photos/1829980/pexels-photo-1829980.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Castles &amp; history</span></button>
+      <button type="button" class="tile" data-group="interest" data-value="views" aria-pressed="false"><img src="https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Views</span></button>
+      <button type="button" class="tile" data-group="interest" data-value="markets-food" aria-pressed="false"><img src="https://images.pexels.com/photos/2506923/pexels-photo-2506923.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Markets &amp; street food</span></button>
+      <button type="button" class="tile" data-group="interest" data-value="beaches-islands" aria-pressed="false"><img src="https://images.pexels.com/photos/8582260/pexels-photo-8582260.jpeg?auto=compress&cs=tinysrgb&w=800" alt="" loading="lazy" onerror="imgFallback(this)"><span>Beaches &amp; islands</span></button>
+    </div>
+    <div class="step2-foot"><button type="button" class="btn btn-primary" id="show-spots-btn">Show spots ↓</button><span class="match-note" id="match-note"></span></div>
+  </section>
+
+
+  <!-- Spots -->
+  <section class="card" id="spots-section">
+    <h2><span class="step-tag">Step 3</span>Pick your spots <span class="free-badge" id="spots-free-badge">48 FREE</span></h2>
+    <p class="sub" id="spots-sub">Tap a card to add it to your plan. Photos show the kind of food or place — each card lists the dish to order, the cost per person and the booking rule.</p>
+
+    <div class="presets presets-light" id="presets" aria-label="One-tap presets">
+      <span class="presets-label">Popular:</span>
       <button type="button" class="preset" data-preset="tokyo-ramen">Tokyo · Ramen · ≤ ¥1,500</button>
       <button type="button" class="preset" data-preset="kyoto-soba">Kyoto · Soba &amp; udon</button>
       <button type="button" class="preset" data-preset="hokkaido-ramen">Hokkaido · Ramen</button>
       <button type="button" class="preset" data-preset="okinawa-budget">Okinawa · Walk-in · ≤ ¥1,500</button>
     </div>
-  </div>
+    <div class="active-filters" id="active-filters" aria-label="Active filters"></div>
 
-  <!-- Trip settings -->
-  <section class="card" id="trip-section">
-    <h2>Your trip</h2>
-    <p class="sub">Your start date drives every &ldquo;book by&rdquo; and checklist date below.</p>
-    <div class="grid2">
-      <label class="field"><span>Trip start date (first day in Japan)</span>
-        <input type="date" id="trip-date">
-      </label>
-      <label class="field"><span>Party size (people)</span>
-        <input type="number" id="party-size" min="1" max="20" step="1" value="2" inputmode="numeric">
-      </label>
-    </div>
-  </section>
-
-  <!-- Free checklist -->
-  <section class="card" id="checklist-section">
-    <h2>Japan prep checklist <span class="free-badge">FREE</span></h2>
-    <p class="sub" id="checklist-sub">Add your trip date above and each item gets a &ldquo;do it by&rdquo; date. Ticks are saved on this device.</p>
-    <div class="progress" aria-hidden="true"><i id="check-progress" style="width:0%"></i></div>
-    <div class="progress-label" id="check-progress-label"></div>
-    <ul class="checklist" id="checklist"></ul>
-  </section>
-
-  <!-- Unlock -->
-  <section class="card unlock" id="unlock-section">
-    <h2 id="unlock-title">Other prefectures are in the paid packs</h2>
-    <p class="sub" id="unlock-sub">Free here: 12 spots each in Hokkaido, Tokyo, Okinawa and Kyoto (48 total). Every other prefecture — and the full 100 spots in those four — is in the paid Prefecture Packs. Buy a pack on Gumroad, copy the unlock code from your receipt / library download, and enter it here — your prefectures unlock instantly, no waiting for files.</p>
-    <div class="unlock-row" id="unlock-row">
-      <input type="text" id="unlock-code" placeholder="Enter unlock code" autocomplete="off" aria-label="Unlock code">
-      <button class="btn btn-primary" type="button" id="unlock-btn">Unlock</button>
-    </div>
-    <div class="msg" id="unlock-msg" role="status"></div>
-    <p class="sub" style="margin-top:12px">Full packs: <a href="https://seisaku3.gumroad.com/l/tokyo-bundle" target="_blank" rel="noopener">Prefecture Pack on Gumroad</a> — your unlock code arrives with your purchase (receipt &amp; library). Enter it above and the spots open right away. You can also load a purchased pack .json file in the &ldquo;Pick your spots&rdquo; section below.</p>
-    <div style="margin-top:14px">
-      <label class="field"><span>Paid prefectures — pick one to see what&rsquo;s inside</span>
-        <select id="paid-pref-select" aria-label="Paid prefectures"><option value="">Choose a paid prefecture…</option></select>
-      </label>
-    </div>
-  </section>
-
-
-  <!-- Locked prefecture screen (v2) -->
-  <section class="card hidden" id="locked-section" aria-live="polite">
-    <div id="locked-content"></div>
-  </section>
-
-  <!-- Spots -->
-  <section class="card" id="spots-section">
-    <h2>Pick your spots <span class="free-badge" id="spots-free-badge">48 FREE</span></h2>
-    <p class="sub" id="spots-sub">Tap a card to select it. Tap again to remove it.</p>
-
+    <details class="more-filters" id="more-filters">
+      <summary>Search &amp; more filters — budget, booking, area, visit time…</summary>
     <div class="filter-toolbar">
       <input type="search" id="filter-search" placeholder="Search name, cuisine, area, station…" aria-label="Search spots">
       <select id="filter-sort" aria-label="Sort spots">
@@ -274,7 +384,6 @@
       <button type="button" class="chip small" id="clear-selection">Clear selection</button>
       <button type="button" class="chip small" id="clear-filters">Clear filters</button>
     </div>
-    <div class="active-filters" id="active-filters" aria-label="Active filters"></div>
 
     <!-- Facet groups are generated from the loaded prefecture-pack data.
          Every group is multi-select: OR within a group, AND across groups. -->
@@ -287,6 +396,7 @@
         they are read on this device only, added to the filters above, and their spots become selectable.</p>
       <input type="file" id="pack-files" accept="application/json,.json" multiple aria-label="Load prefecture pack JSON files">
       <div class="msg" id="pack-msg" role="status"></div>
+    </details>
     </details>
 
     <div id="spots-error" class="hidden" style="margin-top:16px"></div>
@@ -323,11 +433,13 @@
         <div id="route"></div>
       </div>
 
-      <div class="panel wide" id="panel-checklist">
-        <h3><span class="step-num">4</span> Prep checklist</h3>
-        <p class="sub" id="plan-checklist-sub"></p>
-        <ul class="checklist" id="plan-checklist"></ul>
-      </div>
+      <details class="panel wide fold-panel" id="panel-checklist">
+        <summary><h3><span class="step-num">4</span> Prep checklist</h3><span class="fold-note" id="plan-checklist-note"></span></summary>
+        <div class="fold-body">
+          <p class="sub" id="plan-checklist-sub"></p>
+          <ul class="checklist" id="plan-checklist"></ul>
+        </div>
+      </details>
     </div>
 
 
@@ -346,16 +458,129 @@
     </ul>
   </section>
 
+  <details class="card more-block" id="before-you-go">
+    <summary>Trip date &amp; Japan prep checklist<span class="more-note">Optional — set your trip date and every “book by” date and checklist deadline fills in.</span></summary>
+  <!-- Trip settings -->
+  <section class="card" id="trip-section">
+    <h2>Your trip</h2>
+    <p class="sub">Your start date drives every &ldquo;book by&rdquo; and checklist date below.</p>
+    <div class="grid2">
+      <label class="field"><span>Trip start date (first day in Japan)</span>
+        <input type="date" id="trip-date">
+      </label>
+      <label class="field"><span>Party size (people)</span>
+        <input type="number" id="party-size" min="1" max="20" step="1" value="2" inputmode="numeric">
+      </label>
+    </div>
+  </section>
+
+  <!-- Free checklist -->
+  <section class="card" id="checklist-section">
+    <h2>Japan prep checklist <span class="free-badge">FREE</span></h2>
+    <p class="sub" id="checklist-sub">Add your trip date above and each item gets a &ldquo;do it by&rdquo; date. Ticks are saved on this device.</p>
+    <details class="fold-list" id="checklist-fold">
+      <summary>Checklist items<span class="fold-note" id="checklist-note"></span></summary>
+      <div class="progress" aria-hidden="true"><i id="check-progress" style="width:0%"></i></div>
+      <div class="progress-label" id="check-progress-label"></div>
+      <ul class="checklist" id="checklist"></ul>
+    </details>
+  </section>
+
+  </details>
+
+  <!-- Unlock -->
+  <section class="card unlock" id="unlock-section">
+    <h2 id="unlock-title">Other prefectures are in the paid packs</h2>
+    <p class="sub" id="unlock-sub">Free here: 12 spots each in Hokkaido, Tokyo, Okinawa and Kyoto (48 total). Every other prefecture — and the full 100 spots in those four — is in the paid Prefecture Packs. Buy a pack on Gumroad, copy the unlock code from your receipt / library download, and enter it here — your prefectures unlock instantly, no waiting for files.</p>
+    <div class="unlock-row" id="unlock-row">
+      <input type="text" id="unlock-code" placeholder="Enter unlock code" autocomplete="off" aria-label="Unlock code">
+      <button class="btn btn-primary" type="button" id="unlock-btn">Unlock</button>
+    </div>
+    <div class="msg" id="unlock-msg" role="status"></div>
+    <p class="sub" style="margin-top:12px">Full packs: <a href="https://seisaku3.gumroad.com/l/tokyo-bundle" target="_blank" rel="noopener">Prefecture Pack on Gumroad</a> — your unlock code arrives with your purchase (receipt &amp; library). Enter it above and the spots open right away. You can also load a purchased pack .json file in the &ldquo;Pick your spots&rdquo; section below.</p>
+    <div style="margin-top:14px">
+      <label class="field"><span>Paid prefectures — pick one to see what&rsquo;s inside</span>
+        <select id="paid-pref-select" aria-label="Paid prefectures"><option value="">Choose a paid prefecture…</option></select>
+      </label>
+    </div>
+  </section>
+
+
+  <!-- Locked prefecture screen (v2) -->
+  <section class="card hidden" id="locked-section" aria-live="polite">
+    <div id="locked-content"></div>
+  </section>
+
   <footer>Japan Trip Lab · Japan Pick-and-Plan · General information only — always re-check details officially.
+    <div class="credits">Photos: free stock photos from <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a> — they show the kind of food or place, not the specific venue.</div>
     <div class="tools">Tools: <a href="https://japantriplab.github.io/jr-pass-calculator.html" target="_blank" rel="noopener">JR Pass Calculator</a> · <a href="https://japantriplab.github.io/tax-free-calculator.html" target="_blank" rel="noopener">Tax-Free Calculator</a> · <a href="https://japantriplab.github.io/japan-trip-budget-calculator.html" target="_blank" rel="noopener">Trip Budget Calculator</a> · <a href="https://japantriplab.github.io/booking-start-date-calculator.html" target="_blank" rel="noopener">Booking Start Date Calculator</a></div></footer>
 </div>
 
 <div class="sticky-bar">
   <div class="sticky-in">
     <div class="count"><span id="selected-count">0 selected</span><small id="selected-hint">Tap cards to pick your spots</small></div>
+    <div class="pb-stats" id="pb-stats"></div>
     <button class="btn btn-primary" type="button" id="see-plan-btn">See my plan ↓</button>
   </div>
 </div>
+
+<script>
+/* v3 photos: category images from Pexels (free stock photos, pexels.com).
+   These are category images, NOT photos of the specific venues.
+   Every ID below was downloaded and visually checked on 2026-12-17.
+   Credits: footer of this page + app-redesign-2026-12-17.md */
+const PX = (id, w) => "https://images.pexels.com/photos/" + id + "/pexels-photo-" + id + ".jpeg?auto=compress&cs=tinysrgb&w=" + (w || 800);
+const PHOTO = {
+  hero:[2098085, 884600],
+  hokkaido:[31415757], tokyo:[2614818, 2506923], kyoto:[402028, 1822605], okinawa:[8582260, 1268855],
+  ramen:[884600, 1907228, 1907227], sushi:[2098085, 357756], yakiniku:[6542788, 8697540],
+  lamb:[8697540, 6542788], "soup-curry":[5409015], seafood:[566345, 3296279],
+  kaiseki:[4253318, 2098085], soba:[5745757, 31318769], tofu:[2133989],
+  tempura:[8953713, 3622477], yakitori:[30682903, 30682936], tonkatsu:[37728811],
+  udon:[2133989, 2347311], cafe:[302899, 4061527], izakaya:[5220092],
+  temple:[1822605, 402028], castle:[1829980, 1440476], park:[2187605, 1440476],
+  view:[2614818, 3408354], aquarium:[1076758], beach:[8582260, 1268855],
+  shopping:[2506923, 1488463], "generic-food":[2098085, 884600], "generic-sight":[3408354, 402028]
+};
+const CUISINE_PHOTO = { sushi:"sushi", ramen:"ramen", noodles:"soba", yakiniku:"yakiniku",
+  yakitori:"yakitori", tempura:"tempura", tonkatsu:"tonkatsu", izakaya:"izakaya",
+  seafood:"seafood", "kaiseki-fine":"kaiseki", curry:"soup-curry", "cafe-coffee":"cafe",
+  "sweets-bakery":"cafe", vegetarian:"tofu", beef:"yakiniku", chicken:"yakitori",
+  pork:"tonkatsu", "hot-pot":"soup-curry", "sake-bars":"izakaya", breakfast:"cafe", unagi:"seafood" };
+const INTEREST_PHOTO = { "temples-shrines":"temple", "history-castles":"castle",
+  "nature-gardens":"park", views:"view", shopping:"shopping", family:"park",
+  "beaches-islands":"beach", "markets-food":"shopping", nightlife:"izakaya",
+  "museums-art":"generic-sight", photo:"view", "mountains-outdoors":"park",
+  onsen:"park", "culture-performance":"temple", "anime-pop":"shopping",
+  "hands-on":"shopping", "rainy-day":"cafe" };
+const TAG_PHOTO = { lamb:"lamb", "soup-curry":"soup-curry", soba:"soba", udon:"udon",
+  aquarium:"aquarium", beach:"beach", castle:"castle", temple:"temple", shrine:"temple" };
+function photoHash(s){ let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return Math.abs(h); }
+function photoPick(key, seed){ const a = PHOTO[key]; if (!a || !a.length) return null; return PX(a[photoHash(String(seed || key)) % a.length]); }
+function photoFor(spot){
+  try {
+    const seed = spot._key || spot.id || spot.name || "";
+    for (const c of (spot._cuisines || [])) { const u = CUISINE_PHOTO[c] && photoPick(CUISINE_PHOTO[c], seed); if (u) return u; }
+    for (const t of (spot.tags || [])) { const u = TAG_PHOTO[t] && photoPick(TAG_PHOTO[t], seed); if (u) return u; }
+    for (const i of (spot._interests || [])) { const u = INTEREST_PHOTO[i] && photoPick(INTEREST_PHOTO[i], seed); if (u) return u; }
+    if (spot.cat === "cafe") return photoPick("cafe", seed);
+    if (spot.cat === "sight") return photoPick("generic-sight", seed);
+    if (spot.cat === "restaurant") return photoPick("generic-food", seed);
+    const slug = spot._prefectureSlug || ((spot._facetValues || {}).prefecture || [])[0];
+    if (slug) { const u = photoPick(slug, seed); if (u) return u; }
+  } catch (e) {}
+  return PX(2098085);
+}
+function photoFallbackFor(spot){
+  try { const u = spot._prefectureSlug && photoPick(spot._prefectureSlug, spot._key || ""); if (u) return u; } catch (e) {}
+  return PX(3408354);
+}
+function imgFallback(img){
+  const fb = img.getAttribute("data-fb");
+  if (fb && img.src !== fb) { img.src = fb; return; }
+  img.style.display = "none";
+}
+</script>
 
 <script>
 "use strict";
@@ -746,6 +971,10 @@ function renderChecklist() {
   $("check-progress-label").textContent = done + " of " + CHECKLIST.length + " done (" + pct + "%)";
   $("plan-checklist-sub").textContent = done + " of " + CHECKLIST.length +
     " prep items done. Same list as the free checklist above — ticks stay in sync and are saved on this device.";
+  const foldNote = $("plan-checklist-note");
+  if (foldNote) foldNote.textContent = done + " of " + CHECKLIST.length + " done — tap to open";
+  const freeNote = $("checklist-note");
+  if (freeNote) freeNote.textContent = done + " of " + CHECKLIST.length + " done (" + pct + "%)";
   document.querySelectorAll("[data-check]").forEach((box) => {
     box.addEventListener("change", () => {
       checkedItems[box.getAttribute("data-check")] = box.checked;
@@ -1028,6 +1257,8 @@ function spotCard(spot) {
     ? '<a class="phone-cta" href="' + PHONE_BOOKING_URL + '" target="_blank" rel="noopener" ' +
       'onclick="event.stopPropagation();track(\'phone_click\')">☎ Reservation required — we can call &amp; book for you ($19) →</a>'
     : "";
+  const photo = '<img class="spot-photo" src="' + photoFor(spot) + '" data-fb="' +
+    photoFallbackFor(spot) + '" alt="" loading="lazy" onerror="imgFallback(this)">';
   const body =
     '<div class="spot-body">' +
       '<div class="spot-top"><h3>' + esc(spot.name) + '</h3><span class="pick" aria-hidden="true">✓</span></div>' +
@@ -1057,7 +1288,7 @@ function spotCard(spot) {
   return '<article class="spot' + (isSel ? " selected" : "") + (locked ? " locked" : "") + '"' +
     ' data-spot-key="' + esc(spot._key) + '" data-locked="' + (locked ? "1" : "") + '"' +
     ' role="button" tabindex="0" aria-pressed="' + isSel + '" aria-label="' + esc(spot.name) + '">' +
-    body + overlay + "</article>";
+    photo + body + overlay + "</article>";
 }
 
 function saveFilters() {
@@ -1563,8 +1794,7 @@ function refreshDataChrome() {
     : (names.length ? names.join(" · ") : "Japan");
   $("hero-eyebrow").textContent = "Free: " + FREE_PREFECTURE_LABEL +
     (names.length > 4 ? " · " + scopeLabel : "");
-  $("spots-sub").textContent = "Tap cards to select several spots. Filter groups are multi-select: " +
-    "choices inside one group are OR, different groups are AND. " +
+  $("spots-sub").textContent = "Tap a card to add it to your plan. Photos show the kind of food or place. " +
     spots.length + " spots loaded" + (names.length && names.length <= 6 ? " (" + names.join(", ") + ")" : names.length ? " across " + names.length + " prefectures" : "") +
     (checkedDate ? " · details checked " + checkedDate : "") +
     (unlocked ? "." : " · free picks are " + FREE_LIMIT + " spots each in " + FREE_PREFECTURE_LABEL +
@@ -1795,6 +2025,86 @@ renderUnlock();
 renderChecklist();
 renderPlan();
 loadSpots();
+</script>
+<script>
+/* v3 step-flow wiring: prefecture photo cards, cuisine photo tiles,
+   sticky-bar totals, and sending the hero/header CTAs to Step 1.
+   Reuses the main script's state (filters, selected, spots) and renderers. */
+(function () {
+  const $id = (i) => document.getElementById(i);
+  function rerender() {
+    renderLimit = RENDER_PAGE_SIZE; transientFilterNote = "";
+    saveFilters(); syncFilterControls(); renderFacets(); renderSpots();
+    syncTiles(); syncBar();
+  }
+  function syncTiles() {
+    document.querySelectorAll("#cuisine-tiles .tile").forEach((t) => {
+      const set = filters[t.getAttribute("data-group")];
+      const on = !!(set && set.has(t.getAttribute("data-value")));
+      t.setAttribute("aria-pressed", on); t.classList.toggle("on", on);
+    });
+    document.querySelectorAll("[data-city]").forEach((b) => {
+      b.classList.toggle("chosen",
+        filters.prefecture.size === 1 && filters.prefecture.has(b.getAttribute("data-city")));
+    });
+    let n = 0;
+    try { n = filteredSpots().length; } catch (e) {}
+    const mn = $id("match-note");
+    if (mn) mn.textContent = n ? n + " spots match your picks" : "";
+    const sb = $id("show-spots-btn");
+    if (sb) sb.textContent = n ? "Show " + n + " spots ↓" : "Show spots ↓";
+  }
+  function syncBar() {
+    const pb = $id("pb-stats"); if (!pb) return;
+    let cost = 0, book = 0, n = 0;
+    try {
+      selected.forEach((k) => {
+        const s = spots.find((x) => x._key === k);
+        if (!s) return;
+        n++; cost += Number(s.budgetJPY) || 0;
+        if (isReservationRequired(s)) book++;
+      });
+    } catch (e) {}
+    pb.textContent = n
+      ? "· ≈ ¥" + cost.toLocaleString("en-US") + " / person" + (book ? " · " + book + " to book" : "")
+      : "";
+  }
+  document.querySelectorAll("[data-city]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const slug = btn.getAttribute("data-city");
+      filters.prefecture.clear(); filters.prefecture.add(slug);
+      try { track("pref_select", slug); } catch (e) {}
+      rerender();
+      $id("step2").scrollIntoView({ behavior: "smooth" });
+    });
+  });
+  document.querySelectorAll("#cuisine-tiles .tile").forEach((tile) => {
+    tile.addEventListener("click", () => {
+      const g = tile.getAttribute("data-group"), v = tile.getAttribute("data-value");
+      if (filters[g].has(v)) filters[g].delete(v); else filters[g].add(v);
+      rerender();
+    });
+  });
+  const showBtn = $id("show-spots-btn");
+  if (showBtn) showBtn.addEventListener("click", () =>
+    $id("spots-section").scrollIntoView({ behavior: "smooth" }));
+  const all47 = $id("all47-btn");
+  if (all47) all47.addEventListener("click", () =>
+    $id("unlock-section").scrollIntoView({ behavior: "smooth" }));
+  /* Hero / header CTAs go to Step 1, not straight past the flow. Capture
+     phase + stopPropagation keeps the older handlers from also firing. */
+  document.addEventListener("click", (e) => {
+    if (e.target.closest && e.target.closest("#hero-cta, .header-cta")) {
+      e.stopPropagation(); e.preventDefault();
+      $id("step1").scrollIntoView({ behavior: "smooth" });
+    }
+  }, true);
+  document.addEventListener("click", () => setTimeout(() => { syncTiles(); syncBar(); }, 80));
+  setTimeout(() => {
+    try { if (activeFacetCount() > 0) $id("more-filters").open = true; } catch (e) {}
+    syncTiles(); syncBar();
+  }, 1200);
+})();
 </script>
 </body>
 </html>

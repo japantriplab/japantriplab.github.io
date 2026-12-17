@@ -31,7 +31,9 @@
    ],
    "lat": 34.6687,
    "lng": 135.5013,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mizuno+%E5%A4%A7%E9%98%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mizuno+%E5%A4%A7%E9%98%AA",
+   "photo": "https://image.xcar.com.cn/attachments/a/day_140920/2014092016_b82aacb8e6c6573839e1QNqOO5XFZCLP.jpg",
+   "photoSrc": "https://www.xcar.com.cn/bbs/viewthread.php?tid=20894349"
   },
   {
    "id": "chibo-dotonbori",
@@ -59,7 +61,9 @@
    ],
    "lat": 34.6689,
    "lng": 135.5025,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chibo+Dotonbori+%E5%A4%A7%E9%98%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chibo+Dotonbori+%E5%A4%A7%E9%98%AA",
+   "photo": "https://cdn-mapple.net/Normal/%E5%A4%A7%E9%98%AA%E5%BA%9C/27010519_3895_1.jpg",
+   "photoSrc": "https://www.mapple.net/highway/101204_g03050000/spot/?page=9"
   },
   {
    "id": "ajinoya",
@@ -87,7 +91,9 @@
    ],
    "lat": 34.6668,
    "lng": 135.5005,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ajinoya+%E5%A4%A7%E9%98%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ajinoya+%E5%A4%A7%E9%98%AA",
+   "photo": "https://img.rurubu.jp/img_srw/andmore/images/0000373310/wKJDbtUBS7FrF9NDJiup5ujRvVtnWIZGLGmZLrUP.jpeg",
+   "photoSrc": "https://rurubu.jp/andmore/article/15000"
   },
   {
    "id": "fukutaro",
@@ -115,7 +121,9 @@
    ],
    "lat": 34.6658,
    "lng": 135.5055,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fukutaro+%E5%A4%A7%E9%98%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fukutaro+%E5%A4%A7%E9%98%AA",
+   "photo": "https://www.bubujp.com/wp-content/uploads/IMG_3411-1024x761.jpeg",
+   "photoSrc": "https://www.bubujp.com/archives/19926"
   },
   {
    "id": "kiji-umeda",
@@ -143,7 +151,9 @@
    ],
    "lat": 34.7055,
    "lng": 135.4905,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kiji+%E5%A4%A7%E9%98%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kiji+%E5%A4%A7%E9%98%AA",
+   "photo": "https://we-love-osaka.jp/wp/wp-content/uploads/2017/01/85d869a7f40f3f2cf7d96d4ca9a0e6ea-e1496841155387.jpg",
+   "photoSrc": "https://we-love-osaka.jp/kuchu-teien/"
   },
   {
    "id": "yukari-sonezaki",
@@ -170,7 +180,9 @@
    ],
    "lat": 34.6988,
    "lng": 135.5018,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okonomiyaki+Yukari+Sonezaki+%E5%A4%A7%E9%98%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okonomiyaki+Yukari+Sonezaki+%E5%A4%A7%E9%98%AA",
+   "photo": "https://static.gltjp.com/glt/data/article/22000/21357/20260330_070900_722ab8ac_w1920.webp",
+   "photoSrc": "https://www.gltjp.com/ja/article/item/21357/"
   },
   {
    "id": "wanaka-sennichimae",
@@ -198,7 +210,9 @@
    ],
    "lat": 34.6662,
    "lng": 135.502,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Takoyaki+Wanaka+Sennichimae+%E5%A4%A7%E9%98%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Takoyaki+Wanaka+Sennichimae+%E5%A4%A7%E9%98%AA",
+   "photo": "https://img-www.knt.co.jp/image/osaka_nanba_20_003-min.jpg",
+   "photoSrc": "https://www.knt.co.jp/michishirube/kansai/osaka/?data=QVQ6MjU2NglYTTo_"
   },
   {
    "id": "kukuru-dotonbori",
@@ -226,7 +240,9 @@
    ],
    "lat": 34.6686,
    "lng": 135.5008,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kukuru+Dotonbori+%E5%A4%A7%E9%98%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kukuru+Dotonbori+%E5%A4%A7%E9%98%AA",
+   "photo": "https://dotonbori-kukuru.com/wp-content/themes/Kukuru/assets/img/shop/dotonbori/aboutImg00001.webp",
+   "photoSrc": "https://dotonbori-kukuru.com/dotonbori-honten/"
   },
   {
    "id": "aizuya",
@@ -254,7 +270,9 @@
    ],
    "lat": 34.6295,
    "lng": 135.4915,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aizuya+Honten+%E5%A4%A7%E9%98%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aizuya+Honten+%E5%A4%A7%E9%98%AA",
+   "photo": "https://xn--t8j9lhfv98o3y9b.com/wp-content/uploads/2020/08/aizuya01.jpg",
+   "photoSrc": "https://xn--t8j9lhfv98o3y9b.com/takoyaki-cashless/"
   },
   {
    "id": "usj",
@@ -282,7 +300,9 @@
    ],
    "lat": 34.6654,
    "lng": 135.4323,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+%E5%A4%A7%E9%98%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+%E5%A4%A7%E9%98%AA",
+   "photo": "https://www.japankakkoii.com/wp-content/uploads/2020/01/USJ-FAQ-01.jpg.webp",
+   "photoSrc": "https://www.japankakkoii.com/japan-travel/faq-universal-studios-japan/"
   },
   {
    "id": "kaiyukan",
@@ -310,7 +330,9 @@
    ],
    "lat": 34.6545,
    "lng": 135.4289,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Aquarium+Kaiyukan+%E5%A4%A7%E9%98%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Aquarium+Kaiyukan+%E5%A4%A7%E9%98%AA",
+   "photo": "https://www.kaiyukan.com/assets/img/about/advanced/img03-01.jpg",
+   "photoSrc": "https://www.kaiyukan.com/about/advanced/"
   },
   {
    "id": "osaka-castle",
@@ -338,7 +360,9 @@
    ],
    "lat": 34.6873,
    "lng": 135.5262,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Castle+%E5%A4%A7%E9%98%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Castle+%E5%A4%A7%E9%98%AA",
+   "photo": "https://ak-d.tripcdn.com/images/100i11000000qs8pf40DE.jpg",
+   "photoSrc": "https://tw.trip.com/travel-guide/attraction/osaka/osaka-castle-museum-78865?curr=TWD&locale=zh-TW&scene=basic"
   }
  ],
  "currentCount": 12,

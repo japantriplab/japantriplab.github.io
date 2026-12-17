@@ -31,7 +31,9 @@
    ],
    "lat": 35.497,
    "lng": 134.23,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Takumi%20Kappo%20Tottori%20%E3%81%9F%E3%81%8F%E3%81%BF%E5%89%B2%E7%83%B9%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Takumi%20Kappo%20Tottori%20%E3%81%9F%E3%81%8F%E3%81%BF%E5%89%B2%E7%83%B9%E5%BA%97",
+   "photo": "https://tottorizumu.com/wp-content/uploads/2016/10/takumikappou31.jpg",
+   "photoSrc": "https://tottorizumu.com/takumikappou/"
   },
   {
    "id": "kaiten-sushi-hokkaido-tottori",
@@ -59,7 +61,9 @@
    ],
    "lat": 35.52,
    "lng": 134.17,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaiten%20Sushi%20Hokkaido%20Tottori%20%E5%9B%9E%E8%BB%A2%E3%81%99%E3%81%97%E5%8C%97%E6%B5%B7%E9%81%93%20%E6%B9%96%E5%B1%B1%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaiten%20Sushi%20Hokkaido%20Tottori%20%E5%9B%9E%E8%BB%A2%E3%81%99%E3%81%97%E5%8C%97%E6%B5%B7%E9%81%93%20%E6%B9%96%E5%B1%B1%E5%BA%97",
+   "photo": "https://mizosho.com/wp-content/uploads/2025/12/7f9c653329c92240a0281d9ad857a0d5.jpg",
+   "photoSrc": "https://mizosho.com/dormyinn-nono_sakaiminato/"
   },
   {
    "id": "karo-market-seafood",
@@ -87,7 +91,9 @@
    ],
    "lat": 35.53,
    "lng": 134.2,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karo%20Market%20Seafood%20%E3%81%8B%E3%82%8D%E3%81%84%E3%81%A1"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karo%20Market%20Seafood%20%E3%81%8B%E3%82%8D%E3%81%84%E3%81%A1",
+   "photo": "https://www.the-kansai-guide.com/kansaiguide/data/article/21000/20015/20211224_140205_75b0e77b_w1920.jpg",
+   "photoSrc": "https://www.the-kansai-guide.com/en/article/item/20015/"
   },
   {
    "id": "matsuba-crab-restaurant-tottori",
@@ -115,7 +121,9 @@
    ],
    "lat": 35.498,
    "lng": 134.231,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsuba%20Crab%20Restaurant%20Tottori%20%E6%9D%BE%E8%91%89%E3%82%AC%E3%83%8B%E6%96%99%E7%90%86"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsuba%20Crab%20Restaurant%20Tottori%20%E6%9D%BE%E8%91%89%E3%82%AC%E3%83%8B%E6%96%99%E7%90%86",
+   "photo": "https://japanactivity.com/images/tottori-matsuba-crab-guide.webp",
+   "photoSrc": "https://japanactivity.com/"
   },
   {
    "id": "tottori-gyukotsu-ramen",
@@ -143,7 +151,9 @@
    ],
    "lat": 35.43,
    "lng": 133.33,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tottori%20Gyukotsu%20Ramen%20%E7%89%9B%E9%AA%A8%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tottori%20Gyukotsu%20Ramen%20%E7%89%9B%E9%AA%A8%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
+   "photo": "https://eats.jp/images/cuisine/photo/big_n20240920kelui2173745981160.jpg",
+   "photoSrc": "https://eats.jp/en/detail/100968"
   },
   {
    "id": "yonago-gyukotsu-ramen-ganso",
@@ -171,7 +181,9 @@
    ],
    "lat": 35.431,
    "lng": 133.331,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yonago%20Gyukotsu%20Ramen%20Ganso%20%E5%85%83%E7%A5%96%E7%89%9B%E9%AA%A8%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yonago%20Gyukotsu%20Ramen%20Ganso%20%E5%85%83%E7%A5%96%E7%89%9B%E9%AA%A8%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
+   "photo": "https://img.japankuru.com/prg_img/thumbnail1/img2021102616195311417800.jpg",
+   "photoSrc": "https://www.japankuru.com/en/food/e3570/"
   },
   {
    "id": "sakaiminato-crab-restaurant",
@@ -199,7 +211,9 @@
    ],
    "lat": 35.54,
    "lng": 133.23,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sakaiminato%20Crab%20Restaurant%20%E5%A2%83%E6%B8%AF%20%E3%82%AB%E3%83%8B%E6%96%99%E7%90%86"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sakaiminato%20Crab%20Restaurant%20%E5%A2%83%E6%B8%AF%20%E3%82%AB%E3%83%8B%E6%96%99%E7%90%86",
+   "photo": "https://www.sakaiminato.net/wp/wp-content/uploads/2021/09/f2f5c32f60594335e65377ba0f5d16c0-1024x742.jpg",
+   "photoSrc": "https://www.sakaiminato.net/magazine/%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%E5%88%B0%E6%9D%A5%EF%BC%81%E3%80%80%E6%9C%9D%E3%81%8B%E3%82%89%E6%99%A9%E3%81%BE%E3%81%A7%E5%A2%83%E6%B8%AF%E3%81%A7%E3%82%AB%E3%83%8B%E4%B8%89%E6%98%A7/"
   },
   {
    "id": "sakaiminato-seafood-don",
@@ -227,7 +241,9 @@
    ],
    "lat": 35.541,
    "lng": 133.231,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sakaiminato%20Seafood%20Don%20%E5%A2%83%E6%B8%AF%20%E6%B5%B7%E9%AE%AE%E4%B8%BC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sakaiminato%20Seafood%20Don%20%E5%A2%83%E6%B8%AF%20%E6%B5%B7%E9%AE%AE%E4%B8%BC",
+   "photo": "https://www.sakaiminato.net/wp/wp-content/uploads/2021/07/ded7fa43781997b4e31dcb13997866c8-1024x768.jpg",
+   "photoSrc": "https://www.sakaiminato.net/magazine/%E3%81%95%E3%81%8B%E3%81%AA%E3%81%AE%E3%81%BE%E3%81%A1%E5%A2%83%E6%B8%AF%E3%81%A7%E5%91%B3%E3%82%8F%E3%81%86%E7%B5%B6%E5%93%81%E6%B5%B7%E9%AE%AE%E4%B8%BC%EF%BC%95%E9%81%B8/"
   },
   {
    "id": "tottori-curry-restaurant",
@@ -255,7 +271,9 @@
    ],
    "lat": 35.496,
    "lng": 134.229,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tottori%20Curry%20Restaurant%20%E9%B3%A5%E5%8F%96%E3%82%AB%E3%83%AC%E3%83%BC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tottori%20Curry%20Restaurant%20%E9%B3%A5%E5%8F%96%E3%82%AB%E3%83%AC%E3%83%BC",
+   "photo": "https://tottorizumu.com/wp-content/uploads/2018/10/281f762ad32b0f7fd01a8b1a446db26b-e1548137879779.jpg",
+   "photoSrc": "https://tottorizumu.com/tottori-curry/"
   },
   {
    "id": "tottori-sand-dunes",
@@ -283,7 +301,9 @@
    ],
    "lat": 35.54,
    "lng": 134.23,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tottori%20Sand%20Dunes%20%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tottori%20Sand%20Dunes%20%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98",
+   "photo": "https://www.kcpinternational.com/wp-content/uploads/2014/01/Tottori-sand-dunes.jpg",
+   "photoSrc": "https://www.kcpinternational.com/2016/10/tottori-prefecture-and-its-many-gems/"
   },
   {
    "id": "sand-museum-tottori",
@@ -311,7 +331,9 @@
    ],
    "lat": 35.541,
    "lng": 134.231,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sand%20Museum%20Tottori%20%E7%A0%82%E3%81%AE%E7%BE%8E%E8%A1%93%E9%A4%A8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sand%20Museum%20Tottori%20%E7%A0%82%E3%81%AE%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "photo": "https://ajtravel.tw/wp-content/uploads/2025/06/1355-4.jpg",
+   "photoSrc": "https://ajtravel.tw/sandmuseum-tottori/"
   },
   {
    "id": "uradome-coast",
@@ -339,7 +361,9 @@
    ],
    "lat": 35.59,
    "lng": 134.33,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uradome%20Coast%20%E6%B5%A6%E5%AF%8C%E6%B5%B7%E5%B2%B8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uradome%20Coast%20%E6%B5%A6%E5%AF%8C%E6%B5%B7%E5%B2%B8",
+   "photo": "https://crea.ismcdn.jp/mwimgs/7/a/1280wm/img_7a6d95684b420d3deb093425e1c8ad39662810.jpg",
+   "photoSrc": "https://crea.bunshun.jp/articles/-/31626?page=2"
   }
  ],
  "currentCount": 12,

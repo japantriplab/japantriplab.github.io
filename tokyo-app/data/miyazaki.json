@@ -32,7 +32,9 @@
    ],
    "lat": 31.892,
    "lng": 131.407,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ogura%20Honten%20Chicken%20Nanban%20%E3%81%8A%E3%81%90%E3%82%89%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ogura%20Honten%20Chicken%20Nanban%20%E3%81%8A%E3%81%90%E3%82%89%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://pbs.twimg.com/media/EqPjpgmUUAIufS3.jpg",
+   "photoSrc": "https://pbs.twimg.com/"
   },
   {
    "id": "grill-ranman",
@@ -61,7 +63,9 @@
    ],
    "lat": 31.896,
    "lng": 131.407,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Grill%20Ranman%20%E3%82%B0%E3%83%AA%E3%83%AB%E7%88%9B%E6%BC%AB"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Grill%20Ranman%20%E3%82%B0%E3%83%AA%E3%83%AB%E7%88%9B%E6%BC%AB",
+   "photo": "https://jinsei2020.com/wp-content/uploads/2024/02/grillranman-33.jpg",
+   "photoSrc": "https://jinsei2020.com/grillranman/"
   },
   {
    "id": "miyachiku-hitotsuba",
@@ -90,7 +94,9 @@
    ],
    "lat": 31.9,
    "lng": 131.407,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Miyachiku%20Hitotsuba%20%E3%83%9F%E3%83%A4%E3%83%81%E3%82%AF%20%E4%B8%80%E3%83%84%E8%91%89"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Miyachiku%20Hitotsuba%20%E3%83%9F%E3%83%A4%E3%83%81%E3%82%AF%20%E4%B8%80%E3%83%84%E8%91%89",
+   "photo": "https://tabihime.com/media/2026/09/miyazaki-hitotsuba-miyachiku-4-960x640.webp",
+   "photoSrc": "https://tabihime.com/restaurant/miyazaki-hitotsuba-miyachiku/"
   },
   {
    "id": "maruman-yakitori",
@@ -119,7 +125,9 @@
    ],
    "lat": 31.904,
    "lng": 131.407,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruman%20Yakitori%20%E4%B8%B8%E4%B8%87%E7%84%BC%E9%B3%A5%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruman%20Yakitori%20%E4%B8%B8%E4%B8%87%E7%84%BC%E9%B3%A5%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/nonarudanshinotokyor/02385141/title-1773112653380.jpeg?exp=10800",
+   "photoSrc": "https://news.yahoo.co.jp/expert/articles/27416bdb5becb1e3fb12afbce7d0dd6e1aa58901"
   },
   {
    "id": "gunkei-miyazaki",
@@ -148,7 +156,9 @@
    ],
    "lat": 31.908,
    "lng": 131.407,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gunkei%20Jidori%20%E3%81%90%E3%82%93%E3%81%91%E3%81%84%20%E5%AE%AE%E5%B4%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gunkei%20Jidori%20%E3%81%90%E3%82%93%E3%81%91%E3%81%84%20%E5%AE%AE%E5%B4%8E",
+   "photo": "https://www.pmiyazaki.com/gunkei_t.jpg",
+   "photoSrc": "https://www.pmiyazaki.com/jidori.htm"
   },
   {
    "id": "tsukada-nojo",
@@ -177,7 +187,9 @@
    ],
    "lat": 31.912,
    "lng": 131.407,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsukada%20Nojo%20Miyazaki%20%E5%A1%9A%E7%94%B0%E8%BE%B2%E5%A0%B4%20%E5%AE%AE%E5%B4%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsukada%20Nojo%20Miyazaki%20%E5%A1%9A%E7%94%B0%E8%BE%B2%E5%A0%B4%20%E5%AE%AE%E5%B4%8E",
+   "photo": "https://eateatwalkwalk.com/wp-content/uploads/2018/01/img_3705.jpg",
+   "photoSrc": "http://eateatwalkwalk.com/2017/09/06/tsukada-nojo-miyazaki-japan/"
   },
   {
    "id": "rakui-miyazaki",
@@ -206,7 +218,9 @@
    ],
    "lat": 31.916,
    "lng": 131.407,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Honoh%20no%20Mai%20Rakui%20%E7%82%8E%E3%81%AE%E8%88%9E%20%E3%82%89%E3%81%8F%E3%81%84"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Honoh%20no%20Mai%20Rakui%20%E7%82%8E%E3%81%AE%E8%88%9E%20%E3%82%89%E3%81%8F%E3%81%84",
+   "photo": "https://rizumu.je2.jp/wp-content/uploads/2018/07/0e65ea6e5ecf38084fdb72488a8427aa.jpg",
+   "photoSrc": "https://rizumu.je2.jp/blogs/hibi/page/929/"
   },
   {
    "id": "togakushi-udon",
@@ -235,7 +249,9 @@
    ],
    "lat": 31.92,
    "lng": 131.407,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Togakushi%20Udon%20Miyazaki%20%E6%88%B8%E9%9A%A0%20%E5%AE%AE%E5%B4%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Togakushi%20Udon%20Miyazaki%20%E6%88%B8%E9%9A%A0%20%E5%AE%AE%E5%B4%8E",
+   "photo": "https://webdesign-gourmet.com/wp-content/uploads/togakushi-udon-miyazaki-02.jpg",
+   "photoSrc": "https://webdesign-gourmet.com/togakushi-udon-miyazaki"
   },
   {
    "id": "kiccho-udon",
@@ -264,7 +280,9 @@
    ],
    "lat": 31.924,
    "lng": 131.407,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kiccho%20Udon%20%E3%81%8D%E3%81%A3%E3%81%A1%E3%82%87%E3%81%86%E3%81%86%E3%81%A9%E3%82%93"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kiccho%20Udon%20%E3%81%8D%E3%81%A3%E3%81%A1%E3%82%87%E3%81%86%E3%81%86%E3%81%A9%E3%82%93",
+   "photo": "https://pbs.twimg.com/media/Gu-i6h2XoAAogHi.jpg:large",
+   "photoSrc": "https://luba.dk/shopdetail/30519253413"
   },
   {
    "id": "aoshima-shrine",
@@ -293,7 +311,9 @@
    ],
    "lat": 31.892,
    "lng": 131.427,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aoshima%20Shrine%20%E9%9D%92%E5%B3%B6%E7%A5%9E%E7%A4%BE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aoshima%20Shrine%20%E9%9D%92%E5%B3%B6%E7%A5%9E%E7%A4%BE",
+   "photo": "https://amatavi.life/wp-content/uploads/2017/10/aoshimajinja_seimon.jpg",
+   "photoSrc": "https://mbaheblogjpczdg.blogspot.com/2021/11/225028.html"
   },
   {
    "id": "aoshima-beach",
@@ -322,7 +342,9 @@
    ],
    "lat": 31.896,
    "lng": 131.427,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aoshima%20Beach%20%E9%9D%92%E5%B3%B6%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aoshima%20Beach%20%E9%9D%92%E5%B3%B6%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "photo": "https://www.kanko-miyazaki.jp/storage/tourism_attractions/1241/responsive_images/bC4PuzdSORshSfIqrSGfZIFfpz4KrZT0zcwgnYkc__1761_1171.jpg",
+   "photoSrc": "https://www.kanko-miyazaki.jp/spot/1241"
   },
   {
    "id": "udo-jingu",
@@ -351,7 +373,9 @@
    ],
    "lat": 31.593,
    "lng": 131.382,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udo%20Jingu%20%E9%B5%9C%E6%88%B8%E7%A5%9E%E5%AE%AE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udo%20Jingu%20%E9%B5%9C%E6%88%B8%E7%A5%9E%E5%AE%AE",
+   "photo": "https://www.minden.jp/clover/wp-content/uploads/2019/04/nichinan0I9A2628_TP_V.jpg",
+   "photoSrc": "https://r.goope.jp/srp-45/info/2026-02"
   }
  ],
  "currentCount": 12,

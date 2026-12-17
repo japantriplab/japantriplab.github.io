@@ -32,7 +32,9 @@
    ],
    "lat": 34.4556,
    "lng": 136.725,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sushikyu%20%E3%81%99%E3%81%97%E4%B9%85%20%E5%86%85%E5%AE%AE%E5%89%8D%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sushikyu%20%E3%81%99%E3%81%97%E4%B9%85%20%E5%86%85%E5%AE%AE%E5%89%8D%E5%BA%97",
+   "photo": "https://ise-kanko.jp/cms/wp-content/uploads/2021/03/53-%E3%81%99%E3%81%97%E4%B9%85.jpg",
+   "photoSrc": "https://de.ise-kanko.jp/purpose/sushikyu/"
   },
   {
    "id": "yamaguchiya-ise-udon",
@@ -61,7 +63,9 @@
    ],
    "lat": 34.49,
    "lng": 136.713,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamaguchiya%20%E5%B1%B1%E5%8F%A3%E5%B1%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamaguchiya%20%E5%B1%B1%E5%8F%A3%E5%B1%8B",
+   "photo": "https://otonano-shumatsu.com/wp-content/uploads/2023/01/2212_DSC05680.jpg",
+   "photoSrc": "https://otonano-shumatsu.com/articles/289754"
   },
   {
    "id": "butasute-okage",
@@ -90,7 +94,9 @@
    ],
    "lat": 34.4565,
    "lng": 136.7235,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Butasute%20Okage%20Yokocho%20%E8%B1%9A%E6%8D%A8%20%E3%81%8A%E3%81%8B%E3%81%92%E6%A8%AA%E4%B8%81%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Butasute%20Okage%20Yokocho%20%E8%B1%9A%E6%8D%A8%20%E3%81%8A%E3%81%8B%E3%81%92%E6%A8%AA%E4%B8%81%E5%BA%97",
+   "photo": "https://www.butasute.co.jp/contents/files/202601011718_8079.png",
+   "photoSrc": "https://www.butasute.co.jp/blog/page/2/"
   },
   {
    "id": "ise-kadoya-beer",
@@ -119,7 +125,9 @@
    ],
    "lat": 34.455,
    "lng": 136.724,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ise%20Kadoya%20Beer%20Naiku-mae%20%E4%BC%8A%E5%8B%A2%E8%A7%92%E5%B1%8B%E9%BA%A6%E9%85%92%20%E5%86%85%E5%AE%AE%E5%89%8D%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ise%20Kadoya%20Beer%20Naiku-mae%20%E4%BC%8A%E5%8B%A2%E8%A7%92%E5%B1%8B%E9%BA%A6%E9%85%92%20%E5%86%85%E5%AE%AE%E5%89%8D%E5%BA%97",
+   "photo": "https://img01.jalannews.jp/img/2024/10/20241021_mie-tabearuki_012.jpg",
+   "photoSrc": "https://www.jalan.net/news/article/387591/"
   },
   {
    "id": "ebiya-daishokudo",
@@ -148,7 +156,9 @@
    ],
    "lat": 34.456,
    "lng": 136.7225,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ebiya%20Daishokudo%20%E3%82%91%E3%81%B3%E3%82%84%E5%A4%A7%E9%A3%9F%E5%A0%82"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ebiya%20Daishokudo%20%E3%82%91%E3%81%B3%E3%82%84%E5%A4%A7%E9%A3%9F%E5%A0%82",
+   "photo": "https://svcstrg.cld.navitime.jp/travelguide/p24010025/p24010025_01.jpg",
+   "photoSrc": "https://travel.navitime.com/en/area/jp/spot/02301-2300242/"
   },
   {
    "id": "maruchu-ise",
@@ -177,7 +187,9 @@
    ],
    "lat": 34.487,
    "lng": 136.711,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruchu%20%E3%81%BE%E3%82%8B%E5%BF%A0"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruchu%20%E3%81%BE%E3%82%8B%E5%BF%A0",
+   "photo": "https://www.kankomie.or.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbDdjIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--a362c23383902941b24bc03c42452453f058e526/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2wzWldKd09oSnlaWE5wZW1WZmRHOWZabWwwV3dkcEFvUURNQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--ef4af471d0804d4a7b7d74cb943d03ada1b9519d/2801_2_org.jpg",
+   "photoSrc": "https://www.kankomie.or.jp/season/article/178"
   },
   {
    "id": "ise-udon-fukusuke",
@@ -206,7 +218,9 @@
    ],
    "lat": 34.4563,
    "lng": 136.7238,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fukusuke%20Ise%20Udon%20%E3%81%B5%E3%81%8F%E3%81%99%E3%81%91"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fukusuke%20Ise%20Udon%20%E3%81%B5%E3%81%8F%E3%81%99%E3%81%91",
+   "photo": "https://guidememo.com/wp-content/uploads/2021/07/okage5.jpg",
+   "photoSrc": "https://guidememo.com/okage/"
   },
   {
    "id": "hachiman-kamado-toba",
@@ -235,7 +249,9 @@
    ],
    "lat": 34.45,
    "lng": 136.91,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ama%20Hut%20Hachiman%20Kamado%20%E6%B5%B7%E5%A5%B3%E5%B0%8F%E5%B1%8B%20%E3%81%AF%E3%81%A1%E3%81%BE%E3%82%93%E3%81%8B%E3%81%BE%E3%81%A9"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ama%20Hut%20Hachiman%20Kamado%20%E6%B5%B7%E5%A5%B3%E5%B0%8F%E5%B1%8B%20%E3%81%AF%E3%81%A1%E3%81%BE%E3%82%93%E3%81%8B%E3%81%BE%E3%81%A9",
+   "photo": "https://www.iseshima-kanko.jp/storage/tourism_attractions/1318/responsive_images/zgUtFsNJiuB1EhfKhFsWDyaVZlbWYJpwg0ugUkGj__1440_1080.jpeg",
+   "photoSrc": "https://www.iseshima-kanko.jp/gakuyu/experience/1318"
   },
   {
    "id": "osatsu-kamado",
@@ -264,7 +280,9 @@
    ],
    "lat": 34.448,
    "lng": 136.905,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osatsu%20Kamado%20%E3%81%8A%E3%81%95%E3%81%A4%E3%81%8B%E3%81%BE%E3%81%A9"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osatsu%20Kamado%20%E3%81%8A%E3%81%95%E3%81%A4%E3%81%8B%E3%81%BE%E3%81%A9",
+   "photo": "https://metropolisjapan.com/wp-content/uploads/2025/06/Osatsu-Kamado-Grill-Credit_-Toba-CCI.jpg",
+   "photoSrc": "https://metropolisjapan.com/ama-sea-women/"
   },
   {
    "id": "ise-jingu-naiku",
@@ -293,7 +311,9 @@
    ],
    "lat": 34.4553,
    "lng": 136.7256,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ise%20Jingu%20Naiku%20%E4%BC%8A%E5%8B%A2%E7%A5%9E%E5%AE%AE%20%E5%86%85%E5%AE%AE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ise%20Jingu%20Naiku%20%E4%BC%8A%E5%8B%A2%E7%A5%9E%E5%AE%AE%20%E5%86%85%E5%AE%AE",
+   "photo": "https://www.isejingu.or.jp/asset/img/visit/common/naiku_kaguraden.webp",
+   "photoSrc": "https://www.isejingu.or.jp/visit/course/naiku.html"
   },
   {
    "id": "ise-jingu-geku",
@@ -322,7 +342,9 @@
    ],
    "lat": 34.4878,
    "lng": 136.704,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ise%20Jingu%20Geku%20%E4%BC%8A%E5%8B%A2%E7%A5%9E%E5%AE%AE%20%E5%A4%96%E5%AE%AE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ise%20Jingu%20Geku%20%E4%BC%8A%E5%8B%A2%E7%A5%9E%E5%AE%AE%20%E5%A4%96%E5%AE%AE",
+   "photo": "https://www.isejingu.or.jp/asset/img/visit/common/geku_shogu.webp",
+   "photoSrc": "https://www.isejingu.or.jp/visit/course/geku.html"
   },
   {
    "id": "oharaimachi",
@@ -351,7 +373,9 @@
    ],
    "lat": 34.4568,
    "lng": 136.7228,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oharaimachi%20%E3%81%8A%E3%81%AF%E3%82%89%E3%81%84%E7%94%BA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oharaimachi%20%E3%81%8A%E3%81%AF%E3%82%89%E3%81%84%E7%94%BA",
+   "photo": "https://ppap.kinto-jp.com/spots_images/3870-images/356c7f65-5938-4171-8298-caa56b74cc51.jpg",
+   "photoSrc": "https://ppap.kinto-jp.com/spot/23"
   }
  ],
  "currentCount": 12,

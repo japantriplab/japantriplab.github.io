@@ -32,7 +32,9 @@
    ],
    "lat": 36.062,
    "lng": 136.22,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Europa-ken%20Sauce%20Katsudon%20%E3%83%A8%E3%83%BC%E3%83%AD%E3%83%83%E3%83%91%E8%BB%92%20%E7%B7%8F%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Europa-ken%20Sauce%20Katsudon%20%E3%83%A8%E3%83%BC%E3%83%AD%E3%83%83%E3%83%91%E8%BB%92%20%E7%B7%8F%E6%9C%AC%E5%BA%97",
+   "photo": "https://fuku-iro.jp/lsc/upfile/articleDetail/0000/2133/2133_1_l.jpg",
+   "photoSrc": "https://fuku-iro.jp/feature/detail_236.html"
   },
   {
    "id": "fukushin-sauce-katsudon",
@@ -61,7 +63,9 @@
    ],
    "lat": 36.065,
    "lng": 136.218,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fukushin%20Sauce%20Katsudon%20%E3%81%B5%E3%81%8F%E3%81%97%E3%82%93"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fukushin%20Sauce%20Katsudon%20%E3%81%B5%E3%81%8F%E3%81%97%E3%82%93",
+   "photo": "https://azimano.info/wp-content/uploads/2018/06/IMG_069601.jpg",
+   "photoSrc": "https://azimano.info/archives/tag/%e3%82%bd%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%84%e4%b8%bc"
   },
   {
    "id": "amida-soba-fukui",
@@ -90,7 +94,9 @@
    ],
    "lat": 36.063,
    "lng": 136.219,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amida%20Soba%20Fukui%20%E3%81%82%E3%81%BF%E3%81%A0%E3%81%9D%E3%81%B0%20%E7%A6%8F%E3%81%AE%E4%BA%95%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amida%20Soba%20Fukui%20%E3%81%82%E3%81%BF%E3%81%A0%E3%81%9D%E3%81%B0%20%E7%A6%8F%E3%81%AE%E4%BA%95%E5%BA%97",
+   "photo": "https://v-trip.net/wp-content/uploads/2022/10/4amidasoba.jpg",
+   "photoSrc": "https://v-trip.net/en/archives/22192"
   },
   {
    "id": "mori-roku-soba-fukui",
@@ -119,7 +125,9 @@
    ],
    "lat": 36.06,
    "lng": 136.215,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mori%20Roku%20Soba%20Fukui%20%E6%A3%AE%E5%85%AD"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mori%20Roku%20Soba%20Fukui%20%E6%A3%AE%E5%85%AD",
+   "photo": "https://fupo.jp/lp/wp-content/uploads/2025/11/915d2658144bee5ad2525ad0f7764da6.jpg",
+   "photoSrc": "https://fupo.jp/lp/fukui-etsuzanjakusui-selection"
   },
   {
    "id": "kenzo-soba-eiheiji",
@@ -148,7 +156,9 @@
    ],
    "lat": 36.055,
    "lng": 136.355,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kenzo%20Soba%20Eiheiji%20%E3%81%91%E3%82%93%E3%81%9E%E3%81%86%E8%95%8E%E9%BA%A6"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kenzo%20Soba%20Eiheiji%20%E3%81%91%E3%82%93%E3%81%9E%E3%81%86%E8%95%8E%E9%BA%A6",
+   "photo": "https://www.fuku-e.com/lsc/upfile/spot/0000/7906/7906_2_l.jpg",
+   "photoSrc": "https://www.fuku-e.com/gourmet/detail_7906.html"
   },
   {
    "id": "dangari-goma-tofu-eiheiji",
@@ -177,7 +187,9 @@
    ],
    "lat": 36.056,
    "lng": 136.357,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dangari%20Goma%20Tofu%20Eiheiji%20%E5%9C%98%E5%8A%A9%20%E3%81%94%E3%81%BE%E8%B1%86%E8%85%90"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dangari%20Goma%20Tofu%20Eiheiji%20%E5%9C%98%E5%8A%A9%20%E3%81%94%E3%81%BE%E8%B1%86%E8%85%90",
+   "photo": "https://cdn.b-static.com/images/c62sxDfNRKN2kt5blgL6YIFg6R8/400x400/11-30-3-200-2-950-300-off.jpg",
+   "photoSrc": "https://cdn.b-static.com/images/c62sxDfNRKN2kt5blgL6YIFg6R8/400x400/11-30-3-200-2-950-300-off.jpg"
   },
   {
    "id": "teraguchi-eiheiji",
@@ -206,7 +218,9 @@
    ],
    "lat": 36.057,
    "lng": 136.358,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teraguchi%20Eiheiji%20%E3%81%A6%E3%82%89%E3%81%90%E3%81%A1"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teraguchi%20Eiheiji%20%E3%81%A6%E3%82%89%E3%81%90%E3%81%A1",
+   "photo": "https://images.miil.me/i/5358faa8-3572-11e4-8cd0-22000aa686c4.jpg",
+   "photoSrc": "https://images.miil.me/v/578812"
   },
   {
    "id": "echizen-kani-no-bo",
@@ -235,7 +249,9 @@
    ],
    "lat": 35.97,
    "lng": 136.12,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Echizen%20Kani%20no%20Bo%20%E8%B6%8A%E5%89%8D%E8%9F%B9%E3%81%AE%E5%9D%8A"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Echizen%20Kani%20no%20Bo%20%E8%B6%8A%E5%89%8D%E8%9F%B9%E3%81%AE%E5%9D%8A",
+   "photo": "https://www.jalan.net/jalan/images/pict2L/Y3/Y327733/Y327733669.jpg",
+   "photoSrc": "https://t.yapy.jp/hotel/327733/plan/01652988_0007586/image/0/"
   },
   {
    "id": "kani-kani-tei-echizen",
@@ -264,7 +280,9 @@
    ],
    "lat": 35.975,
    "lng": 136.125,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kani%20Kani%20Tei%20Echizen%20%E3%81%8B%E3%81%AB%E3%81%8B%E3%81%AB%E4%BA%AD"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kani%20Kani%20Tei%20Echizen%20%E3%81%8B%E3%81%AB%E3%81%8B%E3%81%AB%E4%BA%AD",
+   "photo": "https://cdn.jeepe.jp/uploads/public_image/image/2048/thumb_be8e791d-b200-4d49-952b-ad85cc105497.jpg",
+   "photoSrc": "https://www.jeepe.jp/en/articles/echizen-crab-fukui-1401"
   },
   {
    "id": "eiheiji-temple",
@@ -293,7 +311,9 @@
    ],
    "lat": 36.056,
    "lng": 136.356,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Eiheiji%20Temple%20%E6%B0%B8%E5%B9%B3%E5%AF%BA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Eiheiji%20Temple%20%E6%B0%B8%E5%B9%B3%E5%AF%BA",
+   "photo": "https://www.jalan.net/jalan/images/pict3L/Y2/Y393122/Y393122340.jpg",
+   "photoSrc": "https://www.jalan.net/yad393122/"
   },
   {
    "id": "fukui-castle-ruins",
@@ -322,7 +342,9 @@
    ],
    "lat": 36.065,
    "lng": 136.221,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fukui%20Castle%20Ruins%20%E7%A6%8F%E4%BA%95%E5%9F%8E%E5%9D%80"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fukui%20Castle%20Ruins%20%E7%A6%8F%E4%BA%95%E5%9F%8E%E5%9D%80",
+   "photo": "https://news.mynavi.jp/article/20260724-4708596/images/010.jpg",
+   "photoSrc": "https://news.mynavi.jp/article/20260724-4708596/"
   },
   {
    "id": "yokokan-garden-fukui",
@@ -351,7 +373,9 @@
    ],
    "lat": 36.068,
    "lng": 136.223,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yokokan%20Garden%20Fukui%20%E9%A4%8A%E6%B5%A9%E9%A4%A8%E5%BA%AD%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yokokan%20Garden%20Fukui%20%E9%A4%8A%E6%B5%A9%E9%A4%A8%E5%BA%AD%E5%9C%92",
+   "photo": "https://www.hotel-fujita.jp/wp/wp-content/uploads/2024/11/90423ac4af819f2c5105a8d08577edc2.jpg",
+   "photoSrc": "https://en.hotel-fujita.jp/fukui/sightseeing/"
   }
  ],
  "currentCount": 12,

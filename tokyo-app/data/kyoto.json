@@ -298,7 +298,9 @@
    ],
    "lat": 34.9949,
    "lng": 135.785,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%85%E6%B0%B4%E5%AF%BA+京都"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%85%E6%B0%B4%E5%AF%BA+京都",
+   "photo": "https://www.pointsjourney.com/images/u/2022/07/kiyomizutera-12-2.jpg",
+   "photoSrc": "https://www.pointsjourney.com/blog/%e3%80%90%e6%95%a3%e6%ad%a5%e6%97%a5%e6%9c%ac%e3%80%91%e5%b9%b3%e6%88%90%e5%a4%a7%e4%bf%ae%e7%90%8612%e5%b9%b4%e5%be%8c%e3%81%ab%e9%87%8d%e6%96%b0%e9%96%8b%e5%bc%8f%e3%81%ae%e3%80%8e%e6%b8%85%e6%b0%b4/"
   },
   {
    "id": "sannenzaka-ninenzaka",
@@ -326,7 +328,9 @@
    ],
    "lat": 34.998,
    "lng": 135.7808,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%B9%B4%E5%9D%82%E3%83%BB%E4%BA%8C%E5%B9%B4%E5%9D%82+京都"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%B9%B4%E5%9D%82%E3%83%BB%E4%BA%8C%E5%B9%B4%E5%9D%82+京都",
+   "photo": "https://luxemile.net/wp-content/uploads/2026/11/experiences-kyoto-higashiyama-lane.jpg",
+   "photoSrc": "https://luxemile.net/kyoto-eastern-hills-walk-time-to-pause/"
   },
   {
    "id": "yasaka-pagoda",
@@ -354,7 +358,9 @@
    ],
    "lat": 34.9985,
    "lng": 135.7795,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E5%9D%82%E3%81%AE%E5%A1%94%EF%BC%88%E6%B3%95%E8%A6%B3%E5%AF%BA%EF%BC%89+京都"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E5%9D%82%E3%81%AE%E5%A1%94%EF%BC%88%E6%B3%95%E8%A6%B3%E5%AF%BA%EF%BC%89+京都",
+   "photo": "https://img.enjoy-osaka-kyoto-kobe.com/wp-content/uploads/2025/02/21171500/Hokan-ji-Temple-Yasaka-Pagoda-1024x687.webp",
+   "photoSrc": "https://enjoy-osaka-kyoto-kobe.com/article/a/3-parks-in-kansai/"
   }
  ],
  "currentCount": 12,

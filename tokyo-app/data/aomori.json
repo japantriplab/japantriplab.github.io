@@ -32,7 +32,9 @@
    ],
    "lat": 40.8065,
    "lng": 140.7175,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aomori%20Gyosai%20Center%20Nokkedon%20Stalls%20%E9%9D%92%E6%A3%AE%E9%AD%9A%E8%8F%9C%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aomori%20Gyosai%20Center%20Nokkedon%20Stalls%20%E9%9D%92%E6%A3%AE%E9%AD%9A%E8%8F%9C%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "photo": "https://www.e-conne.co.jp/wp/wp-content/uploads/2022/10/IMG_2991.jpg",
+   "photoSrc": "https://www.e-conne.co.jp/blog/544"
   },
   {
    "id": "osanai-shokudo",
@@ -61,7 +63,9 @@
    ],
    "lat": 40.831,
    "lng": 140.7265,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osanai%20Shokudo%20%E3%81%8A%E9%A3%9F%E4%BA%8B%E5%87%A6%E3%81%8A%E3%81%95%E3%81%AA%E3%81%84"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osanai%20Shokudo%20%E3%81%8A%E9%A3%9F%E4%BA%8B%E5%87%A6%E3%81%8A%E3%81%95%E3%81%AA%E3%81%84",
+   "photo": "https://img-www.knt.co.jp/image/aomori_aomorishi_20_013-min.jpg",
+   "photoSrc": "https://www.knt.co.jp/michishirube/tohoku/aomori/"
   },
   {
    "id": "aji-no-sapporo-onishi",
@@ -90,7 +94,9 @@
    ],
    "lat": 40.817,
    "lng": 140.7355,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aji%20no%20Sapporo%20Onishi%20%E5%91%B3%E3%81%AE%E6%9C%AD%E5%B9%8C%20%E5%A4%A7%E8%A5%BF"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aji%20no%20Sapporo%20Onishi%20%E5%91%B3%E3%81%AE%E6%9C%AD%E5%B9%8C%20%E5%A4%A7%E8%A5%BF",
+   "photo": "https://d1uzk9o9cg136f.cloudfront.net/f/16783489/rc/2020/03/11/96ec278ae615f9f646b74af78bd030449df4351f_xlarge.jpg",
+   "photoSrc": "https://ontrip.jal.co.jp/tohoku/17348483"
   },
   {
    "id": "nagao-chukasoba",
@@ -119,7 +125,9 @@
    ],
    "lat": 40.8415,
    "lng": 140.7445,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagao%20Chukasoba%20%E9%95%B7%E5%B0%BE%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagao%20Chukasoba%20%E9%95%B7%E5%B0%BE%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0",
+   "photo": "https://ramenmiyagi.com/wp-content/uploads/846.jpg",
+   "photoSrc": "https://ramenmiyagi.com/tag/morning/"
   },
   {
    "id": "marukai-ramen",
@@ -148,7 +156,9 @@
    ],
    "lat": 40.8275,
    "lng": 140.7535,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marukai%20Ramen%20%E3%81%BE%E3%82%8B%E3%81%8B%E3%81%84%E3%82%89%E3%83%BC%E3%82%81%E3%82%93"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marukai%20Ramen%20%E3%81%BE%E3%82%8B%E3%81%8B%E3%81%84%E3%82%89%E3%83%BC%E3%82%81%E3%82%93",
+   "photo": "https://highballman.com/wp-content/uploads/2026/01/IMG_5172-700x700.jpeg",
+   "photoSrc": "https://highballman.com/2026/01/13/marukai-3/"
   },
   {
    "id": "hirakoya-ramen",
@@ -177,7 +187,9 @@
    ],
    "lat": 40.8135,
    "lng": 140.7625,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hirakoya%20Ramen%20%E3%81%B2%E3%82%89%E3%81%93%E5%B1%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hirakoya%20Ramen%20%E3%81%B2%E3%82%89%E3%81%93%E5%B1%8B",
+   "photo": "https://papekichi.way-nifty.com/bluesky/images/260409hirakoya00.jpg",
+   "photoSrc": "https://papekichi.way-nifty.com/bluesky/2026/04/"
   },
   {
    "id": "kudou-ramen",
@@ -235,7 +247,9 @@
    ],
    "lat": 40.824,
    "lng": 140.731,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=A-Factory%20Cidre%20and%20Food%20Hall%20A-FACTORY"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=A-Factory%20Cidre%20and%20Food%20Hall%20A-FACTORY",
+   "photo": "https://www.japanesefoodguide.com/wp-content/uploads/2023/01/aomori-a-factory-japanese-cider-factory-768x512.jpg.webp",
+   "photoSrc": "https://www.japanesefoodguide.com/hard-japanese-ciders-aomori-prefecture/"
   },
   {
    "id": "aspam-local-food-floor",
@@ -264,7 +278,9 @@
    ],
    "lat": 40.81,
    "lng": 140.74,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ASPAM%20Local%20Food%20Floor%20%E9%9D%92%E6%A3%AE%E7%9C%8C%E8%A6%B3%E5%85%89%E7%89%A9%E7%94%A3%E9%A4%A8%E3%82%A2%E3%82%B9%E3%83%91%E3%83%A0"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ASPAM%20Local%20Food%20Floor%20%E9%9D%92%E6%A3%AE%E7%9C%8C%E8%A6%B3%E5%85%89%E7%89%A9%E7%94%A3%E9%A4%A8%E3%82%A2%E3%82%B9%E3%83%91%E3%83%A0",
+   "photo": "https://oreo.blog/wp-content/uploads/20171109225100_34.jpg",
+   "photoSrc": "https://oreo.blog/aspm/"
   },
   {
    "id": "hirosaki-castle",
@@ -293,7 +309,9 @@
    ],
    "lat": 40.61,
    "lng": 140.4505,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hirosaki%20Castle%20%E5%BC%98%E5%89%8D%E5%9F%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hirosaki%20Castle%20%E5%BC%98%E5%89%8D%E5%9F%8E",
+   "photo": "https://www.japan365days.com/img/journey/hirosaki_castle/hirosaki-castle-aomori-japan.jpg",
+   "photoSrc": "https://www.japan365days.com/best_trips_going_north.php"
   },
   {
    "id": "hirosaki-park",
@@ -322,7 +340,9 @@
    ],
    "lat": 40.596,
    "lng": 140.4595,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hirosaki%20Park%20%E5%BC%98%E5%89%8D%E5%85%AC%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hirosaki%20Park%20%E5%BC%98%E5%89%8D%E5%85%AC%E5%9C%92",
+   "photo": "https://www.tohokukanko.jp/lsc/upfile/spot/0100/1294/1001294_4_l.jpg",
+   "photoSrc": "https://www.tohokukanko.jp/en/attractions/detail_1001294.html"
   },
   {
    "id": "fujita-memorial-garden",
@@ -351,7 +371,9 @@
    ],
    "lat": 40.6205,
    "lng": 140.4685,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fujita%20Memorial%20Garden%20%E8%97%A4%E7%94%B0%E8%A8%98%E5%BF%B5%E5%BA%AD%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fujita%20Memorial%20Garden%20%E8%97%A4%E7%94%B0%E8%A8%98%E5%BF%B5%E5%BA%AD%E5%9C%92",
+   "photo": "https://www.japan-guide.com/g20/3705_01.jpg",
+   "photoSrc": "https://www.japan-guide.com/e/e3705.html"
   }
  ],
  "currentCount": 12,

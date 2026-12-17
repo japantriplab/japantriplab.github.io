@@ -32,7 +32,9 @@
    ],
    "lat": 39.7005,
    "lng": 140.0795,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Kiritanpo-ya%20%E7%A7%8B%E7%94%B0%E3%81%8D%E3%82%8A%E3%81%9F%E3%82%93%E3%81%BD%E5%B1%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Kiritanpo-ya%20%E7%A7%8B%E7%94%B0%E3%81%8D%E3%82%8A%E3%81%9F%E3%82%93%E3%81%BD%E5%B1%8B",
+   "photo": "https://www.tabi-samurai-japan.com/as/img/area/tohoku/akita/food/akita-kiritanpo/img04.webp",
+   "photoSrc": "https://www.tabi-samurai-japan.com/area/tohoku/akita/akita-kiritanpo/"
   },
   {
    "id": "akita-station-local-food-restaurants",
@@ -61,7 +63,9 @@
    ],
    "lat": 39.725,
    "lng": 140.0885,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Station%20Local%20Food%20Restaurants%20%E7%A7%8B%E7%94%B0%E9%A7%85%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Station%20Local%20Food%20Restaurants%20%E7%A7%8B%E7%94%B0%E9%A7%85%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86",
+   "photo": "https://www.adachikanko.net/wp-content/uploads/2026/01/5d88764b4bb2fd3ad84c0dfea7f0a4c6-2048x1365.jpg",
+   "photoSrc": "https://www.adachikanko.net/recommend/2026_01_01"
   },
   {
    "id": "kiritanpo-hot-pot-restaurants-akita",
@@ -90,7 +94,9 @@
    ],
    "lat": 39.711,
    "lng": 140.0975,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kiritanpo%20Hot%20Pot%20Restaurants%20Akita%20%E3%81%8D%E3%82%8A%E3%81%9F%E3%82%93%E3%81%BD%E9%8D%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kiritanpo%20Hot%20Pot%20Restaurants%20Akita%20%E3%81%8D%E3%82%8A%E3%81%9F%E3%82%93%E3%81%BD%E9%8D%8B",
+   "photo": "https://img01.jalannews.jp/img/2024/03/20240325_akita-kiritanpo_001.jpg",
+   "photoSrc": "http://www.jalan.net/yad307675/"
   },
   {
    "id": "inaniwa-udon-restaurants-akita",
@@ -119,7 +125,9 @@
    ],
    "lat": 39.7355,
    "lng": 140.1065,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inaniwa%20Udon%20Restaurants%20Akita%20%E7%A8%B2%E5%BA%AD%E3%81%86%E3%81%A9%E3%82%93"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inaniwa%20Udon%20Restaurants%20Akita%20%E7%A8%B2%E5%BA%AD%E3%81%86%E3%81%A9%E3%82%93",
+   "photo": "https://lh3.ggpht.com/p/AF1QipOmQfdQN-jmagzU_ncsI1cR6otvPXWiVdZf9Nh2=s1024",
+   "photoSrc": ""
   },
   {
    "id": "akita-beef-restaurants",
@@ -148,7 +156,9 @@
    ],
    "lat": 39.7215,
    "lng": 140.1155,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Beef%20Restaurants%20%E7%A7%8B%E7%94%B0%E7%89%9B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Beef%20Restaurants%20%E7%A7%8B%E7%94%B0%E7%89%9B",
+   "photo": "https://www.akitagyugentei.com/shared/img/sanno/sec7_img4.jpg",
+   "photoSrc": "https://www.akitagyugentei.com/sanno.html"
   },
   {
    "id": "shottsuru-hot-pot-restaurants",
@@ -177,7 +187,9 @@
    ],
    "lat": 39.7075,
    "lng": 140.1245,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shottsuru%20Hot%20Pot%20Restaurants%20%E3%81%97%E3%82%87%E3%81%A3%E3%81%A4%E3%82%8B%E9%8D%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shottsuru%20Hot%20Pot%20Restaurants%20%E3%81%97%E3%82%87%E3%81%A3%E3%81%A4%E3%82%8B%E9%8D%8B",
+   "photo": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/img/akita_23_3.jpg",
+   "photoSrc": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/29_23_akita.html"
   },
   {
    "id": "akita-port-seafood-restaurants",
@@ -206,7 +218,9 @@
    ],
    "lat": 39.732,
    "lng": 140.084,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Port%20Seafood%20Restaurants%20%E7%A7%8B%E7%94%B0%E6%B8%AF%E6%B5%B7%E9%AE%AE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Port%20Seafood%20Restaurants%20%E7%A7%8B%E7%94%B0%E6%B8%AF%E6%B5%B7%E9%AE%AE",
+   "photo": "https://d1uzk9o9cg136f.cloudfront.net/f/16783489/rc/2023/11/17/465d608a82408c7bf12358106f3f2570cf8677a4_xlarge.jpg",
+   "photoSrc": "https://ontrip.jal.co.jp/tohoku/17667543?o=288&tn=16783489"
   },
   {
    "id": "senshu-park-area-restaurants",
@@ -235,7 +249,9 @@
    ],
    "lat": 39.718,
    "lng": 140.093,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Senshu%20Park%20Area%20Restaurants%20%E5%8D%83%E7%A7%8B%E5%85%AC%E5%9C%92%E5%91%A8%E8%BE%BA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Senshu%20Park%20Area%20Restaurants%20%E5%8D%83%E7%A7%8B%E5%85%AC%E5%9C%92%E5%91%A8%E8%BE%BA",
+   "photo": "https://img.travel.rakuten.co.jp/share/image_up/15468/LARGE/eed0198522e3eca524228ffc903b04ba09cd7cc2.47.9.26.3.jpg",
+   "photoSrc": "https://www.tour.ne.jp/j_hotel/6174/"
   },
   {
    "id": "kakunodate-samurai-district-restaurants",
@@ -264,7 +280,9 @@
    ],
    "lat": 39.584,
    "lng": 140.564,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kakunodate%20Samurai%20District%20Restaurants%20%E8%A7%92%E9%A4%A8%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kakunodate%20Samurai%20District%20Restaurants%20%E8%A7%92%E9%A4%A8%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A",
+   "photo": "https://img.bigfang.tw/2017/09/1504400609-9c8b97d7c585ede935b996375ad2a306.jpg",
+   "photoSrc": "https://www.bigfang.tw/blog/post/29471899"
   },
   {
    "id": "senshu-park-and-kubota-castle",
@@ -293,7 +311,9 @@
    ],
    "lat": 39.725,
    "lng": 140.0885,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Senshu%20Park%20and%20Kubota%20Castle%20%E5%8D%83%E7%A7%8B%E5%85%AC%E5%9C%92%E3%83%BB%E4%B9%85%E4%BF%9D%E7%94%B0%E5%9F%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Senshu%20Park%20and%20Kubota%20Castle%20%E5%8D%83%E7%A7%8B%E5%85%AC%E5%9C%92%E3%83%BB%E4%B9%85%E4%BF%9D%E7%94%B0%E5%9F%8E",
+   "photo": "https://cdn.jeepe.jp/uploads/public_image/image/3278/normal_d87675e2-16eb-4494-8101-58a16ecef000.jpg",
+   "photoSrc": "https://www.jeepe.jp/en/articles/senshu-park-guide-1662"
   },
   {
    "id": "akita-museum-of-art",
@@ -322,7 +342,9 @@
    ],
    "lat": 39.711,
    "lng": 140.0975,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Museum%20of%20Art%20%E7%A7%8B%E7%94%B0%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Museum%20of%20Art%20%E7%A7%8B%E7%94%B0%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Akita_Museum_of_Art_20130826.jpg/1280px-Akita_Museum_of_Art_20130826.jpg",
+   "photoSrc": "https://japanspecialtraveler.com/prefectures/akita/"
   },
   {
    "id": "akita-prefectural-museum",
@@ -351,7 +373,9 @@
    ],
    "lat": 39.7355,
    "lng": 140.1065,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Prefectural%20Museum%20%E7%A7%8B%E7%94%B0%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Prefectural%20Museum%20%E7%A7%8B%E7%94%B0%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "photo": "https://tzmedia.b-cdn.net/media/images/jp/place/800/d977d929db29661a17079bc7d102bc5d.jpg?1582270511",
+   "photoSrc": "https://trek.zone/de/japan/orte/12419/akita"
   }
  ],
  "currentCount": 12,

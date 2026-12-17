@@ -32,7 +32,9 @@
    ],
    "lat": 36.578,
    "lng": 136.648,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mori%20Mori%20Sushi%20Kanazawa%20Ekimae%20%E3%82%82%E3%82%8A%E3%82%82%E3%82%8A%E5%AF%BF%E3%81%97%20%E9%87%91%E6%B2%A2%E9%A7%85%E5%89%8D%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mori%20Mori%20Sushi%20Kanazawa%20Ekimae%20%E3%82%82%E3%82%8A%E3%82%82%E3%82%8A%E5%AF%BF%E3%81%97%20%E9%87%91%E6%B2%A2%E9%A7%85%E5%89%8D%E5%BA%97",
+   "photo": "https://v-trip.net/wp-content/uploads/2023/12/5morimorisushi.jpg",
+   "photoSrc": "https://v-trip.net/mg/archives/28370"
   },
   {
    "id": "maimon-sushi-honten",
@@ -60,7 +62,9 @@
    ],
    "lat": 36.589,
    "lng": 136.64,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kanazawa%20Maimon%20Sushi%20Honten%20%E9%87%91%E6%B2%A2%E3%81%BE%E3%81%84%E3%82%82%E3%82%93%E5%AF%BF%E5%8F%B8%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kanazawa%20Maimon%20Sushi%20Honten%20%E9%87%91%E6%B2%A2%E3%81%BE%E3%81%84%E3%82%82%E3%82%93%E5%AF%BF%E5%8F%B8%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://ximg.retty.me/resize/s600x600/q80/das/-/retty/img_repo/2l/01/24211731.jpg",
+   "photoSrc": "https://retty.me/area/PRE17/ARE155/SUB15501/100000035032/45382660/"
   },
   {
    "id": "ikiiki-tei-omicho",
@@ -89,7 +93,9 @@
    ],
    "lat": 36.5715,
    "lng": 136.6565,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iki%20Iki%20Tei%20Omicho%20%E3%81%84%E3%81%8D%E3%81%84%E3%81%8D%E4%BA%AD%20%E8%BF%91%E6%B1%9F%E7%94%BA%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iki%20Iki%20Tei%20Omicho%20%E3%81%84%E3%81%8D%E3%81%84%E3%81%8D%E4%BA%AD%20%E8%BF%91%E6%B1%9F%E7%94%BA%E5%BA%97",
+   "photo": "https://static.gltjp.com/glt/data/article/11000/10908/20200414_044106_32ff5721_w1920.webp",
+   "photoSrc": "https://www.gltjp.com/zh-hant/article/item/10908/"
   },
   {
    "id": "yamasan-sushi-honten",
@@ -118,7 +124,9 @@
    ],
    "lat": 36.5718,
    "lng": 136.656,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamasan%20Sushi%20Honten%20%E5%B1%B1%E3%81%95%E3%82%93%E5%AF%BF%E5%8F%B8%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamasan%20Sushi%20Honten%20%E5%B1%B1%E3%81%95%E3%82%93%E5%AF%BF%E5%8F%B8%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://hide95.com/wp-content/uploads/2022/10/yamasansushi-honten-20.jpg",
+   "photoSrc": "https://hide95.com/omicho-breakfast/"
   },
   {
    "id": "otome-sushi",
@@ -146,7 +154,9 @@
    ],
    "lat": 36.561,
    "lng": 136.655,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Otome%20Sushi%20%E4%B9%99%E5%A5%B3%E5%AF%BF%E5%8F%B8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Otome%20Sushi%20%E4%B9%99%E5%A5%B3%E5%AF%BF%E5%8F%B8",
+   "photo": "https://lh3.ggpht.com/p/AF1QipNQ7otL2TN2jmq4XJchmcfkI-jTbgXCEZy0PNdr=s1024",
+   "photoSrc": "https://japan.footinder.app/6554ab856672efff6f9626b2/"
   },
   {
    "id": "mekumi-nonoichi",
@@ -174,7 +184,9 @@
    ],
    "lat": 36.522,
    "lng": 136.612,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mekumi%20%E3%82%81%E3%81%8F%E3%81%BF"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mekumi%20%E3%82%81%E3%81%8F%E3%81%BF",
+   "photo": "https://imgcp.aacdn.jp/img-a/1200/auto/global-aaj-front/article/2016/01/56a32e420444f_56a32b55e7cd7_297469361.jpg",
+   "photoSrc": "https://allabout-japan.com/en/article/1587/2/"
   },
   {
    "id": "tempura-koizumi",
@@ -202,7 +214,9 @@
    ],
    "lat": 36.558,
    "lng": 136.65,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempura%20Koizumi%20%E5%A4%A9%E3%81%B7%E3%82%89%E5%B0%8F%E6%B3%89"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempura%20Koizumi%20%E5%A4%A9%E3%81%B7%E3%82%89%E5%B0%8F%E6%B3%89",
+   "photo": "https://c74.s3.indeed.com/07f2ad3f-34d9-418e-834d-c03c68b7225d@w800",
+   "photoSrc": "https://www.froma.com/prefectures/ishikawa/job_search/city-kanazawa/emp-parttime/?cursor=AGQAAwEsAAAAAAAAAAAAAAACZy23rgEFATqIAQkUEkILdAcRhvD9AOLuNbocfycj9QQwyb31tEJBLVH63zk3dm2weYSXPNdf6NA0PLu3RxlMn1mfZFyzCq5Fxz96qNdboviOltbY3uPy6GmYAb%2BdEx8DOQrrF4TgZUszVu%2BNg%2FY7EJAqcY9fhJQYT61eeGOsnffD%2Fbh%2BgbeV0cTO6keYWswQouDcyM9L27RvXt7GhVG2u8dBFlZyIrDqbjV5iQj8e8usnbr8qeDzrd%2FN6CaQx1NdTELBIwbhjghPnCXibxBpqXWgW5DYBVXvE5ju6A6OJf4xUQiqdYSip8LZF5jkPll9M6VUVGtqsngzAqB0XhCOy5rfiE%2B9btlSX8TGImFCUvI8CpJKtoN8jNldkffm4NcrVo9XdSQaoWWIpJqMbn9BscG56l%2F1q472sKONYiVYQiSCKqgQ3t7qA34HCSTrE19%2BU%2BmoPlKhWLdoS%2FkP%2FXv0VziLkNShHuXZgcdrQSnXFAvGbL38RVVTUSO0eFjI5OChpEX84vk53HZ%2BJdj8gPkYYkEOE1hW34LClBa8ceoTWShqOrHsTHF4kojyukRbFPyxgKHb12n4oneAE9uBVRh1vkacQRY%2Bc8Yq1kolXIatjGmRXYi3Nv908XLZzskFfT6c1l21XpqCntj%2FX2oQR58MFcjqaQ%3D%3D"
   },
   {
    "id": "respiracion-kanazawa",
@@ -230,7 +244,9 @@
    ],
    "lat": 36.5725,
    "lng": 136.666,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Respiracion%20%E3%83%AC%E3%82%B9%E3%83%94%E3%83%A9%E3%82%B7%E3%82%AA%E3%83%B3"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Respiracion%20%E3%83%AC%E3%82%B9%E3%83%94%E3%83%A9%E3%82%B7%E3%82%AA%E3%83%B3",
+   "photo": "https://food-japon.com/wp-content/uploads/2020/10/respiracion-00007.jpg",
+   "photoSrc": "https://food-japon.com/p/respiracion/respiracion-00007-2"
   },
   {
    "id": "asadaya-ryotei",
@@ -258,7 +274,9 @@
    ],
    "lat": 36.559,
    "lng": 136.66,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Asadaya%20%E6%B5%85%E7%94%B0%E5%B1%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Asadaya%20%E6%B5%85%E7%94%B0%E5%B1%8B",
+   "photo": "https://visitkaga.jp/img/32_l_1_wild_duck.jpg",
+   "photoSrc": "https://visitkaga.jp/discover-kaga/gastronomy/wild-duck"
   },
   {
    "id": "kenrokuen",
@@ -286,7 +304,9 @@
    ],
    "lat": 36.5621,
    "lng": 136.6625,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kenrokuen%20Garden%20%E5%85%BC%E5%85%AD%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kenrokuen%20Garden%20%E5%85%BC%E5%85%AD%E5%9C%92",
+   "photo": "https://dayflow-kanazawa.com/wp-content/uploads/2026/10/kenrokuen-highlights-kotoji-lantern-karasaki-pine-fountain-05.png",
+   "photoSrc": "https://dayflow-kanazawa.com/kenrokuen-kanazawa-castle-walking-guide/"
   },
   {
    "id": "kanazawa-castle-park",
@@ -314,7 +334,9 @@
    ],
    "lat": 36.5658,
    "lng": 136.6595,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kanazawa%20Castle%20Park%20%E9%87%91%E6%B2%A2%E5%9F%8E%E5%85%AC%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kanazawa%20Castle%20Park%20%E9%87%91%E6%B2%A2%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "photo": "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/_wp/wp-content/uploads/2025/12/564bcfbc08b6333b3430fd0a21b17487-1.webp",
+   "photoSrc": "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/explore/feature.php"
   },
   {
    "id": "higashi-chaya-district",
@@ -342,7 +364,9 @@
    ],
    "lat": 36.5729,
    "lng": 136.6667,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Higashi%20Chaya%20District%20%E3%81%B2%E3%81%8C%E3%81%97%E8%8C%B6%E5%B1%8B%E8%A1%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Higashi%20Chaya%20District%20%E3%81%B2%E3%81%8C%E3%81%97%E8%8C%B6%E5%B1%8B%E8%A1%97",
+   "photo": "https://dj-production.s3-ap-southeast-1.amazonaws.com/itinerary/image/02%20Higashi%20Teahouse%20District-%E3%81%B2%E3%81%8C%E3%81%97%E8%8C%B6%E5%B1%8B%E8%A1%97-UKuz3jlL.jpg",
+   "photoSrc": "https://drivejapan.co.jp/itinerary/114"
   }
  ],
  "currentCount": 12,

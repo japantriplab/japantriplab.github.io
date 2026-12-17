@@ -32,7 +32,9 @@
    ],
    "lat": 35.004,
    "lng": 135.864,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Morishima%20Omi%20Beef%20%E8%BF%91%E6%B1%9F%E7%89%9B%20%E3%82%82%E3%82%8A%E3%81%97%E3%81%BE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Morishima%20Omi%20Beef%20%E8%BF%91%E6%B1%9F%E7%89%9B%20%E3%82%82%E3%82%8A%E3%81%97%E3%81%BE",
+   "photo": "https://makeshop-multi-images.akamaized.net/morisima29/itemimages/0000000001322_G6hJPWP.jpg",
+   "photoSrc": "https://oumi-usi.shop/view/category/ct35"
   },
   {
    "id": "omi-beef-tiffany",
@@ -61,7 +63,9 @@
    ],
    "lat": 35.128,
    "lng": 136.098,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Omi%20Beef%20Restaurant%20Tiffany%20%E8%BF%91%E6%B1%9F%E7%89%9B%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%8B%E3%83%BC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Omi%20Beef%20Restaurant%20Tiffany%20%E8%BF%91%E6%B1%9F%E7%89%9B%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%8B%E3%83%BC",
+   "photo": "https://cdn.nearby-res.com/specialties-omi-beef-restaurant-tiffany/32029-albums-1.jpg",
+   "photoSrc": "https://specialties-omi-beef-restaurant-tiffany.nearby-res.com/menu"
   },
   {
    "id": "kanekichi-omi-beef",
@@ -90,7 +94,9 @@
    ],
    "lat": 35.129,
    "lng": 136.099,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kanekichi%20%E3%81%8B%E3%81%AD%E5%90%89"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kanekichi%20%E3%81%8B%E3%81%AD%E5%90%89",
+   "photo": "https://tabiiro.jp/lpimg/gourmet/304928/main/img1.jpg",
+   "photoSrc": "http://tabiiro.jp/gourmet/s/304928-otsu-kanekichi/"
   },
   {
    "id": "sennari-tei-hikone",
@@ -119,7 +125,9 @@
    ],
    "lat": 35.274,
    "lng": 136.256,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sennari-tei%20%E5%8D%83%E6%88%90%E4%BA%AD"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sennari-tei%20%E5%8D%83%E6%88%90%E4%BA%AD",
+   "photo": "https://marumatsu-mokuzai.co.jp/wp-content/uploads/2017/04/IMG_1621-scaled.jpg",
+   "photoSrc": "https://marumatsu-mokuzai.co.jp/"
   },
   {
    "id": "funazushi-kitashina",
@@ -148,7 +156,9 @@
    ],
    "lat": 35.407,
    "lng": 136.031,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kitashina%20Funazushi%20%E5%96%9C%E5%A4%9A%E5%93%81%E8%80%81%E8%88%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kitashina%20Funazushi%20%E5%96%9C%E5%A4%9A%E5%93%81%E8%80%81%E8%88%97",
+   "photo": "https://takashima-kanko.jp/spot/uploads/52603_2.jpg",
+   "photoSrc": "https://takashima-kanko.jp/en/spot/2018/06/post_62.html"
   },
   {
    "id": "ayuya-no-sato",
@@ -177,7 +187,9 @@
    ],
    "lat": 35.12,
    "lng": 135.92,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ayuya%20no%20Sato%20%E9%AE%8E%E5%AE%B6%E3%81%AE%E9%83%B7"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ayuya%20no%20Sato%20%E9%AE%8E%E5%AE%B6%E3%81%AE%E9%83%B7",
+   "photo": "https://shiogensui.com/blog/wp-content/uploads/2015/02/DSC00765-1024x768.jpg",
+   "photoSrc": "https://shiogensui.com/blog/?paged=3&m=201502"
   },
   {
    "id": "biwa-lake-fish-otsu",
@@ -206,7 +218,9 @@
    ],
    "lat": 35.005,
    "lng": 135.865,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Biwa%20Fish%20Dining%20Otsu%20%E3%81%B3%E3%82%8F%E6%B9%96%20%E9%AD%9A%E6%96%99%E7%90%86%20%E5%A4%A7%E6%B4%A5"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Biwa%20Fish%20Dining%20Otsu%20%E3%81%B3%E3%82%8F%E6%B9%96%20%E9%AD%9A%E6%96%99%E7%90%86%20%E5%A4%A7%E6%B4%A5",
+   "photo": "https://images.keizai.biz/biwako-otsu_keizai/photonews/1785738248_b.jpg",
+   "photoSrc": "https://biwako-otsu.keizai.biz/photoflash/9967/"
   },
   {
    "id": "nagahama-ramen",
@@ -235,7 +249,9 @@
    ],
    "lat": 35.381,
    "lng": 136.269,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagahama%20Ramen%20Shop%20%E9%95%B7%E6%B5%9C%20%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%87%A6"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagahama%20Ramen%20Shop%20%E9%95%B7%E6%B5%9C%20%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%87%A6",
+   "photo": "https://webmist.info/wp-content/uploads/2017/12/fuuka3-1.jpg",
+   "photoSrc": "https://webmist.info/nagahama-fuuka/"
   },
   {
    "id": "yakiniku-omi-hachiman",
@@ -264,7 +280,9 @@
    ],
    "lat": 35.127,
    "lng": 136.097,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Omi%20Beef%20Yakiniku%20Omihachiman%20%E8%BF%91%E6%B1%9F%E7%89%9B%20%E7%84%BC%E8%82%89%20%E8%BF%91%E6%B1%9F%E5%85%AB%E5%B9%A1"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Omi%20Beef%20Yakiniku%20Omihachiman%20%E8%BF%91%E6%B1%9F%E7%89%9B%20%E7%84%BC%E8%82%89%20%E8%BF%91%E6%B1%9F%E5%85%AB%E5%B9%A1",
+   "photo": "https://cdn.b-static.com/images/DcvX6Q1IM_1vyjy5N6.t9AW1fdA/400x400/300g.jpg",
+   "photoSrc": "https://www.become.co.jp/food/%E8%BF%91%E6%B1%9F%E5%85%AB%E5%B9%A1+%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E7%B4%8D%E7%A8%8E.html"
   },
   {
    "id": "hikone-castle",
@@ -293,7 +311,9 @@
    ],
    "lat": 35.2764,
    "lng": 136.2518,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hikone%20Castle%20%E5%BD%A6%E6%A0%B9%E5%9F%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hikone%20Castle%20%E5%BD%A6%E6%A0%B9%E5%9F%8E",
+   "photo": "https://content.fun-japan.jp/renewal-prod/cms/articles/content/Hikone-Castlejpg_2019-10-30-10-10-44.jpg",
+   "photoSrc": "https://fun-japan.jp/en/articles/6697"
   },
   {
    "id": "genkyuen-garden",
@@ -322,7 +342,9 @@
    ],
    "lat": 35.2755,
    "lng": 136.253,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Genkyuen%20Garden%20%E7%8E%84%E5%AE%AE%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Genkyuen%20Garden%20%E7%8E%84%E5%AE%AE%E5%9C%92",
+   "photo": "https://www.city.hikone.lg.jp/material/images/group/4/gennkyuuenn.jpg",
+   "photoSrc": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/3/27967.html"
   },
   {
    "id": "enryakuji",
@@ -351,7 +373,9 @@
    ],
    "lat": 35.0706,
    "lng": 135.841,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Enryakuji%20Temple%20Mt%20Hiei%20%E6%AF%94%E5%8F%A1%E5%B1%B1%E5%BB%B6%E6%9A%A6%E5%AF%BA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Enryakuji%20Temple%20Mt%20Hiei%20%E6%AF%94%E5%8F%A1%E5%B1%B1%E5%BB%B6%E6%9A%A6%E5%AF%BA",
+   "photo": "https://s3-ap-northeast-1.amazonaws.com/thegate/2020/12/15/11/31/45/Hieizan-Enryakuji-Temple.jpg",
+   "photoSrc": "https://thegate12.com/spot/373"
   }
  ],
  "currentCount": 12,

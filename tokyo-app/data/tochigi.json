@@ -32,7 +32,9 @@
    ],
    "lat": 36.553,
    "lng": 139.883,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Masashi%20Gyoza%20Miyajimacho%20%E6%AD%A3%E5%97%A3%20%E5%AE%AE%E5%B3%B6%E7%94%BA%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Masashi%20Gyoza%20Miyajimacho%20%E6%AD%A3%E5%97%A3%20%E5%AE%AE%E5%B3%B6%E7%94%BA%E6%9C%AC%E5%BA%97",
+   "photo": "https://miyasanpo.com/wp-content/uploads/2018/09/IMG_3956.jpg",
+   "photoSrc": "https://miyasanpo.com/%E9%A4%83%E5%AD%90%E3%81%AE%E8%A1%97%E5%AE%87%E9%83%BD%E5%AE%AE%E3%82%92%E7%89%BD%E5%BC%95%E3%81%99%E3%82%8B%E3%80%8E%E3%81%8E%E3%82%87%E3%81%86%E3%81%96%E5%B0%82%E9%96%80%E5%BA%97-%E6%AD%A3%E5%97%A3/"
   },
   {
    "id": "minmin-honten",
@@ -61,7 +63,9 @@
    ],
    "lat": 36.563,
    "lng": 139.888,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Utsunomiya%20Minmin%20Honten%20%E5%AE%87%E9%83%BD%E5%AE%AE%E3%81%BF%E3%82%93%E3%81%BF%E3%82%93%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Utsunomiya%20Minmin%20Honten%20%E5%AE%87%E9%83%BD%E5%AE%AE%E3%81%BF%E3%82%93%E3%81%BF%E3%82%93%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://umaimono-daisuki.com/wp-content/uploads/2024/07/0040_4.jpeg.webp",
+   "photoSrc": "https://umaimono-daisuki.com/restaurant/kitakanto/tochigi/minminhonten/"
   },
   {
    "id": "aogen-gyoza",
@@ -90,7 +94,9 @@
    ],
    "lat": 36.559,
    "lng": 139.898,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aogen%20Miso%20to%20Gyoza%20%E9%9D%92%E6%BA%90%20%E5%91%B3%E5%99%8C%E3%81%A8%E9%A4%83%E5%AD%90%20%E3%83%91%E3%82%BB%E3%82%AA%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aogen%20Miso%20to%20Gyoza%20%E9%9D%92%E6%BA%90%20%E5%91%B3%E5%99%8C%E3%81%A8%E9%A4%83%E5%AD%90%20%E3%83%91%E3%82%BB%E3%82%AA%E5%BA%97",
+   "photo": "https://www.tochinavi.net/img/spot/01/IMG01_4f38e3ded0d8c1ad8a896d7a91180b17fbc9bade.jpg",
+   "photoSrc": "https://www.utsunomiya-cvb.org/gourmet/tochinavi/index_27_0______.html"
   },
   {
    "id": "kirasse",
@@ -119,7 +125,9 @@
    ],
    "lat": 36.561,
    "lng": 139.888,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Utsunomiya%20Gyoza%20Kirasse%20%E6%9D%A5%E3%82%89%E3%81%A3%E3%81%9B%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Utsunomiya%20Gyoza%20Kirasse%20%E6%9D%A5%E3%82%89%E3%81%A3%E3%81%9B%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://img.rurubu.jp/img_srw/andmore/images/0000402154/uXeGlnPNIbh4QQmmfTgmPoraxqtpMmtLbnw6QwTx.jpeg",
+   "photoSrc": "https://rurubu.jp/andmore/article/15997"
   },
   {
    "id": "gyoza-kan-higashiguchi",
@@ -147,7 +155,9 @@
    ],
    "lat": 36.559,
    "lng": 139.9,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Utsunomiya%20Gyoza-kan%20Higashiguchi%20%E5%AE%87%E9%83%BD%E5%AE%AE%E9%A4%83%E5%AD%90%E9%A4%A8%20%E6%9D%B1%E5%8F%A3%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Utsunomiya%20Gyoza-kan%20Higashiguchi%20%E5%AE%87%E9%83%BD%E5%AE%AE%E9%A4%83%E5%AD%90%E9%A4%A8%20%E6%9D%B1%E5%8F%A3%E5%BA%97",
+   "photo": "https://livedoor.blogimg.jp/tonaka1969/imgs/e/a/ea575ee5-s.jpg",
+   "photoSrc": "http://blog.livedoor.jp/tonaka1969/archives/1076224183.html"
   },
   {
    "id": "menya-yosuke",
@@ -176,7 +186,9 @@
    ],
    "lat": 36.324,
    "lng": 139.575,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Menya%20Yosuke%20%E9%BA%BA%E5%B1%8B%E3%82%88%E3%81%86%E3%81%99%E3%81%91"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Menya%20Yosuke%20%E9%BA%BA%E5%B1%8B%E3%82%88%E3%81%86%E3%81%99%E3%81%91",
+   "photo": "https://xn--sfc--886fp990a.com/images/sanoshintoshi-20241002-187.jpg",
+   "photoSrc": "https://xn--sfc--886fp990a.com/marronnier-shinjuku-sano-2/"
   },
   {
    "id": "hinataya-sano",
@@ -204,7 +216,9 @@
    ],
    "lat": 36.315,
    "lng": 139.58,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinataya%20%E6%97%A5%E5%90%91%E5%B1%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinataya%20%E6%97%A5%E5%90%91%E5%B1%8B",
+   "photo": "https://itin-dev.wanderlogstatic.com/freeImage/7YteALbxD738fjxSBmFXw6sAtoCUSNF3",
+   "photoSrc": "https://wanderlog.com/list/geoCategory/423341/"
   },
   {
    "id": "morita-ya-sano",
@@ -232,7 +246,9 @@
    ],
    "lat": 36.312,
    "lng": 139.585,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moritaya%20Sohonten%20%E6%A3%AE%E7%94%B0%E5%B1%8B%E7%B7%8F%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moritaya%20Sohonten%20%E6%A3%AE%E7%94%B0%E5%B1%8B%E7%B7%8F%E6%9C%AC%E5%BA%97",
+   "photo": "https://cdn.foodeist.com/foodeist/place/2025/10/5022863_1761913798485_caption.jpg",
+   "photoSrc": "https://foodeist.com/place/moritaya-sohonten"
   },
   {
    "id": "yamato-sano",
@@ -260,7 +276,9 @@
    ],
    "lat": 36.33,
    "lng": 139.56,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sano%20Ramen%20Yamato%20%E9%9D%92%E7%AB%B9%E6%89%8B%E6%89%93%E3%81%A1%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E5%A4%A7%E5%92%8C"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sano%20Ramen%20Yamato%20%E9%9D%92%E7%AB%B9%E6%89%8B%E6%89%93%E3%81%A1%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E5%A4%A7%E5%92%8C",
+   "photo": "https://sanoramen-navi.com/wp-content/uploads/2025/12/yamato-store.jpg",
+   "photoSrc": "https://sanoramen-navi.com/store/yamato/"
   },
   {
    "id": "nikko-toshogu",
@@ -289,7 +307,9 @@
    ],
    "lat": 36.758,
    "lng": 139.599,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nikko%20Toshogu%20Shrine%20%E6%97%A5%E5%85%89%E6%9D%B1%E7%85%A7%E5%AE%AE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nikko%20Toshogu%20Shrine%20%E6%97%A5%E5%85%89%E6%9D%B1%E7%85%A7%E5%AE%AE",
+   "photo": "https://www.nihonmode.com/assets/spots/nikko.jpg",
+   "photoSrc": "https://www.nihonmode.com/"
   },
   {
    "id": "rinno-ji",
@@ -317,7 +337,9 @@
    ],
    "lat": 36.755,
    "lng": 139.6,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rinno-ji%20Temple%20%E8%BC%AA%E7%8E%8B%E5%AF%BA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rinno-ji%20Temple%20%E8%BC%AA%E7%8E%8B%E5%AF%BA",
+   "photo": "https://www.kcpinternational.com/wp-content/uploads/2020/12/Rinno-ji-Temple-Main-Hall-768x510.jpg",
+   "photoSrc": "https://www.idaho-japan.com/2021/01/shrines-temples-nikko/"
   },
   {
    "id": "nikko-futarasan",
@@ -345,7 +367,9 @@
    ],
    "lat": 36.756,
    "lng": 139.596,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nikko%20Futarasan%20Shrine%20%E6%97%A5%E5%85%89%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nikko%20Futarasan%20Shrine%20%E6%97%A5%E5%85%89%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE",
+   "photo": "https://www.ohayo.it/wp-content/uploads/2026/01/visitare-nikko-futarasan-1024x683.jpg",
+   "photoSrc": "https://www.ohayo.it/viaggi/visitare-nikko/"
   }
  ],
  "currentCount": 12,

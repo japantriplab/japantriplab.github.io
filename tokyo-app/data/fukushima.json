@@ -31,7 +31,9 @@
    ],
    "lat": 37.754,
    "lng": 140.463,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Terui%20Gyoza%20%E9%A4%83%E5%AD%90%E3%81%AE%E7%85%A7%E4%BA%95%20%E7%A6%8F%E5%B3%B6%E9%A7%85%E6%9D%B1%E5%8F%A3%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Terui%20Gyoza%20%E9%A4%83%E5%AD%90%E3%81%AE%E7%85%A7%E4%BA%95%20%E7%A6%8F%E5%B3%B6%E9%A7%85%E6%9D%B1%E5%8F%A3%E5%BA%97",
+   "photo": "https://immay.tw/wp-content/uploads/2026/09/batch_1782987352000_R0003084.jpg",
+   "photoSrc": "https://immay.tw/hotel-mets-fukushima/"
   },
   {
    "id": "manpuku-enban-gyoza",
@@ -59,7 +61,9 @@
    ],
    "lat": 37.755,
    "lng": 140.462,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Manpuku%20Enban%20Gyoza%20%E6%BA%80%E8%85%B9"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Manpuku%20Enban%20Gyoza%20%E6%BA%80%E8%85%B9",
+   "photo": "https://www.f-kankou.jp/wp-content/uploads/2025/11/manpuku25-760x428.jpg",
+   "photoSrc": "https://www.f-kankou.jp/pickup/38704"
   },
   {
    "id": "dateya-ramen",
@@ -87,7 +91,9 @@
    ],
    "lat": 37.75,
    "lng": 140.45,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dateya%20Ramen%20%E4%BC%8A%E9%81%94%E5%B1%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dateya%20Ramen%20%E4%BC%8A%E9%81%94%E5%B1%8B",
+   "photo": "https://foodle.pro/meals-images/2023-06-15-18-38-01-4fe2f69e76e6233bbe0d81b730e74ba4.jpg",
+   "photoSrc": "https://foodle.pro/ramenbeast/meals/fukushima/dateya/18865"
   },
   {
    "id": "marushin-ramen-fukushima",
@@ -115,7 +121,9 @@
    ],
    "lat": 37.753,
    "lng": 140.464,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marushin%20Ramen%20Fukushima%20%E4%B8%B8%E4%BF%A1%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E7%A6%8F%E5%B3%B6%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marushin%20Ramen%20Fukushima%20%E4%B8%B8%E4%BF%A1%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E7%A6%8F%E5%B3%B6%E5%BA%97",
+   "photo": "https://www.f-kankou.jp/wp-content/uploads/2026/02/IMG_6269.png",
+   "photoSrc": "https://www.f-kankou.jp/gourmet/39463"
   },
   {
    "id": "gyuho-fukushima-beef",
@@ -143,7 +151,9 @@
    ],
    "lat": 37.754,
    "lng": 140.46,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gyuho%20Fukushima%20Beef%20%E7%89%9B%E8%B1%8A%20%E7%A6%8F%E5%B3%B6%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gyuho%20Fukushima%20Beef%20%E7%89%9B%E8%B1%8A%20%E7%A6%8F%E5%B3%B6%E5%BA%97",
+   "photo": "https://www.minoriminoru.jp/gyuhou/img/asahi01.webp",
+   "photoSrc": "https://www.minoriminoru.jp/gyuhou/"
   },
   {
    "id": "bannai-shokudo",
@@ -171,7 +181,9 @@
    ],
    "lat": 37.651,
    "lng": 139.875,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bannai%20Shokudo%20%E5%9D%82%E5%86%85%E9%A3%9F%E5%A0%82"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bannai%20Shokudo%20%E5%9D%82%E5%86%85%E9%A3%9F%E5%A0%82",
+   "photo": "https://kiji.life/kiji2025/wp-content/uploads/2020/07/DSC06920.jpg",
+   "photoSrc": "https://kiji.life/fukushima-4-days-3-nights/"
   },
   {
    "id": "genraiken",
@@ -199,7 +211,9 @@
    ],
    "lat": 37.651,
    "lng": 139.873,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Genraiken%20%E6%BA%90%E6%9D%A5%E8%BB%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Genraiken%20%E6%BA%90%E6%9D%A5%E8%BB%92",
+   "photo": "https://ramenblog.info/wp-content/uploads/2016/10/d035da34f101bb987b52c826001def3a.jpg",
+   "photoSrc": "https://ramenblog.info/genraiken-kitakata-20160716/"
   },
   {
    "id": "makoto-shokudo",
@@ -227,7 +241,9 @@
    ],
    "lat": 37.65,
    "lng": 139.874,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Makoto%20Shokudo%20%E3%81%BE%E3%81%93%E3%81%A8%E9%A3%9F%E5%A0%82"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Makoto%20Shokudo%20%E3%81%BE%E3%81%93%E3%81%A8%E9%A3%9F%E5%A0%82",
+   "photo": "https://stat.ameba.jp/user_images/20260625/13/ogawa-masahiro/2c/c6/j/o1080144015796379872.jpg",
+   "photoSrc": "https://ameblo.jp/ogawa-masahiro/entry-12970750152.html"
   },
   {
    "id": "abe-shokudo",
@@ -255,7 +271,9 @@
    ],
    "lat": 37.649,
    "lng": 139.872,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Abe%20Shokudo%20%E3%81%82%E3%81%B9%E9%A3%9F%E5%A0%82"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Abe%20Shokudo%20%E3%81%82%E3%81%B9%E9%A3%9F%E5%A0%82",
+   "photo": "https://stat.ameba.jp/user_images/20190524/13/kota-narin/9e/43/j/o1024076814415451581.jpg",
+   "photoSrc": "https://ameblo.jp/kota-narin/entry-12463567166.html"
   },
   {
    "id": "tsuruga-castle",
@@ -283,7 +301,9 @@
    ],
    "lat": 37.487,
    "lng": 139.93,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsuruga%20Castle%20%E9%B6%B4%E3%83%B6%E5%9F%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsuruga%20Castle%20%E9%B6%B4%E3%83%B6%E5%9F%8E",
+   "photo": "https://assets.walkjapan.com/3317/8037/5971/Tohoku-aizu-explorer-castle-tsuruga.jpg",
+   "photoSrc": "https://walkjapan.com/tour/tohoku-aizu-explorer"
   },
   {
    "id": "ouchi-juku",
@@ -311,7 +331,9 @@
    ],
    "lat": 37.333,
    "lng": 139.861,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ouchi-juku%20%E5%A4%A7%E5%86%85%E5%AE%BF"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ouchi-juku%20%E5%A4%A7%E5%86%85%E5%AE%BF",
+   "photo": "https://s3-ap-northeast-1.amazonaws.com/thegate/2019/06/18/18/18/52/View-From-Miharashi-Dai.jpg",
+   "photoSrc": "https://staging.thegate12.com/article/176"
   },
   {
    "id": "lake-inawashiro",
@@ -339,7 +361,9 @@
    ],
    "lat": 37.52,
    "lng": 140.1,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Inawashiro%20%E7%8C%AA%E8%8B%97%E4%BB%A3%E6%B9%96"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Inawashiro%20%E7%8C%AA%E8%8B%97%E4%BB%A3%E6%B9%96",
+   "photo": "https://letsgo.jp/wp-content/uploads/2025/03/f_inawashiroko.jpg",
+   "photoSrc": "https://letsgo.jp/ja/fukushima/"
   }
  ],
  "currentCount": 12,

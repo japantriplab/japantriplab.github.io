@@ -31,7 +31,9 @@
    ],
    "lat": 34.068,
    "lng": 134.556,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inoshita%20Tokushima%20Ramen%20%E3%81%84%E3%81%AE%E3%81%9F%E3%81%AB%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inoshita%20Tokushima%20Ramen%20%E3%81%84%E3%81%AE%E3%81%9F%E3%81%AB%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://research.image.itmedia.co.jp/wp-content/uploads/2023/04/1680916480_66ceb782e4226fec7a66d849d589bc7b91fa018b.jpg",
+   "photoSrc": "https://nlab.itmedia.co.jp/research/articles/1428154/image/"
   },
   {
    "id": "ramen-toudai",
@@ -59,7 +61,9 @@
    ],
    "lat": 34.065,
    "lng": 134.553,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ramen%20Toudai%20%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%9D%B1%E5%A4%A7%20%E5%A4%A7%E9%81%93%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ramen%20Toudai%20%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%9D%B1%E5%A4%A7%20%E5%A4%A7%E9%81%93%E6%9C%AC%E5%BA%97",
+   "photo": "https://lh5.googleusercontent.com/p/AF1QipP3ASZprhIPCbxyDYte30vU6Wk_Pasws9gc4gFz=s1600-w400-k-no",
+   "photoSrc": "https://rubese.net/gurucomi/?id=2300047"
   },
   {
    "id": "okoshiyasu-ramen",
@@ -87,7 +91,9 @@
    ],
    "lat": 34.07,
    "lng": 134.55,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okoshiyasu%20Ramen%20%E3%81%8A%E3%81%93%E3%81%97%E3%82%84%E3%81%99"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okoshiyasu%20Ramen%20%E3%81%8A%E3%81%93%E3%81%97%E3%82%84%E3%81%99",
+   "photo": "https://img.rurubu.jp/img_srw/andmore/images/0000364453/h8b0H9PqPHa2A6HoNK882pKya6IGLLRv90bAo3EE.jpeg",
+   "photoSrc": "https://rurubu.jp/andmore/article/14678"
   },
   {
    "id": "menya-rokuro-ramen",
@@ -115,7 +121,9 @@
    ],
    "lat": 34.066,
    "lng": 134.554,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Menya%20Rokuro%20%E9%BA%BA%E5%B1%8B%20%E5%85%AD%E9%83%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Menya%20Rokuro%20%E9%BA%BA%E5%B1%8B%20%E5%85%AD%E9%83%8E",
+   "photo": "https://stat.ameba.jp/user_images/20230106/22/rocknrollwidow7007/48/a3/j/o1023102415226454356.jpg",
+   "photoSrc": "https://autogadi.com/?shop/items/J5598772251/"
   },
   {
    "id": "awa-beef-dining",
@@ -143,7 +151,9 @@
    ],
    "lat": 34.069,
    "lng": 134.555,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Awa%20Beef%20Dining%20Tokushima%20%E9%98%BF%E6%B3%A2%E7%89%9B%E3%83%80%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Awa%20Beef%20Dining%20Tokushima%20%E9%98%BF%E6%B3%A2%E7%89%9B%E3%83%80%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0",
+   "photo": "https://stat.ameba.jp/user_images/20190506/20/ttshy0611/a8/fa/j/o1080108014404832119.jpg?caw=800",
+   "photoSrc": "https://stat.ameba.jp/"
   },
   {
    "id": "naruto-tai-dining",
@@ -171,7 +181,9 @@
    ],
    "lat": 34.172,
    "lng": 134.609,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Naruto%20Tai%20Dining%20%E9%B3%B4%E9%96%80%E9%AF%9B%E6%96%99%E7%90%86"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Naruto%20Tai%20Dining%20%E9%B3%B4%E9%96%80%E9%AF%9B%E6%96%99%E7%90%86",
+   "photo": "https://kazokustay.life/wp-content/uploads/2026/07/kazoku-okawari-taimaru.jpg",
+   "photoSrc": "https://kazokustay.life/?p=3176"
   },
   {
    "id": "naruto-wakame-food",
@@ -199,7 +211,9 @@
    ],
    "lat": 34.171,
    "lng": 134.608,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Naruto%20Wakame%20Dining%20%E9%B3%B4%E9%96%80%E3%82%8F%E3%81%8B%E3%82%81%E6%96%99%E7%90%86"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Naruto%20Wakame%20Dining%20%E9%B3%B4%E9%96%80%E3%82%8F%E3%81%8B%E3%82%81%E6%96%99%E7%90%86",
+   "photo": "https://www.jalan.net/jalan/images/pict3L/Y0/Y388640/Y388640158.jpg",
+   "photoSrc": "https://www.jalan.net/yad388640/"
   },
   {
    "id": "oboke-soba",
@@ -227,7 +241,9 @@
    ],
    "lat": 33.88,
    "lng": 133.76,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oboke%20Soba%20%E7%A5%96%E8%B0%B7%E3%81%9D%E3%81%B0%20%E5%A4%A7%E6%AD%A9%E5%8D%B1"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oboke%20Soba%20%E7%A5%96%E8%B0%B7%E3%81%9D%E3%81%B0%20%E5%A4%A7%E6%AD%A9%E5%8D%B1",
+   "photo": "https://hiroshino01.com/wp-content/uploads/090417-01-15.jpg",
+   "photoSrc": "https://hiroshino01.com/090417-01"
   },
   {
    "id": "iya-soba-honke",
@@ -255,7 +271,9 @@
    ],
    "lat": 33.87,
    "lng": 133.83,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iya%20Soba%20Honke%20%E7%A5%96%E8%B0%B7%E3%81%9D%E3%81%B0%E6%9C%AC%E5%AE%B6"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iya%20Soba%20Honke%20%E7%A5%96%E8%B0%B7%E3%81%9D%E3%81%B0%E6%9C%AC%E5%AE%B6",
+   "photo": "https://lh5.googleusercontent.com/p/AF1QipPNc12g2UdsUGZNukcfvFuIThcCjDwDRwK4K9iS=s1600-w800",
+   "photoSrc": "https://lh5.googleusercontent.com/"
   },
   {
    "id": "naruto-whirlpools",
@@ -283,7 +301,9 @@
    ],
    "lat": 34.238,
    "lng": 134.647,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Naruto%20Whirlpools%20%E9%B3%B4%E9%96%80%E3%81%AE%E6%B8%A6%E6%BD%AE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Naruto%20Whirlpools%20%E9%B3%B4%E9%96%80%E3%81%AE%E6%B8%A6%E6%BD%AE",
+   "photo": "https://a1.cdn.japantravel.com/photo/poi-456-215667/1440x960%21/tokushima-naruto-whirlpools-215667.webp",
+   "photoSrc": "https://en.japantravel.com/places/japan/naruto-whirlpools/456"
   },
   {
    "id": "onaruto-bridge",
@@ -311,7 +331,9 @@
    ],
    "lat": 34.238,
    "lng": 134.646,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Onaruto%20Bridge%20%E5%A4%A7%E9%B3%B4%E9%96%80%E6%A9%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Onaruto%20Bridge%20%E5%A4%A7%E9%B3%B4%E9%96%80%E6%A9%8B",
+   "photo": "https://stat.ameba.jp/user_images/20231125/19/pingen3/31/ac/j/o0640048015369030120.jpg?caw=800",
+   "photoSrc": "https://ameblo.jp/pingen3/entry-12830071711.html"
   },
   {
    "id": "otsuka-museum-art",
@@ -340,7 +362,9 @@
    ],
    "lat": 34.234,
    "lng": 134.623,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Otsuka%20Museum%20of%20Art%20%E5%A4%A7%E5%A1%9A%E5%9B%BD%E9%9A%9B%E7%BE%8E%E8%A1%93%E9%A4%A8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Otsuka%20Museum%20of%20Art%20%E5%A4%A7%E5%A1%9A%E5%9B%BD%E9%9A%9B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "photo": "https://livedoor.blogimg.jp/rosicky_urawa/imgs/7/0/70476609-s.png",
+   "photoSrc": "https://rosicky-fire.blog.jp/archives/11212898.html"
   }
  ],
  "currentCount": 12,

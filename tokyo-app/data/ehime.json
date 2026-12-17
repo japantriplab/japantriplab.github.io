@@ -32,7 +32,9 @@
    ],
    "lat": 33.839,
    "lng": 132.766,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kadoya%20Okaido%20%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86%20%E3%81%8B%E3%81%A9%E3%82%84%20%E5%A4%A7%E8%A1%97%E9%81%93%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kadoya%20Okaido%20%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86%20%E3%81%8B%E3%81%A9%E3%82%84%20%E5%A4%A7%E8%A1%97%E9%81%93%E5%BA%97",
+   "photo": "https://www.rnb.co.jp/media/wp-content/uploads/2025/01/IMG_9164-768x1024.jpeg",
+   "photoSrc": "https://www.rnb.co.jp/media/ehime-taimeshi/"
   },
   {
    "id": "gansui-dogo",
@@ -60,7 +62,9 @@
    ],
    "lat": 33.852,
    "lng": 132.785,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gansui%20Dogo%20%E4%B8%B8%E6%B0%B4%20%E9%81%93%E5%BE%8C%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gansui%20Dogo%20%E4%B8%B8%E6%B0%B4%20%E9%81%93%E5%BE%8C%E5%BA%97",
+   "photo": "https://w-harmony.jp/wp/wp-content/uploads/2021/11/gansui-dogo-0-1180x700.jpg",
+   "photoSrc": "https://w-harmony.jp/shop/gansui-dogo/"
   },
   {
    "id": "motoyama-taimeshi",
@@ -88,7 +92,9 @@
    ],
    "lat": 33.84,
    "lng": 132.762,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tai%20Meshi%20Motoyama%20%E9%AF%9B%E3%82%81%E3%81%97%20%E3%82%82%E3%81%A8%E3%82%84%E3%81%BE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tai%20Meshi%20Motoyama%20%E9%AF%9B%E3%82%81%E3%81%97%20%E3%82%82%E3%81%A8%E3%82%84%E3%81%BE",
+   "photo": "https://www.yakitsura.jp/news/img/2025/tm-honkanbekkan.jpg",
+   "photoSrc": "https://www.yakitsura.jp/news/20250422_01.html"
   },
   {
    "id": "kotori-nabeyaki-udon",
@@ -117,7 +123,9 @@
    ],
    "lat": 33.838,
    "lng": 132.763,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kotori%20Nabeyaki%20Udon%20%E3%81%93%E3%81%A8%E3%82%8A"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kotori%20Nabeyaki%20Udon%20%E3%81%93%E3%81%A8%E3%82%8A",
+   "photo": "https://tokyo-tabearuki.com/wp-content/uploads/IMG_8060.jpg",
+   "photoSrc": "https://tokyo-tabearuki.com/kotori-matsuyama"
   },
   {
    "id": "asahi-nabeyaki-udon",
@@ -145,7 +153,9 @@
    ],
    "lat": 33.839,
    "lng": 132.764,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Asahi%20Nabeyaki%20Udon%20%E3%82%A2%E3%82%B5%E3%83%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Asahi%20Nabeyaki%20Udon%20%E3%82%A2%E3%82%B5%E3%83%92",
+   "photo": "https://machihack.jp/wp-content/uploads/2025/03/asahi_03-1024x576.jpg",
+   "photoSrc": "https://machihack.jp/matsuyamashi-nabeyakiudon-ranking/"
   },
   {
    "id": "goshiki-somen",
@@ -173,7 +183,9 @@
    ],
    "lat": 33.84,
    "lng": 132.767,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Goshiki%20Somen%20%E4%BA%94%E5%BF%97%E5%96%9C"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Goshiki%20Somen%20%E4%BA%94%E5%BF%97%E5%96%9C",
+   "photo": "https://og-image.retty.me/restaurant/100000524653/",
+   "photoSrc": "http://retty.me/area/PRE38/ARE145/SUB14501/100000524653/"
   },
   {
    "id": "yasuoka-kamaboko",
@@ -201,7 +213,9 @@
    ],
    "lat": 33.463,
    "lng": 132.423,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yasuoka%20Kamaboko%20%E5%AE%89%E5%B2%A1%E8%92%B2%E9%89%BE%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yasuoka%20Kamaboko%20%E5%AE%89%E5%B2%A1%E8%92%B2%E9%89%BE%E5%BA%97",
+   "photo": "https://www.atpress.ne.jp/releases/392042/img_392042_6.jpg",
+   "photoSrc": "https://www.atpress.ne.jp/news/392042"
   },
   {
    "id": "hakurakuten-imabari",
@@ -230,7 +244,9 @@
    ],
    "lat": 34.066,
    "lng": 133.0,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hakurakuten%20Imabari%20%E7%99%BD%E6%A5%BD%E5%A4%A9%20%E4%BB%8A%E6%B2%BB%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hakurakuten%20Imabari%20%E7%99%BD%E6%A5%BD%E5%A4%A9%20%E4%BB%8A%E6%B2%BB%E6%9C%AC%E5%BA%97",
+   "photo": "https://webdesign-gourmet.com/wp-content/uploads/hakurakuten-ehime-imabari-yakibutatamagomeshi-01.jpg",
+   "photoSrc": "https://webdesign-gourmet.com/hakurakuten-chinese-imabari"
   },
   {
    "id": "yowatari-imabari",
@@ -258,7 +274,9 @@
    ],
    "lat": 34.067,
    "lng": 132.999,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yowatari%20Yakitori%20%E4%B8%96%E6%B8%A1"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yowatari%20Yakitori%20%E4%B8%96%E6%B8%A1",
+   "photo": "https://pds.exblog.jp/pds/1/201104/03/02/f0168802_20402579.jpg",
+   "photoSrc": "https://pds.exblog.jp/"
   },
   {
    "id": "matsuyama-castle",
@@ -286,7 +304,9 @@
    ],
    "lat": 33.845,
    "lng": 132.765,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsuyama%20Castle%20%E6%9D%BE%E5%B1%B1%E5%9F%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsuyama%20Castle%20%E6%9D%BE%E5%B1%B1%E5%9F%8E",
+   "photo": "https://exana-database-images.s3.ap-northeast-1.amazonaws.com/locations/1763504035778-5676pflpwxs.jpg",
+   "photoSrc": "https://db.nexanahq.com/workspace/EHIME"
   },
   {
    "id": "dogo-onsen-honkan",
@@ -314,7 +334,9 @@
    ],
    "lat": 33.852,
    "lng": 132.786,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dogo%20Onsen%20Honkan%20%E9%81%93%E5%BE%8C%E6%B8%A9%E6%B3%89%E6%9C%AC%E9%A4%A8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dogo%20Onsen%20Honkan%20%E9%81%93%E5%BE%8C%E6%B8%A9%E6%B3%89%E6%9C%AC%E9%A4%A8",
+   "photo": "https://dynl.mktgcdn.com/p/RbZZeojbKf8JBhaFceD-2PRiIYrrQvIZGCh5U_XIlQM/6048x4024.jpg",
+   "photoSrc": "https://branch.jtbbwt.com/j6525-0"
   },
   {
    "id": "isaniwa-jinja",
@@ -342,7 +364,9 @@
    ],
    "lat": 33.85,
    "lng": 132.789,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Isaniwa%20Jinja%20%E4%BC%8A%E4%BD%90%E7%88%BE%E6%B3%A2%E7%A5%9E%E7%A4%BE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Isaniwa%20Jinja%20%E4%BC%8A%E4%BD%90%E7%88%BE%E6%B3%A2%E7%A5%9E%E7%A4%BE",
+   "photo": "https://mediall.jp/wp-content/uploads/2025/09/isaniwajinjya-1024x742.jpg.webp",
+   "photoSrc": "https://mediall.jp/landmark/114560"
   }
  ],
  "currentCount": 12,

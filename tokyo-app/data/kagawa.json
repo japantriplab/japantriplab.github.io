@@ -32,7 +32,9 @@
    ],
    "lat": 34.247,
    "lng": 133.917,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamagoe%20Udon%20%E5%B1%B1%E8%B6%8A%E3%81%86%E3%81%A9%E3%82%93"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamagoe%20Udon%20%E5%B1%B1%E8%B6%8A%E3%81%86%E3%81%A9%E3%82%93",
+   "photo": "https://stat.ameba.jp/user_images/20240701/14/caz48698/79/35/j/o1280096415458106842.jpg",
+   "photoSrc": "https://ameblo.jp/caz48698/entry-12858250610.html"
   },
   {
    "id": "hinode-seimenjo",
@@ -60,7 +62,9 @@
    ],
    "lat": 34.316,
    "lng": 133.857,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinode%20Seimenjo%20%E6%97%A5%E3%81%AE%E5%87%BA%E8%A3%BD%E9%BA%BA%E6%89%80"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinode%20Seimenjo%20%E6%97%A5%E3%81%AE%E5%87%BA%E8%A3%BD%E9%BA%BA%E6%89%80",
+   "photo": "https://okayamastyle.com/wp-content/uploads/2024/09/hinodeseimanjo1.jpg",
+   "photoSrc": "https://okayamastyle.com/hinodeseimenjo/"
   },
   {
    "id": "tanigawa-beikokuten",
@@ -88,7 +92,9 @@
    ],
    "lat": 34.1,
    "lng": 133.85,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tanigawa%20Beikokuten%20%E8%B0%B7%E5%B7%9D%E7%B1%B3%E7%A9%80%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tanigawa%20Beikokuten%20%E8%B0%B7%E5%B7%9D%E7%B1%B3%E7%A9%80%E5%BA%97",
+   "photo": "https://cdn-mapple.net/Normal/%E9%A6%99%E5%B7%9D%E7%9C%8C/37000584_00003.jpg",
+   "photoSrc": "https://www.mapple.net/region/a0603020400_g03050000_s-situation=female/spot/"
   },
   {
    "id": "udon-baka-ichidai",
@@ -116,7 +122,9 @@
    ],
    "lat": 34.335,
    "lng": 134.05,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udon%20Baka%20Ichidai%20%E6%89%8B%E6%89%93%E5%8D%81%E6%AE%B5%20%E3%81%86%E3%81%A9%E3%82%93%E3%83%90%E3%82%AB%E4%B8%80%E4%BB%A3"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udon%20Baka%20Ichidai%20%E6%89%8B%E6%89%93%E5%8D%81%E6%AE%B5%20%E3%81%86%E3%81%A9%E3%82%93%E3%83%90%E3%82%AB%E4%B8%80%E4%BB%A3",
+   "photo": "https://cdn-ak.f.st-hatena.com/images/fotolife/G/GK_GK21/20251026/20251026175812.jpg",
+   "photoSrc": "https://www.gk-gk21.com/entry/2025/10/28/000000"
   },
   {
    "id": "waraya-udon",
@@ -144,7 +152,9 @@
    ],
    "lat": 34.355,
    "lng": 134.1,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Waraya%20Udon%20%E3%81%96%E3%81%84%E3%81%94%E3%81%86%E3%81%A9%E3%82%93%20%E6%9C%AC%E5%AE%B6%20%E3%82%8F%E3%82%89%E5%AE%B6"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Waraya%20Udon%20%E3%81%96%E3%81%84%E3%81%94%E3%81%86%E3%81%A9%E3%82%93%20%E6%9C%AC%E5%AE%B6%20%E3%82%8F%E3%82%89%E5%AE%B6",
+   "photo": "https://www.shikokumura.or.jp/wp-content/uploads/2021/10/20220607051219.jpg",
+   "photoSrc": "https://www.shikokumura.or.jp/guide/facilities/shikokumura-waraya-udon/"
   },
   {
    "id": "chikusei-udon",
@@ -172,7 +182,9 @@
    ],
    "lat": 34.35,
    "lng": 134.047,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chikusei%20Udon%20%E7%AB%B9%E6%B8%85"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chikusei%20Udon%20%E7%AB%B9%E6%B8%85",
+   "photo": "https://raku-tano.com/img/gourmet/ion_makuhari_32.jpg",
+   "photoSrc": "https://raku-tano.com/gourmet/lunch/makuhari_eon_food_court"
   },
   {
    "id": "tsurumaru-udon",
@@ -200,7 +212,9 @@
    ],
    "lat": 34.343,
    "lng": 134.05,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsurumaru%20Udon%20%E9%B6%B4%E4%B8%B8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsurumaru%20Udon%20%E9%B6%B4%E4%B8%B8",
+   "photo": "https://www.coolkagawa.jp/media/001/202204/mode3_w858-79ca72aaf1a98e83077bad6f87797a931e021a8d1f4ae0d9b81bccb7362645c1.jpg?v=20220403102509",
+   "photoSrc": "https://www.coolkagawa.jp/news/entry-2274.html"
   },
   {
    "id": "gamo-udon",
@@ -229,7 +243,9 @@
    ],
    "lat": 34.3,
    "lng": 133.9,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gamo%20Udon%20%E3%81%8C%E3%82%82%E3%81%86%E3%81%86%E3%81%A9%E3%82%93"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gamo%20Udon%20%E3%81%8C%E3%82%82%E3%81%86%E3%81%86%E3%81%A9%E3%82%93",
+   "photo": "https://okayamastyle.com/wp-content/uploads/2024/04/gamouudon1.jpg",
+   "photoSrc": "https://thenewstuff.in/hagiyaki-exclusive/6634479/"
   },
   {
    "id": "nagata-in-kanoka",
@@ -257,7 +273,9 @@
    ],
    "lat": 34.24,
    "lng": 133.79,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagata%20in%20Kanoka%20%E9%95%B7%E7%94%B0in%E9%A6%99%E3%81%AE%E9%A6%99"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagata%20in%20Kanoka%20%E9%95%B7%E7%94%B0in%E9%A6%99%E3%81%AE%E9%A6%99",
+   "photo": "https://img.bigfang.tw/2025/04/1744115500-85b6f89b41cae26786ac72365fff771b.jpg",
+   "photoSrc": "https://www.bigfang.tw/blog/post/kanoka-udon-kagawa"
   },
   {
    "id": "ritsurin-garden",
@@ -285,7 +303,9 @@
    ],
    "lat": 34.329,
    "lng": 134.043,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ritsurin%20Garden%20%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ritsurin%20Garden%20%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92",
+   "photo": "https://photo.settour.com.tw/900x600/https://www.settour.com.tw/ss_img/info/location/AGW/W0/AGW0000031/AGW0000031_55956.jpg",
+   "photoSrc": "https://www.settour.com.tw/travel_guide/日本/栗林公園/attractions_POI0000006366.html"
   },
   {
    "id": "tamamo-park",
@@ -313,7 +333,9 @@
    ],
    "lat": 34.351,
    "lng": 134.05,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tamamo%20Park%20Takamatsu%20Castle%20%E7%8E%89%E8%97%BB%E5%85%AC%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tamamo%20Park%20Takamatsu%20Castle%20%E7%8E%89%E8%97%BB%E5%85%AC%E5%9C%92",
+   "photo": "https://namalog.jeez.jp/namalog/wp-content/uploads/2025/02/20250224_玉藻公園＠高松_入口３.jpg",
+   "photoSrc": "https://namalog.jeez.jp/namalog/tamamo-garden/"
   },
   {
    "id": "yashima-plateau",
@@ -341,7 +363,9 @@
    ],
    "lat": 34.358,
    "lng": 134.104,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yashima%20Plateau%20%E5%B1%8B%E5%B3%B6"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yashima%20Plateau%20%E5%B1%8B%E5%B3%B6",
+   "photo": "https://lh5.googleusercontent.com/p/AF1QipNhjOkDreFNIgQJN8_orpwCwQSDrqruK9AQ6qsx=s1600-w800",
+   "photoSrc": "https://apese.net/gurucomi/?id=1600788"
   }
  ],
  "currentCount": 12,

@@ -32,7 +32,9 @@
    ],
    "lat": 35.4427,
    "lng": 139.6458,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yokohama%20Chinatown%20%E6%A8%AA%E6%B5%9C%E4%B8%AD%E8%8F%AF%E8%A1%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yokohama%20Chinatown%20%E6%A8%AA%E6%B5%9C%E4%B8%AD%E8%8F%AF%E8%A1%97",
+   "photo": "https://hamakore.yokohama/uploads/2019/06/rainday-yokohama-chinatown.jpg",
+   "photoSrc": "https://hamakore.yokohama/yokohama-chinatown-rain-spot-list/"
   },
   {
    "id": "heichinro-yokohama",
@@ -61,7 +63,9 @@
    ],
    "lat": 35.4435,
    "lng": 139.646,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Heichinro%20Honten%2C%20Yokohama%20Chinatown%20%E8%81%98%E7%8F%8D%E6%A8%93%20%E6%A8%AA%E6%B5%9C%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Heichinro%20Honten%2C%20Yokohama%20Chinatown%20%E8%81%98%E7%8F%8D%E6%A8%93%20%E6%A8%AA%E6%B5%9C%E6%9C%AC%E5%BA%97",
+   "photo": "https://img5.digsty.com/c_P8cWhI4sdyn1M_ewEKkNHzkb04Wb3oOCDDZ1NjV8s/rs:fill:800:800:1/g:fp:0.5:0.5/czM6Ly9hcm91bmR1cy81OC8xMTcyMjA1NC0xOGUzODRjNy5qcGc.jpg",
+   "photoSrc": "https://aroundus.com/p/11722054-heichinrou"
   },
   {
    "id": "yamashita-park",
@@ -90,7 +94,9 @@
    ],
    "lat": 35.4459,
    "lng": 139.6513,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamashita%20Park%20%E5%B1%B1%E4%B8%8B%E5%85%AC%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamashita%20Park%20%E5%B1%B1%E4%B8%8B%E5%85%AC%E5%9C%92",
+   "photo": "https://business.yokohamajapan.com/asset/img/bg_ttl_ja.jpg",
+   "photoSrc": "https://business.yokohamajapan.com/en/"
   },
   {
    "id": "minato-mirai-cosmo-clock",
@@ -119,7 +125,9 @@
    ],
    "lat": 35.4552,
    "lng": 139.6368,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minato%20Mirai%20and%20Cosmo%20Clock%2021%20%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84%E3%83%BB%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF21"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minato%20Mirai%20and%20Cosmo%20Clock%2021%20%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84%E3%83%BB%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF21",
+   "photo": "https://www.mits.ru/storage/media/16163/conversions/japan-__-vip_tour_tahiti_japan-large.jpg",
+   "photoSrc": "https://admin.mits.ru/japan/vip_tour_tahiti_japan"
   },
   {
    "id": "cup-noodles-museum",
@@ -148,7 +156,9 @@
    ],
    "lat": 35.4556,
    "lng": 139.6388,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cup%20Noodles%20Museum%20Yokohama%20%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%20%E6%A8%AA%E6%B5%9C"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cup%20Noodles%20Museum%20Yokohama%20%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%20%E6%A8%AA%E6%B5%9C",
+   "photo": "https://tabicoffret.com/assets_c/2022/01/6be84b4ce9669dde552ad778549412fb-thumb-700xauto-235474.jpg",
+   "photoSrc": "https://tabicoffret.com/article/79983/"
   },
   {
    "id": "yokohama-red-brick",
@@ -177,7 +187,9 @@
    ],
    "lat": 35.4526,
    "lng": 139.6428,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yokohama%20Red%20Brick%20Warehouse%20%E6%A8%AA%E6%B5%9C%E8%B5%A4%E3%83%AC%E3%83%B3%E3%82%AC%E5%80%89%E5%BA%AB"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yokohama%20Red%20Brick%20Warehouse%20%E6%A8%AA%E6%B5%9C%E8%B5%A4%E3%83%AC%E3%83%B3%E3%82%AC%E5%80%89%E5%BA%AB",
+   "photo": "https://gigaplus.makeshop.jp/yokohamabayu/images/pc/shop_renga01.JPG",
+   "photoSrc": "https://yokohama-bayu.jp/html/page7.html"
   },
   {
    "id": "sankeien-garden",
@@ -206,7 +218,9 @@
    ],
    "lat": 35.4176,
    "lng": 139.6589,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sankeien%20Garden%20%E4%B8%89%E6%BA%AA%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sankeien%20Garden%20%E4%B8%89%E6%BA%AA%E5%9C%92",
+   "photo": "https://maimai-tour.jp/wp-content/uploads/2026/08/12045-t003_202.jpg",
+   "photoSrc": "https://maimai-tour.jp/event/?date_from"
   },
   {
    "id": "shin-yokohama-ramen-museum",
@@ -235,7 +249,9 @@
    ],
    "lat": 35.5098,
    "lng": 139.6147,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shin-Yokohama%20Ramen%20Museum%20%E6%96%B0%E6%A8%AA%E6%B5%9C%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%8D%9A%E7%89%A9%E9%A4%A8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shin-Yokohama%20Ramen%20Museum%20%E6%96%B0%E6%A8%AA%E6%B5%9C%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "photo": "https://dimgcdn.ybtour.co.kr/TN/31/318903bf9238fb77db2db680b20316d0.tn.410x280.jpg",
+   "photoSrc": "https://prdt.ybtour.co.kr/product/detailPackage?menu=PKG&dspSid=AAEB004&evCd=JTP1128-260319WE00"
   },
   {
    "id": "yoshimuraya-iekei",
@@ -264,7 +280,9 @@
    ],
    "lat": 35.4648,
    "lng": 139.6193,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yoshimuraya%20%28Iekei%20Ramen%29%20%E5%AE%B6%E7%B3%BB%E7%B7%8F%E6%9C%AC%E5%B1%B1%20%E5%90%89%E6%9D%91%E5%AE%B6"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yoshimuraya%20%28Iekei%20Ramen%29%20%E5%AE%B6%E7%B3%BB%E7%B7%8F%E6%9C%AC%E5%B1%B1%20%E5%90%89%E6%9D%91%E5%AE%B6",
+   "photo": "https://inbound-ssr.kote2.org/wp-content/uploads/2026/03/iekei.jpg",
+   "photoSrc": "https://takemetherejapan.com/area/yokohama/"
   },
   {
    "id": "motomachi-yokohama",
@@ -293,7 +311,9 @@
    ],
    "lat": 35.4406,
    "lng": 139.6503,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Motomachi%20Shopping%20Street%2C%20Yokohama%20%E6%A8%AA%E6%B5%9C%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Motomachi%20Shopping%20Street%2C%20Yokohama%20%E6%A8%AA%E6%B5%9C%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97",
+   "photo": "https://images.trvl-media.com/place/553248623547551690/e8c72fdc-4f44-4e80-8ca7-c1182ef4be9d.jpg",
+   "photoSrc": "https://www.expedia.com.my/Motomachi-Shopping-Street.d553248623547551690-p2.Travel"
   },
   {
    "id": "tsurugaoka-hachimangu",
@@ -322,7 +342,9 @@
    ],
    "lat": 35.3259,
    "lng": 139.5564,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsurugaoka%20Hachimangu%20%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsurugaoka%20Hachimangu%20%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE",
+   "photo": "https://image.tunagate.net/uploads/store/event/555915/main_image/medium-f7a1a684e6b53e2757af0abcbf0d0012.png",
+   "photoSrc": "https://tunagate.com/search/tokyo/7496"
   },
   {
    "id": "matsubara-an-kamakura",
@@ -351,7 +373,9 @@
    ],
    "lat": 35.3112,
    "lng": 139.5445,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsubara-an%2C%20Kamakura%20%E6%9D%BE%E5%8E%9F%E5%BA%B5"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsubara-an%2C%20Kamakura%20%E6%9D%BE%E5%8E%9F%E5%BA%B5",
+   "photo": "https://d3nrav7vo3lya8.cloudfront.net/profile_photos/soba/106p.webp",
+   "photoSrc": "https://zendine.co/matsubara-an-kamakura/"
   }
  ],
  "currentCount": 12,

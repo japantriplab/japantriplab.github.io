@@ -32,7 +32,9 @@
    ],
    "lat": 35.301,
    "lng": 138.949,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sawayaka%20Gotemba%20Inter%20%E3%81%95%E3%82%8F%E3%82%84%E3%81%8B%20%E5%BE%A1%E6%AE%BF%E5%A0%B4%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sawayaka%20Gotemba%20Inter%20%E3%81%95%E3%82%8F%E3%82%84%E3%81%8B%20%E5%BE%A1%E6%AE%BF%E5%A0%B4%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E5%BA%97",
+   "photo": "https://moreaboutjapan.com/wp-content/uploads/2025/03/sawayaka-14.jpg",
+   "photoSrc": "https://moreaboutjapan.com/sawayaka-in-shizuoka/"
   },
   {
    "id": "ishimatsu-gyoza-hamamatsu",
@@ -60,7 +62,9 @@
    ],
    "lat": 34.739,
    "lng": 137.72,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ishimatsu%20Gyoza%20Main%20Store%20%E7%9F%B3%E6%9D%BE%E9%A4%83%E5%AD%90%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ishimatsu%20Gyoza%20Main%20Store%20%E7%9F%B3%E6%9D%BE%E9%A4%83%E5%AD%90%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://61053114.up.seesaa.net/01986010N000000026/150893235944887807180-thumbnail2.jpg",
+   "photoSrc": "https://61053114.seesaa.net/article/201711article_14.html"
   },
   {
    "id": "mutsugiku-gyoza",
@@ -88,7 +92,9 @@
    ],
    "lat": 34.703,
    "lng": 137.734,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mutsugiku%20%E3%82%80%E3%81%A4%E3%81%8E%E3%81%8F"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mutsugiku%20%E3%82%80%E3%81%A4%E3%81%8E%E3%81%8F",
+   "photo": "https://image.kkday.com/v2/image/get/c_fit%2Ch_1080%2Cq_55%2Ct_webp%2Cw_1920/s1.kkday.com/product_272720/20250319083535_FXznR/png",
+   "photoSrc": "https://image.kkday.com/v2/image/get/c_fit%2Ch_1080%2Cq_55%2Ct_webp%2Cw_1920/s1.kkday.com/product_272720/20250319083535_FXznR/png"
   },
   {
    "id": "unagi-fujita-hamamatsu",
@@ -117,7 +123,9 @@
    ],
    "lat": 34.705,
    "lng": 137.734,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Unagi%20Fujita%20Hamamatsu%20Ekimae%20%E3%81%86%E3%81%AA%E3%81%8E%E8%97%A4%E7%94%B0%20%E6%B5%9C%E6%9D%BE%E9%A7%85%E5%89%8D%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Unagi%20Fujita%20Hamamatsu%20Ekimae%20%E3%81%86%E3%81%AA%E3%81%8E%E8%97%A4%E7%94%B0%20%E6%B5%9C%E6%9D%BE%E9%A7%85%E5%89%8D%E5%BA%97",
+   "photo": "https://hikuma.net/wp-content/uploads/2020/11/2011-P1110350.jpg",
+   "photoSrc": "https://hikuma.net/page/109"
   },
   {
    "id": "atsumi-unagi",
@@ -145,7 +153,9 @@
    ],
    "lat": 34.707,
    "lng": 137.729,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Unagi%20Ryori%20Atsumi%20%E3%81%86%E3%81%AA%E3%81%8E%E6%96%99%E7%90%86%20%E3%81%82%E3%81%A4%E3%81%BF"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Unagi%20Ryori%20Atsumi%20%E3%81%86%E3%81%AA%E3%81%8E%E6%96%99%E7%90%86%20%E3%81%82%E3%81%A4%E3%81%BF",
+   "photo": "https://atugi-sanpo.site/wp-content/uploads/2021/06/19999.jpg",
+   "photoSrc": "https://atugi-sanpo.site/3663.html"
   },
   {
    "id": "kurasawaya-yui",
@@ -173,7 +183,9 @@
    ],
    "lat": 35.093,
    "lng": 138.563,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kurasawaya%20%E3%81%8F%E3%82%89%E3%81%95%E3%82%8F%E3%82%84"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kurasawaya%20%E3%81%8F%E3%82%89%E3%81%95%E3%82%8F%E3%82%84",
+   "photo": "https://hellonavi.jp/storage/tourism_attractions/130215/responsive_images/bK28g3GMao6HOAQaCT8rED3L06nG4A9iMtaTpq7w__1599_1199.png",
+   "photoSrc": "https://hellonavi.jp/spot/1179"
   },
   {
    "id": "numazu-uogashi-sushi",
@@ -201,7 +213,9 @@
    ],
    "lat": 35.083,
    "lng": 138.856,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Numazu%20Uogashi%20Sushi%20Main%20Store%20%E6%B2%BC%E6%B4%A5%E9%AD%9A%E3%81%8C%E3%81%97%E9%AE%A8%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Numazu%20Uogashi%20Sushi%20Main%20Store%20%E6%B2%BC%E6%B4%A5%E9%AD%9A%E3%81%8C%E3%81%97%E9%AE%A8%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://tabelog.com/restaurant/images/Rvw/287705/7466056d563f1442f9bd7bcade5520a3.jpg",
+   "photoSrc": "https://tabelog.com/rvwr/003791794/rvwdtl/B453368629/"
   },
   {
    "id": "maruten-numazu",
@@ -229,7 +243,9 @@
    ],
    "lat": 35.083,
    "lng": 138.857,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruten%20Numazu%20Port%20%E3%81%BE%E3%82%8B%E5%A4%A9%20%E6%B2%BC%E6%B4%A5%E6%B8%AF%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruten%20Numazu%20Port%20%E3%81%BE%E3%82%8B%E5%A4%A9%20%E6%B2%BC%E6%B4%A5%E6%B8%AF%E5%BA%97",
+   "photo": "https://cfs.pokepara.jp/Pokepara/Images/gal/769459/photo/diary/31PrMz6B8ZWHOT59IWj_l.jpg",
+   "photoSrc": "https://www.pokepara.jp/tokyo/m100/a10093/shop8215/gal/769459/blog/diary_44243972.html"
   },
   {
    "id": "irorichaya-atami",
@@ -257,7 +273,9 @@
    ],
    "lat": 35.099,
    "lng": 139.077,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Irorichaya%20%E5%9B%B2%E7%82%89%E8%8C%B6%E5%B1%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Irorichaya%20%E5%9B%B2%E7%82%89%E8%8C%B6%E5%B1%8B",
+   "photo": "https://community.dl-asobica.com/public/uploads/ckeditor/pictures/516064/content_c865f5d0-3e88-48f6-9b98-9e8749ed60c0.jpg",
+   "photoSrc": "https://community.subaru.jp/announcements/y8lyrlak9amr5dwq"
   },
   {
    "id": "miho-no-matsubara",
@@ -286,7 +304,9 @@
    ],
    "lat": 35.007,
    "lng": 138.524,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Miho%20no%20Matsubara%20%E4%B8%89%E4%BF%9D%E6%9D%BE%E5%8E%9F"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Miho%20no%20Matsubara%20%E4%B8%89%E4%BF%9D%E6%9D%BE%E5%8E%9F",
+   "photo": "https://cdn.jeepe.jp/uploads/public_image/image/954/thumb_5ed80cb7-f105-4c1a-8db6-b4a5c55635ba.jpg",
+   "photoSrc": "https://www.jeepe.jp/en/articles/miho-no-matsubara-shizuoka-1180"
   },
   {
    "id": "kunozan-toshogu",
@@ -314,7 +334,9 @@
    ],
    "lat": 34.968,
    "lng": 138.467,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kunozan%20Toshogu%20Shrine%20%E4%B9%85%E8%83%BD%E5%B1%B1%E6%9D%B1%E7%85%A7%E5%AE%AE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kunozan%20Toshogu%20Shrine%20%E4%B9%85%E8%83%BD%E5%B1%B1%E6%9D%B1%E7%85%A7%E5%AE%AE",
+   "photo": "https://media-jrenet-jp-image.s3.ap-northeast-1.amazonaws.com/uploads/article_item/webp_image/8041/retina_%E4%B9%85%E8%83%BD%E5%B1%B1%E6%9D%B1%E7%85%A7%E5%AE%AE_%E6%9C%AC%E6%AE%BF.webp",
+   "photoSrc": "https://doctortellsyou.com/?x=a8c2y3r9o1l5o4g6y1t6"
   },
   {
    "id": "nihondaira",
@@ -342,7 +364,9 @@
    ],
    "lat": 34.975,
    "lng": 138.465,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nihondaira%20Plateau%20%E6%97%A5%E6%9C%AC%E5%B9%B3"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nihondaira%20Plateau%20%E6%97%A5%E6%9C%AC%E5%B9%B3",
+   "photo": "https://www.visit-shizuoka.com/lsc/upfile/articleDetail/0000/0389/389_2_l.jpg",
+   "photoSrc": "https://www.visit-shizuoka.com/feature/detail_53.html"
   }
  ],
  "currentCount": 12,

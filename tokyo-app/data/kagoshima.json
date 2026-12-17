@@ -32,7 +32,9 @@
    ],
    "lat": 31.589,
    "lng": 130.555,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ajimori%20%E9%BB%92%E8%B1%9A%E6%96%99%E7%90%86%20%E3%81%82%E3%81%A2%E3%82%82%E3%82%8A"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ajimori%20%E9%BB%92%E8%B1%9A%E6%96%99%E7%90%86%20%E3%81%82%E3%81%A2%E3%82%82%E3%82%8A",
+   "photo": "https://pds.exblog.jp/pds/1/202204/02/94/c0396094_15472553.jpg",
+   "photoSrc": "https://pds.exblog.jp/"
   },
   {
    "id": "ichiniisan",
@@ -61,7 +63,9 @@
    ],
    "lat": 31.584,
    "lng": 130.541,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ichiniisan%20Amu%20Plaza%20%E9%81%8A%E9%A3%9F%E8%B1%9A%E5%BD%A9%20%E3%81%84%E3%81%A1%E3%81%AB%E3%81%83%E3%81%95%E3%82%93"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ichiniisan%20Amu%20Plaza%20%E9%81%8A%E9%A3%9F%E8%B1%9A%E5%BD%A9%20%E3%81%84%E3%81%A1%E3%81%AB%E3%81%83%E3%81%95%E3%82%93",
+   "photo": "https://ximg.retty.me/crop/s388x388/q80/das/-/retty/img_repo/2l/01/34710956.jpg",
+   "photoSrc": "https://retty.me/area/PRE01/ARE164/SUB43803/100000726805/"
   },
   {
    "id": "wakana",
@@ -90,7 +94,9 @@
    ],
    "lat": 31.59,
    "lng": 130.556,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wakana%20Honten%20%E5%90%BE%E6%84%9B%E4%BA%BA%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wakana%20Honten%20%E5%90%BE%E6%84%9B%E4%BA%BA%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://www.kagoshima-yokanavi.jp/storage/tourism_attractions/10286/responsive_images/I3L3Whunl6eiXedd4QHEkp43hhb2M3C1dgfAvSWy__1539_1349.jpeg",
+   "photoSrc": "https://www.kagoshima-yokanavi.jp/en/gourmet/10286"
   },
   {
    "id": "kumasotei",
@@ -119,7 +125,9 @@
    ],
    "lat": 31.589,
    "lng": 130.557,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kumasotei%20%E7%86%8A%E8%A5%B2%E4%BA%AD"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kumasotei%20%E7%86%8A%E8%A5%B2%E4%BA%AD",
+   "photo": "https://pbs.twimg.com/media/GpRWTK9bYAIdWQc.jpg",
+   "photoSrc": "https://xstalk.com/search/%23shorttrip"
   },
   {
    "id": "kurokatsutei",
@@ -148,7 +156,9 @@
    ],
    "lat": 31.584,
    "lng": 130.543,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kurokatsutei%20Chuo%20Station%20%E9%BB%92%E3%81%8B%E3%81%A4%E4%BA%AD%20%E4%B8%AD%E5%A4%AE%E9%A7%85%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kurokatsutei%20Chuo%20Station%20%E9%BB%92%E3%81%8B%E3%81%A4%E4%BA%AD%20%E4%B8%AD%E5%A4%AE%E9%A7%85%E6%9C%AC%E5%BA%97",
+   "photo": "https://tabihime.com/media/2026/09/kurokatsutei-chuo-station-honten-3-960x640.webp",
+   "photoSrc": "https://tabihime.com/restaurant/kurokatsutei-chuo-station-honten/"
   },
   {
    "id": "kawakyu",
@@ -177,7 +187,9 @@
    ],
    "lat": 31.582,
    "lng": 130.545,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tonkatsu%20Kawakyu%20%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E5%B7%9D%E4%B9%85"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tonkatsu%20Kawakyu%20%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E5%B7%9D%E4%B9%85",
+   "photo": "https://setoguchiseinikuten.co.jp/html/user_data/assets/img/kawakyu/k-slide03-2-pc.jpg",
+   "photoSrc": "https://setoguchiseinikuten.co.jp/user_data/kawakyu"
   },
   {
    "id": "maruichi-kagoshima",
@@ -206,7 +218,9 @@
    ],
    "lat": 31.588,
    "lng": 130.554,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruichi%20Tonkatsu%20%E5%91%B3%E3%81%AE%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E4%B8%B8%E4%B8%80"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruichi%20Tonkatsu%20%E5%91%B3%E3%81%AE%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E4%B8%B8%E4%B8%80",
+   "photo": "https://itin-dev.wanderlogstatic.com/freeImageMedium/mAI8tH0VaY5vWpVcfN7Nd9X0C0M28jeE",
+   "photoSrc": "https://itin-dev.wanderlogstatic.com/"
   },
   {
    "id": "kurobuta-fukuya",
@@ -235,7 +249,9 @@
    ],
    "lat": 31.588,
    "lng": 130.553,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kurobuta%20Fukuya%20%E9%BB%92%E8%B1%9A%E3%81%B5%E3%81%8F%E3%82%84"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kurobuta%20Fukuya%20%E9%BB%92%E8%B1%9A%E3%81%B5%E3%81%8F%E3%82%84",
+   "photo": "https://tetsudo-ch.com/wp-content/uploads/2026/08/20260808_IMG_0656.jpg",
+   "photoSrc": "https://tetsudo-ch.com/13034562.html"
   },
   {
    "id": "karen-kagoshima",
@@ -264,7 +280,9 @@
    ],
    "lat": 31.59,
    "lng": 130.554,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karen%20Kagoshima%20%E7%BE%8E%E9%A3%9F%E9%85%92%E6%88%BF%20%E8%8F%AF%E8%93%AE%20%E9%B9%BF%E5%85%90%E5%B3%B6%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Karen%20Kagoshima%20%E7%BE%8E%E9%A3%9F%E9%85%92%E6%88%BF%20%E8%8F%AF%E8%93%AE%20%E9%B9%BF%E5%85%90%E5%B3%B6%E5%BA%97",
+   "photo": "https://qvvl3l9kwv1hf867.public.blob.vercel-storage.com/poi/e160c5e0bc2638cb514c05533e77044738e121ea.webp",
+   "photoSrc": "https://tabipita.com/ja/courses/kagoshima/kagoshima-gourmet-model-course-1n"
   },
   {
    "id": "sakurajima",
@@ -293,7 +311,9 @@
    ],
    "lat": 31.585,
    "lng": 130.65,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sakurajima%20Volcano%20%E6%A1%9C%E5%B3%B6"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sakurajima%20Volcano%20%E6%A1%9C%E5%B3%B6",
+   "photo": "https://rentacar.carlifestadium.com/images/travel/region_introduction/kagoshima/webp/sec03_img01.png.webp",
+   "photoSrc": "https://rentacar.carlifestadium.com/travel/kagoshima/"
   },
   {
    "id": "yunohira",
@@ -322,7 +342,9 @@
    ],
    "lat": 31.59,
    "lng": 130.635,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yunohira%20Observatory%20%E6%B9%AF%E4%B9%8B%E5%B9%B3%E5%B1%95%E6%9C%9B%E6%89%80"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yunohira%20Observatory%20%E6%B9%AF%E4%B9%8B%E5%B9%B3%E5%B1%95%E6%9C%9B%E6%89%80",
+   "photo": "https://livedoor.blogimg.jp/kazeiro4075/imgs/c/6/c6f482cd.jpg",
+   "photoSrc": "https://kazeiro-sorairo.blog.jp/archives/34584981.html"
   },
   {
    "id": "arimura-lava",
@@ -351,7 +373,9 @@
    ],
    "lat": 31.55,
    "lng": 130.645,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arimura%20Lava%20Observatory%20%E6%9C%89%E6%9D%91%E6%BA%B6%E5%B2%A9%E5%B1%95%E6%9C%9B%E6%89%80"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arimura%20Lava%20Observatory%20%E6%9C%89%E6%9D%91%E6%BA%B6%E5%B2%A9%E5%B1%95%E6%9C%9B%E6%89%80",
+   "photo": "https://bigs.cdn.spice-box.cloud/fd05514e-ceab-492a-81be-7e8cfec62b72",
+   "photoSrc": "https://bigs.jp/travelblog/article/kyushu/20250725_modelcourse-kagoshima1day.html"
   }
  ],
  "currentCount": 12,

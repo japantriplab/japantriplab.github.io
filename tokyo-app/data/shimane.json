@@ -31,7 +31,9 @@
    ],
    "lat": 35.365,
    "lng": 132.756,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Haneya%20Izumo%20Soba%20%E7%BE%BD%E6%A0%B9%E5%B1%8B%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Haneya%20Izumo%20Soba%20%E7%BE%BD%E6%A0%B9%E5%B1%8B%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://www.kankou-shimane.com/jp/wp-content/uploads/2026/01/02_shimane_haneya_sh.jpg",
+   "photoSrc": "https://www.kankou-shimane.com/pickup/79368.html"
   },
   {
    "id": "soba-dokoro-kigakutei",
@@ -59,7 +61,9 @@
    ],
    "lat": 35.4,
    "lng": 132.685,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soba-dokoro%20Kigakutei%20%E3%81%9D%E3%81%B0%E5%87%A6%20%E5%96%9C%E6%A5%BD%E4%BA%AD"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soba-dokoro%20Kigakutei%20%E3%81%9D%E3%81%B0%E5%87%A6%20%E5%96%9C%E6%A5%BD%E4%BA%AD",
+   "photo": "https://tblg.k-img.com/restaurant/images/Rvw/339554/320x320_square_fe9419fa5993025b52ae00b1a1d6ee56.jpg",
+   "photoSrc": "https://tabelog.com/shimane/A3202/A320201/R725/rstLst/cond63-02-01/RC/"
   },
   {
    "id": "arakiya-izumo-soba",
@@ -87,7 +91,9 @@
    ],
    "lat": 35.401,
    "lng": 132.686,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arakiya%20Izumo%20Soba%20%E8%8D%92%E6%9C%A8%E5%B1%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arakiya%20Izumo%20Soba%20%E8%8D%92%E6%9C%A8%E5%B1%8B",
+   "photo": "https://arakiya-izumo.com/wp-content/themes/arakiya/img/slide_item1.jpg",
+   "photoSrc": "https://arakiya-izumo.com/"
   },
   {
    "id": "taisha-soba-oku-izumo",
@@ -115,7 +121,9 @@
    ],
    "lat": 35.18,
    "lng": 133.09,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taisha%20Soba%20Oku%20Izumo%20%E5%A5%A5%E5%87%BA%E9%9B%B2%E3%81%9D%E3%81%B0"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taisha%20Soba%20Oku%20Izumo%20%E5%A5%A5%E5%87%BA%E9%9B%B2%E3%81%9D%E3%81%B0",
+   "photo": "https://www.kankou-shimane.com/jp/wp-content/uploads/2020/03/1868-okuizumoipuku-004.jpg",
+   "photoSrc": "https://www.kankou-shimane.com/pickup/75278.html"
   },
   {
    "id": "matsue-jidori-restaurant",
@@ -143,7 +151,9 @@
    ],
    "lat": 35.464,
    "lng": 133.062,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsue%20Jidori%20Restaurant%20%E6%9D%BE%E6%B1%9F%E5%9C%B0%E9%B6%8F"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsue%20Jidori%20Restaurant%20%E6%9D%BE%E6%B1%9F%E5%9C%B0%E9%B6%8F",
+   "photo": "https://lh5.googleusercontent.com/p/AF1QipNeEPruYJbYe9CHUF9OGRexGUN-DMu8MII4gTaV=s1600-w800-k-no",
+   "photoSrc": "https://apese.net:443/gurucomi/?id=1946686"
   },
   {
    "id": "shijimi-soup-matsue",
@@ -171,7 +181,9 @@
    ],
    "lat": 35.465,
    "lng": 133.063,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shijimi%20Soup%20Matsue%20%E6%9D%BE%E6%B1%9F%20%E3%81%97%E3%81%98%E3%81%BF%E6%B1%81"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shijimi%20Soup%20Matsue%20%E6%9D%BE%E6%B1%9F%20%E3%81%97%E3%81%98%E3%81%BF%E6%B1%81",
+   "photo": "https://asiatrend.org/wp-content/uploads/2021/01/Shijimi.jpg",
+   "photoSrc": "https://asiatrend.org/food/a-guide-to-shimane-prefectures-most-famous-foods/"
   },
   {
    "id": "matsue-wagashi-cafe-food",
@@ -199,7 +211,9 @@
    ],
    "lat": 35.475,
    "lng": 133.05,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsue%20Wagashi%20Cafe%20Food%20%E6%9D%BE%E6%B1%9F%20%E5%92%8C%E8%8F%93%E5%AD%90"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsue%20Wagashi%20Cafe%20Food%20%E6%9D%BE%E6%B1%9F%20%E5%92%8C%E8%8F%93%E5%AD%90",
+   "photo": "https://kuronekoshop.jp/wp-content/uploads/2026/12/matsue-excel-chanoyu-afternoon-tea-wagashi.webp",
+   "photoSrc": "https://kuronekoshop.jp/matsue-excel-chanoyu-afternoon-tea/"
   },
   {
    "id": "nodoguro-matsue",
@@ -227,7 +241,9 @@
    ],
    "lat": 35.466,
    "lng": 133.064,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nodoguro%20Matsue%20%E6%9D%BE%E6%B1%9F%20%E3%81%AE%E3%81%A9%E3%81%90%E3%82%8D"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nodoguro%20Matsue%20%E6%9D%BE%E6%B1%9F%20%E3%81%AE%E3%81%A9%E3%81%90%E3%82%8D",
+   "photo": "https://www.nekko-group.com/shared/img/concept/s3_img5.jpg",
+   "photoSrc": "https://www.nekko-group.com/concept.html"
   },
   {
    "id": "izumo-taisha-soba-street",
@@ -255,7 +271,9 @@
    ],
    "lat": 35.402,
    "lng": 132.687,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Izumo%20Taisha%20Soba%20Street%20%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE%20%E8%95%8E%E9%BA%A6"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Izumo%20Taisha%20Soba%20Street%20%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE%20%E8%95%8E%E9%BA%A6",
+   "photo": "https://yumetrue.com/wp-content/uploads/2023/02/9E8F5EBA-99A4-4504-82F8-76DF4C333EE8-1024x768.jpeg",
+   "photoSrc": "https://yumetrue.com/izumo-taisha/"
   },
   {
    "id": "izumo-taisha",
@@ -283,7 +301,9 @@
    ],
    "lat": 35.402,
    "lng": 132.686,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Izumo%20Taisha%20%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Izumo%20Taisha%20%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE",
+   "photo": "https://content.fun-japan.jp/renewal-prod/cms/articles/content/bbef3f38b90a39678f90e1ffaa86daaec9676f51_2019-10-29-09-50-45.jpg",
+   "photoSrc": "https://www.fun-japan.jp/en/articles/10855"
   },
   {
    "id": "inasa-beach",
@@ -311,7 +331,9 @@
    ],
    "lat": 35.41,
    "lng": 132.67,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inasa%20Beach%20%E7%A8%B2%E4%BD%90%E3%81%AE%E6%B5%9C"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inasa%20Beach%20%E7%A8%B2%E4%BD%90%E3%81%AE%E6%B5%9C",
+   "photo": "https://tabikan.jp/spotpict/sp3900.jpg",
+   "photoSrc": "https://tabikan.jp/nearspot.php?s=7455"
   },
   {
    "id": "hinomisaki-shrine-and-lighthouse",
@@ -339,7 +361,9 @@
    ],
    "lat": 35.43,
    "lng": 132.63,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinomisaki%20Shrine%20and%20Lighthouse%20%E6%97%A5%E5%BE%A1%E7%A2%95%E7%A5%9E%E7%A4%BE%E3%83%BB%E7%81%AF%E5%8F%B0"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinomisaki%20Shrine%20and%20Lighthouse%20%E6%97%A5%E5%BE%A1%E7%A2%95%E7%A5%9E%E7%A4%BE%E3%83%BB%E7%81%AF%E5%8F%B0",
+   "photo": "https://www.kankou-shimane.com/jp/wp-content/uploads/2020/03/1308-hinomisakitoudai-004.jpg",
+   "photoSrc": "https://www.kankou-shimane.com/destination/20253"
   }
  ],
  "currentCount": 12,

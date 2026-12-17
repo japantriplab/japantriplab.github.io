@@ -32,7 +32,9 @@
    ],
    "lat": 33.268,
    "lng": 131.475,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Toyotsune%20Beppu%20%E3%81%A8%E3%82%88%E5%B8%B8%20%E5%88%A5%E5%BA%9C%E9%A7%85%E5%89%8D%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Toyotsune%20Beppu%20%E3%81%A8%E3%82%88%E5%B8%B8%20%E5%88%A5%E5%BA%9C%E9%A7%85%E5%89%8D%E5%BA%97",
+   "photo": "https://beppu-yufu-hita.goguynet.jp/wp-content/uploads/sites/171/2021/07/86A1C4CA-4D16-4B72-9B05-8C4B466F87F3-1024x767.jpeg",
+   "photoSrc": "https://old.almaryahisland.ae/acl-003/3869245/"
   },
   {
    "id": "toyoken-beppu",
@@ -61,7 +63,9 @@
    ],
    "lat": 33.272,
    "lng": 131.475,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Toyoken%20%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E6%9D%B1%E6%B4%8B%E8%BB%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Toyoken%20%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E6%9D%B1%E6%B4%8B%E8%BB%92",
+   "photo": "https://gourmetdesu22.net/wp-content/uploads/2025/12/20230108184829.jpg",
+   "photoSrc": "https://gourmetdesu22.net/?p=27351"
   },
   {
    "id": "jigoku-mushi-kobo",
@@ -90,7 +94,9 @@
    ],
    "lat": 33.276,
    "lng": 131.475,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jigoku%20Mushi%20Kobo%20Kannawa%20%E5%9C%B0%E7%8D%84%E8%92%B8%E3%81%97%E5%B7%A5%E6%88%BF%20%E9%89%84%E8%BC%AA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jigoku%20Mushi%20Kobo%20Kannawa%20%E5%9C%B0%E7%8D%84%E8%92%B8%E3%81%97%E5%B7%A5%E6%88%BF%20%E9%89%84%E8%BC%AA",
+   "photo": "https://cdn-images-1.medium.com/max/1000/1*DlbQEO0AuV88mBnJIaJ9ZQ.jpeg",
+   "photoSrc": "https://b-cat.tw/travel/japantravel/kyushu01/"
   },
   {
    "id": "amami-chaya-beppu",
@@ -119,7 +125,9 @@
    ],
    "lat": 33.28,
    "lng": 131.475,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amami%20Chaya%20Beppu%20%E7%94%98%E5%91%B3%E8%8C%B6%E5%B1%8B%20%E5%88%A5%E5%BA%9C"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amami%20Chaya%20Beppu%20%E7%94%98%E5%91%B3%E8%8C%B6%E5%B1%8B%20%E5%88%A5%E5%BA%9C",
+   "photo": "https://bebeppu.com/wp-content/uploads/2018/07/20180701-60A_9923.jpg",
+   "photoSrc": "https://bebeppu.com/"
   },
   {
    "id": "rokusei-beppu",
@@ -148,7 +156,9 @@
    ],
    "lat": 33.284,
    "lng": 131.475,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rokusei%20Beppu%20Reimen%20%E5%85%AD%E7%9B%9B%20%E5%88%A5%E5%BA%9C"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rokusei%20Beppu%20Reimen%20%E5%85%AD%E7%9B%9B%20%E5%88%A5%E5%BA%9C",
+   "photo": "https://summerinjapan.com/wp-content/uploads/2016/06/rokusei1.jpg",
+   "photoSrc": "https://summerinjapan.com/archives/3211"
   },
   {
    "id": "kogetsu-beppu",
@@ -177,7 +187,9 @@
    ],
    "lat": 33.288,
    "lng": 131.475,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kogetsu%20Beppu%20Reimen%20%E8%83%A1%E6%9C%88%20%E5%88%A5%E5%BA%9C"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kogetsu%20Beppu%20Reimen%20%E8%83%A1%E6%9C%88%20%E5%88%A5%E5%BA%9C",
+   "photo": "https://www.oniyama-hotel.co.jp/wp-content/uploads/2022/02/PXL_20210627_074340352.MP_.jpg",
+   "photoSrc": "https://www.oniyama-hotel.co.jp/sight/"
   },
   {
    "id": "okamotoya-myoban",
@@ -206,7 +218,9 @@
    ],
    "lat": 33.292,
    "lng": 131.475,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okamotoya%20Myoban%20Onsen%20%E6%98%8E%E7%A4%AC%E6%B8%A9%E6%B3%89%20%E5%B2%A1%E6%9C%AC%E5%B1%8B%E5%A3%B2%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okamotoya%20Myoban%20Onsen%20%E6%98%8E%E7%A4%AC%E6%B8%A9%E6%B3%89%20%E5%B2%A1%E6%9C%AC%E5%B1%8B%E5%A3%B2%E5%BA%97",
+   "photo": "https://shibatan-blog.com/wp-content/uploads/2025/09/04_20250929_okamotoya_beppu-960x720.jpeg",
+   "photoSrc": "https://shibatan-blog.com/okamotoya_beppu/"
   },
   {
    "id": "kamesho-sushi-beppu",
@@ -235,7 +249,9 @@
    ],
    "lat": 33.296,
    "lng": 131.475,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kamesho%20Kurukuru%20Sushi%20%E4%BA%80%E6%AD%A3%E3%81%8F%E3%82%8B%E3%81%8F%E3%82%8B%E5%AF%BF%E5%8F%B8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kamesho%20Kurukuru%20Sushi%20%E4%BA%80%E6%AD%A3%E3%81%8F%E3%82%8B%E3%81%8F%E3%82%8B%E5%AF%BF%E5%8F%B8",
+   "photo": "https://blog-imgs-183.fc2.com/y/a/y/yayoicafe/1845-15-kamesho-gunkan-bigs.jpg",
+   "photoSrc": "http://yayoicafe.jp/blog-entry-1845.html"
   },
   {
    "id": "suisen-beppu",
@@ -264,7 +280,9 @@
    ],
    "lat": 33.3,
    "lng": 131.475,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Suisen%20Beppu%20%E6%B0%B4%E5%A4%A9%20%E5%88%A5%E5%BA%9C%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Suisen%20Beppu%20%E6%B0%B4%E5%A4%A9%20%E5%88%A5%E5%BA%9C%E5%BA%97",
+   "photo": "https://mikago.tw/wp-content/uploads/2025/08/batch_DSC00634.jpg",
+   "photoSrc": "https://mikago.tw/suiten/"
   },
   {
    "id": "umi-jigoku",
@@ -293,7 +311,9 @@
    ],
    "lat": 33.268,
    "lng": 131.495,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Umi%20Jigoku%20%E6%B5%B7%E5%9C%B0%E7%8D%84"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Umi%20Jigoku%20%E6%B5%B7%E5%9C%B0%E7%8D%84",
+   "photo": "https://res.klook.com/image/upload/activities/kc7jdhacrcojc9hqlnmx.jpg",
+   "photoSrc": "https://livejapan.com/ko/in-tokyo/in-pref-other/in-pref-oita/activity-day_tours/ac0195825/"
   },
   {
    "id": "chinoike-jigoku",
@@ -322,7 +342,9 @@
    ],
    "lat": 33.272,
    "lng": 131.495,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chinoike%20Jigoku%20%E8%A1%80%E3%81%AE%E6%B1%A0%E5%9C%B0%E7%8D%84"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chinoike%20Jigoku%20%E8%A1%80%E3%81%AE%E6%B1%A0%E5%9C%B0%E7%8D%84",
+   "photo": "https://static.gltjp.com/glt/data/article/22000/21475/20260620_125354_ea691636_w1920.webp",
+   "photoSrc": "https://cdn.gltjp.com/en/article/item/21475/"
   },
   {
    "id": "tatsumaki-jigoku",
@@ -351,7 +373,9 @@
    ],
    "lat": 33.276,
    "lng": 131.495,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tatsumaki%20Jigoku%20%E9%BE%8D%E5%B7%BB%E5%9C%B0%E7%8D%84"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tatsumaki%20Jigoku%20%E9%BE%8D%E5%B7%BB%E5%9C%B0%E7%8D%84",
+   "photo": "https://ciudadesylugares.com/wp-content/uploads/2021/09/1632389030_476_15-mejores-cosas-para-hacer-en-Beppu-Japon.jpg",
+   "photoSrc": "https://ciudadesylugares.com/beppu/"
   }
  ],
  "currentCount": 12,

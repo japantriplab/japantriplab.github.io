@@ -32,7 +32,9 @@
    ],
    "lat": 38.2375,
    "lng": 140.3165,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamagata%20Station%20Local%20Food%20Restaurants%20%E5%B1%B1%E5%BD%A2%E9%A7%85%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamagata%20Station%20Local%20Food%20Restaurants%20%E5%B1%B1%E5%BD%A2%E9%A7%85%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86",
+   "photo": "https://livedoor.blogimg.jp/yokako_sep/imgs/8/1/81d34440-s.jpg",
+   "photoSrc": "http://blog.livedoor.jp/yokako_sep/archives/5111307.html"
   },
   {
    "id": "imoni-restaurants-yamagata",
@@ -61,7 +63,9 @@
    ],
    "lat": 38.262,
    "lng": 140.3255,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Imoni%20Restaurants%20Yamagata%20%E8%8A%8B%E7%85%AE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Imoni%20Restaurants%20Yamagata%20%E8%8A%8B%E7%85%AE",
+   "photo": "https://img.travel.rakuten.co.jp/share/image_up/1691/LARGE/4f0bfb5540ffe5f5499e643a798356665ac3813a.47.9.26.3.jpg",
+   "photoSrc": "https://www.tour.ne.jp/j_hotel/1276/"
   },
   {
    "id": "hiyashi-ramen-restaurants-yamagata",
@@ -90,7 +94,9 @@
    ],
    "lat": 38.248,
    "lng": 140.3345,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hiyashi%20Ramen%20Restaurants%20Yamagata%20%E5%86%B7%E3%82%84%E3%81%97%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hiyashi%20Ramen%20Restaurants%20Yamagata%20%E5%86%B7%E3%82%84%E3%81%97%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
+   "photo": "https://cookpit.jp/wp-content/uploads/2026/05/4b8f7c7d222ea175aaea570acc525d6f.png",
+   "photoSrc": "https://cookpit.jp/local-ramen-guide/top/yamagataramen/popularity/"
   },
   {
    "id": "yamagata-soba-restaurants",
@@ -119,7 +125,9 @@
    ],
    "lat": 38.2725,
    "lng": 140.3435,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamagata%20Soba%20Restaurants%20%E5%B1%B1%E5%BD%A2%E3%81%9D%E3%81%B0"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamagata%20Soba%20Restaurants%20%E5%B1%B1%E5%BD%A2%E3%81%9D%E3%81%B0",
+   "photo": "https://img01.naturum.ne.jp/usr/t/a/k/takagoo/%E5%86%99%E7%9C%9Fs2018-08-20s11s50s59.jpg",
+   "photoSrc": ""
   },
   {
    "id": "nanukamachi-dining-street",
@@ -148,7 +156,9 @@
    ],
    "lat": 38.2585,
    "lng": 140.3525,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nanukamachi%20Dining%20Street%20%E4%B8%83%E6%97%A5%E7%94%BA%E9%A3%B2%E9%A3%9F%E8%A1%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nanukamachi%20Dining%20Street%20%E4%B8%83%E6%97%A5%E7%94%BA%E9%A3%B2%E9%A3%9F%E8%A1%97",
+   "photo": "https://d1uzk9o9cg136f.cloudfront.net/f/16783489/rc/2024/03/22/916b3e78f27a1ec16cfce8d809082040b9b2c77f_xlarge.jpg",
+   "photoSrc": "https://ontrip.jal.co.jp/tohoku/17690807"
   },
   {
    "id": "zao-onsen-hotel-dining",
@@ -177,7 +187,9 @@
    ],
    "lat": 38.1555,
    "lng": 140.4205,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zao%20Onsen%20Hotel%20Dining%20%E8%94%B5%E7%8E%8B%E6%B8%A9%E6%B3%89"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zao%20Onsen%20Hotel%20Dining%20%E8%94%B5%E7%8E%8B%E6%B8%A9%E6%B3%89",
+   "photo": "https://www.zao-kokusaihotel.jp/files/images/home/img_mv2.jpg",
+   "photoSrc": "https://www.zao-kokusaihotel.jp/"
   },
   {
    "id": "zao-jingisukan-lamb-restaurants",
@@ -206,7 +218,9 @@
    ],
    "lat": 38.18,
    "lng": 140.38,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zao%20Jingisukan%20Lamb%20Restaurants%20%E8%94%B5%E7%8E%8B%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zao%20Jingisukan%20Lamb%20Restaurants%20%E8%94%B5%E7%8E%8B%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3",
+   "photo": "https://dom.jtb.co.jp/yado/photo2/LL/2/2447043/24470434000000019.jpg",
+   "photoSrc": "https://tscubic-travel.com/search_results/plan/plan_details/?shisetsu=2447043&plancode=B2CEHTL&ratecode=040&stockcode=A3&reservecode=10&reservesubcode=0&ptype=2&skeyword&pn=2&rn=1&ckin&sn=1&ratefrom&rateto&room&meal&shisetsutype&cond&skind=0%2C2"
   },
   {
    "id": "yonezawa-beef-restaurants",
@@ -235,7 +249,9 @@
    ],
    "lat": 37.922,
    "lng": 140.108,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yonezawa%20Beef%20Restaurants%20%E7%B1%B3%E6%B2%A2%E7%89%9B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yonezawa%20Beef%20Restaurants%20%E7%B1%B3%E6%B2%A2%E7%89%9B",
+   "photo": "https://fullpokko.com/wp-content/uploads/2021/04/b245e7e59ec32e58fcc77508eb2838fa.jpg",
+   "photoSrc": "https://fullpokko.com/matome/takeout-2021/"
   },
   {
    "id": "yonezawa-beef-steak-houses",
@@ -264,7 +280,9 @@
    ],
    "lat": 37.908,
    "lng": 140.117,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yonezawa%20Beef%20Steak%20Houses%20%E7%B1%B3%E6%B2%A2%E7%89%9B%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yonezawa%20Beef%20Steak%20Houses%20%E7%B1%B3%E6%B2%A2%E7%89%9B%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD",
+   "photo": "https://o-ki.co.jp/pic-labo/pc_steak_banner.jpg",
+   "photoSrc": "https://o-ki.co.jp/"
   },
   {
    "id": "yamagata-castle-ruins-kajo-park",
@@ -293,7 +311,9 @@
    ],
    "lat": 38.262,
    "lng": 140.3255,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamagata%20Castle%20Ruins%20Kajo%20Park%20%E9%9C%9E%E5%9F%8E%E5%85%AC%E5%9C%92%E3%83%BB%E5%B1%B1%E5%BD%A2%E5%9F%8E%E8%B7%A1"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamagata%20Castle%20Ruins%20Kajo%20Park%20%E9%9C%9E%E5%9F%8E%E5%85%AC%E5%9C%92%E3%83%BB%E5%B1%B1%E5%BD%A2%E5%9F%8E%E8%B7%A1",
+   "photo": "https://yamagatakanko.com/lsc/upfile/spot/0000/2304/2304_2_m.jpg",
+   "photoSrc": "https://yamagatakanko.com/attractions/detail_2304.html"
   },
   {
    "id": "yamagata-prefectural-museum",
@@ -322,7 +342,9 @@
    ],
    "lat": 38.248,
    "lng": 140.3345,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamagata%20Prefectural%20Museum%20%E5%B1%B1%E5%BD%A2%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamagata%20Prefectural%20Museum%20%E5%B1%B1%E5%BD%A2%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "photo": "https://yamagatakanko.com/lsc/upfile/spot/0000/2483/2483_1_l.jpg",
+   "photoSrc": "https://yamagatakanko.com/attractions/detail_2483.html"
   },
   {
    "id": "bunshokan-yamagata",
@@ -351,7 +373,9 @@
    ],
    "lat": 38.2725,
    "lng": 140.3435,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bunshokan%20Yamagata%20%E6%96%87%E7%BF%94%E9%A4%A8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bunshokan%20Yamagata%20%E6%96%87%E7%BF%94%E9%A4%A8",
+   "photo": "https://fs.tour.ne.jp/files/spot/jp/jp_2/1312509/Bunshokan_1.jpg",
+   "photoSrc": "https://www.tour.ne.jp/j_optional/area_theme/2-6-603_20010/"
   }
  ],
  "currentCount": 12,

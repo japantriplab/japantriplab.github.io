@@ -32,7 +32,9 @@
    ],
    "lat": 39.6855,
    "lng": 141.1305,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Azumaya%20Wanko%20Soba%20%E6%9D%B1%E5%AE%B6%E3%82%8F%E3%82%93%E3%81%93%E3%81%9D%E3%81%B0"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Azumaya%20Wanko%20Soba%20%E6%9D%B1%E5%AE%B6%E3%82%8F%E3%82%93%E3%81%93%E3%81%9D%E3%81%B0",
+   "photo": "https://d1uzk9o9cg136f.cloudfront.net/f/16783489/rc/2023/03/23/42d8b6fb3cdffb87b0538eb8565bbfe2824127f8_xlarge.jpg",
+   "photoSrc": "https://ontrip.jal.co.jp/tohoku/17616212"
   },
   {
    "id": "pyonpyonsha-morioka-reimen",
@@ -61,7 +63,9 @@
    ],
    "lat": 39.71,
    "lng": 141.1395,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pyonpyonsha%20Morioka%20Reimen%20%E3%81%B4%E3%82%87%E3%82%93%E3%81%B4%E3%82%87%E3%82%93%E8%88%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pyonpyonsha%20Morioka%20Reimen%20%E3%81%B4%E3%82%87%E3%82%93%E3%81%B4%E3%82%87%E3%82%93%E8%88%8E",
+   "photo": "https://livedoor.blogimg.jp/morioka_41-tankentai/imgs/f/a/faf6b23b.jpg",
+   "photoSrc": "https://moriokagourmet.doorblog.jp/tag/%E7%84%BC%E8%82%89"
   },
   {
    "id": "shokudo-en-morioka-reimen",
@@ -90,7 +94,9 @@
    ],
    "lat": 39.696,
    "lng": 141.1485,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shokudo-en%20Morioka%20Reimen%20%E9%A3%9F%E9%81%93%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shokudo-en%20Morioka%20Reimen%20%E9%A3%9F%E9%81%93%E5%9C%92",
+   "photo": "https://ushigyu.net/wp-content/uploads/2016/03/shokudoen-2.jpg",
+   "photoSrc": "https://ushigyu.net/shokudoen/"
   },
   {
    "id": "pai-ron-jajamen",
@@ -119,7 +125,9 @@
    ],
    "lat": 39.7205,
    "lng": 141.1575,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pai-ron%20Jajamen%20%E7%99%BD%E9%BE%8D%E3%81%98%E3%82%83%E3%81%98%E3%82%83%E9%BA%BA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pai-ron%20Jajamen%20%E7%99%BD%E9%BE%8D%E3%81%98%E3%82%83%E3%81%98%E3%82%83%E9%BA%BA",
+   "photo": "https://ikkos-films.com/wp-content/uploads/2025/10/img_5056.jpg",
+   "photoSrc": "https://ikkos-films.com/%e3%80%90%e5%b2%a9%e6%89%8b%e3%83%bb%e7%9b%9b%e5%b2%a1%e3%80%91%e7%99%bd%e9%be%8d-%e3%81%b1%e3%81%84%e3%82%8d%e3%82%93%e6%9c%ac%e5%ba%97%ef%bd%9c1953%e5%b9%b4%e5%89%b5%e6%a5%ad%e3%80%82%e7%9b%9b/"
   },
   {
    "id": "jaja-uma-jajamen",
@@ -148,7 +156,9 @@
    ],
    "lat": 39.7065,
    "lng": 141.1665,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jaja%20Uma%20Jajamen%20%E3%81%98%E3%82%83%E3%81%98%E3%82%83%E3%81%86%E3%81%BE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jaja%20Uma%20Jajamen%20%E3%81%98%E3%82%83%E3%81%98%E3%82%83%E3%81%86%E3%81%BE",
+   "photo": "https://oss.allway-japan.com/wp-content/uploads/2025/04/JTBP2246305F-1024x683.jpg",
+   "photoSrc": "https://www.allway-japan.com/en/travelpost/22463/"
   },
   {
    "id": "morioka-station-local-food-restaurants",
@@ -177,7 +187,9 @@
    ],
    "lat": 39.6925,
    "lng": 141.1755,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Morioka%20Station%20Local%20Food%20Restaurants%20%E7%9B%9B%E5%B2%A1%E9%A7%85%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Morioka%20Station%20Local%20Food%20Restaurants%20%E7%9B%9B%E5%B2%A1%E9%A7%85%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86",
+   "photo": "https://food.mugenkaitaku.com/img/a_what-to-eat-at-morioka-station_c.jpg",
+   "photoSrc": "https://food.mugenkaitaku.com/a/what-to-eat-in-nagano-station"
   },
   {
    "id": "sakana-ya-morioka-seafood",
@@ -206,7 +218,9 @@
    ],
    "lat": 39.717,
    "lng": 141.135,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sakana-ya%20Morioka%20Seafood%20%E3%81%95%E3%81%8B%E3%81%AA%E3%82%84"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sakana-ya%20Morioka%20Seafood%20%E3%81%95%E3%81%8B%E3%81%AA%E3%82%84",
+   "photo": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/k1nta/20200805/20200805165542.jpg",
+   "photoSrc": "https://k1nta.hatenablog.jp/entry/2020/08/05/180525"
   },
   {
    "id": "morioka-hittsumi-and-kenchin-restaurants",
@@ -235,7 +249,9 @@
    ],
    "lat": 39.703,
    "lng": 141.144,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Morioka%20Hittsumi%20and%20Kenchin%20Restaurants%20%E3%81%B2%E3%81%A3%E3%81%A4%E3%81%BF%E3%83%BB%E3%81%91%E3%82%93%E3%81%A1%E3%82%93%E6%B1%81"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Morioka%20Hittsumi%20and%20Kenchin%20Restaurants%20%E3%81%B2%E3%81%A3%E3%81%A4%E3%81%BF%E3%83%BB%E3%81%91%E3%82%93%E3%81%A1%E3%82%93%E6%B1%81",
+   "photo": "https://onigiro.com/wp-content/uploads/2023/05/matsuda.yamamoto-2.jpg",
+   "photoSrc": "https://onigiro.com/japan-travel-guides/hokkaido-tohoku/morioka/"
   },
   {
    "id": "hanamaki-onsen-hotel-dining",
@@ -264,7 +280,9 @@
    ],
    "lat": 39.374,
    "lng": 141.117,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hanamaki%20Onsen%20Hotel%20Dining%20%E8%8A%B1%E5%B7%BB%E6%B8%A9%E6%B3%89"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hanamaki%20Onsen%20Hotel%20Dining%20%E8%8A%B1%E5%B7%BB%E6%B8%A9%E6%B3%89",
+   "photo": "https://tabijikan.jp/wp-content/uploads/2016/09/20160908-814-15-hanamakionsen.jpg",
+   "photoSrc": "https://tabijikan.jp/hanamaki-onsen-hotels-7336/"
   },
   {
    "id": "chuson-ji-temple",
@@ -293,7 +311,9 @@
    ],
    "lat": 39.0,
    "lng": 141.0995,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chuson-ji%20Temple%20%E4%B8%AD%E5%B0%8A%E5%AF%BA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chuson-ji%20Temple%20%E4%B8%AD%E5%B0%8A%E5%AF%BA",
+   "photo": "https://www.japon-voyage.com/wp-content/uploads/2026/10/chuson-ji-japon-WyRPj.webp",
+   "photoSrc": "https://www.japon-voyage.com/patrimoine-japon/chuson-ji/"
   },
   {
    "id": "konjikido-golden-hall",
@@ -322,7 +342,9 @@
    ],
    "lat": 38.986,
    "lng": 141.1085,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Konjikido%20Golden%20Hall%20%E4%B8%AD%E5%B0%8A%E5%AF%BA%E9%87%91%E8%89%B2%E5%A0%82"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Konjikido%20Golden%20Hall%20%E4%B8%AD%E5%B0%8A%E5%AF%BA%E9%87%91%E8%89%B2%E5%A0%82",
+   "photo": "https://media.thisisgallery.com/wp-content/uploads/2021/09/SnapCrab_NoName_2021-9-16_15-27-9_No-00.jpg",
+   "photoSrc": "https://media.thisisgallery.com/20228989"
   },
   {
    "id": "motsu-ji-temple",
@@ -351,7 +373,9 @@
    ],
    "lat": 39.0105,
    "lng": 141.1175,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Motsu-ji%20Temple%20%E6%AF%9B%E8%B6%8A%E5%AF%BA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Motsu-ji%20Temple%20%E6%AF%9B%E8%B6%8A%E5%AF%BA",
+   "photo": "https://www.japon-voyage.com/wp-content/uploads/2026/10/motsu-ji-japon-iJtKR.webp",
+   "photoSrc": "https://www.japon-voyage.com/patrimoine-japon/motsu-ji/"
   }
  ],
  "currentCount": 12,

@@ -31,7 +31,9 @@
    ],
    "lat": 36.475,
    "lng": 138.945,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mizusawa%20Udon%20Osawaya%20%E5%A4%A7%E6%BE%A4%E5%B1%8B%20%E7%AC%AC%E4%B8%80%E5%BA%97%E8%88%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mizusawa%20Udon%20Osawaya%20%E5%A4%A7%E6%BE%A4%E5%B1%8B%20%E7%AC%AC%E4%B8%80%E5%BA%97%E8%88%97",
+   "photo": "https://cdn-ak.f.st-hatena.com/images/fotolife/a/aysaid1001/20220516/20220516084825.png",
+   "photoSrc": "https://www.kurukurukazoku.com/entry/2022/05/18/083849"
   },
   {
    "id": "mizusawa-udon-tanaka",
@@ -59,7 +61,9 @@
    ],
    "lat": 36.476,
    "lng": 138.943,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tanaka-ya%20Mizusawa%20Udon%20%E7%94%B0%E4%B8%B8%E5%B1%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tanaka-ya%20Mizusawa%20Udon%20%E7%94%B0%E4%B8%B8%E5%B1%8B",
+   "photo": "https://pds.exblog.jp/pds/1/201509/01/33/e0340133_14464200.jpg",
+   "photoSrc": "https://noyakki.exblog.jp/23622827/"
   },
   {
    "id": "himokawa-udon-kiryu",
@@ -87,7 +91,9 @@
    ],
    "lat": 36.405,
    "lng": 139.335,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Himokawa%20Udon%20Kiryu%20%E3%81%B2%E3%82%82%E3%81%8B%E3%82%8F%E3%81%86%E3%81%A9%E3%82%93%20%E6%A1%90%E7%94%9F"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Himokawa%20Udon%20Kiryu%20%E3%81%B2%E3%82%82%E3%81%8B%E3%82%8F%E3%81%86%E3%81%A9%E3%82%93%20%E6%A1%90%E7%94%9F",
+   "photo": "https://dm9p0p2npaqik.cloudfront.net/cuisines/5023126/2.webp",
+   "photoSrc": "http://travel.ava-intel.com/en/jp/kanto/gunma/kiryu/"
   },
   {
    "id": "fujiya-himokawa",
@@ -115,7 +121,9 @@
    ],
    "lat": 36.408,
    "lng": 139.33,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fujiya%20Honten%20Kiryu%20%E8%97%A4%E5%B1%8B%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fujiya%20Honten%20Kiryu%20%E8%97%A4%E5%B1%8B%E6%9C%AC%E5%BA%97",
+   "photo": "https://crea.ismcdn.jp/mwimgs/7/3/767wm/img_7378031b702c946a0f1b341c40380f6d3094931.jpg",
+   "photoSrc": "https://crea.bunshun.jp/articles/photo/55249"
   },
   {
    "id": "toge-no-kamameshi",
@@ -144,7 +152,9 @@
    ],
    "lat": 36.335,
    "lng": 138.735,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Toge-no-Kamameshi%20Ogino-ya%20%E5%B3%A0%E3%81%AE%E9%87%9C%E3%82%81%E3%81%97%20%E3%81%8A%E3%81%8E%E3%81%AE%E3%82%84%20%E6%A8%AA%E5%B7%9D%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Toge-no-Kamameshi%20Ogino-ya%20%E5%B3%A0%E3%81%AE%E9%87%9C%E3%82%81%E3%81%97%20%E3%81%8A%E3%81%8E%E3%81%AE%E3%82%84%20%E6%A8%AA%E5%B7%9D%E5%BA%97",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/T%C5%8Dge_no_Kamameshi.jpg/330px-T%C5%8Dge_no_Kamameshi.jpg",
+   "photoSrc": "https://ja.wikipedia.org/wiki/%E5%B3%A0%E3%81%AE%E9%87%9C%E3%82%81%E3%81%97"
   },
   {
    "id": "daruma-bento",
@@ -173,7 +183,9 @@
    ],
    "lat": 36.322,
    "lng": 139.013,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Daruma%20Bento%20Takasaki%20%E3%81%A0%E3%82%8B%E3%81%BE%E5%BC%81%E5%BD%93%20%E9%AB%98%E5%B4%8E%E9%A7%85"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Daruma%20Bento%20Takasaki%20%E3%81%A0%E3%82%8B%E3%81%BE%E5%BC%81%E5%BD%93%20%E9%AB%98%E5%B4%8E%E9%A7%85",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Takaben_Daruma_Bento.jpg/330px-Takaben_Daruma_Bento.jpg",
+   "photoSrc": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B4%8E%E5%BC%81%E5%BD%93"
   },
   {
    "id": "yakimanju-maebashi",
@@ -201,7 +213,9 @@
    ],
    "lat": 36.39,
    "lng": 139.06,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yakimanju%20Maebashi%20%E7%84%BC%E3%81%8D%E3%81%BE%E3%82%93%E3%81%98%E3%82%85%E3%81%86%20%E5%89%8D%E6%A9%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yakimanju%20Maebashi%20%E7%84%BC%E3%81%8D%E3%81%BE%E3%82%93%E3%81%98%E3%82%85%E3%81%86%20%E5%89%8D%E6%A9%8B",
+   "photo": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/img/gunma_26_1.jpg",
+   "photoSrc": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/32_26_gunma.html"
   },
   {
    "id": "yakimanju-takasaki",
@@ -229,7 +243,9 @@
    ],
    "lat": 36.32,
    "lng": 139.01,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yakimanju%20Takasaki%20%E7%84%BC%E3%81%8D%E3%81%BE%E3%82%93%E3%81%98%E3%82%85%E3%81%86%20%E9%AB%98%E5%B4%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yakimanju%20Takasaki%20%E7%84%BC%E3%81%8D%E3%81%BE%E3%82%93%E3%81%98%E3%82%85%E3%81%86%20%E9%AB%98%E5%B4%8E",
+   "photo": "https://img01.jalannews.jp/img/2026/07/20260710_gunma-yakimanju_009.jpg",
+   "photoSrc": "https://www.jalan.net/news/article/591261/"
   },
   {
    "id": "gunma-beef-steak",
@@ -258,7 +274,9 @@
    ],
    "lat": 36.392,
    "lng": 139.062,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gunma%20Beef%20Steak%20Maebashi%20%E4%B8%8A%E5%B7%9E%E7%89%9B%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%20%E5%89%8D%E6%A9%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gunma%20Beef%20Steak%20Maebashi%20%E4%B8%8A%E5%B7%9E%E7%89%9B%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%20%E5%89%8D%E6%A9%8B",
+   "photo": "https://motto-mag.com/wp2/wp-content/uploads/2022/10/09-2-1024x683.jpg",
+   "photoSrc": "https://motto-mag.com/pismocafe/"
   },
   {
    "id": "kusatsu-yubatake",
@@ -287,7 +305,9 @@
    ],
    "lat": 36.623,
    "lng": 138.596,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kusatsu%20Yubatake%20%E8%8D%89%E6%B4%A5%E6%B8%A9%E6%B3%89%20%E6%B9%AF%E7%95%91"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kusatsu%20Yubatake%20%E8%8D%89%E6%B4%A5%E6%B8%A9%E6%B3%89%20%E6%B9%AF%E7%95%91",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Yubatake_%28Kusatsu_Onsen%29.jpg/330px-Yubatake_%28Kusatsu_Onsen%29.jpg",
+   "photoSrc": "https://ja.wikipedia.org/wiki/%E8%8D%89%E6%B4%A5%E6%B8%A9%E6%B3%89"
   },
   {
    "id": "kusatsu-sainokawara",
@@ -315,7 +335,9 @@
    ],
    "lat": 36.625,
    "lng": 138.59,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sainokawara%20Park%20Kusatsu%20%E8%A5%BF%E3%81%AE%E6%B2%B3%E5%8E%9F%E5%85%AC%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sainokawara%20Park%20Kusatsu%20%E8%A5%BF%E3%81%AE%E6%B2%B3%E5%8E%9F%E5%85%AC%E5%9C%92",
+   "photo": "https://cdn.jeepe.jp/uploads/public_image/image/6327/normal_11826c79-6420-4669-bbc4-b59d85514ef6.jpg",
+   "photoSrc": "https://www.jeepe.jp/ja/articles/kusatsu-sainokawara-park-guide-2438"
   },
   {
    "id": "ikaho-stone-steps",
@@ -343,7 +365,9 @@
    ],
    "lat": 36.495,
    "lng": 138.915,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ikaho%20Stone%20Steps%20%E4%BC%8A%E9%A6%99%E4%BF%9D%E6%B8%A9%E6%B3%89%20%E7%9F%B3%E6%AE%B5%E8%A1%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ikaho%20Stone%20Steps%20%E4%BC%8A%E9%A6%99%E4%BF%9D%E6%B8%A9%E6%B3%89%20%E7%9F%B3%E6%AE%B5%E8%A1%97",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ikaho_Onsen_03.jpg/250px-Ikaho_Onsen_03.jpg",
+   "photoSrc": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%A6%99%E4%BF%9D%E6%B8%A9%E6%B3%89"
   }
  ],
  "currentCount": 12,

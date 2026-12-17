@@ -32,7 +32,9 @@
    ],
    "lat": 34.666,
    "lng": 133.919,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Azuma%20Zushi%20%E5%90%BE%E5%A6%BB%E5%AF%BF%E5%8F%B8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Azuma%20Zushi%20%E5%90%BE%E5%A6%BB%E5%AF%BF%E5%8F%B8",
+   "photo": "https://osaka-info.jp/information/around-trip/chugoku-shikoku/course01/img/day01/spot01/inbox03.jpg",
+   "photoSrc": "https://osaka-info.jp/information/around-trip/chugoku-shikoku/course01/day1.html"
   },
   {
    "id": "okayama-barazushi",
@@ -61,7 +63,9 @@
    ],
    "lat": 34.6662,
    "lng": 133.9192,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okayama%20Barazushi%20Dining%20%E5%B2%A1%E5%B1%B1%20%E3%81%B0%E3%82%89%E5%AF%BF%E5%8F%B8%E5%87%A6"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okayama%20Barazushi%20Dining%20%E5%B2%A1%E5%B1%B1%20%E3%81%B0%E3%82%89%E5%AF%BF%E5%8F%B8%E5%87%A6",
+   "photo": "https://japan-word.com/wp-content/uploads/2009/02/okayamabarazushi.jpg",
+   "photoSrc": "https://jozpictsimubz.blogspot.com/2021/10/100-247564.html"
   },
   {
    "id": "kakioko-hinase",
@@ -90,7 +94,9 @@
    ],
    "lat": 34.73,
    "lng": 134.28,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinase%20Kakioko%20%E6%97%A5%E7%94%9F%20%E3%82%AB%E3%82%AD%E3%82%AA%E3%82%B3"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinase%20Kakioko%20%E6%97%A5%E7%94%9F%20%E3%82%AB%E3%82%AD%E3%82%AA%E3%82%B3",
+   "photo": "https://tabijikan.jp/wp-content/uploads/2019/10/20191018-1582-15-okayama-prefecture-specialty-foods.jpg",
+   "photoSrc": "https://tabijikan.jp/okayama-prefecture-specialty-foods-49800/"
   },
   {
    "id": "hinase-seafood",
@@ -119,7 +125,9 @@
    ],
    "lat": 34.7302,
    "lng": 134.2802,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinase%20Seafood%20Dining%20%E6%97%A5%E7%94%9F%20%E6%B5%B7%E9%AE%AE%E9%A3%9F%E5%A0%82"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinase%20Seafood%20Dining%20%E6%97%A5%E7%94%9F%20%E6%B5%B7%E9%AE%AE%E9%A3%9F%E5%A0%82",
+   "photo": "https://static.sanyonews.jp/image/article/size1/f/a/8/4/fa84e916b935809d098ea852a7545736_1.jpg",
+   "photoSrc": "https://www.sanyonews.jp/photo/detail?article_id=1924755"
   },
   {
    "id": "kurashiki-bukkake-udon",
@@ -148,7 +156,9 @@
    ],
    "lat": 34.595,
    "lng": 133.765,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bukkake%20Udon%20Furuichi%20%E3%81%B6%E3%81%A3%E3%81%8B%E3%81%91%E3%81%86%E3%81%A9%E3%82%93%20%E3%81%B5%E3%82%8B%E3%81%84%E3%81%A1"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bukkake%20Udon%20Furuichi%20%E3%81%B6%E3%81%A3%E3%81%8B%E3%81%91%E3%81%86%E3%81%A9%E3%82%93%20%E3%81%B5%E3%82%8B%E3%81%84%E3%81%A1",
+   "photo": "https://images.keizai.biz/kurashiki_keizai/headline/1606448220_photo.jpg",
+   "photoSrc": "https://kurashiki.keizai.biz/headline/1067/"
   },
   {
    "id": "kurashiki-mamakari",
@@ -177,7 +187,9 @@
    ],
    "lat": 34.5952,
    "lng": 133.7652,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mamakari%20Sushi%20Kurashiki%20%E3%81%BE%E3%81%BE%E3%81%8B%E3%82%8A%E5%AF%BF%E5%8F%B8%20%E5%80%89%E6%95%B7"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mamakari%20Sushi%20Kurashiki%20%E3%81%BE%E3%81%BE%E3%81%8B%E3%82%8A%E5%AF%BF%E5%8F%B8%20%E5%80%89%E6%95%B7",
+   "photo": "https://media.kuratoco.com/wp-content/uploads/2018/11/23063417/mamakarisushi.jpg",
+   "photoSrc": "https://kuratoco.com/oshokujidokoro-kamoi/"
   },
   {
    "id": "tsuyama-horumon-udon",
@@ -206,7 +218,9 @@
    ],
    "lat": 35.065,
    "lng": 134.0,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsuyama%20Horumon%20Udon%20%E6%B4%A5%E5%B1%B1%20%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3%E3%81%86%E3%81%A9%E3%82%93"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsuyama%20Horumon%20Udon%20%E6%B4%A5%E5%B1%B1%20%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3%E3%81%86%E3%81%A9%E3%82%93",
+   "photo": "https://tabizine.jp/wp-content/uploads/2021/08/415968-07.jpg",
+   "photoSrc": "https://tabizine.jp/2021/08/31/415968/"
   },
   {
    "id": "hashino-shokudo-tsuyama",
@@ -235,7 +249,9 @@
    ],
    "lat": 35.0652,
    "lng": 134.0002,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hashino%20Shokudo%20%E6%A9%8B%E9%87%8E%E9%A3%9F%E5%A0%82"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hashino%20Shokudo%20%E6%A9%8B%E9%87%8E%E9%A3%9F%E5%A0%82",
+   "photo": "https://tjokayama.jp/up_load_files/makachosp-178-20190824/10.jpg",
+   "photoSrc": "https://tjokayama.jp/life/makachosp-178-20190824/"
   },
   {
    "id": "soja-dining",
@@ -264,7 +280,9 @@
    ],
    "lat": 34.675,
    "lng": 133.745,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soja%20Dining%20%E7%B7%8F%E7%A4%BE%20%E9%A3%9F%E5%A0%82"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soja%20Dining%20%E7%B7%8F%E7%A4%BE%20%E9%A3%9F%E5%A0%82",
+   "photo": "https://soja-sankousha.jp/souen/wp-content/uploads/2024/12/IMG_3245-1-1024x768.jpg",
+   "photoSrc": "https://soja-sankousha.jp/souen/2024/12/23/2901/"
   },
   {
    "id": "korakuen-garden",
@@ -293,7 +311,9 @@
    ],
    "lat": 34.6673,
    "lng": 133.936,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okayama%20Korakuen%20Garden%20%E5%B2%A1%E5%B1%B1%E5%BE%8C%E6%A5%BD%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okayama%20Korakuen%20Garden%20%E5%B2%A1%E5%B1%B1%E5%BE%8C%E6%A5%BD%E5%9C%92",
+   "photo": "https://cdn.jeepe.jp/uploads/public_image/image/1348/thumb_webp_df1d3eb7-41e0-4c51-b7d5-6fd82bff708f.webp",
+   "photoSrc": "https://www.jeepe.jp/id/articles/old-nozaki-house-1892"
   },
   {
    "id": "okayama-castle",
@@ -322,7 +342,9 @@
    ],
    "lat": 34.665,
    "lng": 133.936,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okayama%20Castle%20%E5%B2%A1%E5%B1%B1%E5%9F%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okayama%20Castle%20%E5%B2%A1%E5%B1%B1%E5%9F%8E",
+   "photo": "https://boj.japantimes.co.jp/wp-content/uploads/2026/07/hiroshima_06_img02.jpg",
+   "photoSrc": "https://boj.japantimes.co.jp/seasonal-guide/hiroshima2026/hiroshima-06/"
   },
   {
    "id": "kurashiki-bikan",
@@ -351,7 +373,9 @@
    ],
    "lat": 34.596,
    "lng": 133.766,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kurashiki%20Bikan%20Historical%20Quarter%20%E5%80%89%E6%95%B7%E7%BE%8E%E8%A6%B3%E5%9C%B0%E5%8C%BA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kurashiki%20Bikan%20Historical%20Quarter%20%E5%80%89%E6%95%B7%E7%BE%8E%E8%A6%B3%E5%9C%B0%E5%8C%BA",
+   "photo": "https://www.okayama-kanko.jp/lsc/upfile/articleDetail/0000/1930/1930_1_l.jpg",
+   "photoSrc": "https://www.okayama-kanko.jp/feature/kurashiki-bikan-historical-quarter"
   }
  ],
  "currentCount": 12,

@@ -32,7 +32,9 @@
    ],
    "lat": 32.789,
    "lng": 130.688,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kokutei%20Honten%20%E9%BB%92%E4%BA%AD%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kokutei%20Honten%20%E9%BB%92%E4%BA%AD%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://itin-dev.wanderlogstatic.com/freeImage/fSTIAO2kvYAnVTX2ANGADu1Uhqlr45qB",
+   "photoSrc": "https://Wanderlog.com/el/list/geoCategory/54407/τα-καλύτερα-ιαπωνικά-φαγητά-και-εστιατόρια-στο-κουμαμότο"
   },
   {
    "id": "komurasaki-kumamoto",
@@ -61,7 +63,9 @@
    ],
    "lat": 32.804,
    "lng": 130.711,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Komurasaki%20Kamitori%20%E3%81%93%E3%82%80%E3%82%89%E3%81%95%E3%81%8D%20%E4%B8%8A%E9%80%9A%E4%B8%AD%E5%A4%AE%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Komurasaki%20Kamitori%20%E3%81%93%E3%82%80%E3%82%89%E3%81%95%E3%81%8D%20%E4%B8%8A%E9%80%9A%E4%B8%AD%E5%A4%AE%E5%BA%97",
+   "photo": "https://kumamoto.guide/files/19bc2e33-9323-47c2-a712-2834ebbd14b9_l.jpg",
+   "photoSrc": "https://kumamoto.guide/spots/detail/12731"
   },
   {
    "id": "keika-ramen",
@@ -90,7 +94,9 @@
    ],
    "lat": 32.803,
    "lng": 130.708,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Keika%20Ramen%20Honten%20%E6%A1%82%E8%8A%B1%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E6%9C%AC%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Keika%20Ramen%20Honten%20%E6%A1%82%E8%8A%B1%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E6%9C%AC%E5%BA%97",
+   "photo": "https://stat.ameba.jp/user_images/20250906/17/kawashimanatsuki/5f/87/j/o1080144015667564913.jpg?caw=800",
+   "photoSrc": "https://ameblo.jp/kawashimanatsuki/entry-12928162298.html"
   },
   {
    "id": "bunryu",
@@ -119,7 +125,9 @@
    ],
    "lat": 32.82,
    "lng": 130.75,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinodekuni%20Bunryu%20%E7%81%AB%E3%81%AE%E5%9B%BD%20%E6%96%87%E9%BE%8D"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinodekuni%20Bunryu%20%E7%81%AB%E3%81%AE%E5%9B%BD%20%E6%96%87%E9%BE%8D",
+   "photo": "https://pbs.twimg.com/media/C9s052OUIAAUZJh.jpg:small",
+   "photoSrc": "https://pbs.twimg.com/"
   },
   {
    "id": "ajisen-kumamoto",
@@ -148,7 +156,9 @@
    ],
    "lat": 32.801,
    "lng": 130.71,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ajisen%20Ramen%20%E5%91%B3%E5%8D%83%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ajisen%20Ramen%20%E5%91%B3%E5%8D%83%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
+   "photo": "https://www.aji1000.co.jp/wp/wp-content/uploads/2024/12/949fab41f4bb66463884629855a405ea-1024x757.jpg",
+   "photoSrc": "http://www.aji1000.co.jp/news/?cat=pickup"
   },
   {
    "id": "senryu-tamana",
@@ -177,7 +187,9 @@
    ],
    "lat": 32.931,
    "lng": 130.566,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tamana%20Ramen%20Senryu%20%E7%8E%89%E5%90%8D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E5%8D%83%E9%BE%8D"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tamana%20Ramen%20Senryu%20%E7%8E%89%E5%90%8D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E5%8D%83%E9%BE%8D",
+   "photo": "https://kumamoto-so-on.com/wp-content/uploads/2020/02/IMG_8588-1024x683.jpeg",
+   "photoSrc": "https://kumamoto-so-on.com/2026/12/14/senryu-tamana-ramen/"
   },
   {
    "id": "suganoya",
@@ -206,7 +218,9 @@
    ],
    "lat": 32.801,
    "lng": 130.707,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Suganoya%20Ginza-dori%20%E8%8F%85%E4%B9%83%E5%B1%8B%20%E9%8A%80%E5%BA%A7%E9%80%9A%E3%82%8A%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Suganoya%20Ginza-dori%20%E8%8F%85%E4%B9%83%E5%B1%8B%20%E9%8A%80%E5%BA%A7%E9%80%9A%E3%82%8A%E5%BA%97",
+   "photo": "https://tatekawa-veritas.com/wp-content/uploads/2020/11/img_5393.jpg",
+   "photoSrc": "https://tatekawa-veritas.com/2020/11/page/3/"
   },
   {
    "id": "uma-sakura",
@@ -235,7 +249,9 @@
    ],
    "lat": 32.8,
    "lng": 130.708,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uma%20Sakura%20%E9%A6%AC%E6%A1%9C"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uma%20Sakura%20%E9%A6%AC%E6%A1%9C",
+   "photo": "https://rimage.gnst.jp/rest/img/b98n01vz0000/s_15t7.jpg?width=769&crop=1%3A1",
+   "photoSrc": "https://r.gnavi.co.jp/area/areas5253/japanese/kods00143/rs/?reserve=ALL"
   },
   {
    "id": "kenzo-basashi",
@@ -264,7 +280,9 @@
    ],
    "lat": 32.801,
    "lng": 130.706,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kenzo%20%E9%A6%AC%E8%82%89%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86%20%E3%81%91%E3%82%93%E3%81%9E%E3%81%86"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kenzo%20%E9%A6%AC%E8%82%89%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86%20%E3%81%91%E3%82%93%E3%81%9E%E3%81%86",
+   "photo": "https://rimage.gnst.jp/rest/img/ctgbaesk0000/s_0n5f.jpg?format=auto&q=80&t=1639118840",
+   "photoSrc": "https://r.gnavi.co.jp/ctgbaesk0000/"
   },
   {
    "id": "kumamoto-castle",
@@ -293,7 +311,9 @@
    ],
    "lat": 32.806,
    "lng": 130.706,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kumamoto%20Castle%20%E7%86%8A%E6%9C%AC%E5%9F%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kumamoto%20Castle%20%E7%86%8A%E6%9C%AC%E5%9F%8E",
+   "photo": "https://assets.funliday.com/city-guide/cover/3230266.jpg",
+   "photoSrc": "https://www.funliday.com/m_NjZkMDQ0MjlkYWM1OWJiN2FiMWE4NDJi0/trips/6a3d237d8ca95e0c75c6b8f5"
   },
   {
    "id": "suizenji-jojuen",
@@ -322,7 +342,9 @@
    ],
    "lat": 32.791,
    "lng": 130.734,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Suizenji%20Jojuen%20Garden%20%E6%B0%B4%E5%89%8D%E5%AF%BA%E6%88%90%E8%B6%A3%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Suizenji%20Jojuen%20Garden%20%E6%B0%B4%E5%89%8D%E5%AF%BA%E6%88%90%E8%B6%A3%E5%9C%92",
+   "photo": "https://www.tabirai.net/sightseeing/tatsujin/img/article_0000073/main.jpg",
+   "photoSrc": "https://www.tabirai.net/sightseeing/tatsujin/0000073.aspx"
   },
   {
    "id": "kato-shrine",
@@ -351,7 +373,9 @@
    ],
    "lat": 32.808,
    "lng": 130.705,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kato%20Shrine%20%E5%8A%A0%E8%97%A4%E7%A5%9E%E7%A4%BE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kato%20Shrine%20%E5%8A%A0%E8%97%A4%E7%A5%9E%E7%A4%BE",
+   "photo": "https://cdn.jeepe.jp/uploads/public_image/image/6306/thumb_53ee68d7-f983-4022-9459-c1adc9c4320e.jpg",
+   "photoSrc": "https://www.jeepe.jp/ja/articles/kato-shrine-kumamoto-guide-2433"
   }
  ],
  "currentCount": 12,

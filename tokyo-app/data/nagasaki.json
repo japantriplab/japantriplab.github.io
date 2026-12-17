@@ -32,7 +32,9 @@
    ],
    "lat": 32.737,
    "lng": 129.868,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shikairo%20%E5%9B%9B%E6%B5%B7%E6%A8%93"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shikairo%20%E5%9B%9B%E6%B5%B7%E6%A8%93",
+   "photo": "https://tabizine.jp/wp-content/uploads/2022/04/002IMG_20220120_115508.jpg",
+   "photoSrc": "https://getnews.jp/archives/3253433"
   },
   {
    "id": "kozanro",
@@ -61,7 +63,9 @@
    ],
    "lat": 32.741,
    "lng": 129.876,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kozanro%20%E6%B1%9F%E5%B1%B1%E6%A5%BC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kozanro%20%E6%B1%9F%E5%B1%B1%E6%A5%BC",
+   "photo": "https://tokyo-tabearuki.com/wp-content/uploads/Kozanro-11.png",
+   "photoSrc": "https://tokyo-tabearuki.com/kozanro-nagasaki"
   },
   {
    "id": "horaiken-nagasaki",
@@ -90,7 +94,9 @@
    ],
    "lat": 32.772,
    "lng": 129.863,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Horaiken%20%E5%AF%B6%E4%BE%86%E8%BB%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Horaiken%20%E5%AF%B6%E4%BE%86%E8%BB%92",
+   "photo": "https://cdn.top-rated.online/places/ChIJGRluWtGsajURPumQvRCIqeI/97e2a90c5623fe4a33da9db1e37b5bc930b109e2c33364e802245854b92031a2.webp",
+   "photoSrc": "https://www.top-rated.online/cities/Nagasaki/place/p/1501282/Horaiken"
   },
   {
    "id": "kairakuen",
@@ -119,7 +125,9 @@
    ],
    "lat": 32.741,
    "lng": 129.875,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kairakuen%20%E4%BC%9A%E6%A5%BD%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kairakuen%20%E4%BC%9A%E6%A5%BD%E5%9C%92",
+   "photo": "https://etchanblog.com/wp-content/uploads/2022/10/IMG_0076-e1664683642480.jpg",
+   "photoSrc": "https://etchanblog.com/kairakuen-nagasaki-cyuukagai/"
   },
   {
    "id": "soshurin",
@@ -148,7 +156,9 @@
    ],
    "lat": 32.74,
    "lng": 129.876,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soshurin%20%E8%98%87%E5%B7%9E%E6%9E%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soshurin%20%E8%98%87%E5%B7%9E%E6%9E%97",
+   "photo": "https://www.at-nagasaki.jp/storage/special_feature_paragraphs/6939/responsive_images/AYuVjFHIOEkV3C4QcHgVZpSF02KV4dannx1PBc0P__1613_1075.jpg",
+   "photoSrc": "https://www.at-nagasaki.jp/feature/autumn_saraudon_4sen"
   },
   {
    "id": "keikaen",
@@ -177,7 +187,9 @@
    ],
    "lat": 32.741,
    "lng": 129.874,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Keikaen%20%E6%85%B6%E8%8F%AF%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Keikaen%20%E6%85%B6%E8%8F%AF%E5%9C%92",
+   "photo": "https://livedoor.blogimg.jp/nagasakibkyugurume/imgs/1/2/12f570ef.jpg",
+   "photoSrc": "https://nagasakibkyugurume.livedoor.blog/archives/2423390.html"
   },
   {
    "id": "shianbashi-ramen",
@@ -206,7 +218,9 @@
    ],
    "lat": 32.745,
    "lng": 129.877,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shianbashi%20Ramen%20%E6%80%9D%E6%A1%88%E6%A9%8B%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shianbashi%20Ramen%20%E6%80%9D%E6%A1%88%E6%A9%8B%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
+   "photo": "https://cdn-ak.f.st-hatena.com/images/fotolife/y/yukinekokei/20211115/20211115163011.jpg",
+   "photoSrc": "https://www.yukinekokeikatsu.com/entry/nagasakimatome"
   },
   {
    "id": "yossou",
@@ -235,7 +249,9 @@
    ],
    "lat": 32.744,
    "lng": 129.875,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yossou%20%E5%90%89%E5%AE%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yossou%20%E5%90%89%E5%AE%97",
+   "photo": "https://yossou.co.jp/wppr/wp-content/uploads/2025/06/15811.png",
+   "photoSrc": "https://yossou.co.jp/"
   },
   {
    "id": "kagetsu",
@@ -264,7 +280,9 @@
    ],
    "lat": 32.745,
    "lng": 129.882,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kagetsu%20%E8%8A%B1%E6%9C%88"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kagetsu%20%E8%8A%B1%E6%9C%88",
+   "photo": "https://stat.ameba.jp/user_images/20240831/10/hituzou/d4/8c/j/o2200146915480895575.jpg?caw=800",
+   "photoSrc": "https://ameblo.jp/hituzou/entry-12865607228.html"
   },
   {
    "id": "glover-garden",
@@ -293,7 +311,9 @@
    ],
    "lat": 32.734,
    "lng": 129.869,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Glover%20Garden%20%E3%82%B0%E3%83%A9%E3%83%90%E3%83%BC%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Glover%20Garden%20%E3%82%B0%E3%83%A9%E3%83%90%E3%83%BC%E5%9C%92",
+   "photo": "https://tanoshi-nagasaki.jp/wp-content/uploads/2018/09/117725f93ebe0213146094598dc95d2e-692x461-692x461.jpg",
+   "photoSrc": "https://tanoshi-nagasaki.jp/glover-garden"
   },
   {
    "id": "oura-cathedral",
@@ -322,7 +342,9 @@
    ],
    "lat": 32.734,
    "lng": 129.87,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oura%20Cathedral%20%E5%A4%A7%E6%B5%A6%E5%A4%A9%E4%B8%BB%E5%A0%82"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oura%20Cathedral%20%E5%A4%A7%E6%B5%A6%E5%A4%A9%E4%B8%BB%E5%A0%82",
+   "photo": "https://tabihime.com/wp-content/uploads/2026/05/oura-tenshudo-ogp.jpg",
+   "photoSrc": "https://tabihime.com/spot/oura-tenshudo/"
   },
   {
    "id": "nagasaki-peace-park",
@@ -351,7 +373,9 @@
    ],
    "lat": 32.776,
    "lng": 129.864,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagasaki%20Peace%20Park%20%E9%95%B7%E5%B4%8E%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagasaki%20Peace%20Park%20%E9%95%B7%E5%B4%8E%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92",
+   "photo": "https://cdn.japan-travel-note.com/images/00070/21.webp",
+   "photoSrc": "https://www.japan-travel-note.com/posts/70"
   }
  ],
  "currentCount": 12,

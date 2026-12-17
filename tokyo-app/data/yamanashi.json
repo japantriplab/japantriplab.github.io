@@ -31,7 +31,9 @@
    ],
    "lat": 35.503,
    "lng": 138.765,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Houtou%20Fudou%20Kawaguchiko%20%E3%81%BB%E3%81%86%E3%81%A8%E3%81%86%E4%B8%8D%E5%8B%95%20%E6%B2%B3%E5%8F%A3%E6%B9%96"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Houtou%20Fudou%20Kawaguchiko%20%E3%81%BB%E3%81%86%E3%81%A8%E3%81%86%E4%B8%8D%E5%8B%95%20%E6%B2%B3%E5%8F%A3%E6%B9%96",
+   "photo": "https://itin-dev.wanderlogstatic.com/freeImageSmall/J64LFdkNlKoc3oVtZec2MSgvcBkg7aGa",
+   "photoSrc": "https://wanderlog.com/place/details/401498/houtou-fudou"
   },
   {
    "id": "kosaku-kawaguchiko",
@@ -59,7 +61,9 @@
    ],
    "lat": 35.499,
    "lng": 138.759,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kosaku%20Kawaguchiko%20%E5%B0%8F%E4%BD%9C%20%E6%B2%B3%E5%8F%A3%E6%B9%96%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kosaku%20Kawaguchiko%20%E5%B0%8F%E4%BD%9C%20%E6%B2%B3%E5%8F%A3%E6%B9%96%E5%BA%97",
+   "photo": "https://images.miil.me/j/df248776-fc01-11ea-89ca-0696866546ee.jpg",
+   "photoSrc": "https://images.miil.me/v/16044"
   },
   {
    "id": "houtou-fudou-higashi",
@@ -87,7 +91,9 @@
    ],
    "lat": 35.51,
    "lng": 138.775,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Houtou%20Fudou%20Higashi%20Koiji%20%E3%81%BB%E3%81%86%E3%81%A8%E3%81%86%E4%B8%8D%E5%8B%95%20%E6%9D%B1%E6%81%8B%E8%B7%AF%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Houtou%20Fudou%20Higashi%20Koiji%20%E3%81%BB%E3%81%86%E3%81%A8%E3%81%86%E4%B8%8D%E5%8B%95%20%E6%9D%B1%E6%81%8B%E8%B7%AF%E5%BA%97",
+   "photo": "https://something-plus.com/wp-content/uploads/2017/03/houtoufudou02.jpg",
+   "photoSrc": "https://something-plus.com/kawaguchiko-houtou"
   },
   {
    "id": "yoshida-udon-fujiyoshida",
@@ -115,7 +121,9 @@
    ],
    "lat": 35.487,
    "lng": 138.807,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yoshida%20Udon%20Fujiyoshida%20%E5%90%89%E7%94%B0%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93%20%E5%AF%8C%E5%A3%AB%E5%90%89%E7%94%B0"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yoshida%20Udon%20Fujiyoshida%20%E5%90%89%E7%94%B0%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93%20%E5%AF%8C%E5%A3%AB%E5%90%89%E7%94%B0",
+   "photo": "https://japanopia-fuji.com/wp-content/uploads/2025/07/yoshida-udon_03.jpg",
+   "photoSrc": "https://japanopia-fuji.com/yoshida-udon/"
   },
   {
    "id": "kofu-torimotsu",
@@ -143,7 +151,9 @@
    ],
    "lat": 35.663,
    "lng": 138.568,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kofu%20Torimotsu%20Izakaya%20%E7%94%B2%E5%BA%9C%20%E9%B3%A5%E3%82%82%E3%81%A4%E7%85%AE"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kofu%20Torimotsu%20Izakaya%20%E7%94%B2%E5%BA%9C%20%E9%B3%A5%E3%82%82%E3%81%A4%E7%85%AE",
+   "photo": "https://yasujun.blog/wp-content/uploads/2026/09/20260905_113414.jpg",
+   "photoSrc": "https://yasujun.blog/gourmet-20260905/"
   },
   {
    "id": "kofu-houtou-kosaku",
@@ -171,7 +181,9 @@
    ],
    "lat": 35.662,
    "lng": 138.567,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kosaku%20Kofu%20%E5%B0%8F%E4%BD%9C%20%E7%94%B2%E5%BA%9C%E9%A7%85%E5%89%8D%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kosaku%20Kofu%20%E5%B0%8F%E4%BD%9C%20%E7%94%B2%E5%BA%9C%E9%A7%85%E5%89%8D%E5%BA%97",
+   "photo": "https://cdn.spotsninja.com/uploads/spot_image/main_image/7250/d1ef3a85-ddd5-4447-8bfd-a357ae1ec547.jpg",
+   "photoSrc": "https://spotsninja.com/japan/yamanashi?category_ids=39"
   },
   {
    "id": "katsunuma-winery-restaurant",
@@ -199,7 +211,9 @@
    ],
    "lat": 35.665,
    "lng": 138.732,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Katsunuma%20Winery%20Restaurant%20%E5%8B%9D%E6%B2%BC%20%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Katsunuma%20Winery%20Restaurant%20%E5%8B%9D%E6%B2%BC%20%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3",
+   "photo": "https://img.hanako.tokyo/2018/10/05144631/25eb257095020dd58ab94df8e3e5e506.jpg",
+   "photoSrc": "https://hanako.tokyo/learn/56615/"
   },
   {
    "id": "lumiere-winery",
@@ -227,7 +241,9 @@
    ],
    "lat": 35.65,
    "lng": 138.66,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lumiere%20Winery%20Restaurant%20%E3%83%AB%E3%83%9F%E3%82%A8%E3%83%BC%E3%83%AB%20%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lumiere%20Winery%20Restaurant%20%E3%83%AB%E3%83%9F%E3%82%A8%E3%83%BC%E3%83%AB%20%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC",
+   "photo": "https://www.yamanashi-kankou.jp/special/images/grape_photo_18.jpg",
+   "photoSrc": "https://www.yamanashi-kankou.jp/special/grape_photo.html"
   },
   {
    "id": "marufuji-winery",
@@ -255,7 +271,9 @@
    ],
    "lat": 35.664,
    "lng": 138.73,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marufuji%20Winery%20%E4%B8%B8%E8%97%A4%E8%91%A1%E8%90%84%E9%85%92%E5%B7%A5%E6%A5%AD"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marufuji%20Winery%20%E4%B8%B8%E8%97%A4%E8%91%A1%E8%90%84%E9%85%92%E5%B7%A5%E6%A5%AD",
+   "photo": "https://ntmg-media.s3.us-west-1.amazonaws.com/b3ba5f26-9152-552a-bbf3-b2bdc153b42b/tut/841cc18e-be7b-4eea-845f-4b92c6982cca.jpg",
+   "photoSrc": "https://beluxtrip.com"
   },
   {
    "id": "chureito-pagoda",
@@ -283,7 +301,9 @@
    ],
    "lat": 35.501,
    "lng": 138.801,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chureito%20Pagoda%20%E6%96%B0%E5%80%89%E5%B1%B1%E6%B5%85%E9%96%93%E5%85%AC%E5%9C%92%20%E5%BF%A0%E9%9C%8A%E5%A1%94"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chureito%20Pagoda%20%E6%96%B0%E5%80%89%E5%B1%B1%E6%B5%85%E9%96%93%E5%85%AC%E5%9C%92%20%E5%BF%A0%E9%9C%8A%E5%A1%94",
+   "photo": "https://static.vecteezy.com/system/resources/thumbnails/002/032/879/small/mt-fuji-with-chureito-pagoda-in-japan-free-photo.jpg",
+   "photoSrc": "https://www.vecteezy.com/photo/2225781-seoul-city-at-night-south-korea"
   },
   {
    "id": "lake-kawaguchi",
@@ -311,7 +331,9 @@
    ],
    "lat": 35.517,
    "lng": 138.751,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Kawaguchi%20%E6%B2%B3%E5%8F%A3%E6%B9%96"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Kawaguchi%20%E6%B2%B3%E5%8F%A3%E6%B9%96",
+   "photo": "https://tabibei.com/wp-content/uploads/2026/01/arakura07-800x533.jpg",
+   "photoSrc": "https://tabibei.com/arakurayama-sakura-stay1-02/"
   },
   {
    "id": "oishi-park",
@@ -339,7 +361,9 @@
    ],
    "lat": 35.527,
    "lng": 138.737,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oishi%20Park%20%E5%A4%A7%E7%9F%B3%E5%85%AC%E5%9C%92"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oishi%20Park%20%E5%A4%A7%E7%9F%B3%E5%85%AC%E5%9C%92",
+   "photo": "https://cdn.jeepe.jp/uploads/public_image/image/7433/normal_383e628c-42a2-44b8-a572-815a3b7149e0.jpg",
+   "photoSrc": "https://www.jeepe.jp/en/articles/oishi-park-kawaguchiko-2748"
   }
  ],
  "currentCount": 12,

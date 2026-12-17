@@ -32,7 +32,9 @@
    ],
    "lat": 37.925,
    "lng": 139.062,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Benkei%20Sushi%20Pia%20Bandai%20%E5%BB%BB%E8%BB%A2%E5%AF%BF%E5%8F%B8%20%E5%BC%81%E6%85%B6%20%E6%96%B0%E6%BD%9F%E3%83%94%E3%82%A2%E4%B8%87%E4%BB%A3%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Benkei%20Sushi%20Pia%20Bandai%20%E5%BB%BB%E8%BB%A2%E5%AF%BF%E5%8F%B8%20%E5%BC%81%E6%85%B6%20%E6%96%B0%E6%BD%9F%E3%83%94%E3%82%A2%E4%B8%87%E4%BB%A3%E5%BA%97",
+   "photo": "https://images.miil.me/j/81d14938-4c02-11ea-b2ec-06c04e0bd7fe.orig.jpg",
+   "photoSrc": "https://hotpepper.live/strJ001169790/photo/?PHG=post"
   },
   {
    "id": "minato-shokudo",
@@ -61,7 +63,9 @@
    ],
    "lat": 37.925,
    "lng": 139.062,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minato%20Shokudo%20%E6%B8%AF%E9%A3%9F%E5%A0%82"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minato%20Shokudo%20%E6%B8%AF%E9%A3%9F%E5%A0%82",
+   "photo": "https://substackcdn.com/image/fetch/$s_!E0jN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd181e93e-5a9d-45e6-b377-d9694c02d792_5712x4284.jpeg",
+   "photoSrc": "https://www.japanwellnesstravel.com/p/niigata-japan-food-travel-guide-2026"
   },
   {
    "id": "bandai-soba",
@@ -90,7 +94,9 @@
    ],
    "lat": 37.916,
    "lng": 139.063,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandai%20Soba%20%E4%B8%87%E4%BB%A3%E3%81%9D%E3%81%B0"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandai%20Soba%20%E4%B8%87%E4%BB%A3%E3%81%9D%E3%81%B0",
+   "photo": "https://gifugram.com/wp-content/uploads/2025/02/img_7152-1.jpg",
+   "photoSrc": "https://gifugram.com/archives/6846"
   },
   {
    "id": "tonkatsu-taro",
@@ -119,7 +125,9 @@
    ],
    "lat": 37.921,
    "lng": 139.053,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tonkatsu%20Taro%20%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E5%A4%AA%E9%83%8E"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tonkatsu%20Taro%20%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E5%A4%AA%E9%83%8E",
+   "photo": "https://www.nvcb.or.jp/lsc/upfile/articleDetail/0000/2458/2458_1_m.jpg",
+   "photoSrc": "https://www.nvcb.or.jp/feature/tonkatsutaro"
   },
   {
    "id": "masaya-tare-katsu",
@@ -148,7 +156,9 @@
    ],
    "lat": 37.912,
    "lng": 139.061,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Masaya%20Tare%20Katsu%20%E6%94%BF%E5%AE%B6%20%E6%96%B0%E6%BD%9F%E9%A7%85%E5%89%8D%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Masaya%20Tare%20Katsu%20%E6%94%BF%E5%AE%B6%20%E6%96%B0%E6%BD%9F%E9%A7%85%E5%89%8D%E5%BA%97",
+   "photo": "https://community.dl-asobica.com/public/uploads/announcement/caption_image/l2yyd9k93gn4hme8/787e01ae-573b-450f-92a8-1399b03de71b.JPG",
+   "photoSrc": "https://torque.kyocera.co.jp/announcements/l2yyd9k93gn4hme8"
   },
   {
    "id": "mikazuki-italian-bandai",
@@ -177,7 +187,9 @@
    ],
    "lat": 37.917,
    "lng": 139.064,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mikazuki%20Italian%20Bandai%20%E3%81%BF%E3%81%8B%E3%81%A5%E3%81%8D%20%E4%B8%87%E4%BB%A3%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mikazuki%20Italian%20Bandai%20%E3%81%BF%E3%81%8B%E3%81%A5%E3%81%8D%20%E4%B8%87%E4%BB%A3%E5%BA%97",
+   "photo": "https://getnavi.jp/wp-content/uploads/2021/06/210601_reese_1-1-e1622608781250.jpg",
+   "photoSrc": "https://getnavi.jp/news/page/1023/"
   },
   {
    "id": "sushi-tokiwa",
@@ -206,7 +218,9 @@
    ],
    "lat": 37.918,
    "lng": 139.055,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sushi%20Tokiwa%20%E9%AE%A8%20%E7%99%BB%E5%96%9C%E5%92%8C"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sushi%20Tokiwa%20%E9%AE%A8%20%E7%99%BB%E5%96%9C%E5%92%8C",
+   "photo": "https://gs-files.spaia.jp/wp-content/uploads/SB_2508_G063_2.jpg",
+   "photoSrc": "https://spaia.jp/column/baseball/npb/32942"
   },
   {
    "id": "kyodai-sushi",
@@ -235,7 +249,9 @@
    ],
    "lat": 37.921,
    "lng": 139.052,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kyodai%20Sushi%20%E5%85%84%E5%BC%9F%E5%AF%BF%E3%81%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kyodai%20Sushi%20%E5%85%84%E5%BC%9F%E5%AF%BF%E3%81%97",
+   "photo": "https://otonano-shumatsu.com/wp-content/uploads/2026/01/2511_DSC_2098H-832x1250.jpg",
+   "photoSrc": "https://otonano-shumatsu.com/articles/527806"
   },
   {
    "id": "ikiya-ryotei",
@@ -264,7 +280,9 @@
    ],
    "lat": 37.923,
    "lng": 139.05,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ikiya%20Ryotei%20%E8%A1%8C%E5%BD%A2%E4%BA%AD"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ikiya%20Ryotei%20%E8%A1%8C%E5%BD%A2%E4%BA%AD",
+   "photo": "https://stat.ameba.jp/user_images/20250520/14/hitk0605/a5/55/j/o0640045215599251920.jpg",
+   "photoSrc": "https://stat.ameba.jp/user_images/20250520/14/hitk0605/a5/55/j/o0640045215599251920.jpg"
   },
   {
    "id": "bandai-bridge",
@@ -293,7 +311,9 @@
    ],
    "lat": 37.919,
    "lng": 139.057,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandai%20Bridge%20%E8%90%AC%E4%BB%A3%E6%A9%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandai%20Bridge%20%E8%90%AC%E4%BB%A3%E6%A9%8B",
+   "photo": "https://www.iroamly.com/images/2026-11/niigata-shinano-riverside-evening-supplement.webp",
+   "photoSrc": "https://www.iroamly.com/japan-travel/niigata-japan.html"
   },
   {
    "id": "minatopia-niigata-history-museum",
@@ -322,7 +342,9 @@
    ],
    "lat": 37.928,
    "lng": 139.056,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minatopia%20Niigata%20History%20Museum%20%E6%96%B0%E6%BD%9F%E5%B8%82%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%B4%E3%81%82"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minatopia%20Niigata%20History%20Museum%20%E6%96%B0%E6%BD%9F%E5%B8%82%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%B4%E3%81%82",
+   "photo": "https://niigata-kankou.or.jp/lsc/upfile/top/visual/0000/0011/11_1_l.webp",
+   "photoSrc": "https://niigata-kankou.or.jp/"
   },
   {
    "id": "northern-culture-museum",
@@ -351,7 +373,9 @@
    ],
    "lat": 37.8,
    "lng": 139.11,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Northern%20Culture%20Museum%20%E5%8C%97%E6%96%B9%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Northern%20Culture%20Museum%20%E5%8C%97%E6%96%B9%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "photo": "https://discover-niigata.com/wp-content/uploads/2026/02/04-584.webp",
+   "photoSrc": "https://discover-niigata.com/things-to-do/5559/"
   }
  ],
  "currentCount": 12,

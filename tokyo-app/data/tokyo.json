@@ -312,7 +312,9 @@
    ],
    "lat": 35.6585,
    "lng": 139.7023,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AB%E3%82%A4+%E6%9D%B1%E4%BA%AC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AB%E3%82%A4+%E6%9D%B1%E4%BA%AC",
+   "photo": "https://media.ticketsinjapan.com/wp-content/uploads/2026/12/img-shibuya-sky3.jpg",
+   "photoSrc": "https://www.ticketsinjapan.com/media/shibuya-sky/"
   },
   {
    "id": "teamlab-planets",
@@ -341,7 +343,9 @@
    ],
    "lat": 35.6488,
    "lng": 139.7895,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%84+TOKYO+%E6%9D%B1%E4%BA%AC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%84+TOKYO+%E6%9D%B1%E4%BA%AC",
+   "photo": "https://joy-n-crew.com/wp-content/uploads/2026/07/day-2-1-2.png",
+   "photoSrc": "https://joy-n-crew.com/trip/imperial-japan-tradition-beauty-modern-marvels/"
   },
   {
    "id": "teamlab-borderless",
@@ -370,7 +374,9 @@
    ],
    "lat": 35.6603,
    "lng": 139.7405,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C%E3%83%9C%E3%83%BC%E3%83%80%E3%83%AC%E3%82%B9+%E6%9D%B1%E4%BA%AC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C%E3%83%9C%E3%83%BC%E3%83%80%E3%83%AC%E3%82%B9+%E6%9D%B1%E4%BA%AC",
+   "photo": "https://stat.ameba.jp/user_images/20190130/22/asaka-jouhou/a5/48/j/o0590042014347803943.jpg?caw=800",
+   "photoSrc": "https://ameblo.jp/asaka-jouhou/entry-12436669321.html"
   }
  ],
  "currentCount": 12,

@@ -31,7 +31,9 @@
    ],
    "lat": 36.14,
    "lng": 137.259,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hida%20Beef%20Sushi%20Takayama%20%E9%A3%9B%E9%A8%A8%E7%89%9B%E3%81%AB%E3%81%8E%E3%82%8A%20%E9%AB%98%E5%B1%B1"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hida%20Beef%20Sushi%20Takayama%20%E9%A3%9B%E9%A8%A8%E7%89%9B%E3%81%AB%E3%81%8E%E3%82%8A%20%E9%AB%98%E5%B1%B1",
+   "photo": "https://www.machiya-inn-japan.com/takayama/wp-content/uploads/2026/09/46_%E9%A3%9B%E9%A8%A8%E7%89%9B4-1024x683.jpg",
+   "photoSrc": "https://www.machiya-inn-japan.com/takayama/ja/hida-beef/"
   },
   {
    "id": "kyoya-takayama",
@@ -59,7 +61,9 @@
    ],
    "lat": 36.141,
    "lng": 137.257,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kyoya%20Takayama%20%E4%BA%AC%E3%82%84%20%E9%AB%98%E5%B1%B1"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kyoya%20Takayama%20%E4%BA%AC%E3%82%84%20%E9%AB%98%E5%B1%B1",
+   "photo": "https://yattoruyo.jp/gifu/images/shop/370/%E2%91%A4%E9%A3%9B%E9%A8%A8%E7%89%9B%E3%81%84%E3%82%8D%E3%81%84%E3%82%8D%E7%89%9B%E9%81%93%E6%A5%BD%E5%AE%9A%E9%A3%9F%E3%80%80%EF%BC%93%EF%BC%90%EF%BC%90%EF%BC%90%E5%86%86.JPG",
+   "photoSrc": "https://yattoruyo.jp/gifu/detail/370/"
   },
   {
    "id": "suzuya-takayama",
@@ -87,7 +91,9 @@
    ],
    "lat": 36.14,
    "lng": 137.258,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Suzuya%20Takayama%20%E5%AF%BF%E3%80%85%E3%82%84%20%E9%AB%98%E5%B1%B1"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Suzuya%20Takayama%20%E5%AF%BF%E3%80%85%E3%82%84%20%E9%AB%98%E5%B1%B1",
+   "photo": "https://images.happycow.net/venues/1024/86/91/hcmp86913_1005538.jpeg",
+   "photoSrc": "https://www.HappyCow.net/reviews/suzuya-takayama-86913"
   },
   {
    "id": "takayama-ramen-tsuzumi",
@@ -115,7 +121,9 @@
    ],
    "lat": 36.143,
    "lng": 137.253,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsuzumi%20Ramen%20Takayama%20%E3%81%A4%E3%81%A5%E3%81%BF%E3%81%9D%E3%81%B0%20%E9%AB%98%E5%B1%B1"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsuzumi%20Ramen%20Takayama%20%E3%81%A4%E3%81%A5%E3%81%BF%E3%81%9D%E3%81%B0%20%E9%AB%98%E5%B1%B1",
+   "photo": "https://img01.jalannews.jp/img/2021/03/202103_tokai_4_019.jpg",
+   "photoSrc": "https://www.jalan.net/news/article/535080/2"
   },
   {
    "id": "menya-shirakawa",
@@ -143,7 +151,9 @@
    ],
    "lat": 36.141,
    "lng": 137.256,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Menya%20Shirakawa%20%E9%BA%BA%E5%B1%8B%E3%81%97%E3%82%89%E3%81%8B%E3%82%8F"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Menya%20Shirakawa%20%E9%BA%BA%E5%B1%8B%E3%81%97%E3%82%89%E3%81%8B%E3%82%8F",
+   "photo": "https://kumu2-web-service-resource.s3.amazonaws.com/home/post/pic/000001103652/1583821080_dhkrtBJV_thum_s.jpg",
+   "photoSrc": "http://gourmet.tsuku2.jp/shop/0000102952"
   },
   {
    "id": "hida-beef-maruaki",
@@ -171,7 +181,9 @@
    ],
    "lat": 36.144,
    "lng": 137.25,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruaki%20Hida%20Beef%20%E4%B8%B8%E6%98%8E%20%E9%AB%98%E5%B1%B1%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruaki%20Hida%20Beef%20%E4%B8%B8%E6%98%8E%20%E9%AB%98%E5%B1%B1%E5%BA%97",
+   "photo": "https://japonismo.com/wp-content/uploads/2015/04/maruaki-wagyu-hida-takayama-japonismo.jpg",
+   "photoSrc": "https://japonismo.com/blog/maruaki-comer-hida-takayama"
   },
   {
    "id": "shirakawa-go-soba",
@@ -199,7 +211,9 @@
    ],
    "lat": 36.257,
    "lng": 136.906,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shirakawa-go%20Soba%20%E7%99%BD%E5%B7%9D%E9%83%B7%20%E3%81%9D%E3%81%B0"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shirakawa-go%20Soba%20%E7%99%BD%E5%B7%9D%E9%83%B7%20%E3%81%9D%E3%81%B0",
+   "photo": "https://www.tandem-style.com/wp-content/uploads/2013/05/nippon-continent-04_02.jpg",
+   "photoSrc": "https://www.tandem-style.com/scene/2594/"
   },
   {
    "id": "gero-onsen-keichan",
@@ -227,7 +241,9 @@
    ],
    "lat": 35.806,
    "lng": 137.243,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gero%20Keichan%20Chicken%20%E4%B8%8B%E5%91%82%20%E3%81%91%E3%81%84%E3%81%A1%E3%82%83%E3%82%93"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gero%20Keichan%20Chicken%20%E4%B8%8B%E5%91%82%20%E3%81%91%E3%81%84%E3%81%A1%E3%82%83%E3%82%93",
+   "photo": "https://www.gerogle.jp/lsc/upfile/spot/0000/0005/5_1_m.jpg",
+   "photoSrc": "https://www.gerogle.jp/keichan"
   },
   {
    "id": "gero-onsen-hida-beef",
@@ -255,7 +271,9 @@
    ],
    "lat": 35.807,
    "lng": 137.244,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gero%20Hida%20Beef%20%E4%B8%8B%E5%91%82%20%E9%A3%9B%E9%A8%A8%E7%89%9B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gero%20Hida%20Beef%20%E4%B8%8B%E5%91%82%20%E9%A3%9B%E9%A8%A8%E7%89%9B",
+   "photo": "https://gero.kkr.or.jp/dishes/plan/upload/8936f9326535350ee433ee28d77b7f66.jpg",
+   "photoSrc": "https://gero.kkr.or.jp/"
   },
   {
    "id": "shirakawa-go-village",
@@ -283,7 +301,9 @@
    ],
    "lat": 36.257,
    "lng": 136.906,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shirakawa-go%20Gassho%20Village%20%E7%99%BD%E5%B7%9D%E9%83%B7%20%E5%90%88%E6%8E%8C%E9%80%A0%E3%82%8A%E9%9B%86%E8%90%BD"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shirakawa-go%20Gassho%20Village%20%E7%99%BD%E5%B7%9D%E9%83%B7%20%E5%90%88%E6%8E%8C%E9%80%A0%E3%82%8A%E9%9B%86%E8%90%BD",
+   "photo": "https://images.thejapantraveler.com/wp-content/uploads/nagoya-2026-hida-takayama-shirakawa-go-light-up-winter-tour-8.jpg",
+   "photoSrc": "https://thejapantraveler.com/nagoya-2026-hida-takayama-shirakawa-go-light-up-winter-tour-2/"
   },
   {
    "id": "takayama-old-town",
@@ -311,7 +331,9 @@
    ],
    "lat": 36.14,
    "lng": 137.259,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Takayama%20Old%20Town%20Sanmachi%20%E9%AB%98%E5%B1%B1%20%E5%8F%A4%E3%81%84%E7%94%BA%E4%B8%A6%E3%81%BF%20%E4%B8%89%E7%94%BA"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Takayama%20Old%20Town%20Sanmachi%20%E9%AB%98%E5%B1%B1%20%E5%8F%A4%E3%81%84%E7%94%BA%E4%B8%A6%E3%81%BF%20%E4%B8%89%E7%94%BA",
+   "photo": "https://cdn.jeepe.jp/uploads/public_image/image/902/normal_webp_aea04c69-02d5-4d6a-a4f9-ecfb7890b7ab.webp",
+   "photoSrc": "https://www.jeepe.jp/en/articles/takayama-furui-machinami-guide-1170"
   },
   {
    "id": "takayama-jinya",
@@ -339,7 +361,9 @@
    ],
    "lat": 36.139,
    "lng": 137.258,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Takayama%20Jinya%20%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Takayama%20Jinya%20%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B",
+   "photo": "https://www2.travel168.com.tw/travel/images/view_images/VJPNQQF006/VJPNQQF006-1.jpg",
+   "photoSrc": "https://www.travel168.com.tw/TripIntroductionAgent?TripNo=A20191016000004&Date=2023/11/29&type=CI&Gno=FY231129GO"
   }
  ],
  "currentCount": 12,

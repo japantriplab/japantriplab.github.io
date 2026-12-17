@@ -31,7 +31,9 @@
    ],
    "lat": 35.923,
    "lng": 139.484,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ichinoya%20Kawagoe%20%E3%81%84%E3%81%A1%E3%81%AE%E3%82%84%20%E5%B7%9D%E8%B6%8A"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ichinoya%20Kawagoe%20%E3%81%84%E3%81%A1%E3%81%AE%E3%82%84%20%E5%B7%9D%E8%B6%8A",
+   "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqlQhT3yrmNjbXT_AoxtyXo5i1XVtIZtMNIy8VgKhdJLPRwZ_A3z6qA11AEbZ9hyphenhyphenGROasCsWK1dKofjoFqDmeJ_GTLWQJ88tGd3Ynf-odPf3jxngYY8cZ87KnovuBZ1kBBswVfWPfRHI8/s1600/DSC00967.JPG",
+   "photoSrc": "https://www.100sunday.com/2012/04/blog-post_09.html"
   },
   {
    "id": "ogakiku-kawagoe",
@@ -59,7 +61,9 @@
    ],
    "lat": 35.922,
    "lng": 139.483,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ogakiku%20Kawagoe%20%E5%B0%8F%E5%B7%9D%E8%8F%8A"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ogakiku%20Kawagoe%20%E5%B0%8F%E5%B7%9D%E8%8F%8A",
+   "photo": "https://cheapcdn.sgp1.cdn.digitaloceanspaces.com/dont-go-there/gosom/fc80a6b4035983b0b239dea571210657.jpg",
+   "photoSrc": "https://www.dontgothere.space/ko/area/kawagoe"
   },
   {
    "id": "kawagoe-sweet-potato",
@@ -87,7 +91,9 @@
    ],
    "lat": 35.924,
    "lng": 139.482,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kawagoe%20Sweet%20Potato%20Sweets%20%E5%B7%9D%E8%B6%8A%E3%81%84%E3%82%82%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%84"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kawagoe%20Sweet%20Potato%20Sweets%20%E5%B7%9D%E8%B6%8A%E3%81%84%E3%82%82%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%84",
+   "photo": "https://japandeluxetours.com/uploads/2022/02/20220202103945_61facff168d69.jpg",
+   "photoSrc": "https://japandeluxetours.com/destinations/kawagoe-saitama"
   },
   {
    "id": "kawagoe-coedo-beer",
@@ -115,7 +121,9 @@
    ],
    "lat": 35.91,
    "lng": 139.48,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=COEDO%20Brewery%20Taproom%20%E3%82%B3%E3%82%A8%E3%83%89%E3%83%96%E3%83%AB%E3%83%AF%E3%83%AA%E3%83%BC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=COEDO%20Brewery%20Taproom%20%E3%82%B3%E3%82%A8%E3%83%89%E3%83%96%E3%83%AB%E3%83%AF%E3%83%AA%E3%83%BC",
+   "photo": "https://img3.boatcdn.com/media/9d280137-0545-5e33-890a-9d8831d084a9",
+   "photoSrc": "https://img3.boatcdn.com/media/9d280137-0545-5e33-890a-9d8831d084a9"
   },
   {
    "id": "waraji-katsudon-chichibu",
@@ -143,7 +151,9 @@
    ],
    "lat": 35.99,
    "lng": 139.085,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Waraji%20Katsudon%20Chichibu%20%E3%82%8F%E3%82%89%E3%81%98%E3%82%AB%E3%83%84%E4%B8%BC%20%E7%A7%A9%E7%88%B6"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Waraji%20Katsudon%20Chichibu%20%E3%82%8F%E3%82%89%E3%81%98%E3%82%AB%E3%83%84%E4%B8%BC%20%E7%A7%A9%E7%88%B6",
+   "photo": "https://resources.matcha-jp.com/resize/720x2000/2024/10/25-205163.webp",
+   "photoSrc": "https://locally.matcha-jp.com/jp/20854"
   },
   {
    "id": "yasudaya-chichibu",
@@ -171,7 +181,9 @@
    ],
    "lat": 35.991,
    "lng": 139.086,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yasudaya%20Chichibu%20%E5%AE%89%E7%94%B0%E5%B1%8B%20%E7%A7%A9%E7%88%B6%E5%BA%97"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yasudaya%20Chichibu%20%E5%AE%89%E7%94%B0%E5%B1%8B%20%E7%A7%A9%E7%88%B6%E5%BA%97",
+   "photo": "https://www.resort-glamping.com/wp-content/uploads/2025/02/yasudaya01.jpg",
+   "photoSrc": "https://en.resort-glamping.com/article/chichibu/"
   },
   {
    "id": "chichibu-soba",
@@ -199,7 +211,9 @@
    ],
    "lat": 35.989,
    "lng": 139.084,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chichibu%20Soba%20%E7%A7%A9%E7%88%B6%E3%81%9D%E3%81%B0"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chichibu%20Soba%20%E7%A7%A9%E7%88%B6%E3%81%9D%E3%81%B0",
+   "photo": "https://cu-posta.jp/wp-content/uploads/2026/09/IMG_8185-scaled.jpeg",
+   "photoSrc": "https://cu-posta.jp/blog/37219/"
   },
   {
    "id": "miso-potato-chichibu",
@@ -227,7 +241,9 @@
    ],
    "lat": 35.99,
    "lng": 139.087,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Miso%20Potato%20Chichibu%20%E3%81%BF%E3%81%9D%E3%83%9D%E3%83%86%E3%83%88%20%E7%A7%A9%E7%88%B6"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Miso%20Potato%20Chichibu%20%E3%81%BF%E3%81%9D%E3%83%9D%E3%83%86%E3%83%88%20%E7%A7%A9%E7%88%B6",
+   "photo": "https://cancam.jp/wp-content/uploads/2025/04/23/e924b47fb70df39941eb7ab022224fe7-e1745388095213.jpg",
+   "photoSrc": "https://cancam.jp/archives/1604078"
   },
   {
    "id": "chichibu-hormone",
@@ -255,7 +271,9 @@
    ],
    "lat": 35.995,
    "lng": 139.09,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chichibu%20Hormone%20Yakiniku%20%E7%A7%A9%E7%88%B6%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3%E7%84%BC%E8%82%89"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chichibu%20Hormone%20Yakiniku%20%E7%A7%A9%E7%88%B6%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3%E7%84%BC%E8%82%89",
+   "photo": "https://lh3.googleusercontent.com/p/AF1QipMs0_bssScL_-GzvSV408pNPzgIzULCDvejwFIY=s1600-w800-k-no",
+   "photoSrc": "https://gurucomi.net/?id=2487012"
   },
   {
    "id": "kawagoe-kurazukuri",
@@ -284,7 +302,9 @@
    ],
    "lat": 35.923,
    "lng": 139.482,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kawagoe%20Kurazukuri%20Street%20%E5%B7%9D%E8%B6%8A%E8%94%B5%E9%80%A0%E3%82%8A%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kawagoe%20Kurazukuri%20Street%20%E5%B7%9D%E8%B6%8A%E8%94%B5%E9%80%A0%E3%82%8A%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF",
+   "photo": "https://kawagoe-purin.com/wp-content/themes/kawagoe-purin/assets/images/hero/top_img_01_sp.jpg",
+   "photoSrc": "https://kawagoe-purin.com/"
   },
   {
    "id": "toki-no-kane",
@@ -312,7 +332,9 @@
    ],
    "lat": 35.924,
    "lng": 139.483,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Toki-no-Kane%20Bell%20Tower%20%E6%99%82%E3%81%AE%E9%90%98"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Toki-no-Kane%20Bell%20Tower%20%E6%99%82%E3%81%AE%E9%90%98",
+   "photo": "https://pathfinders-travel.com/wp-content/uploads/2026/07/saitama-japan-things-to-do-toki-no-kane-bell-tower.jpg",
+   "photoSrc": "https://pathfinders-travel.com/saitama-japan-kawagoe-little-edo/"
   },
   {
    "id": "kitain-temple",
@@ -340,7 +362,9 @@
    ],
    "lat": 35.918,
    "lng": 139.485,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kita-in%20Temple%20Kawagoe%20%E5%96%9C%E5%A4%9A%E9%99%A2"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kita-in%20Temple%20Kawagoe%20%E5%96%9C%E5%A4%9A%E9%99%A2",
+   "photo": "https://img.poibank.com/proxy/aHR0cHM6Ly9hc3NldHMuZnVubGlkYXkuY29tL2V2ZW50L3NhaXRhbWEvMzU1ODAwNDQ4OTI2MzY5ODE4MV83MjI5MzEzODMzNS5qcGVn",
+   "photoSrc": "https://lihi.cc/YJ13A"
   }
  ],
  "currentCount": 12,

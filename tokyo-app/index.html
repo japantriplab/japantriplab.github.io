@@ -172,6 +172,16 @@ details.fold .sub{color:var(--mut);font-size:14px}
 .pack-upsell p{margin:0 0 10px;font-size:14px;color:var(--mut)}
 .hidden{display:none!important}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;z-index:50;display:none;max-width:90vw;text-align:center}
+#sheet-close{position:sticky;top:0;margin-left:auto;display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:16px;font-weight:800;cursor:pointer;z-index:5;box-shadow:0 1px 4px rgba(0,0,0,.14);font-family:inherit}
+.sheet-back{width:100%;padding:12px;margin-top:14px;font-size:14px}
+.pickerbtn{width:100%;margin:2px 0 8px;padding:13px;border:2px solid var(--ink);border-radius:12px;background:#fff;font-size:15px;font-weight:800;color:var(--ink);cursor:pointer;font-family:inherit}
+.pickerbtn:active{background:#eee}
+.days-picker{padding:10px 12px;border-radius:999px;border:1px solid #ccc;background:#fff;font-size:15px;font-family:inherit;color:var(--ink);cursor:pointer;max-width:100%}
+.days-picker.sel{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pref-row .prow-state{margin-left:auto;flex:none;font-weight:800;font-size:13px;color:var(--mut);white-space:nowrap}
+.pref-row.added{border-color:var(--red);background:#fff5f5}
+.pref-row.added .prow-state{color:var(--red-d)}
+.pref-row .grow{flex:1;min-width:0}
 </style>
 </head>
 <body>
@@ -203,6 +213,7 @@ details.fold .sub{color:var(--mut);font-size:14px}
    Codes are delivered automatically via Gumroad after purchase.
    ============================================================ */
 const FREE_LIMIT = 12;
+const MAX_DAYS = 14;
 const FREE_PREFECTURES = new Set(["hokkaido", "tokyo", "okinawa", "kyoto"]);
 const GUMROAD_PACK_URL = "https://seisaku3.gumroad.com/l/tokyo-bundle";
 const PHONE_BOOKING_URL = "https://seisaku3.gumroad.com/l/japan-restaurant-phone-booking";
@@ -605,6 +616,8 @@ try {
   if (!Array.isArray(W.cities) || !W.cities.length) W.cities = W.pref ? [W.pref] : [];
   const h = location.hash.slice(1);
   if (h) { const q = new URLSearchParams(h); const ct = (q.get("ct") || q.get("p") || "").split(",").filter(Boolean); if (ct.length) { W.cities = ct; W.pref = ct[0]; W.start = q.get("s") || W.start; W.days = Number(q.get("d") || 2); const dp = (q.get("dp") || "").split(",").filter(Boolean); if (dp.length) { W.dayPrefs = dp; W.days = dp.length; W.pref = dp[0]; W.cities = [...new Set(dp)]; W.assignedSig = "hash"; } } }
+  if (!(W.days >= 1)) W.days = 2;
+  if (W.days > MAX_DAYS) { W.days = MAX_DAYS; if (Array.isArray(W.dayPrefs)) W.dayPrefs = W.dayPrefs.slice(0, MAX_DAYS); }
 } catch(e) {}
 function saveW() { try { localStorage.setItem(LS.wiz, JSON.stringify({ pref: W.pref, cities: W.cities || [], dayPrefs: W.dayPrefs || [], assignedSig: W.assignedSig || null, start: W.start, days: W.days, picks: W.picks || [], planEdit: W.planEdit || null })); } catch(e) {} }
 /* ---------- per-day prefectures ---------- */
@@ -866,6 +879,77 @@ function cityCard(slug) {
     '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">100 spots · ' + esc(region) + '</small></span>' +
     '<span class="price-tag">$12</span><span class="lock-tag">🔒 Pack</span></button>';
 }
+/* ---------- prefecture picker: searchable list of all 47 ---------- */
+function prefRowHtml(slug) {
+  const meta = prefMeta[slug] || { name: slug };
+  const added = (W.cities || []).includes(slug);
+  let sub, state, attr;
+  if (prefLoaded(slug)) {
+    if (FREE_PREFECTURES.has(slug) && !prefPackUnlocked(slug)) {
+      const n = poolFor(slug).filter((s) => s._free).length || FREE_LIMIT;
+      sub = n + " spots free · full pack of 100 — $12";
+    } else {
+      sub = poolFor(slug).length + " spots — open ✓";
+    }
+    state = added ? "✓ Added" : "＋ Add";
+    attr = 'data-prow="' + slug + '"';
+  } else {
+    const region = (ALL_PREFS.find(([s]) => s === slug) || [])[3] || "";
+    sub = "100 spots · " + region + " — locked pack";
+    state = "🔒 $12";
+    attr = 'data-plock="' + slug + '"';
+  }
+  return '<button type="button" class="alt pref-row' + (added ? " added" : "") + '" ' + attr + '><span class="grow"><span class="nm">' + esc(meta.name) + (meta.nameJa ? ' <span style="color:var(--mut);font-weight:600;font-size:13px">' + esc(meta.nameJa) + "</span>" : "") + '</span><br><span class="meta">' + esc(sub) + '</span></span><span class="prow-state">' + state + "</span></button>";
+}
+function updatePrefCount() {
+  const el = $("pref-count");
+  if (!el) return;
+  const names = (W.cities || []).map((s) => (prefMeta[s] || {}).name || s);
+  el.innerHTML = names.length ? "<strong>" + names.length + (names.length === 1 ? " prefecture" : " prefectures") + " in your trip:</strong> " + esc(names.join(", ")) : "No prefectures yet — tap the ones you want to visit.";
+}
+function renderPrefRows() {
+  const q = ($("pref-q").value || "").trim().toLowerCase();
+  const groups = [];
+  for (const [slug, name, ja, region] of ALL_PREFS) {
+    if (q && !(name.toLowerCase().includes(q) || ja.includes(q) || region.toLowerCase().includes(q))) continue;
+    if (!groups.length || groups[groups.length - 1][0] !== region) groups.push([region, []]);
+    groups[groups.length - 1][1].push(slug);
+  }
+  $("pref-rows").innerHTML = groups.length
+    ? groups.map(([region, slugs]) => '<div class="change-sec">' + esc(region) + "</div>" + slugs.map(prefRowHtml).join("")).join("")
+    : '<p class="sub">No prefectures match that search.</p>';
+  document.querySelectorAll("[data-prow]").forEach((b) => b.addEventListener("click", () => {
+    const slug = b.dataset.prow;
+    if (!Array.isArray(W.cities)) W.cities = [];
+    if (W.cities.includes(slug)) W.cities = W.cities.filter((s) => s !== slug);
+    else W.cities.push(slug);
+    W.pref = W.cities[0] || "";
+    W.assignedSig = null;
+    saveW();
+    const added = W.cities.includes(slug);
+    b.classList.toggle("added", added);
+    const st = b.querySelector(".prow-state");
+    if (st) st.textContent = added ? "✓ Added" : "＋ Add";
+    document.querySelectorAll('#app [data-pref="' + slug + '"]').forEach((c) => c.classList.toggle("sel", added));
+    updatePrefCount();
+  }));
+  document.querySelectorAll("[data-plock]").forEach((b) => b.addEventListener("click", () => openUnlockSheet("pref", b.dataset.plock)));
+  updatePrefCount();
+}
+function openPrefPicker() {
+  track("pref_picker_open");
+  sheetCloseHook = () => { if (W.step === 1) renderStep1(); };
+  openSheet(
+    '<h2>Pick your prefectures</h2>' +
+    '<p class="sub">All 47 prefectures, grouped by region. Tap to add or remove — pick as many as you like, then tap Done. 🔒 prefectures open with their pack ($12) — tap one to see how.</p>' +
+    '<input type="search" id="pref-q" class="pick-search" placeholder="Search — e.g. Osaka, Kyoto, Hokkaido…" autocomplete="off" aria-label="Search prefectures">' +
+    '<div id="pref-rows"></div>' +
+    '<p class="echo" id="pref-count"></p>' +
+    '<button type="button" class="btn call" id="pref-done" style="width:100%;padding:13px;font-size:15px">Done</button>');
+  renderPrefRows();
+  $("pref-q").addEventListener("input", renderPrefRows);
+  $("pref-done").addEventListener("click", closeSheet);
+}
 function renderStep1() {
   setStep(1);
   const orderedSlugs = PREF_ORDER.concat(ALL_PREFS.map(([s]) => s).filter((s) => !PREF_ORDER.includes(s)));
@@ -875,8 +959,13 @@ function renderStep1() {
     '<div class="step-label">1 · First day there</div>' +
     '<input type="date" id="start-date" value="' + esc(W.start) + '" min="' + todayJST() + '">' +
     '<div class="step-label">2 · How many days?</div><div class="chips" id="day-chips">' +
-    [1,2,3,4,5].map((n) => '<button type="button" class="chip' + (W.days === n ? " sel" : "") + '" data-days="' + n + '">' + n + (n === 1 ? " day" : " days") + '</button>').join("") + '</div>' +
-    '<div class="step-label">3 · Which cities? — tap all you want to visit</div><div class="pref-scroll">' + orderedSlugs.map(cityCard).join("") + '</div>' +
+    [1,2,3,4,5].map((n) => '<button type="button" class="chip' + (W.days === n ? " sel" : "") + '" data-days="' + n + '">' + n + (n === 1 ? " day" : " days") + '</button>').join("") +
+    '<select id="days-picker" class="days-picker' + (W.days > 5 ? " sel" : "") + '" aria-label="Choose 6 to ' + MAX_DAYS + ' days">' +
+    '<option value=""' + (W.days <= 5 ? " selected" : "") + '>6–' + MAX_DAYS + ' days ▾</option>' +
+    [6,7,8,9,10,11,12,13,14].map((n) => '<option value="' + n + '"' + (W.days === n ? " selected" : "") + '>' + n + ' days</option>').join("") + '</select></div>' +
+    '<div class="step-label">3 · Which cities? — tap all you want to visit</div>' +
+    '<button type="button" class="pickerbtn" id="open-pref-picker">🗾 Pick prefectures from the full list — all 47, with search</button>' +
+    '<div class="pref-scroll">' + orderedSlugs.map(cityCard).join("") + '</div>' +
     '<p class="pref-hint">Swipe → all 47 prefectures. Tap a city to add it, tap again to remove it — pick as many as you like. The 4 free ones show ' + FREE_LIMIT + ' spots each, and every prefecture (free ones included) has a full pack of <strong>100 spots</strong> ($12 each) that unlocks all of them. 🔒 = paid pack: tap it to see how to unlock.</p>' +
     '<button type="button" class="autobtn" id="rec-cities">✨ Recommend cities for me</button>' +
     '<p class="pref-hint">Not sure where to go? For a ' + W.days + '-day trip we recommend the classic route — the must-see cities first, in an order that makes sense on the map.</p>' +
@@ -907,8 +996,21 @@ function renderStep1() {
     W.assignedSig = null;
     saveW();
     document.querySelectorAll("[data-days]").forEach((x) => x.classList.toggle("sel", x === b));
+    const dpk = $("days-picker");
+    if (dpk) { dpk.value = ""; dpk.classList.remove("sel"); }
     echo();
   }));
+  $("days-picker").addEventListener("change", (e) => {
+    const v = Number(e.target.value);
+    if (v >= 6 && v <= MAX_DAYS) {
+      W.days = v;
+      W.assignedSig = null;
+      saveW();
+      track("days_picker");
+      renderStep1();
+    }
+  });
+  $("open-pref-picker").addEventListener("click", () => openPrefPicker());
   $("rec-cities").addEventListener("click", () => {
     const rec = recommendCities();
     if (!rec.length) { toast("No prefectures are open yet — unlock a pack first"); return; }
@@ -1184,9 +1286,23 @@ function openSpotDetail(key) {
 }
 
 /* ---------- bottom sheet ---------- */
-function openSheet(html) { $("sheet").innerHTML = html; $("sheet-wrap").classList.add("open"); $("sheet-wrap").setAttribute("aria-hidden", "false"); }
-function closeSheet() { $("sheet-wrap").classList.remove("open"); $("sheet-wrap").setAttribute("aria-hidden", "true"); }
+let sheetCloseHook = null;
+function openSheet(html) {
+  $("sheet").innerHTML = '<button type="button" id="sheet-close" aria-label="Close and go back">✕</button>' + html;
+  $("sheet-wrap").classList.add("open");
+  $("sheet-wrap").setAttribute("aria-hidden", "false");
+  $("sheet").scrollTop = 0;
+  $("sheet-close").addEventListener("click", closeSheet);
+}
+function closeSheet() {
+  if (!$("sheet-wrap").classList.contains("open")) return;
+  $("sheet-wrap").classList.remove("open");
+  $("sheet-wrap").setAttribute("aria-hidden", "true");
+  const hook = sheetCloseHook; sheetCloseHook = null;
+  if (hook) hook();
+}
 $("sheet-bg").addEventListener("click", closeSheet);
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeSheet(); });
 /* ---------- change sheet: ONE place to swap a spot for another shop ----------
    (Replaces the old Swap + Choose pair, which users found confusing:
     recommended swaps on top, then every other shop, searchable/filterable.) */
@@ -1419,7 +1535,8 @@ function openUnlockSheet(scope, slugOpt) {
     '<div class="unlock-row"><input type="text" id="unlock-code" placeholder="Enter unlock code" autocomplete="off" aria-label="Unlock code">' +
     '<button class="btn call" type="button" id="unlock-btn">Unlock</button></div>' +
     '<div class="msg" id="unlock-msg" role="status"></div>' +
-    '<p class="sub">Codes stay saved on this device only.</p>');
+    '<p class="sub">Codes stay saved on this device only.</p>' +
+    '<button type="button" class="btn sheet-back" id="unlock-back">← Back — keep looking around (no charge)</button>');
   const go = async () => {
     const msg = $("unlock-msg"), btn = $("unlock-btn");
     btn.disabled = true; msg.className = "msg"; msg.textContent = "Checking your code…";
@@ -1434,6 +1551,7 @@ function openUnlockSheet(scope, slugOpt) {
   };
   $("unlock-btn").addEventListener("click", go);
   $("unlock-code").addEventListener("keydown", (e) => { if (e.key === "Enter") go(); });
+  $("unlock-back").addEventListener("click", closeSheet);
 }
 
 /* ---------- boot ---------- */

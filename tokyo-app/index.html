@@ -26,6 +26,9 @@ h1{font-size:25px;line-height:1.2;margin:2px 0 6px;letter-spacing:-.01em}
 .pref-card{position:relative;height:118px;border-radius:16px;color:#fff;font-weight:800;font-size:19px;display:flex;align-items:flex-end;padding:12px;border:3px solid transparent;background:#666 center/cover;cursor:pointer;text-align:left;width:100%;font-family:inherit;text-shadow:0 1px 4px rgba(0,0,0,.6)}
 .pref-card small{display:block;font-weight:600;font-size:12px;opacity:.95}
 .pref-card.sel{border-color:var(--red)}
+.pref-card .sel-tag{display:none;position:absolute;top:34px;right:8px;background:#fff;color:var(--red-d);font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:999px;text-shadow:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.pref-card.sel .sel-tag{display:block}
+.backbtn{margin-bottom:10px}
 .pref-card .free-tag{position:absolute;top:8px;right:8px;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;text-shadow:none}
 input[type=date]{font-size:17px;padding:12px;border-radius:12px;border:1px solid #ccc;width:100%;background:#fff;color:var(--ink);font-family:inherit}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0}
@@ -175,7 +178,7 @@ details.fold .sub{color:var(--mut);font-size:14px}
 <header>
   <div class="logo">Japan Trip <span>Lab</span></div>
   <button id="edit-dates" type="button">✎ Dates</button>
-  <div class="dots" id="dots"><div class="dot on"></div><div class="dot"></div></div>
+  <div class="dots" id="dots"><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div>
 </header>
 <main id="app"></main>
 <div id="sheet-wrap" aria-hidden="true">
@@ -190,7 +193,7 @@ details.fold .sub{color:var(--mut);font-size:14px}
 "use strict";
 /* ============================================================
    Japan Trip Lab — Pick. Plan. Go. (v4: 3-step wizard)
-   Flow: 1) Where & when  2) What you like  3) Your plan.
+   Flow: 1) Dates & cities (multi-select)  2) Which city each day  3) Choose shops -> your plan.
    Trip dates drive everything: spots are assigned to real days,
    closed days are avoided, and every reservation gets a concrete
    "Book by <date>" from leadDays / opensRule.
@@ -332,6 +335,7 @@ function normalizePack(data, imported) {
     const s = { ...raw };
     s._key = slug + ":" + String(s.id);
     s._pref = slug; s._prefName = name;
+    s._rank = i;
     s._free = FREE_PREFECTURES.has(slug) && i < FREE_LIMIT && !imported;
     s._cuisines = spotCuisines(s);
     s._closed = closedWeekdays(s);
@@ -484,15 +488,42 @@ function driveInfo(a, b) {
 }
 function dayDriveMin(spots) { let t = 0; for (let i = 1; i < spots.length; i++) { const d = driveInfo(spots[i - 1], spots[i]); if (d) t += d.min; } return t; }
 function fmtMins(min) { if (min < 60) return min + " min"; const h = Math.floor(min / 60), m = min % 60; return m ? h + " h " + m + " min" : h + " h"; }
-function scoreSpot(spot, wanted) {
-  let s = 0;
-  spot._cuisines.forEach((c) => { if (wanted.has(c)) s += 3; });
-  if ((spot.reservation || {}).level === "required") s += 1;
-  if (spot.cat === "sight") s += 0.5;
+/* ---------- recommendation engine (おすすめ) ----------
+   "Recommend" here never means random. A spot's score comes from:
+   - its editorial rank inside its prefecture pack (the packs are
+     curated best-first, so rank 0 is that prefecture's signature pick),
+   - booking level (must-book / book-ahead places are the famous ones),
+   - sights get a small boost so a day is not only restaurants.
+   On top of the score, selection is diversity-aware: the same kind of
+   food twice in one day, or stop after stop in the same area, is
+   penalised — a recommended day reads like a plan a local friend
+   would make, not a shuffled list. Closed days are always avoided. */
+function recoScore(spot) {
+  let s = Math.max(0, 60 - (spot._rank || 0) * 3);
+  const lvl = (spot.reservation || {}).level || "none";
+  if (lvl === "required") s += 25;
+  else if (lvl === "recommended") s += 12;
+  if (spot.cat === "sight") s += 6;
   return s;
 }
+function primaryCuisine(spot) {
+  if (spot.cat === "sight") return "sight";
+  return (spot._cuisines && spot._cuisines[0]) || spot.cat || "food";
+}
+/* The single best next spot for a day that already has `chosen`. */
+function diverseNext(chosen, rest) {
+  let best = null, bs = -Infinity;
+  for (const s of rest) {
+    let sc = recoScore(s);
+    const pc = primaryCuisine(s);
+    sc -= chosen.filter((c) => primaryCuisine(c) === pc).length * 20;
+    const a = areaOf(s);
+    if (a) sc -= chosen.filter((c) => areaOf(c) === a).length * 8;
+    if (sc > bs) { bs = sc; best = s; }
+  }
+  return best;
+}
 function buildPlan(state) {
-  const wanted = new Set(state.cuisines);
   const notes = [];
   const days = [];
   const used = new Set();
@@ -507,17 +538,27 @@ function buildPlan(state) {
     const slug = dayPref(d);
     const pool = poolFor(slug);
     const wd = parseD(date).getUTCDay();
-    const cand = pool.filter((s) => !used.has(s._key))
-      .map((s) => ({ s, sc: scoreSpot(s, wanted) + (pickSet.has(s._key) ? 10000 - (pickOrder.get(s._key) || 0) : 0) }))
-      .sort((a, b) => b.sc - a.sc).map((x) => x.s);
-    for (const spot of cand) {
-      if (perDay[d].length >= 3) break;
-      if (spot._closed.has(wd)) continue;
-      if (dayMin[d] + (spot.durationMin || 60) > 450 && perDay[d].length >= 2) continue;
+    const cand = pool.filter((s) => !used.has(s._key));
+    const tryAdd = (spot) => {
+      if (perDay[d].length >= 3) return false;
+      if (spot._closed.has(wd)) return false;
+      if (dayMin[d] + (spot.durationMin || 60) > 450 && perDay[d].length >= 2) return false;
       perDay[d].push(spot); dayMin[d] += (spot.durationMin || 60); used.add(spot._key);
+      return true;
+    };
+    // 1) the user's own picks for this prefecture, in the order they picked them
+    cand.filter((s) => pickSet.has(s._key))
+      .sort((a, b) => (pickOrder.get(a._key) || 0) - (pickOrder.get(b._key) || 0))
+      .forEach(tryAdd);
+    // 2) fill the rest with our recommended combination for that day
+    while (perDay[d].length < 3) {
+      const rest = cand.filter((s) => !used.has(s._key) && !s._closed.has(wd));
+      if (!rest.length) break;
+      if (!tryAdd(diverseNext(perDay[d], rest))) break;
     }
-    const blockedTop = cand.find((s) => !used.has(s._key) && s._closed.has(wd) && scoreSpot(s, wanted) >= 3);
-    if (blockedTop && notes.length < 3) notes.push(esc(blockedTop.name) + " is closed on " + WD[wd] + "s — left out of Day " + (d + 1) + ".");
+    const blockedTop = cand.filter((s) => !used.has(s._key) && s._closed.has(wd))
+      .sort((a, b) => recoScore(b) - recoScore(a))[0];
+    if (blockedTop && recoScore(blockedTop) >= 50 && notes.length < 3) notes.push(esc(blockedTop.name) + " is closed on " + WD[wd] + "s — left out of Day " + (d + 1) + ".");
   });
   // route order within each day: nearest-neighbour from the first spot
   dates.forEach((date, d) => {
@@ -556,14 +597,16 @@ function mapsUrl(day) {
 }
 
 /* ---------- wizard state ---------- */
-let W = { step: 1, pref: "", dayPrefs: [], start: addDays(todayJST(), 28), days: 2, cuisines: [], picks: [], plan: null, swaps: {} };
+let W = { step: 1, pref: "", cities: [], dayPrefs: [], assignedSig: null, start: addDays(todayJST(), 28), days: 2, picks: [], plan: null, swaps: {} };
 try {
   const saved = JSON.parse(localStorage.getItem(LS.wiz) || "null");
-  if (saved && saved.pref) W = { ...W, ...saved, step: 1, plan: null };
+  if (saved && (saved.pref || (saved.cities || []).length)) W = { ...W, ...saved, step: 1, plan: null };
+  delete W.cuisines;
+  if (!Array.isArray(W.cities) || !W.cities.length) W.cities = W.pref ? [W.pref] : [];
   const h = location.hash.slice(1);
-  if (h) { const q = new URLSearchParams(h); if (q.get("p")) { W.pref = q.get("p"); W.start = q.get("s") || W.start; W.days = Number(q.get("d") || 2); W.cuisines = (q.get("c") || "").split(",").filter(Boolean); const dp = (q.get("dp") || "").split(",").filter(Boolean); if (dp.length) { W.dayPrefs = dp; W.days = dp.length; W.pref = dp[0]; } } }
+  if (h) { const q = new URLSearchParams(h); const ct = (q.get("ct") || q.get("p") || "").split(",").filter(Boolean); if (ct.length) { W.cities = ct; W.pref = ct[0]; W.start = q.get("s") || W.start; W.days = Number(q.get("d") || 2); const dp = (q.get("dp") || "").split(",").filter(Boolean); if (dp.length) { W.dayPrefs = dp; W.days = dp.length; W.pref = dp[0]; W.cities = [...new Set(dp)]; W.assignedSig = "hash"; } } }
 } catch(e) {}
-function saveW() { try { localStorage.setItem(LS.wiz, JSON.stringify({ pref: W.pref, dayPrefs: W.dayPrefs || [], start: W.start, days: W.days, cuisines: W.cuisines, picks: W.picks || [], planEdit: W.planEdit || null })); } catch(e) {} }
+function saveW() { try { localStorage.setItem(LS.wiz, JSON.stringify({ pref: W.pref, cities: W.cities || [], dayPrefs: W.dayPrefs || [], assignedSig: W.assignedSig || null, start: W.start, days: W.days, picks: W.picks || [], planEdit: W.planEdit || null })); } catch(e) {} }
 /* ---------- per-day prefectures ---------- */
 function availablePrefs() {
   const out = [];
@@ -574,56 +617,94 @@ function availablePrefs() {
 function dayPref(i) { return (Array.isArray(W.dayPrefs) && W.dayPrefs[i]) || W.pref || ""; }
 function syncDayPrefs() {
   if (!Array.isArray(W.dayPrefs)) W.dayPrefs = [];
-  if (!W.pref && !W.dayPrefs.length) return; // nothing picked yet — leave empty
-  const av = availablePrefs();
-  const def = W.pref || av[0] || "";
-  for (let i = 0; i < W.days; i++) {
-    if (!W.dayPrefs[i] || !poolFor(W.dayPrefs[i]).length) W.dayPrefs[i] = (i > 0 && W.dayPrefs[i - 1]) || def;
-  }
+  const cities = validCities();
+  if (!cities.length) { W.dayPrefs = []; return; }
   W.dayPrefs.length = W.days;
+  for (let i = 0; i < W.days; i++) {
+    if (!cities.includes(W.dayPrefs[i])) W.dayPrefs[i] = cities[0];
+  }
   if (W.dayPrefs[0]) W.pref = W.dayPrefs[0];
 }
-/* ---------- decide-for-me (おまかせ) ---------- */
+/* ---------- recommendations (おすすめ): cities, day split, shops ----------
+   Every stage has a Recommend button, and every one of them is a real
+   recommendation — classic route order, sensible day blocks, and each
+   prefecture's signature shops — never a random shuffle. */
 /* A sensible route order for hopping between prefectures (classic first). */
 const ROUTE_PRIORITY = ["tokyo", "kyoto", "osaka", "nara", "hyogo", "kanagawa", "chiba", "saitama", "shizuoka", "aichi", "ishikawa", "hiroshima", "fukuoka", "miyagi", "nagano", "hokkaido", "okinawa"];
-function autoPrefRoute() {
-  const av = availablePrefs();
-  if (!av.length) { toast("Pick a free prefecture first — then we can plan the route"); return; }
-  const ordered = ROUTE_PRIORITY.filter((s) => av.includes(s)).concat(av.filter((s) => !ROUTE_PRIORITY.includes(s)));
-  const start = (W.pref && av.includes(W.pref)) ? W.pref : ordered[0];
-  const rest = ordered.filter((s) => s !== start);
-  const route = [start];
-  for (let i = 1; i < W.days; i++) route.push(rest[i - 1] || start);
-  W.dayPrefs = route.slice(0, W.days);
-  W.pref = W.dayPrefs[0];
-  listDay = 0;
-  saveW();
-  track("auto_prefs");
-  toast("Route decided: " + W.dayPrefs.map((s, i) => "Day " + (i + 1) + " " + ((prefMeta[s] || {}).name || s)).join(" · "));
-  if (W.step === 1) renderStep1();
+function validCities() { return (W.cities || []).filter((s) => poolFor(s).length); }
+function orderedCities() {
+  const rank = (s) => { const i = ROUTE_PRIORITY.indexOf(s); return i < 0 ? 999 : i; };
+  return validCities().slice().sort((a, b) => rank(a) - rank(b));
 }
-/* Pick the shops for the user: top-scored open spots for each day's prefecture. */
-function autoPickShops() {
+/* Stage 1 recommendation: the classic cities for the trip length,
+   chosen from the prefectures that are open (free or unlocked). */
+function recommendCities() {
+  const av = availablePrefs();
+  const ordered = ROUTE_PRIORITY.filter((s) => av.includes(s)).concat(av.filter((s) => !ROUTE_PRIORITY.includes(s)));
+  if (!ordered.length) return [];
+  const n = W.days <= 1 ? 1 : W.days <= 3 ? 2 : 3;
+  return ordered.slice(0, Math.min(n, ordered.length, Math.max(1, W.days)));
+}
+/* Stage 2 recommendation (pure): contiguous blocks in route order —
+   all of one city's days together — split as evenly as possible, with
+   the earlier cities getting the extra day. Never scattered. */
+function computeDaySplit(cities, D) {
+  if (!cities.length || D < 1) return [];
+  const n = cities.length;
+  const base = Math.floor(D / n), rem = D % n;
+  const out = [];
+  cities.forEach((c, i) => { const cnt = base + (i < rem ? 1 : 0); for (let k = 0; k < cnt; k++) out.push(c); });
+  return out.slice(0, D);
+}
+function summarizeSplit(split) {
+  const parts = [];
+  let i = 0;
+  while (i < split.length) {
+    let j = i;
+    while (j + 1 < split.length && split[j + 1] === split[i]) j++;
+    const nm = (prefMeta[split[i]] || {}).name || split[i];
+    parts.push(i === j ? "Day " + (i + 1) + " " + nm : "Day " + (i + 1) + "–" + (j + 1) + " " + nm);
+    i = j + 1;
+  }
+  return parts.join(" · ");
+}
+function recommendDayPrefs() {
+  const cities = orderedCities();
+  if (!cities.length) return false;
+  W.dayPrefs = computeDaySplit(cities, W.days);
+  W.pref = W.dayPrefs[0] || "";
+  return true;
+}
+/* Stage 3 recommendation: per day, our best combination — the pack's
+   signature picks and must-book names first, food kinds and areas kept
+   varied, closed days avoided. Returned as plan "picks". */
+function recommendShopKeys() {
   syncDayPrefs();
-  if (!W.dayPrefs.length) { toast("Pick a place first — then we can pick the shops"); return; }
-  let wanted = new Set(W.cuisines);
-  if (!wanted.size) wanted = new Set(cuisineCounts([...new Set(W.dayPrefs)]).slice(0, 2).map((c) => c.id));
-  const picks = [];
+  const keys = [];
   const used = new Set();
   for (let d = 0; d < W.days; d++) {
     const slug = dayPref(d);
+    if (!slug) continue;
     const wd = parseD(addDays(W.start, d)).getUTCDay();
-    const cand = poolFor(slug)
-      .filter((s) => !used.has(s._key) && !s._closed.has(wd))
-      .sort((a, b) => (scoreSpot(b, wanted) - scoreSpot(a, wanted)) || a.name.localeCompare(b.name));
-    for (const s of cand.slice(0, 3)) { picks.push(s._key); used.add(s._key); }
+    const chosen = [];
+    while (chosen.length < 3) {
+      const rest = poolFor(slug).filter((s) => !used.has(s._key) && !s._closed.has(wd) && !chosen.includes(s));
+      if (!rest.length) break;
+      chosen.push(diverseNext(chosen, rest));
+    }
+    chosen.forEach((s) => { keys.push(s._key); used.add(s._key); });
   }
-  if (!picks.length) { toast("No shops to pick yet for those days"); return; }
-  W.picks = picks;
+  return keys;
+}
+function applyRecommendShops(after) {
+  const keys = recommendShopKeys();
+  if (!keys.length) { toast("No shops to recommend yet — pick a city first"); return; }
+  W.picks = keys;
+  W.planEdit = null;
   saveW();
-  track("auto_shops");
-  toast("★ We picked " + picks.length + " shops for you — they go into your plan first");
-  renderSpotList();
+  track("recommend_shops");
+  toast("✨ Our recommended " + keys.length + " shops are in — they go into your plan first");
+  if (after) after();
 }
 /* ---------- manual plan arrangement (drag / add / remove), kept across reloads ---------- */
 function planSig() { return [(W.dayPrefs || []).join(","), W.start, W.days].join("|"); }
@@ -645,7 +726,7 @@ function applyArrangement() {
 function setStep(n) {
   W.step = n;
   document.querySelectorAll(".dot").forEach((el, i) => el.classList.toggle("on", i < n));
-  $("edit-dates").style.display = n === 2 ? "block" : "none";
+  $("edit-dates").style.display = n > 1 ? "block" : "none";
   window.scrollTo({ top: 0 });
 }
 function setCTA(label, fn, disabled) {
@@ -733,8 +814,8 @@ function renderSpotList() {
     '<p class="sub" style="color:var(--mut);font-size:14px;margin:0 0 10px">' + poolAll.length + ' places' + (freeN && freeN < poolAll.length ? ' (' + freeN + ' free)' : ' — all free to browse') + '. Tap a shop for full details, or tap "My pick" to choose it yourself — your picks go into the plan first.' + (pickN ? ' <strong>★ ' + pickN + ' picked.</strong>' : '') + '</p>' +
     '<details class="fold" id="list-filters"' + (listFilterOpen || filtersActive(listFilters) ? " open" : "") + '><summary>🔎 Filters — food, area, budget, booking' + (filtersActive(listFilters) ? ' (' + filtersActive(listFilters) + ' on)' : '') + '</summary>' + filtersHtml(poolAll, listFilters) + '</details>' +
     (pool.length ? '<p class="sub" style="color:var(--mut);font-size:13px;margin:2px 0 8px">Showing ' + pool.length + ' of ' + poolAll.length + ' places</p>' : '<p class="sub" style="color:var(--mut);font-size:14px;margin:2px 0 8px">No places match those filters. Loosen a filter or clear them all.</p>') +
-    '<button type="button" class="autobtn" data-autopick="1">🎲 Pick the shops for me</button>' +
-    '<p class="pref-hint" style="margin:0 0 8px">Can\'t decide? We pick the best-rated open shops for each day\'s prefecture and put them in your plan first. You can still tap "My pick" to choose your own.</p>' +
+    '<button type="button" class="autobtn" data-autopick="1">✨ Recommend the shops for me</button>' +
+    '<p class="pref-hint" style="margin:0 0 8px">Our recommended combination for every day — each prefecture\'s signature picks and must-book names first, kinds of food kept varied, closed days avoided. Recommended shops are marked ★ in your plan. You can still tap "My pick" to choose your own.</p>' +
     '<div class="shops">' + pool.map((s) => {
       const picked = pickSet.has(s._key);
       return '<div class="shop' + (picked ? " picked" : "") + '" data-detail="' + esc(s._key) + '">' + imgTag(s) +
@@ -746,7 +827,7 @@ function renderSpotList() {
       '<button type="button" class="pickbtn' + (picked ? " on" : "") + '" data-pick="' + esc(s._key) + '">' + (picked ? "★ In my plan — tap to remove" : "＋ My pick") + '</button>' +
       '</div></div>';
     }).join("") + '</div>' + upsell;
-  el.querySelectorAll("[data-autopick]").forEach((b) => b.addEventListener("click", () => autoPickShops()));
+  el.querySelectorAll("[data-autopick]").forEach((b) => b.addEventListener("click", () => applyRecommendShops(() => renderSpotList())));
   el.querySelectorAll("[data-listday]").forEach((b) => b.addEventListener("click", () => { listDay = Number(b.dataset.listday); renderSpotList(); }));
   el.querySelectorAll("[data-list-unlock]").forEach((b) => b.addEventListener("click", () => openUnlockSheet("pref", b.dataset.listUnlock)));
   el.querySelectorAll("[data-detail]").forEach((card) => card.addEventListener("click", () => openSpotDetail(card.dataset.detail)));
@@ -758,156 +839,147 @@ function renderSpotList() {
   }
 }
 
-/* ---------- step 1: where & when ---------- */
+/* ---------- step 1: dates, days & cities (multi-select) ---------- */
+function cityCard(slug) {
+  const meta = prefMeta[slug] || { name: slug };
+  const sel = (W.cities || []).includes(slug);
+  const selTag = '<span class="sel-tag">✓ IN YOUR TRIP</span>';
+  if (FREE_PREFECTURES.has(slug)) {
+    const n = poolFor(slug).filter((s) => s._free).length || FREE_LIMIT;
+    if (prefPackUnlocked(slug)) {
+      return '<div class="pref-card' + (sel ? " sel" : "") + '" data-pref="' + slug + '" role="button" tabindex="0" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url(\'' + esc(PREF_PHOTO[slug]) + '\')">' +
+        '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + poolFor(slug).length + ' spots — full pack open</small></span>' +
+        '<span class="free-tag">100 OPEN</span>' + selTag + '</div>';
+    }
+    return '<div class="pref-card' + (sel ? " sel" : "") + '" data-pref="' + slug + '" role="button" tabindex="0" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url(\'' + esc(PREF_PHOTO[slug]) + '\')">' +
+      '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + n + ' free · 100 spots with the pack</small></span>' +
+      '<span class="free-tag">' + n + ' FREE</span>' + selTag +
+      '<span class="card-unlock" data-card-unlock="' + slug + '" role="button" title="Unlock the full ' + esc(meta.name) + ' pack">🔓 Unlock all 100 places — $12</span></div>';
+  }
+  if (prefLoaded(slug)) {
+    return '<button type="button" class="pref-card' + (sel ? " sel" : "") + '" data-pref="' + slug + '" style="background-image:linear-gradient(rgba(0,0,0,.10),rgba(0,0,0,.45)),' + prefGradient(slug) + '">' +
+      '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + poolFor(slug).length + ' spots</small></span>' +
+      '<span class="open-tag">✓ OPEN</span>' + selTag + '</button>';
+  }
+  const region = (ALL_PREFS.find(([s]) => s === slug) || [])[3] || "";
+  return '<button type="button" class="pref-card" data-locked="' + slug + '" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.40)),' + prefGradient(slug) + '">' +
+    '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">100 spots · ' + esc(region) + '</small></span>' +
+    '<span class="price-tag">$12</span><span class="lock-tag">🔒 Pack</span></button>';
+}
 function renderStep1() {
   setStep(1);
   const orderedSlugs = PREF_ORDER.concat(ALL_PREFS.map(([s]) => s).filter((s) => !PREF_ORDER.includes(s)));
-  const cards = orderedSlugs.map((slug) => {
-    const meta = prefMeta[slug] || { name: slug };
-    const loaded = prefLoaded(slug);
-    if (FREE_PREFECTURES.has(slug)) {
-      const n = poolFor(slug).filter((s) => s._free).length || FREE_LIMIT;
-      const full = prefPackUnlocked(slug);
-      if (full) {
-        return '<button type="button" class="pref-card' + (W.pref === slug ? " sel" : "") + '" data-pref="' + slug + '" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url(\'' + esc(PREF_PHOTO[slug]) + '\')">' +
-          '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + poolFor(slug).length + ' spots — full pack open</small></span>' +
-          '<span class="free-tag">100 OPEN</span></button>';
-      }
-      return '<div class="pref-card' + (W.pref === slug ? " sel" : "") + '" data-pref="' + slug + '" role="button" tabindex="0" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url(\'' + esc(PREF_PHOTO[slug]) + '\')">' +
-        '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + n + ' free · 100 spots with the pack</small></span>' +
-        '<span class="free-tag">' + n + ' FREE</span>' +
-        '<span class="card-unlock" data-card-unlock="' + slug + '" role="button" title="Unlock the full ' + esc(meta.name) + ' pack">🔓 Unlock all 100 places — $12</span></div>';
-    }
-    if (loaded) {
-      return '<button type="button" class="pref-card' + (W.pref === slug ? " sel" : "") + '" data-pref="' + slug + '" style="background-image:linear-gradient(rgba(0,0,0,.10),rgba(0,0,0,.45)),' + prefGradient(slug) + '">' +
-        '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + poolFor(slug).length + ' spots</small></span>' +
-        '<span class="open-tag">✓ OPEN</span></button>';
-    }
-    return '<button type="button" class="pref-card" data-locked="' + slug + '" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.40)),' + prefGradient(slug) + '">' +
-      '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">100 spots · ' + esc((ALL_PREFS.find(([s]) => s === slug) || [])[3] || "") + '</small></span>' +
-      '<span class="price-tag">$12</span><span class="lock-tag">🔒 Pack</span></button>';
-  }).join("");
   $("app").innerHTML =
     '<h1>Where in Japan — and when?</h1>' +
-    '<p class="lede">Two taps and your dates. We build the food plan, in the right order, with every booking deadline worked out.</p>' +
-    '<div class="step-label">1 · Pick a place — 4 free · all 47 available</div><div class="pref-scroll">' + cards + '</div>' +
-    '<p class="pref-hint">Swipe → all 47 prefectures. The 4 free ones show ' + FREE_LIMIT + ' spots each — and every prefecture, free ones included, has a full pack of <strong>100 spots</strong> ($12 each) that unlocks all of them. 🔒 = paid pack: tap it to see how to unlock.</p>' +
-    '<div class="step-label">2 · First day there</div>' +
+    '<p class="lede">Three quick steps: <strong>1</strong> dates &amp; cities, <strong>2</strong> which city each day, <strong>3</strong> your shops. Every step has a ✨ Recommend button — our best picks, never random.</p>' +
+    '<div class="step-label">1 · First day there</div>' +
     '<input type="date" id="start-date" value="' + esc(W.start) + '" min="' + todayJST() + '">' +
-    '<div class="step-label">3 · How many days?</div><div class="chips" id="day-chips">' +
+    '<div class="step-label">2 · How many days?</div><div class="chips" id="day-chips">' +
     [1,2,3,4,5].map((n) => '<button type="button" class="chip' + (W.days === n ? " sel" : "") + '" data-days="' + n + '">' + n + (n === 1 ? " day" : " days") + '</button>').join("") + '</div>' +
-    '<div class="step-label">4 · Which prefecture each day?</div><div id="day-prefs"></div>' +
+    '<div class="step-label">3 · Which cities? — tap all you want to visit</div><div class="pref-scroll">' + orderedSlugs.map(cityCard).join("") + '</div>' +
+    '<p class="pref-hint">Swipe → all 47 prefectures. Tap a city to add it, tap again to remove it — pick as many as you like. The 4 free ones show ' + FREE_LIMIT + ' spots each, and every prefecture (free ones included) has a full pack of <strong>100 spots</strong> ($12 each) that unlocks all of them. 🔒 = paid pack: tap it to see how to unlock.</p>' +
+    '<button type="button" class="autobtn" id="rec-cities">✨ Recommend cities for me</button>' +
+    '<p class="pref-hint">Not sure where to go? For a ' + W.days + '-day trip we recommend the classic route — the must-see cities first, in an order that makes sense on the map.</p>' +
     '<p class="echo" id="echo"></p>' +
-    '<div id="cuisine-box"></div>' +
-    '<div id="spot-list"></div>' +
     '<button type="button" class="code-strip" id="locked-strip">🔑 <strong>Already bought a pack?</strong> Tap here and enter your unlock code — the prefecture opens instantly.</button>';
-  const renderDayPrefs = () => {
-    const box = $("day-prefs");
-    if (!box) return;
-    if (!W.pref && !(W.dayPrefs || []).length) { box.innerHTML = '<p class="sub" style="color:var(--mut);font-size:14px;margin:0">Pick a place above first — then you can mix prefectures by day (Day 1 in Tokyo, Day 2 in Kyoto, and so on).</p>'; return; }
-    syncDayPrefs();
-    const ordered = PREF_ORDER.concat(ALL_PREFS.map(([s]) => s).filter((s) => !PREF_ORDER.includes(s)));
-    box.innerHTML = W.dayPrefs.map((slug, i) =>
-      '<div class="daypref-row"><span class="dl">Day ' + (i + 1) + ' · ' + fmtD(addDays(W.start, i)) + '</span>' +
-      '<div class="dp-scroll">' + ordered.map((s) => {
-        const nm = esc((prefMeta[s] || {}).name || s);
-        if (!prefLoaded(s)) return '<button type="button" class="chip locked-chip" data-dplock="' + s + '">🔒 ' + nm + '</button>';
-        return '<button type="button" class="chip' + (slug === s ? " sel" : "") + '" data-dp="' + i + '" data-dpslug="' + s + '">' + nm + '</button>';
-      }).join("") + '</div></div>').join("") +
-      '<p class="pref-hint">Tap a day\'s prefecture and the shop list below switches to that prefecture. 🔒 prefectures open with their pack ($12).</p>' +
-      '<button type="button" class="autobtn" id="auto-prefs">🎲 Decide the prefectures for me</button>' +
-      '<p class="pref-hint">Not sure where to go each day? One tap and we pick a sensible route through the open prefectures for you — change any day afterwards.</p>';
-    const ap = $("auto-prefs");
-    if (ap) ap.addEventListener("click", autoPrefRoute);
-    box.querySelectorAll("[data-dp]").forEach((b) => b.addEventListener("click", () => {
-      const di = Number(b.dataset.dp);
-      W.dayPrefs[di] = b.dataset.dpslug;
-      W.pref = W.dayPrefs[0];
-      listDay = di;
-      saveW();
-      renderDayPrefs();
-      echo();
-      const sl = $("spot-list"); if (sl) sl.scrollIntoView({ behavior: "smooth", block: "start" });
-    }));
-    box.querySelectorAll("[data-dplock]").forEach((b) => b.addEventListener("click", () => openUnlockSheet("pref", b.dataset.dplock)));
-  };
   const echo = () => {
-    if (W.start && (W.dayPrefs || []).length) {
-      const allSame = W.dayPrefs.every((s) => s === W.dayPrefs[0]);
-      const perDay = W.dayPrefs.map((s, i) => "Day " + (i + 1) + " " + esc((prefMeta[s] || {}).name || s)).join(" · ");
-      $("echo").innerHTML = "<strong>" + fmtFull(W.start) + " – " + fmtD(addDays(W.start, W.days - 1)) + "</strong> · " +
-        (allSame ? W.days + (W.days === 1 ? " day" : " days") + " in " + esc((prefMeta[W.dayPrefs[0]] || {}).name || "") + "." : perDay + ".");
-    } else {
-      $("echo").textContent = "Pick a place to continue.";
-    }
-    renderCuisines();
-    renderSpotList();
-    setCTA("Build my " + W.days + "-day plan ✨", goStep3, !((W.dayPrefs || [])[0] && W.start));
+    const names = (W.cities || []).map((s) => esc((prefMeta[s] || {}).name || s));
+    $("echo").innerHTML = "<strong>" + fmtFull(W.start) + " – " + fmtD(addDays(W.start, W.days - 1)) + "</strong> · " + W.days + (W.days === 1 ? " day" : " days") +
+      (names.length ? " · Cities: <strong>" + names.join(", ") + "</strong>" : " · <strong>No cities yet</strong> — tap the places you want to visit, or use ✨ Recommend.");
+    setCTA("Next: which city each day →", () => renderStep2(), !(W.cities || []).length);
   };
   document.querySelectorAll("[data-pref]").forEach((b) => b.addEventListener("click", () => {
-    if (W.pref !== b.dataset.pref) { W.cuisines = []; cuisineDefaultsApplied = false; }
-    W.pref = b.dataset.pref;
-    W.dayPrefs = Array.from({ length: W.days }, () => b.dataset.pref);
-    listDay = 0;
+    const slug = b.dataset.pref;
+    if (!Array.isArray(W.cities)) W.cities = [];
+    if (W.cities.includes(slug)) W.cities = W.cities.filter((s) => s !== slug);
+    else W.cities.push(slug);
+    W.pref = W.cities[0] || "";
+    W.assignedSig = null;
     saveW();
-    document.querySelectorAll("[data-pref]").forEach((x) => x.classList.toggle("sel", x === b));
-    renderDayPrefs();
+    b.classList.toggle("sel", W.cities.includes(slug));
     echo();
   }));
   document.querySelectorAll("[data-card-unlock]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); openUnlockSheet("pref", b.dataset.cardUnlock); }));
   document.querySelectorAll("[data-locked]").forEach((b) => b.addEventListener("click", () => openUnlockSheet("pref", b.dataset.locked)));
-  $("start-date").addEventListener("change", (e) => { W.start = e.target.value; saveW(); renderDayPrefs(); echo(); });
+  $("start-date").addEventListener("change", (e) => { W.start = e.target.value; W.assignedSig = null; saveW(); echo(); });
   document.querySelectorAll("[data-days]").forEach((b) => b.addEventListener("click", () => {
     W.days = Number(b.dataset.days);
-    syncDayPrefs();
+    W.assignedSig = null;
     saveW();
     document.querySelectorAll("[data-days]").forEach((x) => x.classList.toggle("sel", x === b));
-    renderDayPrefs();
     echo();
   }));
+  $("rec-cities").addEventListener("click", () => {
+    const rec = recommendCities();
+    if (!rec.length) { toast("No prefectures are open yet — unlock a pack first"); return; }
+    W.cities = rec;
+    W.pref = rec[0];
+    W.assignedSig = null;
+    saveW();
+    track("recommend_cities");
+    toast("✨ Recommended for " + W.days + " days: " + rec.map((s) => (prefMeta[s] || {}).name || s).join(" · "));
+    renderStep1();
+  });
   $("locked-strip").addEventListener("click", () => openUnlockSheet("all"));
-  renderDayPrefs();
   echo();
 }
 
-/* ---------- optional food preferences (on Step 1) ---------- */
-function cuisineCounts(slugs) {
-  const seen = new Set();
-  const pool = [];
-  for (const slug of slugs) for (const s of poolFor(slug)) if (!seen.has(s._key)) { seen.add(s._key); pool.push(s); }
-  return CUISINES.map((c) => ({ ...c, spots: pool.filter((s) => s._cuisines.includes(c.id)) }))
-    .filter((c) => c.spots.length > 0).sort((a, b) => b.spots.length - a.spots.length).slice(0, 8);
-}
-let cuisineDefaultsApplied = false;
-/* Optional food preferences, right on Step 1 (there is no separate Step 2
-   anymore): pre-pick the two most popular, let the user change or clear
-   them, and build the plan either way. */
-function renderCuisines() {
-  const box = $("cuisine-box");
-  if (!box) return;
-  if (!(W.dayPrefs || []).length || !poolFor(dayPref(0)).length) { box.innerHTML = ""; return; }
-  const counts = cuisineCounts([...new Set(W.dayPrefs)]);
-  if (!counts.length) { box.innerHTML = ""; return; }
-  if (!W.cuisines.length && !cuisineDefaultsApplied) {
-    W.cuisines = counts.slice(0, 2).map((c) => c.id);
-    cuisineDefaultsApplied = true;
-  }
-  box.innerHTML =
-    '<div class="step-label">5 · What are you craving? (optional)</div>' +
-    '<p class="pref-hint">Optional — tap any you fancy, or skip this entirely and just tap “Build my plan”. Nothing selected is fine too: we will choose for you.</p>' +
-    '<div class="tiles">' + counts.map((c) => {
-      const photo = (c.spots.find((sp) => sp.photo) || {}).photo || PREF_PHOTO[dayPref(0)];
-      return '<button type="button" class="tile' + (W.cuisines.includes(c.id) ? " sel" : "") + '" data-cuisine="' + c.id + '" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url(\'' + esc(photo) + '\')">' +
-        '<span>' + c.emoji + ' ' + esc(c.label) + '</span><span class="cnt">' + c.spots.length + ' spots</span></button>';
-    }).join("") + '</div>';
-  box.querySelectorAll("[data-cuisine]").forEach((b) => b.addEventListener("click", () => {
-    const id = b.dataset.cuisine;
-    W.cuisines = W.cuisines.includes(id) ? W.cuisines.filter((x) => x !== id) : W.cuisines.concat(id);
-    cuisineDefaultsApplied = true;
-    b.classList.toggle("sel"); saveW();
+/* ---------- step 2: which city on which day ---------- */
+function renderStep2() {
+  if (!validCities().length) { renderStep1(); return; }
+  setStep(2);
+  const sig = validCities().join(",") + "|" + W.days + "|" + W.start;
+  if (W.assignedSig !== sig) { if (recommendDayPrefs()) { W.assignedSig = sig; saveW(); } }
+  syncDayPrefs();
+  const cities = orderedCities();
+  $("app").innerHTML =
+    '<button type="button" class="btn backbtn" id="back1">← Dates &amp; cities</button>' +
+    '<h1>Which city on which day?</h1>' +
+    '<p class="lede">' + fmtFull(W.start) + ' – ' + fmtD(addDays(W.start, W.days - 1)) + ' · ' + esc(cities.map((s) => (prefMeta[s] || {}).name || s).join(" → ")) + '. We already laid out our recommended split — one block per city, in route order, so you never zig-zag back and forth. Change any day, or re-apply the recommendation below.</p>' +
+    '<div id="day-prefs">' +
+    W.dayPrefs.map((slug, i) =>
+      '<div class="daypref-row"><span class="dl">Day ' + (i + 1) + ' · ' + fmtD(addDays(W.start, i)) + '</span>' +
+      '<div class="dp-scroll">' + cities.map((s) =>
+        '<button type="button" class="chip' + (slug === s ? " sel" : "") + '" data-dp="' + i + '" data-dpslug="' + s + '">' + esc((prefMeta[s] || {}).name || s) + '</button>').join("") + '</div></div>').join("") +
+    '</div>' +
+    '<button type="button" class="autobtn" id="rec-days">✨ Recommend the day split</button>' +
+    '<p class="pref-hint">Recommended for this trip: ' + esc(summarizeSplit(computeDaySplit(cities, W.days))) + '. Want a city that is not here? Go back and add it in step 1 (locked prefectures open with their pack, $12).</p>' +
+    '<p class="echo" id="echo2"></p>';
+  $("back1").addEventListener("click", () => renderStep1());
+  document.querySelectorAll("[data-dp]").forEach((b) => b.addEventListener("click", () => {
+    W.dayPrefs[Number(b.dataset.dp)] = b.dataset.dpslug;
+    W.pref = W.dayPrefs[0];
+    saveW();
+    renderStep2();
   }));
+  $("rec-days").addEventListener("click", () => {
+    if (recommendDayPrefs()) {
+      W.assignedSig = sig;
+      saveW();
+      track("recommend_days");
+      toast("✨ Recommended split: " + summarizeSplit(W.dayPrefs));
+      renderStep2();
+    }
+  });
+  $("echo2").innerHTML = "<strong>Your days:</strong> " + esc(summarizeSplit(W.dayPrefs)) + ".";
+  setCTA("Next: choose your shops →", () => renderStep3Shops(), false);
 }
 
+/* ---------- step 3: choose your shops ---------- */
+function renderStep3Shops() {
+  if (!validCities().length) { renderStep1(); return; }
+  setStep(3);
+  syncDayPrefs();
+  if (listDay >= W.days) listDay = 0;
+  $("app").innerHTML =
+    '<button type="button" class="btn backbtn" id="back2">← Which city each day</button>' +
+    '<h1>Choose your shops</h1>' +
+    '<p class="lede">Last step. Browse each day\'s city below, tap a shop for full details, and ★ My pick the ones you love — or tap ✨ Recommend and we choose our best combination for every day: signature picks first, kinds of food kept varied, closed days avoided.</p>' +
+    '<div id="spot-list"></div>';
+  $("back2").addEventListener("click", () => renderStep2());
+  renderSpotList();
+  setCTA("Build my " + W.days + "-day plan ✨", goPlan, false);
+}
 /* ---------- prep checklist (tickable, saved on this device) ---------- */
 const PREP_ITEMS = [
   ["book-first", "Book the red/amber spots in “Book by…” first — the rest can wait"],
@@ -921,10 +993,10 @@ let prepDone = new Set();
 try { prepDone = new Set(JSON.parse(localStorage.getItem(LS.prep) || "[]")); } catch(e) { prepDone = new Set(); }
 function savePrep() { try { localStorage.setItem(LS.prep, JSON.stringify([...prepDone])); } catch(e) {} }
 
-/* ---------- step 3: your plan ---------- */
-function goStep3() {
+/* ---------- your plan ---------- */
+function goPlan() {
   track("result_view");
-  setStep(2);
+  setStep(4);
   syncDayPrefs();
   W.plan = buildPlan(W);
   applyArrangement();
@@ -947,8 +1019,8 @@ function renderPlan() {
   let grandDrive = 0;
   let html = '<h1>Your ' + (dayNames.length > 1 ? 'Japan' : esc(name)) + ' plan</h1>' +
     '<p class="lede">' + fmtFull(W.start) + ' – ' + fmtD(addDays(W.start, W.days - 1)) + (dayNames.length > 1 ? ' · ' + esc(dayNames.join(" → ")) : '') + ' · your route comes first, booking deadlines after. Make it yours: drag ⠿ to reorder or move a spot to another day, ✕ to remove it, ＋ to add your own — drive times update as you go.</p>' +
-    '<button type="button" class="autobtn" id="auto-plan">🎲 Decide the shops for me — rebuild this plan automatically</button>' +
-    '<p class="pref-hint">One tap throws away your manual edits and lets us choose every shop again (your ★ picks and food choices still count).</p>';
+    '<button type="button" class="autobtn" id="auto-plan">✨ Recommend the shops — rebuild this plan</button>' +
+    '<p class="pref-hint">One tap throws away your manual edits and rebuilds the plan from our recommended combination for each day — signature picks first, kinds of food kept varied, closed days avoided.</p>';
   let bookByHtml = "";
   if (rows.length) {
     bookByHtml = '<section class="box"><h2>⏰ Book by…</h2><p class="sub">Worked out from your dates. Red = act now.</p>' +
@@ -1025,12 +1097,7 @@ function renderPlan() {
   $("app").innerHTML = html;
   const apBtn = $("auto-plan");
   if (apBtn) apBtn.addEventListener("click", () => {
-    W.planEdit = null;
-    W.plan = buildPlan(W);
-    saveW();
-    renderPlan();
-    track("auto_plan");
-    toast("🎲 Done — we chose every shop for you. Drag or change anything you like.");
+    applyRecommendShops(() => { W.plan = buildPlan(W); renderPlan(); });
   });
   document.querySelectorAll("[data-change]").forEach((b) => b.addEventListener("click", () => openChangeSheet(Number(b.dataset.day), b.dataset.change)));
   document.querySelectorAll("[data-ins]").forEach((b) => b.addEventListener("click", () => openAddSheet(Number(b.dataset.ins), Number(b.dataset.pos))));
@@ -1052,7 +1119,7 @@ function renderPlan() {
   setCTA("Share this plan 🔗", sharePlan, false);
 }
 async function sharePlan() {
-  const url = location.origin + location.pathname + "#p=" + encodeURIComponent(W.pref) + "&s=" + W.start + "&d=" + W.days + "&c=" + W.cuisines.join(",") + "&dp=" + (W.dayPrefs || []).join(",");
+  const url = location.origin + location.pathname + "#p=" + encodeURIComponent(W.pref) + "&s=" + W.start + "&d=" + W.days + "&ct=" + (W.cities || []).join(",") + "&dp=" + (W.dayPrefs || []).join(",");
   try { await navigator.clipboard.writeText(url); toast("Plan link copied — send it to your travel buddy"); }
   catch(e) { prompt("Copy your plan link:", url); }
   track("share_click");
@@ -1078,7 +1145,7 @@ function togglePick(key) {
   toast(wasPicked ? spot.name + " removed from your picks" : "★ " + spot.name + " added — it goes into your plan first");
   if (!wasPicked) track("spot_pick");
   renderSpotList();
-  if (W.step === 2) { W.planEdit = null; W.plan = buildPlan(W); saveW(); renderPlan(); }
+  if (W.step === 4) { W.planEdit = null; W.plan = buildPlan(W); saveW(); renderPlan(); }
   if (detailKey === key && $("sheet-wrap").classList.contains("open")) openSpotDetail(key);
 }
 function openSpotDetail(key) {
@@ -1133,9 +1200,8 @@ function openChangeSheet(dayIdx, key) {
   const name = (prefMeta[slug] || {}).name || "";
   const inPlan = new Set(W.plan.days.flatMap((d) => d.spots.map((s) => s._key)));
   const wd = parseD(day.date).getUTCDay();
-  const wanted = new Set(W.cuisines);
   const cands = pool.filter((s) => !inPlan.has(s._key))
-    .sort((a, b) => (scoreSpot(b, wanted) - scoreSpot(a, wanted)) || a.name.localeCompare(b.name));
+    .sort((a, b) => (recoScore(b) - recoScore(a)) || a.name.localeCompare(b.name));
   const topPicks = cands.filter((s) => !s._closed.has(wd)).slice(0, 5);
   const topKeys = new Set(topPicks.map((s) => s._key));
   const lockedCount = 100 - pool.length;
@@ -1206,7 +1272,6 @@ function openAddSheet(dayIdx, insertAt) {
   const name = (prefMeta[slug] || {}).name || "";
   const inPlan = new Set(W.plan.days.flatMap((d) => d.spots.map((s) => s._key)));
   const wd = parseD(day.date).getUTCDay();
-  const wanted = new Set(W.cuisines);
   const anchor = anchorFor(dayIdx);
   const all = pool.filter((s) => !inPlan.has(s._key));
   const lockedCount = 100 - pool.length;
@@ -1226,7 +1291,7 @@ function openAddSheet(dayIdx, insertAt) {
     document.querySelectorAll("[data-sort]").forEach((c) => c.classList.toggle("sel", c.dataset.sort === addSort));
     let cands = all.filter((s) => spotPasses(s, af));
     if (addSort === "near" && anchor) cands.sort((a, b) => haversineKm(anchor, a) - haversineKm(anchor, b));
-    else cands.sort((a, b) => (scoreSpot(b, wanted) - scoreSpot(a, wanted)) || a.name.localeCompare(b.name));
+    else cands.sort((a, b) => (recoScore(b) - recoScore(a)) || a.name.localeCompare(b.name));
     const q = ($("add-q").value || "").trim().toLowerCase();
     if (q) cands = cands.filter((s) => [s.name, s.ja || "", cuisineLabel(s), s.order || "", s.area || ""].join(" ").toLowerCase().includes(q));
     const box = $("add-list");
@@ -1336,6 +1401,12 @@ function startDrag(e, row) {
 }
 
 /* ---------- unlock sheet ---------- */
+function refreshCurrent() {
+  if (W.step === 4) goPlan();
+  else if (W.step === 3) renderStep3Shops();
+  else if (W.step === 2) renderStep2();
+  else renderStep1();
+}
 function openUnlockSheet(scope, slugOpt) {
   track("locked_pref_click");
   const curSlug = slugOpt || W.pref;
@@ -1356,7 +1427,7 @@ function openUnlockSheet(scope, slugOpt) {
       const unit = await unlockWithCode($("unlock-code").value);
       track("code_unlock");
       msg.className = "msg ok"; msg.textContent = "Unlocked: " + unit.label + " 🎉 Rebuilding your plan…";
-      setTimeout(() => { closeSheet(); if (W.step === 2) goStep3(); else renderStep1(); }, 700);
+      setTimeout(() => { closeSheet(); refreshCurrent(); }, 700);
     } catch(e) {
       msg.className = "msg err"; msg.textContent = "That code doesn't match. Check the code in your Gumroad receipt / library and try again.";
     } finally { btn.disabled = false; }
@@ -1372,7 +1443,7 @@ $("edit-dates").addEventListener("click", () => renderStep1());
   try { await loadFree(); } catch(e) {}
   try { await restoreUnlocks(); } catch(e) {}
   track("app_open");
-  if (location.hash.includes("p=") && W.pref && poolFor(W.pref).length) goStep3(); // shared plan link lands on the plan
+  if ((location.hash.includes("p=") || location.hash.includes("ct=")) && W.pref && poolFor(W.pref).length) { syncDayPrefs(); goPlan(); } // shared plan link lands on the plan
   else renderStep1();
 })();
 </script>

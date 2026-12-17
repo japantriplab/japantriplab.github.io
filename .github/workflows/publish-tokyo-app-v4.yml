@@ -29,6 +29,7 @@ jobs:
             SRC=/tmp/extract
           fi
           echo "SRC=$SRC"
+                chmod -R u+rwX "$SRC"
           rm -rf "$SRC/__MACOSX" "$SRC/.DS_Store"
           ls -la "$SRC"
           cp -a "$SRC"/. tokyo-app/

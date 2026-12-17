@@ -183,6 +183,17 @@ details.fold .sub{color:var(--mut);font-size:14px}
 .pref-row.added{border-color:var(--red);background:#fff5f5}
 .pref-row.added .prow-state{color:var(--red-d)}
 .pref-row .grow{flex:1;min-width:0}
+.grand-total{background:var(--ink);color:#fff;border-radius:16px;padding:16px 18px;margin:14px 0;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.20)}
+.grand-total .gt-label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.grand-total .gt-amt{font-size:34px;font-weight:800;line-height:1.15;margin:3px 0}
+.grand-total .gt-sub{font-size:13px;opacity:.85}
+.grand-total.in-box{margin:12px 0 4px}
+#totalbar{max-width:528px;margin:0 auto 8px;text-align:center;font-weight:800;font-size:15px;color:var(--ink)}
+#totalbar strong{color:var(--red-d);font-size:19px}
+.clearbtn{width:100%;margin:8px 0 4px;padding:12px;border:1.5px solid #c9c4bb;border-radius:12px;background:#fff;font-size:14px;font-weight:800;color:var(--mut);cursor:pointer;font-family:inherit}
+.clearbtn:active{background:#f3f1ec}
+.plan-nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.plan-nav .btn{flex:1;text-align:center;padding:11px;font-size:14px}
 </style>
 </head>
 <body>
@@ -198,7 +209,7 @@ details.fold .sub{color:var(--mut);font-size:14px}
 </div>
 <div class="toast" id="toast"></div>
 <div id="trash">🗑 Drop here to remove</div>
-<footer id="actionbar"><button id="cta" type="button">Next →</button></footer>
+<footer id="actionbar"><div id="totalbar" class="hidden"></div><button id="cta" type="button">Next →</button></footer>
 
 <script>
 "use strict";
@@ -218,7 +229,7 @@ const MAX_DAYS = 30;
 const FREE_PREFECTURES = new Set(["hokkaido","aomori","iwate","miyagi","akita","yamagata","fukushima","ibaraki","tochigi","gunma","saitama","chiba","tokyo","kanagawa","niigata","toyama","ishikawa","fukui","yamanashi","nagano","gifu","shizuoka","aichi","mie","shiga","kyoto","osaka","hyogo","nara","wakayama","tottori","shimane","okayama","hiroshima","yamaguchi","tokushima","kagawa","ehime","kochi","fukuoka","saga","nagasaki","kumamoto","oita","miyazaki","kagoshima","okinawa"]);
 const GUMROAD_PACK_URL = "https://seisaku3.gumroad.com/l/tokyo-bundle";
 const PHONE_BOOKING_URL = "https://seisaku3.gumroad.com/l/japan-restaurant-phone-booking";
-const LS = { codes:"jtl-unlock-codes-v2", wiz:"jtl-wizard-v4", prep:"jtl-prep-checklist-v1" };
+const LS = { codes:"jtl-unlock-codes-v2", wiz:"jtl-wizard-v4", prep:"jtl-prep-checklist-v1", visitor:"jtl-visitor-id-v1" };
 /* Gumroad Prefecture Pack versions (one product page, pick the version there):
    47 single prefectures $12 · regional bundles $29–39 · All 47 Personal $79 / Commercial $149 */
 const MAJOR_PACKS = [["tokyo","Tokyo"],["kyoto","Kyoto"],["osaka","Osaka"],["hokkaido","Hokkaido"],["okinawa","Okinawa"],["fukuoka","Fukuoka"],["nara","Nara"],["hiroshima","Hiroshima"]];
@@ -277,10 +288,64 @@ const LOCKED_NAMES = ["Osaka","Fukuoka","Nagoya","Nara","Kobe","Hiroshima","Kana
 /* ---------- helpers ---------- */
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function track(name) {
+function sendGcEvent(pathSuffix, title) {
+  // GoatCounter's count.js loads async, so poll briefly for it instead of
+  // giving up after one retry (a missed send = a lost visit).
   try {
-    const send = () => { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/tokyo-app/" + name, title: name, event: true }); };
-    if (window.goatcounter && window.goatcounter.count) send(); else setTimeout(send, 1200);
+    let tries = 0;
+    const send = () => {
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: "/tokyo-app/" + pathSuffix, title: title || pathSuffix, event: true });
+      } else if (tries++ < 20) setTimeout(send, 300);
+    };
+    send();
+  } catch(e) {}
+}
+function track(name) { sendGcEvent(name, name); }
+/* ---------- unique visitor counting (人数) ----------
+   GoatCounter only totals visits, so on its own it cannot say how many
+   PEOPLE came. Fix: on the first visit on a device we generate a purely
+   random ID (crypto randomness — no name, email, IP, user-agent or any
+   other personal / fingerprint data), keep it only in this device's
+   localStorage, and send it with every visit as one event:
+       path: /tokyo-app/visitor/<random-id>   title: visitor_id
+   Counting the DISTINCT visitor/<id> paths in GoatCounter (Pages list,
+   or the stats API filtered to paths starting with "visitor/") is the
+   unique-visitor count for that period; the visits on each such row are
+   that person's repeat visits. Clearing the browser's site data starts
+   a new ID, so this counts devices/browsers, which is the honest unit.
+   A brand-new ID also fires /tokyo-app/visitor_new/<id> once, so
+   first-time visitors in a period can be counted the same way. */
+let visitorCache = null;
+function randomVisitorId() {
+  try { if (window.crypto && crypto.randomUUID) return crypto.randomUUID(); } catch(e) {}
+  try {
+    const b = new Uint8Array(16); crypto.getRandomValues(b);
+    b[6] = (b[6] & 0x0f) | 0x40; b[8] = (b[8] & 0x3f) | 0x80;
+    const h = [...b].map((x) => x.toString(16).padStart(2, "0")).join("");
+    return h.slice(0, 8) + "-" + h.slice(8, 12) + "-" + h.slice(12, 16) + "-" + h.slice(16, 20) + "-" + h.slice(20);
+  } catch(e) {}
+  return "v" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 12) + Math.random().toString(36).slice(2, 8);
+}
+function visitorInfo() {
+  if (visitorCache) return visitorCache;
+  let id = null;
+  try { id = localStorage.getItem(LS.visitor); } catch(e) {}
+  const valid = typeof id === "string" && /^[A-Za-z0-9-]{8,80}$/.test(id);
+  if (valid) { visitorCache = { id, isNew: false }; return visitorCache; }
+  id = randomVisitorId();
+  let stored = false;
+  try { localStorage.setItem(LS.visitor, id); stored = true; } catch(e) {}
+  // If storage is blocked the ID lives only for this page view: this visit
+  // still counts once, it just cannot be recognised as a repeat later.
+  visitorCache = { id, isNew: true, stored };
+  return visitorCache;
+}
+function trackVisitor() {
+  try {
+    const v = visitorInfo();
+    sendGcEvent("visitor/" + v.id, "visitor_id");
+    if (v.isNew) sendGcEvent("visitor_new/" + v.id, "visitor_new");
   } catch(e) {}
 }
 function toast(msg) { const t = $("toast"); t.textContent = msg; t.style.display = "block"; setTimeout(() => { t.style.display = "none"; }, 2400); }
@@ -794,10 +859,35 @@ function setStep(n) {
   W.step = n;
   document.querySelectorAll(".dot").forEach((el, i) => el.classList.toggle("on", i < n));
   $("edit-dates").style.display = n > 1 ? "block" : "none";
+  $("totalbar").classList.add("hidden");
   window.scrollTo({ top: 0 });
 }
 function setCTA(label, fn, disabled) {
   const c = $("cta"); c.textContent = label; c.disabled = !!disabled; c.onclick = fn;
+}
+
+/* ---------- clear selections ---------- */
+function clearAllSelections() {
+  W.cities = [];
+  W.dayPrefs = [];
+  W.picks = [];
+  W.plan = null;
+  W.planEdit = null;
+  W.assignedSig = null;
+  W.pref = "";
+  listDay = 0;
+  saveW();
+  track("clear_all");
+  toast("All selections cleared — cities and picks are empty again");
+  renderStep1();
+}
+function clearPicks(mode) {
+  W.picks = [];
+  saveW();
+  track("clear_picks");
+  toast("★ All my picks cleared");
+  if (mode === "plan") { W.planEdit = null; W.plan = buildPlan(W); saveW(); renderPlan(); }
+  else renderStep3Shops();
 }
 
 /* ---------- spot list (browsable shops for the picked prefecture) ---------- */
@@ -1049,12 +1139,15 @@ function renderStep1() {
     '<button type="button" class="autobtn" id="rec-cities">✨ Recommend cities for me</button>' +
     '<p class="pref-hint">Not sure where to go? For a ' + W.days + '-day trip we recommend the classic route — the must-see cities first, in an order that makes sense on the map.</p>' +
     '<p class="echo" id="echo"></p>' +
-    '<button type="button" class="code-strip" id="locked-strip">🔑 <strong>Already bought a pack?</strong> Tap here and enter your unlock code — the prefecture opens instantly.</button>';
+    '<button type="button" class="code-strip" id="locked-strip">🔑 <strong>Already bought a pack?</strong> Tap here and enter your unlock code — the prefecture opens instantly.</button>' +
+    '<button type="button" class="clearbtn' + (((W.cities || []).length || (W.picks || []).length) ? "" : " hidden") + '" id="clear-all">✕ Clear all selections — remove every city and pick</button>';
   const echo = () => {
     const names = (W.cities || []).map((s) => esc((prefMeta[s] || {}).name || s));
     $("echo").innerHTML = "<strong>" + fmtFull(W.start) + " – " + fmtD(addDays(W.start, W.days - 1)) + "</strong> · " + W.days + (W.days === 1 ? " day" : " days") + " · " + partySize() + (partySize() === 1 ? " traveller" : " travellers") +
       (names.length ? " · Cities: <strong>" + names.join(", ") + "</strong>" : " · <strong>No cities yet</strong> — tap the places you want to visit, or use ✨ Recommend.");
     setCTA("Next: which city each day →", () => renderStep2(), !(W.cities || []).length);
+    const caLive = $("clear-all");
+    if (caLive) caLive.classList.toggle("hidden", !((W.cities || []).length || (W.picks || []).length));
   };
   document.querySelectorAll("[data-pref]").forEach((b) => b.addEventListener("click", () => {
     const slug = b.dataset.pref;
@@ -1114,6 +1207,8 @@ function renderStep1() {
     renderStep1();
   });
   $("locked-strip").addEventListener("click", () => openUnlockSheet("all"));
+  const caBtn = $("clear-all");
+  if (caBtn) caBtn.addEventListener("click", clearAllSelections);
   observeLazyBg($("app"));
   echo();
 }
@@ -1169,8 +1264,11 @@ function renderStep3Shops() {
     '<button type="button" class="btn backbtn" id="back2">← Which city each day</button>' +
     '<h1>Choose your shops</h1>' +
     '<p class="lede">Last step. Browse each day\'s city below, tap a shop for full details, and ★ My pick the ones you love — or tap ✨ Recommend and we choose our best combination for every day: signature picks first, kinds of food kept varied, closed days avoided.</p>' +
+    '<button type="button" class="clearbtn' + ((W.picks || []).length ? "" : " hidden") + '" id="clear-picks">✕ Clear all my picks (' + (W.picks || []).length + ')</button>' +
     '<div id="spot-list"></div>';
   $("back2").addEventListener("click", () => renderStep2());
+  const cpBtn = $("clear-picks");
+  if (cpBtn) cpBtn.addEventListener("click", () => clearPicks("step3"));
   renderSpotList();
   setCTA("Build my " + W.days + "-day plan ✨", goPlan, false);
 }
@@ -1214,8 +1312,26 @@ function renderPlan() {
   let grandTaxi = 0;
   let grandInterPP = 0;   // intercity legs priced per person (train / flight)
   let grandInterTaxi = 0; // short intercity legs priced per taxi
-  let html = '<h1>Your ' + (dayNames.length > 1 ? 'Japan' : esc(name)) + ' plan</h1>' +
+  // pre-compute the grand total first, so it can headline the page (same helpers as the day loop below)
+  let preFood = 0, preTaxi = 0, preInterPP = 0, preInterTaxi = 0;
+  W.plan.days.forEach((dy, i) => {
+    preFood += dy.spots.reduce((a, s) => a + (s.budgetJPY || 0), 0);
+    preTaxi += dayTaxiYen(dy.spots);
+    if (i > 0 && dayPref(i) !== dayPref(i - 1)) {
+      const prevD = W.plan.days[i - 1];
+      const fromPt = prevD.spots.length ? prevD.spots[prevD.spots.length - 1] : prefCentroid(dayPref(i - 1));
+      const toPt = dy.spots.length ? dy.spots[0] : prefCentroid(dayPref(i));
+      const mv = intercityInfo(fromPt, toPt);
+      if (mv) { if (mv.mode.indexOf("Intercity") >= 0) preInterPP += mv.yen; else preInterTaxi += mv.yen; }
+    }
+  });
+  const PAX0 = partySize(), NTAXI0 = taxiCount();
+  const grandTotalYen = preFood * PAX0 + preInterPP * PAX0 + (preTaxi + preInterTaxi) * NTAXI0;
+  let html = '<div class="plan-nav"><button type="button" class="btn" id="back3">← Back to choosing shops</button>' +
+    (((W.picks || []).length) ? '<button type="button" class="btn" id="clear-picks-plan">✕ Clear my picks (' + W.picks.length + ')</button>' : "") + '</div>' +
+    '<h1>Your ' + (dayNames.length > 1 ? 'Japan' : esc(name)) + ' plan</h1>' +
     '<p class="lede">' + fmtFull(W.start) + ' – ' + fmtD(addDays(W.start, W.days - 1)) + (dayNames.length > 1 ? ' · ' + esc(dayNames.join(" → ")) : '') + ' · your route comes first, booking deadlines after. Prices below are for <strong>' + partySize() + (partySize() === 1 ? ' traveller' : ' travellers') + '</strong>. Make it yours: drag ⠿ to reorder or move a spot to another day, ✕ to remove it, ＋ to add your own — drive times update as you go.</p>' +
+    '<div class="grand-total"><div class="gt-label">💴 Total for this trip · ' + PAX0 + (PAX0 === 1 ? ' traveller' : ' travellers') + '</div><div class="gt-amt">≈ ¥' + grandTotalYen.toLocaleString() + '</div><div class="gt-sub">Everything included: food &amp; entry, travel between cities and taxis' + (PAX0 > 1 ? ' · about ¥' + (Math.round(grandTotalYen / PAX0 / 10) * 10).toLocaleString() + ' per person' : '') + ' · estimates — full breakdown at the bottom</div></div>' +
     '<button type="button" class="autobtn" id="auto-plan">✨ Recommend the shops — rebuild this plan</button>' +
     '<p class="pref-hint">One tap throws away your manual edits and rebuilds the plan from our recommended combination for each day — signature picks first, kinds of food kept varied, closed days avoided.</p>';
   let bookByHtml = "";
@@ -1308,8 +1424,9 @@ function renderPlan() {
     '🍽 Food & entry: ≈ <strong>¥' + foodGroup.toLocaleString() + '</strong> for ' + PAX + (PAX === 1 ? ' traveller' : ' travellers') + ' (¥' + total.toLocaleString() + ' per person) for the spots above.<br>' +
     (grandInterPP ? '🚆 Travel between prefectures: ≈ <strong>¥' + interGroup.toLocaleString() + '</strong> for ' + PAX + ' (¥' + grandInterPP.toLocaleString() + ' per person, estimate).<br>' : '') +
     ((grandTaxi + grandInterTaxi) ? '🚕 Taxis (between stops' + (grandInterTaxi ? ' and short hops between prefectures' : '') + '): ≈ <strong>¥' + taxiGroup.toLocaleString() + '</strong> for ' + NTAXI + (NTAXI === 1 ? ' taxi' : ' taxis') + ' (¥' + (grandTaxi + grandInterTaxi).toLocaleString() + ' per taxi, estimate — one taxi seats up to 4 travellers).<br>' : '') +
-    '💴 Estimated total for ' + PAX + (PAX === 1 ? ' traveller' : ' travellers') + ': ≈ <strong>¥' + grandGroup.toLocaleString() + '</strong>' + (PAX > 1 ? ' — about ¥' + (Math.round(grandGroup / PAX / 10) * 10).toLocaleString() + ' per person' : '') + '. Change the number of travellers in step 1 and every total updates.<br>' +
-    '🚗 Driving between stops: ≈ <strong>' + fmtMins(grandDrive) + '</strong> in total across all days. <em>All transport figures are rough estimates worked out from map distances — actual fares and times vary with traffic, route and season.</em></p></section>';
+    '</p>' +
+    '<div class="grand-total in-box"><div class="gt-label">💴 Total for this trip · ' + PAX + (PAX === 1 ? ' traveller' : ' travellers') + '</div><div class="gt-amt">≈ ¥' + grandGroup.toLocaleString() + '</div><div class="gt-sub">Food &amp; entry + travel between cities + taxis, all added up' + (PAX > 1 ? ' · about ¥' + (Math.round(grandGroup / PAX / 10) * 10).toLocaleString() + ' per person' : '') + '</div></div>' +
+    '<p class="sub" style="margin:8px 0 0">🚗 Driving between stops: ≈ <strong>' + fmtMins(grandDrive) + '</strong> in total across all days. Change the number of travellers in step 1 and every total updates. <em>All transport figures are rough estimates worked out from map distances — actual fares and times vary with traffic, route and season.</em></p></section>';
   html += '<details class="fold"><summary>🧳 Japan prep checklist — <span id="prep-progress">' + PREP_ITEMS.filter(([id]) => prepDone.has(id)).length + ' of ' + PREP_ITEMS.length + ' done</span></summary><p class="sub">Tap an item to tick it off — your ticks are saved on this device.</p>' +
     PREP_ITEMS.map(([id, t]) => '<label class="chk' + (prepDone.has(id) ? " done" : "") + '"><input type="checkbox" data-chk="' + id + '"' + (prepDone.has(id) ? " checked" : "") + '><span>' + t + '</span></label>').join("") + '</details>';
   html += '<div class="pagefoot">Photos show each spot\'s real food or place where available (sources kept with the data). Prices are planning estimates — always confirm with the venue.<br>' +
@@ -1319,6 +1436,12 @@ function renderPlan() {
   if (apBtn) apBtn.addEventListener("click", () => {
     applyRecommendShops(() => { W.plan = buildPlan(W); renderPlan(); });
   });
+  const b3Btn = $("back3");
+  if (b3Btn) b3Btn.addEventListener("click", () => renderStep3Shops());
+  const cppBtn = $("clear-picks-plan");
+  if (cppBtn) cppBtn.addEventListener("click", () => clearPicks("plan"));
+  const tb = $("totalbar");
+  if (tb) { tb.innerHTML = '💴 Trip total ≈ <strong>¥' + grandGroup.toLocaleString() + '</strong> · for ' + PAX + (PAX === 1 ? ' traveller' : ' travellers'); tb.classList.remove("hidden"); }
   document.querySelectorAll("[data-change]").forEach((b) => b.addEventListener("click", () => openChangeSheet(Number(b.dataset.day), b.dataset.change)));
   document.querySelectorAll("[data-ins]").forEach((b) => b.addEventListener("click", () => openAddSheet(Number(b.dataset.ins), Number(b.dataset.pos))));
   document.querySelectorAll("[data-add]").forEach((b) => b.addEventListener("click", () => openAddSheet(Number(b.dataset.add))));
@@ -1365,6 +1488,8 @@ function togglePick(key) {
   toast(wasPicked ? spot.name + " removed from your picks" : "★ " + spot.name + " added — it goes into your plan first");
   if (!wasPicked) track("spot_pick");
   renderSpotList();
+  const cpLive = $("clear-picks");
+  if (cpLive) { const np = (W.picks || []).length; cpLive.classList.toggle("hidden", !np); cpLive.textContent = "✕ Clear all my picks (" + np + ")"; }
   if (W.step === 4) { W.planEdit = null; W.plan = buildPlan(W); saveW(); renderPlan(); }
   if (detailKey === key && $("sheet-wrap").classList.contains("open")) openSpotDetail(key);
 }
@@ -1679,6 +1804,7 @@ $("edit-dates").addEventListener("click", () => renderStep1());
   try { await loadFree(); } catch(e) {}
   try { await restoreUnlocks(); } catch(e) {}
   track("app_open");
+  trackVisitor();
   if ((location.hash.includes("p=") || location.hash.includes("ct=")) && W.pref && poolFor(W.pref).length) { syncDayPrefs(); goPlan(); } // shared plan link lands on the plan
   else renderStep1();
 })();

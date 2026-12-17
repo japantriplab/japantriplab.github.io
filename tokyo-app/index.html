@@ -144,6 +144,23 @@ details.fold .sub{color:var(--mut);font-size:14px}
 .daypref-row{display:flex;align-items:center;gap:7px;margin:7px 0;flex-wrap:wrap}
 .daypref-row .dl{font-weight:800;font-size:14px;min-width:122px}
 .daypref-row .chip{padding:8px 12px;font-size:14px}
+.pref-scroll{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.pref-scroll .pref-card{flex:0 0 138px;width:138px;height:128px;scroll-snap-align:start}
+.pref-card small.sub2{display:block;font-weight:700;font-size:11px;opacity:.95;margin-top:2px}
+.pref-card .lock-tag{position:absolute;top:8px;right:8px;background:rgba(20,20,25,.78);color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;text-shadow:none}
+.pref-card .price-tag{position:absolute;top:8px;left:8px;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;text-shadow:none}
+.pref-card .open-tag{position:absolute;top:8px;right:8px;background:#177245;color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;text-shadow:none}
+.pref-hint{color:var(--mut);font-size:13px;margin:0 0 4px}
+.code-strip{margin-top:12px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px;color:var(--mut);cursor:pointer;font-family:inherit}
+.code-strip strong{color:var(--ink)}
+.dp-scroll{display:flex;gap:6px;overflow-x:auto;flex-wrap:nowrap;padding:2px 2px 6px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;max-width:100%}
+.dp-scroll .chip{flex:none}
+.chip.locked-chip{opacity:.75;border-style:dashed}
+.list-tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.list-tabs .chip{flex:none}
+.pack-upsell{border:2px dashed var(--red);background:#fffafa;border-radius:16px;padding:14px 16px;margin:12px 0}
+.pack-upsell h3{margin:0 0 4px;font-size:16px;color:var(--red-d)}
+.pack-upsell p{margin:0 0 10px;font-size:14px;color:var(--mut)}
 .hidden{display:none!important}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;z-index:50;display:none;max-width:90vw;text-align:center}
 </style>
@@ -202,6 +219,31 @@ function packLinksHtml(currentSlug) {
     '<p class="pack-note">Every button opens the Prefecture Pack page on Gumroad — choose the version with the same name there (singles are listed as “1 Prefecture — &lt;name&gt;”). Your unlock code arrives with the download; enter it below and the spots open instantly.</p>';
 }
 const PREF_ORDER = ["tokyo", "kyoto", "hokkaido", "okinawa"];
+/* All 47 prefectures (JIS order): slug, name, nameJa, region.
+   Only the 4 free ones ship plain data; the other 43 are locked packs
+   (100 spots each, $12) delivered as encrypted files after purchase. */
+const ALL_PREFS = [
+  ["hokkaido","Hokkaido","北海道","Hokkaido"],["aomori","Aomori","青森県","Tohoku"],["iwate","Iwate","岩手県","Tohoku"],
+  ["miyagi","Miyagi","宮城県","Tohoku"],["akita","Akita","秋田県","Tohoku"],["yamagata","Yamagata","山形県","Tohoku"],
+  ["fukushima","Fukushima","福島県","Tohoku"],["ibaraki","Ibaraki","茨城県","Kanto"],["tochigi","Tochigi","栃木県","Kanto"],
+  ["gunma","Gunma","群馬県","Kanto"],["saitama","Saitama","埼玉県","Kanto"],["chiba","Chiba","千葉県","Kanto"],
+  ["tokyo","Tokyo","東京都","Kanto"],["kanagawa","Kanagawa","神奈川県","Kanto"],["niigata","Niigata","新潟県","Chubu"],
+  ["toyama","Toyama","富山県","Chubu"],["ishikawa","Ishikawa","石川県","Chubu"],["fukui","Fukui","福井県","Chubu"],
+  ["yamanashi","Yamanashi","山梨県","Chubu"],["nagano","Nagano","長野県","Chubu"],["gifu","Gifu","岐阜県","Chubu"],
+  ["shizuoka","Shizuoka","静岡県","Chubu"],["aichi","Aichi","愛知県","Chubu"],["mie","Mie","三重県","Kansai"],
+  ["shiga","Shiga","滋賀県","Kansai"],["kyoto","Kyoto","京都府","Kansai"],["osaka","Osaka","大阪府","Kansai"],
+  ["hyogo","Hyogo","兵庫県","Kansai"],["nara","Nara","奈良県","Kansai"],["wakayama","Wakayama","和歌山県","Kansai"],
+  ["tottori","Tottori","鳥取県","Chugoku"],["shimane","Shimane","島根県","Chugoku"],["okayama","Okayama","岡山県","Chugoku"],
+  ["hiroshima","Hiroshima","広島県","Chugoku"],["yamaguchi","Yamaguchi","山口県","Chugoku"],["tokushima","Tokushima","徳島県","Shikoku"],
+  ["kagawa","Kagawa","香川県","Shikoku"],["ehime","Ehime","愛媛県","Shikoku"],["kochi","Kochi","高知県","Shikoku"],
+  ["fukuoka","Fukuoka","福岡県","Kyushu"],["saga","Saga","佐賀県","Kyushu"],["nagasaki","Nagasaki","長崎県","Kyushu"],
+  ["kumamoto","Kumamoto","熊本県","Kyushu"],["oita","Oita","大分県","Kyushu"],["miyazaki","Miyazaki","宮崎県","Kyushu"],
+  ["kagoshima","Kagoshima","鹿児島県","Kyushu"],["okinawa","Okinawa","沖縄県","Kyushu"]
+];
+const PREF_GRADIENTS = ["linear-gradient(135deg,#4a6fa5,#2c4a73)","linear-gradient(135deg,#7a5c9e,#4e3a6b)","linear-gradient(135deg,#3f7d6b,#26503f)","linear-gradient(135deg,#a55a4a,#73392c)","linear-gradient(135deg,#5c7a4a,#3a5526)","linear-gradient(135deg,#4a7d8c,#2c5563)","linear-gradient(135deg,#8c6d3f,#63502c)","linear-gradient(135deg,#6b5b7a,#463a52)"];
+function prefGradient(slug) { let h = 0; for (const c of slug) h = (h * 31 + c.charCodeAt(0)) >>> 0; return PREF_GRADIENTS[h % PREF_GRADIENTS.length]; }
+function prefLoaded(slug) { return poolFor(slug).length > 0; }
+function prefPackUnlocked(slug) { return poolFor(slug).length > FREE_LIMIT; }
 const PREF_PHOTO = {
   tokyo:"https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=800",
   kyoto:"https://images.pexels.com/photos/402028/pexels-photo-402028.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -269,6 +311,7 @@ function closedWeekdays(spot) {
 /* ---------- data ---------- */
 let allSpots = [];
 let prefMeta = {};
+for (const [slug, name, nameJa] of ALL_PREFS) prefMeta[slug] = { name, nameJa };
 let unlockedUnits = new Map();
 let savedCodes = {};
 try { savedCodes = JSON.parse(localStorage.getItem(LS.codes) || "{}"); } catch(e) { savedCodes = {}; }
@@ -613,21 +656,32 @@ function bindFilters(root, f, onChange) {
 }
 let listFilters = emptyFilters();
 let listFilterOpen = false;
+let listDay = 0;
+let lastListSlug = "";
 function renderSpotList() {
   const el = $("spot-list");
   if (!el) return;
-  const slug = dayPref(0);
+  if (listDay >= W.days) listDay = 0;
+  const slug = dayPref(listDay);
   if (!slug) { el.innerHTML = ""; return; }
   const poolAll = poolFor(slug);
   if (!poolAll.length) { el.innerHTML = ""; return; }
+  if (slug !== lastListSlug) { listFilters = emptyFilters(); lastListSlug = slug; }
   const pool = poolAll.filter((s) => spotPasses(s, listFilters));
   const name = (prefMeta[slug] || {}).name || "";
   const freeN = poolAll.filter((s) => s._free).length;
   const pickSet = new Set(W.picks || []);
   const pickN = poolAll.filter((s) => pickSet.has(s._key)).length;
-  const multiPref = (W.dayPrefs || []).some((s) => s && s !== slug);
+  const dayTabs = W.days > 1 ?
+    '<div class="list-tabs" role="tablist">' + (W.dayPrefs || []).map((ds, i) =>
+      '<button type="button" class="chip' + (i === listDay ? " sel" : "") + '" data-listday="' + i + '">Day ' + (i + 1) + ' · ' + esc((prefMeta[ds] || {}).name || ds) + '</button>').join("") + '</div>' : "";
+  const upsell = (FREE_PREFECTURES.has(slug) && !prefPackUnlocked(slug)) ?
+    '<div class="pack-upsell"><h3>⛩ ' + esc(name) + ' has 100 spots in the full pack</h3>' +
+    '<p>You are browsing the ' + poolAll.length + ' free ' + esc(name) + ' spots. Unlock the ' + esc(name) + ' pack ($12) and all 100 spots open here — more to pick, swap and add.</p>' +
+    '<button type="button" class="btn call" data-list-unlock="' + slug + '">Unlock ' + esc(name) + ' — 100 spots · $12</button></div>' : "";
   el.innerHTML =
-    '<div class="step-label">Shops & spots in ' + esc(name) + (multiPref ? ' (Day 1)' : '') + '</div>' +
+    '<div class="step-label">Shops & spots in ' + esc(name) + (W.days > 1 ? ' — Day ' + (listDay + 1) : '') + '</div>' +
+    dayTabs +
     '<p class="sub" style="color:var(--mut);font-size:14px;margin:0 0 10px">' + poolAll.length + ' places' + (freeN && freeN < poolAll.length ? ' (' + freeN + ' free)' : ' — all free to browse') + '. Tap a shop for full details, or tap "My pick" to choose it yourself — your picks go into the plan first.' + (pickN ? ' <strong>★ ' + pickN + ' picked.</strong>' : '') + '</p>' +
     '<details class="fold" id="list-filters"' + (listFilterOpen || filtersActive(listFilters) ? " open" : "") + '><summary>🔎 Filters — food, area, budget, booking' + (filtersActive(listFilters) ? ' (' + filtersActive(listFilters) + ' on)' : '') + '</summary>' + filtersHtml(poolAll, listFilters) + '</details>' +
     (pool.length ? '<p class="sub" style="color:var(--mut);font-size:13px;margin:2px 0 8px">Showing ' + pool.length + ' of ' + poolAll.length + ' places</p>' : '<p class="sub" style="color:var(--mut);font-size:14px;margin:2px 0 8px">No places match those filters. Loosen a filter or clear them all.</p>') +
@@ -641,7 +695,9 @@ function renderSpotList() {
       (s._free ? '<span class="free-mini">FREE</span>' : "") +
       '<button type="button" class="pickbtn' + (picked ? " on" : "") + '" data-pick="' + esc(s._key) + '">' + (picked ? "★ In my plan — tap to remove" : "＋ My pick") + '</button>' +
       '</div></div>';
-    }).join("") + '</div>';
+    }).join("") + '</div>' + upsell;
+  el.querySelectorAll("[data-listday]").forEach((b) => b.addEventListener("click", () => { listDay = Number(b.dataset.listday); renderSpotList(); }));
+  el.querySelectorAll("[data-list-unlock]").forEach((b) => b.addEventListener("click", () => openUnlockSheet("pref", b.dataset.listUnlock)));
   el.querySelectorAll("[data-detail]").forEach((card) => card.addEventListener("click", () => openSpotDetail(card.dataset.detail)));
   el.querySelectorAll("[data-pick]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); togglePick(b.dataset.pick); }));
   const lf = $("list-filters");
@@ -654,16 +710,31 @@ function renderSpotList() {
 /* ---------- step 1: where & when ---------- */
 function renderStep1() {
   setStep(1);
-  const cards = PREF_ORDER.map((slug) => {
+  const orderedSlugs = PREF_ORDER.concat(ALL_PREFS.map(([s]) => s).filter((s) => !PREF_ORDER.includes(s)));
+  const cards = orderedSlugs.map((slug) => {
     const meta = prefMeta[slug] || { name: slug };
-    const n = poolFor(slug).filter((s) => s._free).length || 12;
-    return '<button type="button" class="pref-card' + (W.pref === slug ? " sel" : "") + '" data-pref="' + slug + '" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url(\'' + esc(PREF_PHOTO[slug]) + '\')">' +
-      '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '</span><span class="free-tag">' + n + ' FREE</span></button>';
+    const loaded = prefLoaded(slug);
+    if (FREE_PREFECTURES.has(slug)) {
+      const n = poolFor(slug).filter((s) => s._free).length || FREE_LIMIT;
+      const full = prefPackUnlocked(slug);
+      return '<button type="button" class="pref-card' + (W.pref === slug ? " sel" : "") + '" data-pref="' + slug + '" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url(\'' + esc(PREF_PHOTO[slug]) + '\')">' +
+        '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + (full ? poolFor(slug).length + ' spots — full pack open' : n + ' free · 100 spots with the pack') + '</small></span>' +
+        '<span class="free-tag">' + (full ? '100 OPEN' : n + ' FREE') + '</span></button>';
+    }
+    if (loaded) {
+      return '<button type="button" class="pref-card' + (W.pref === slug ? " sel" : "") + '" data-pref="' + slug + '" style="background-image:linear-gradient(rgba(0,0,0,.10),rgba(0,0,0,.45)),' + prefGradient(slug) + '">' +
+        '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + poolFor(slug).length + ' spots</small></span>' +
+        '<span class="open-tag">✓ OPEN</span></button>';
+    }
+    return '<button type="button" class="pref-card" data-locked="' + slug + '" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.40)),' + prefGradient(slug) + '">' +
+      '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">100 spots · ' + esc((ALL_PREFS.find(([s]) => s === slug) || [])[3] || "") + '</small></span>' +
+      '<span class="price-tag">$12</span><span class="lock-tag">🔒 Pack</span></button>';
   }).join("");
   $("app").innerHTML =
     '<h1>Where in Japan — and when?</h1>' +
     '<p class="lede">Two taps and your dates. We build the food plan, in the right order, with every booking deadline worked out.</p>' +
-    '<div class="step-label">1 · Pick a place</div><div class="grid">' + cards + '</div>' +
+    '<div class="step-label">1 · Pick a place — 4 free · all 47 available</div><div class="pref-scroll">' + cards + '</div>' +
+    '<p class="pref-hint">Swipe → all 47 prefectures. The 4 free ones show ' + FREE_LIMIT + ' spots each — and every prefecture, free ones included, has a full pack of <strong>100 spots</strong> ($12 each) that unlocks all of them. 🔒 = paid pack: tap it to see how to unlock.</p>' +
     '<div class="step-label">2 · First day there</div>' +
     '<input type="date" id="start-date" value="' + esc(W.start) + '" min="' + todayJST() + '">' +
     '<div class="step-label">3 · How many days?</div><div class="chips" id="day-chips">' +
@@ -671,23 +742,32 @@ function renderStep1() {
     '<div class="step-label">4 · Which prefecture each day?</div><div id="day-prefs"></div>' +
     '<p class="echo" id="echo"></p>' +
     '<div id="spot-list"></div>' +
-    '<button type="button" class="locked-strip" id="locked-strip">🔒 Also in the full app: <strong>' + LOCKED_NAMES.join(", ") + ' + 35 more prefectures</strong> — 100 spots each, from $12. Tap if you have a code.</button>';
+    '<button type="button" class="code-strip" id="locked-strip">🔑 <strong>Already bought a pack?</strong> Tap here and enter your unlock code — the prefecture opens instantly.</button>';
   const renderDayPrefs = () => {
     const box = $("day-prefs");
     if (!box) return;
     if (!W.pref && !(W.dayPrefs || []).length) { box.innerHTML = '<p class="sub" style="color:var(--mut);font-size:14px;margin:0">Pick a place above first — then you can mix prefectures by day (Day 1 in Tokyo, Day 2 in Kyoto, and so on).</p>'; return; }
     syncDayPrefs();
-    const av = availablePrefs();
+    const ordered = PREF_ORDER.concat(ALL_PREFS.map(([s]) => s).filter((s) => !PREF_ORDER.includes(s)));
     box.innerHTML = W.dayPrefs.map((slug, i) =>
       '<div class="daypref-row"><span class="dl">Day ' + (i + 1) + ' · ' + fmtD(addDays(W.start, i)) + '</span>' +
-      av.map((s) => '<button type="button" class="chip' + (slug === s ? " sel" : "") + '" data-dp="' + i + '" data-dpslug="' + s + '">' + esc((prefMeta[s] || {}).name || s) + '</button>').join("") + '</div>').join("");
+      '<div class="dp-scroll">' + ordered.map((s) => {
+        const nm = esc((prefMeta[s] || {}).name || s);
+        if (!prefLoaded(s)) return '<button type="button" class="chip locked-chip" data-dplock="' + s + '">🔒 ' + nm + '</button>';
+        return '<button type="button" class="chip' + (slug === s ? " sel" : "") + '" data-dp="' + i + '" data-dpslug="' + s + '">' + nm + '</button>';
+      }).join("") + '</div></div>').join("") +
+      '<p class="pref-hint">Tap a day\'s prefecture and the shop list below switches to that prefecture. 🔒 prefectures open with their pack ($12).</p>';
     box.querySelectorAll("[data-dp]").forEach((b) => b.addEventListener("click", () => {
-      W.dayPrefs[Number(b.dataset.dp)] = b.dataset.dpslug;
+      const di = Number(b.dataset.dp);
+      W.dayPrefs[di] = b.dataset.dpslug;
       W.pref = W.dayPrefs[0];
+      listDay = di;
       saveW();
       renderDayPrefs();
       echo();
+      const sl = $("spot-list"); if (sl) sl.scrollIntoView({ behavior: "smooth", block: "start" });
     }));
+    box.querySelectorAll("[data-dplock]").forEach((b) => b.addEventListener("click", () => openUnlockSheet("pref", b.dataset.dplock)));
   };
   const echo = () => {
     if (W.start && (W.dayPrefs || []).length) {
@@ -705,11 +785,13 @@ function renderStep1() {
     if (W.pref !== b.dataset.pref) W.cuisines = [];
     W.pref = b.dataset.pref;
     W.dayPrefs = Array.from({ length: W.days }, () => b.dataset.pref);
+    listDay = 0;
     saveW();
     document.querySelectorAll("[data-pref]").forEach((x) => x.classList.toggle("sel", x === b));
     renderDayPrefs();
     echo();
   }));
+  document.querySelectorAll("[data-locked]").forEach((b) => b.addEventListener("click", () => openUnlockSheet("pref", b.dataset.locked)));
   $("start-date").addEventListener("change", (e) => { W.start = e.target.value; saveW(); renderDayPrefs(); echo(); });
   document.querySelectorAll("[data-days]").forEach((b) => b.addEventListener("click", () => {
     W.days = Number(b.dataset.days);

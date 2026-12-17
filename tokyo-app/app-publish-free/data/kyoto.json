@@ -8,6 +8,8 @@
   {
    "id": "hyotei",
    "name": "Hyotei",
+   "photo": "https://okayuworld.com/wp-content/uploads/2022/07/IMG_0782.jpg",
+   "photoSrc": "https://okayuworld.com/study/kyoto-hyotei/",
    "ja": "瓢亭",
    "cat": "restaurant",
    "area": "Nanzen-ji",
@@ -36,6 +38,8 @@
   {
    "id": "kikunoi-roan",
    "name": "Kikunoi Roan",
+   "photo": "https://d267qvt8mf7rfa.cloudfront.net/restaurant/114/1162.jpg",
+   "photoSrc": "https://www.tableall.com/restaurant/114",
    "ja": "菊乃井 露庵",
    "cat": "restaurant",
    "area": "Gion / Kiyamachi",
@@ -63,6 +67,8 @@
   {
    "id": "gion-sasaki",
    "name": "Gion Sasaki",
+   "photo": "https://www.guide2japan.com/images/blog/best-kaiseki-kyoto/gion-sasaki.jpg",
+   "photoSrc": "https://www.guide2japan.com/blog/best-kaiseki-kyoto/",
    "ja": "祇園さゝ木",
    "cat": "restaurant",
    "area": "Gion",
@@ -91,6 +97,8 @@
   {
    "id": "tankuma-kitamise",
    "name": "Tankuma Kitamise",
+   "photo": "https://discoverjapan-web.com/wp-content/uploads/2022/11/28_27A8125.jpg",
+   "photoSrc": "https://discoverjapan-web.com/article/101228",
    "ja": "たん熊北店",
    "cat": "restaurant",
    "area": "Central / Kawaramachi",
@@ -118,6 +126,8 @@
   {
    "id": "kitcho-arashiyama",
    "name": "Kyoto Kitcho Arashiyama",
+   "photo": "https://kyoto-kitcho.com/files/img/restaurant/arashiyama/header_contenttop_pc.jpg",
+   "photoSrc": "https://sakecellar.co.jp/case/1435/",
    "ja": "京都吉兆 嵐山本店",
    "cat": "restaurant",
    "area": "Arashiyama",
@@ -146,6 +156,8 @@
   {
    "id": "honke-owariya",
    "name": "Honke Owariya",
+   "photo": "https://www.the50.com/stories/filestore/jpg/Honke-Owariya-Hourai-Soba.jpg",
+   "photoSrc": "https://www.the50.com/stories/News/what-are-soba-noodles.html",
    "ja": "本家尾張屋 本店",
    "cat": "restaurant",
    "area": "Central / Karasuma",
@@ -174,6 +186,8 @@
   {
    "id": "kawamichiya",
    "name": "Misoka-an Kawamichiya",
+   "photo": "https://www.leafkyoto.net/leaf/wp-content/uploads/2025/10/251023-kawamichiya-5-1024x682.jpg",
+   "photoSrc": "https://www.leafkyoto.net/en/store/october-30-2025-kyoto-kawamichiya/",
    "ja": "晦庵 河道屋",
    "cat": "restaurant",
    "area": "Central / Fuyacho",
@@ -201,6 +215,8 @@
   {
    "id": "honke-tagoto",
    "name": "Honke Tagoto",
+   "photo": "https://pokotabi.com/api/directory-media/6dfd788e-74d5-4e9d-ba46-23fef8e33df6/fdc43c74c98e96f941b76d0d8699bd134536cb448397e79b7bbf05937a52a9dc.webp",
+   "photoSrc": "https://pokotabi.com/en/category/all?page=433",
    "ja": "本家田ごと 本店",
    "cat": "restaurant",
    "area": "Central / Shijo",
@@ -228,6 +244,8 @@
   {
    "id": "izusen-daijiin",
    "name": "Izusen Daijiin",
+   "photo": "https://tblg.k-img.com/restaurant/images/Rvw/277024/7e3102682425ac8af9b441981028211c.jpg?og=1",
+   "photoSrc": "https://jp.openrice.com/zh/kyoto-kinki/r-%E6%B3%89%E4%BB%99-%E5%A4%A7%E6%85%88%E9%99%A2%E5%BA%97-%E5%AF%B6%E6%B1%A0%E3%83%BB%E5%8C%97%E5%B1%B1-%E7%B4%A0%E9%A3%9F%E6%96%99%E7%90%86-r310960/menus",
    "ja": "泉仙 大慈院店",
    "cat": "restaurant",
    "area": "Daitoku-ji / Murasakino",
@@ -256,6 +274,8 @@
   {
    "id": "shigetsu",
    "name": "Shigetsu (Tenryu-ji)",
+   "photo": "https://fooddiversity.today/wp-content/uploads/2025/07/vegan-kyoto-scaled.jpg",
+   "photoSrc": "https://fooddiversity.today/en/article_185339.html",
    "ja": "篩月",
    "cat": "restaurant",
    "area": "Arashiyama",
@@ -284,6 +304,8 @@
   {
    "id": "yudofu-sagano",
    "name": "Yudofu Sagano",
+   "photo": "https://kyoto-sagano.jp/wp/img/2020/10/77A8044.jpg",
+   "photoSrc": "https://kyoto-sagano.jp/about",
    "ja": "嵯峨野",
    "cat": "restaurant",
    "area": "Arashiyama / Saga",
@@ -312,6 +334,8 @@
   {
    "id": "okutan-nanzenji",
    "name": "Okutan Nanzenji",
+   "photo": "https://khaugully.app/dishes/kyoto_okutan_yudofu.jpg",
+   "photoSrc": "https://khaugully.app/food/kyoto/",
    "ja": "奥丹 南禅寺店",
    "cat": "restaurant",
    "area": "Nanzen-ji",

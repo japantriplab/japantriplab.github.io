@@ -25,6 +25,8 @@
   {
    "id": "shuri-castle",
    "name": "Shuri Castle",
+   "photo": "https://media.solocruceros.com/media/port/2325/image?date=20200127154213",
+   "photoSrc": "https://www.cruceroslujo.travel/paso-1?cruiseId=6942282&isFlight=",
    "ja": "首里城",
    "cat": "sight",
    "area": "Shuri, Naha",
@@ -54,6 +56,8 @@
   {
    "id": "kokusai-dori",
    "name": "Kokusai Dori, Naha",
+   "photo": "https://media.unseen-japan.com/wp-content/uploads/2026/05/okinawa-naha-kokusai-street.webp",
+   "photoSrc": "https://unseen-japan.com/okinawa-travel-guide/",
    "ja": "国際通り",
    "cat": "sight",
    "area": "Naha",
@@ -83,6 +87,8 @@
   {
    "id": "makishi-market",
    "name": "Makishi Public Market",
+   "photo": "https://media.bravel.com/bravel-smart/img-cache/okinawa-budget-food-map-hkd100-kiki-2026-inline-1.jpg",
+   "photoSrc": "https://bravel.com/discover/okinawa-budget-food-map-hkd100-kiki-2026",
    "ja": "第一牧志公設市場",
    "cat": "sight",
    "area": "Naha",
@@ -112,6 +118,8 @@
   {
    "id": "tsuboya-pottery",
    "name": "Tsuboya Pottery Street",
+   "photo": "https://visitokinawajapan.com/wp-content/themes/visit-okinawa_multi-language/lang/en/assets/img/stories/1012/day3/05_options/03_Tsuboya%20Yachimun%20Street/st954_092_tsuboya-1.webp",
+   "photoSrc": "https://runitrade.online/travel/trip-cafe-okinawa-map-code",
    "ja": "壺屋やちむん通り",
    "cat": "sight",
    "area": "Naha",
@@ -141,6 +149,8 @@
   {
    "id": "shuri-soba",
    "name": "Shuri Soba",
+   "photo": "https://discoverjapan-web.com/wp-content/uploads/2024/07/shuri-soba-31.jpg",
+   "photoSrc": "https://discoverjapan-web.com/article/130514",
    "ja": "首里そば",
    "cat": "restaurant",
    "area": "Shuri, Naha",
@@ -170,6 +180,8 @@
   {
    "id": "yunangi-naha",
    "name": "Yunangi, Naha",
+   "photo": "https://agora-web.jp/cms/wp-content/uploads/2026/08/yunangi_alunch02.jpg",
+   "photoSrc": "https://agora-web.jp/archives/260813071846.html",
    "ja": "ゆうなんぎい",
    "cat": "restaurant",
    "area": "Naha",
@@ -199,6 +211,8 @@
   {
    "id": "pork-tamago-onigiri",
    "name": "Pork Tamago Onigiri Honten, Makishi",
+   "photo": "https://trvimg.r10s.jp/share/image_up/16300/LARGE/db7c5d1f26f8532a56341188bb98188d6611afde.47.9.26.3.jpg?fit=inside|681:393&interpolation=lanczos-none",
+   "photoSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/16300?f_teikei=&l-id=hotelList_12_16300",
    "ja": "ポーたま 牧志市場店",
    "cat": "restaurant",
    "area": "Naha",
@@ -228,6 +242,8 @@
   {
    "id": "blue-seal-kokusai",
    "name": "Blue Seal Ice Cream, Kokusai Dori",
+   "photo": "https://stat.ameba.jp/user_images/20211214/00/replan1118/c5/fd/j/o1078144015046050421.jpg?caw=800",
+   "photoSrc": "https://ameblo.jp/replan1118/entry-12715545560.html",
    "ja": "ブルーシール 国際通り店",
    "cat": "cafe",
    "area": "Naha",
@@ -257,6 +273,8 @@
   {
    "id": "naminoue-shrine",
    "name": "Naminoue Shrine and Beach",
+   "photo": "https://www.hafh.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fhafh-prod-travel_story_image%2Ftcv4amcc3a1kbav9n5b9i1y8jnal&w=1920&q=75",
+   "photoSrc": "https://www.hafh.com/",
    "ja": "波上宮・波の上ビーチ",
    "cat": "sight",
    "area": "Naha",
@@ -286,6 +304,8 @@
   {
    "id": "fukushuen-garden",
    "name": "Fukushuen Garden, Naha",
+   "photo": "https://cdn.jeepe.jp/uploads/public_image/image/4484/thumb_800f3020-89e9-4f4f-8160-ea033f5cbfc0.jpg",
+   "photoSrc": "https://www.jeepe.jp/ja/articles/fukushuen-naha-garden-1916",
    "ja": "福州園",
    "cat": "sight",
    "area": "Naha",
@@ -315,6 +335,8 @@
   {
    "id": "umikaji-terrace",
    "name": "Senagajima Umikaji Terrace",
+   "photo": "https://visitokinawajapan.com/wp-content/uploads/2022/10/st410_24_senagajima-umikaji-terrace.webp",
+   "photoSrc": "https://visitokinawajapan.com/zh-hant/travel-inspiration/get-to-know-naha/",
    "ja": "瀬長島ウミカジテラス",
    "cat": "sight",
    "area": "Tomigusuku",
@@ -344,6 +366,8 @@
   {
    "id": "churaumi-aquarium",
    "name": "Okinawa Churaumi Aquarium",
+   "photo": "https://content.fun-japan.jp/renewal-prod/cms/articles/content/H8A9150Rjpg_2023-08-18-03-00-56.jpg",
+   "photoSrc": "https://www.fun-japan.jp/en/articles/10728",
    "ja": "沖縄美ら海水族館",
    "cat": "sight",
    "area": "Motobu",

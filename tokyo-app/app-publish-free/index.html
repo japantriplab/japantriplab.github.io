@@ -351,7 +351,7 @@
   <!-- Spots -->
   <section class="card" id="spots-section">
     <h2><span class="step-tag">Step 3</span>Pick your spots <span class="free-badge" id="spots-free-badge">48 FREE</span></h2>
-    <p class="sub" id="spots-sub">Tap a card to add it to your plan. Photos show the kind of food or place — each card lists the dish to order, the cost per person and the booking rule.</p>
+    <p class="sub" id="spots-sub">Tap a card to add it to your plan. Each card shows a photo of the actual place or its signature dish, plus the dish to order, the cost per person and the booking rule.</p>
 
     <div class="presets presets-light" id="presets" aria-label="One-tap presets">
       <span class="presets-label">Popular:</span>
@@ -512,7 +512,7 @@
   </section>
 
   <footer>Japan Trip Lab · Japan Pick-and-Plan · General information only — always re-check details officially.
-    <div class="credits">Photos: free stock photos from <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a> — they show the kind of food or place, not the specific venue.</div>
+    <div class="credits">Spot photos: the actual venue or its signature dish, from the venue's official site or articles about the venue (each photo stays on its source's server; sources are listed in our photo credits). Hero, city and cuisine images: free stock photos from <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>.</div>
     <div class="tools">Tools: <a href="https://japantriplab.github.io/jr-pass-calculator.html" target="_blank" rel="noopener">JR Pass Calculator</a> · <a href="https://japantriplab.github.io/tax-free-calculator.html" target="_blank" rel="noopener">Tax-Free Calculator</a> · <a href="https://japantriplab.github.io/japan-trip-budget-calculator.html" target="_blank" rel="noopener">Trip Budget Calculator</a> · <a href="https://japantriplab.github.io/booking-start-date-calculator.html" target="_blank" rel="noopener">Booking Start Date Calculator</a></div></footer>
 </div>
 
@@ -528,7 +528,12 @@
 /* v3 photos: category images from Pexels (free stock photos, pexels.com).
    These are category images, NOT photos of the specific venues.
    Every ID below was downloaded and visually checked on 2026-12-17.
-   Credits: footer of this page + app-redesign-2026-12-17.md */
+   Credits: footer of this page + app-redesign-2026-12-17.md
+   v3.1 (2026-12-17): the free 48 spots carry their own `photo` field in
+   data/<prefecture>.json — a photo of that venue or its signature dish,
+   found on the venue's official site or a source article about the venue.
+   photoFor() prefers spot.photo; the Pexels pools below remain as the
+   fallback for paid-pack spots. Full source list: photo-sources-2026-12-17.md */
 const PX = (id, w) => "https://images.pexels.com/photos/" + id + "/pexels-photo-" + id + ".jpeg?auto=compress&cs=tinysrgb&w=" + (w || 800);
 const PHOTO = {
   hero:[2098085, 884600],
@@ -559,6 +564,7 @@ function photoHash(s){ let h = 5381; for (let i = 0; i < s.length; i++) h = ((h 
 function photoPick(key, seed){ const a = PHOTO[key]; if (!a || !a.length) return null; return PX(a[photoHash(String(seed || key)) % a.length]); }
 function photoFor(spot){
   try {
+    if (spot.photo) return spot.photo; /* per-spot photo of the actual venue/dish (free 48; sources in photo-sources-2026-12-17.md) */
     const seed = spot._key || spot.id || spot.name || "";
     for (const c of (spot._cuisines || [])) { const u = CUISINE_PHOTO[c] && photoPick(CUISINE_PHOTO[c], seed); if (u) return u; }
     for (const t of (spot.tags || [])) { const u = TAG_PHOTO[t] && photoPick(TAG_PHOTO[t], seed); if (u) return u; }
@@ -1258,7 +1264,7 @@ function spotCard(spot) {
       'onclick="event.stopPropagation();track(\'phone_click\')">☎ Reservation required — we can call &amp; book for you ($19) →</a>'
     : "";
   const photo = '<img class="spot-photo" src="' + photoFor(spot) + '" data-fb="' +
-    photoFallbackFor(spot) + '" alt="" loading="lazy" onerror="imgFallback(this)">';
+    photoFallbackFor(spot) + '" alt="' + esc(spot.name || "") + '" loading="lazy" onerror="imgFallback(this)">';
   const body =
     '<div class="spot-body">' +
       '<div class="spot-top"><h3>' + esc(spot.name) + '</h3><span class="pick" aria-hidden="true">✓</span></div>' +
@@ -1794,7 +1800,7 @@ function refreshDataChrome() {
     : (names.length ? names.join(" · ") : "Japan");
   $("hero-eyebrow").textContent = "Free: " + FREE_PREFECTURE_LABEL +
     (names.length > 4 ? " · " + scopeLabel : "");
-  $("spots-sub").textContent = "Tap a card to add it to your plan. Photos show the kind of food or place. " +
+  $("spots-sub").textContent = "Tap a card to add it to your plan. Photos show the actual place or its signature dish. " +
     spots.length + " spots loaded" + (names.length && names.length <= 6 ? " (" + names.join(", ") + ")" : names.length ? " across " + names.length + " prefectures" : "") +
     (checkedDate ? " · details checked " + checkedDate : "") +
     (unlocked ? "." : " · free picks are " + FREE_LIMIT + " spots each in " + FREE_PREFECTURE_LABEL +

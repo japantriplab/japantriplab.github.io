@@ -8,6 +8,8 @@
   {
    "id": "fuunji",
    "name": "Fuunji",
+   "photo": "https://www.guide2japan.com/images/blog/best-ramen-tokyo/fuunji-tsukemen.jpg",
+   "photoSrc": "https://www.guide2japan.com/blog/best-ramen-tokyo/",
    "ja": "風雲児",
    "cat": "restaurant",
    "area": "Shinjuku",
@@ -37,6 +39,8 @@
   {
    "id": "afuri-ebisu",
    "name": "AFURI Ebisu",
+   "photo": "https://shop.afuri.com/cdn/shop/files/hiyashi_yuzu_shio_49f6f900-4695-4567-a894-0e5cf7ce3060.jpg?v=1753074684&width=600",
+   "photoSrc": "https://shop.afuri.com/collections/ss",
    "ja": "AFURI 恵比寿",
    "cat": "restaurant",
    "area": "Ebisu",
@@ -66,6 +70,8 @@
   {
    "id": "nakiryu",
    "name": "Nakiryu",
+   "photo": "https://a0.cdn.japantravel.com/photo/53990-191303/1440x960%21/tokyo-nakiryu-ramen-191303.webp",
+   "photoSrc": "https://jal.japantravel.com/tokyo/nakiryu-ramen/53990",
    "ja": "鳴龍",
    "cat": "restaurant",
    "area": "Otsuka",
@@ -95,6 +101,8 @@
   {
    "id": "ginza-kagari",
    "name": "Ginza Kagari",
+   "photo": "https://ahboylikeramen.com/wp-content/uploads/2025/07/Japan-Tokyo-Ginza-Kagari-Special-Chicken-Paitan-Ramen-2.jpg",
+   "photoSrc": "https://ahboylikeramen.com/ginza-kagari-%E9%8A%80%E5%BA%A7%E7%AF%9D-tokyo-japan-95-100/",
    "ja": "銀座 篝",
    "cat": "restaurant",
    "area": "Ginza",
@@ -124,6 +132,8 @@
   {
    "id": "sushi-dai",
    "name": "Sushi Dai",
+   "photo": "https://finduheart.com/wp-content/uploads/2025/10/20251012160132_0_9ec506.jpg",
+   "photoSrc": "https://finduheart.com/tokyo-sushi-dai",
    "ja": "寿司大",
    "cat": "restaurant",
    "area": "Toyosu",
@@ -154,6 +164,8 @@
   {
    "id": "sushi-no-midori-ginza",
    "name": "Sushi no Midori Ginza",
+   "photo": "https://img.lavietaste.com/rcmd/61cb650be582340b44dd73742d2dfaa3_o.jpg",
+   "photoSrc": "https://www.lavietaste.com/en/restaurant/14790",
    "ja": "梅丘寿司の美登利 銀座店",
    "cat": "restaurant",
    "area": "Ginza",
@@ -183,6 +195,8 @@
   {
    "id": "sushi-yoshitake",
    "name": "Sushi Yoshitake",
+   "photo": "https://www.wbpstars.com/wp-content/uploads/2021/02/Sushi-Yoshitake-photo601747689c3d9-1440x810.jpg?v=1612178630",
+   "photoSrc": "https://www.wbpstars.com/restaurant/sushi-yoshitake/",
    "ja": "鮨 よしたけ",
    "cat": "restaurant",
    "area": "Ginza",
@@ -212,6 +226,8 @@
   {
    "id": "tsunahachi-shinjuku",
    "name": "Tsunahachi Shinjuku",
+   "photo": "https://i0.wp.com/www.springtomorrow.com/wp-content/uploads/2026/08/Tempura-Shinjuku-Tsunahachi-Tsunohazuan-24.jpg?resize=1440%2C1080&ssl=1",
+   "photoSrc": "https://www.springtomorrow.com/tempura-shinjuku-tsunahachi-tsunohazuan-review/",
    "ja": "つな八 新宿総本店",
    "cat": "restaurant",
    "area": "Shinjuku",
@@ -241,6 +257,8 @@
   {
    "id": "bird-land-ginza",
    "name": "Bird Land Ginza",
+   "photo": "https://jw-webmagazine.com/wp-content/uploads/2025/04/GinzaRestarants-BirdLandGinza.jpg",
+   "photoSrc": "https://jw-webmagazine.com/tips/restaurants-in-ginza/",
    "ja": "バードランド 銀座",
    "cat": "restaurant",
    "area": "Ginza",
@@ -270,6 +288,8 @@
   {
    "id": "maisen-aoyama",
    "name": "Maisen Aoyama",
+   "photo": "https://www.thetravelmentor.com/wp-content/uploads/2017/12/kurobuta_loin_pork_cutlet_set_tonkatsu_maisen_aoyama_honten_tokyo_japan.jpg",
+   "photoSrc": "https://www.thetravelmentor.com/tonkatsu-maisen-aoyama-honten-pork-cutlet-tokyo-japan/",
    "ja": "まい泉 青山本店",
    "cat": "restaurant",
    "area": "Aoyama",
@@ -299,6 +319,8 @@
   {
    "id": "tonkatsu-yamabe-ueno",
    "name": "Tonkatsu Yamabe Ueno",
+   "photo": "https://bobbytravel.tw/wp-content/uploads/pixnet/9a8c2cb35215c272c7a0551886338aa4.jpg",
+   "photoSrc": "https://bobbytravel.tw/tonkatsu-yamabe/",
    "ja": "とんかつ 山家 上野店",
    "cat": "restaurant",
    "area": "Ueno",
@@ -328,6 +350,8 @@
   {
    "id": "udon-shin",
    "name": "Udon Shin",
+   "photo": "https://res-4.cloudinary.com/dbm1qiew0/image/upload/q_auto/v1/blog-images/rs1b5c1v.png",
+   "photoSrc": "https://www.magical-trip.com/media/discover-udon-shin-in-shinjuku-tokyos-best-handmade-udon-with-tempura-delights/",
    "ja": "うどん 慎",
    "cat": "restaurant",
    "area": "Shinjuku",

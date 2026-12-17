@@ -8,6 +8,8 @@
   {
    "id": "ganso-ramen-yokocho",
    "name": "Ganso Ramen Yokocho",
+   "photo": "https://japanactivity.com/images/susukino-ramen-alley.webp",
+   "photoSrc": "https://japanactivity.com/attractions/sapporo/susukino",
    "ja": "元祖さっぽろラーメン横丁",
    "cat": "restaurant",
    "area": "Susukino, Sapporo",
@@ -37,6 +39,8 @@
   {
    "id": "soup-curry-garaku",
    "name": "Soup Curry GARAKU",
+   "photo": "https://mogtrip.jp/wp-content/uploads/2023/08/DSC01961a.jpg",
+   "photoSrc": "https://mogtrip.jp/soupcurry-garaku/",
    "ja": "スープカリー GARAKU",
    "cat": "restaurant",
    "area": "Central Sapporo",
@@ -66,6 +70,8 @@
   {
    "id": "jingisukan-daruma",
    "name": "Jingisukan Daruma Honten",
+   "photo": "https://mytravelnote.com/wp-content/uploads/2024/05/JingisukanDaruma13.webp",
+   "photoSrc": "https://mytravelnote.com/jingisukan-daruma-6-4-branch-review-sapporo-must-try-lamb/",
    "ja": "成吉思汗 だるま 本店",
    "cat": "restaurant",
    "area": "Susukino, Sapporo",
@@ -95,6 +101,8 @@
   {
    "id": "sapporo-beer-garden",
    "name": "Sapporo Beer Garden",
+   "photo": "https://indulgenteats.com/wp-content/uploads/2026/01/Top-Things-to-Do-in-Sapporo-Sapporo-Beer-Garden-1-1.jpg",
+   "photoSrc": "https://indulgenteats.com/2026/01/31/36-hours-in-sapporo-where-to-eat-drink-shop-in-hokkaidos-capital/",
    "ja": "サッポロビール園",
    "cat": "restaurant",
    "area": "Higashi-ku, Sapporo",
@@ -124,6 +132,8 @@
   {
    "id": "nijo-market",
    "name": "Nijo Market",
+   "photo": "https://bobbytravel.tw/wp-content/uploads/pixnet/72dc6271fcd1a83e951ca4dcb1878d79.jpg",
+   "photoSrc": "https://bobbytravel.tw/nijo-market/",
    "ja": "二条市場",
    "cat": "sight",
    "area": "Central Sapporo",
@@ -153,6 +163,8 @@
   {
    "id": "hanamaru-sapporo",
    "name": "Nemuro Hanamaru Sapporo Stellar Place",
+   "photo": "https://photos.smugmug.com/photos/i-q4nvw4W/0/684e56bd/L/i-q4nvw4W-L.jpg",
+   "photoSrc": "https://www.patnotebook.com/nemuro-hanamaru-at-sapporo-station/",
    "ja": "回転寿司 根室花まる JRタワーステラプレイス店",
    "cat": "restaurant",
    "area": "Sapporo Station",
@@ -182,6 +194,8 @@
   {
    "id": "sumire-sapporo",
    "name": "Sumire Sapporo (Nakajima Park)",
+   "photo": "https://rimage.gnst.jp/livejapan.com/public/article/detail/a/10/00/a1000177/img/basic/a1000177_main.jpg?20201117110224",
+   "photoSrc": "https://livejapan.com/en/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000177/",
    "ja": "すみれ 札幌店",
    "cat": "restaurant",
    "area": "Nakajima Park, Sapporo",
@@ -211,6 +225,8 @@
   {
    "id": "odori-park",
    "name": "Odori Park",
+   "photo": "https://img.tripplat.com/overseas/product/package/226/dd1f721c6a34ed2e3e5290d831c17dab/db4cd66ae3974940b103829e831fe24f.jpg",
+   "photoSrc": "https://img.tripplat.com/",
    "ja": "大通公園",
    "cat": "sight",
    "area": "Central Sapporo",
@@ -240,6 +256,8 @@
   {
    "id": "sapporo-tv-tower",
    "name": "Sapporo TV Tower",
+   "photo": "https://hokkaido-treasure.com/wordpress/wp-content/uploads/2025/03/r-1aa7247d026fa854f711066d087b145c.jpg",
+   "photoSrc": "https://hokkaido-treasure.com/column/123/",
    "ja": "さっぽろテレビ塔",
    "cat": "sight",
    "area": "Odori, Sapporo",
@@ -269,6 +287,8 @@
   {
    "id": "akarenga-government-office",
    "name": "Former Hokkaido Government Office (Akarenga)",
+   "photo": "https://cdn.prod.rexby.com/image/fde4fb0b06af49798e6ce811b8da7df4?format=webp&width=750&height=937.5&quality=80",
+   "photoSrc": "https://cdn.prod.rexby.com/",
    "ja": "北海道庁旧本庁舎（赤れんが庁舎）",
    "cat": "sight",
    "area": "Central Sapporo",
@@ -298,6 +318,8 @@
   {
    "id": "moerenuma-park",
    "name": "Moerenuma Park",
+   "photo": "https://assets.fieldnotes-japan.com/img/moerenuma-park-sapporo.jpg",
+   "photoSrc": "https://fieldnotes-japan.com/ja/spot/moerenuma-park-sapporo/",
    "ja": "モエレ沼公園",
    "cat": "sight",
    "area": "Higashi-ku, Sapporo",
@@ -327,6 +349,8 @@
   {
    "id": "mt-moiwa-ropeway",
    "name": "Mt Moiwa Ropeway",
+   "photo": "https://img01.jalannews.jp/img/2023/11/20231121_hokkaido_080.jpg",
+   "photoSrc": "https://www.jalan.net/news/article/777788/",
    "ja": "もいわ山ロープウェイ",
    "cat": "sight",
    "area": "Minami-ku, Sapporo",

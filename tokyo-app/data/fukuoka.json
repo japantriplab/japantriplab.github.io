@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Fukuoka",
+ "prefectureJa": "福岡県",
+ "courses": [],
+ "slug": "fukuoka",
+ "spots": [
+  {
+   "id": "ichiran-hq-nakasu",
+   "name": "Ichiran Main Store, Nakasu",
+   "ja": "一蘭 本社総本店",
+   "cat": "restaurant",
+   "area": "Nakasu, Fukuoka",
+   "station": "Nakasu-Kawabata Station",
+   "order": "Tonkotsu ramen in a solo flavour-concentration booth, customised to your taste",
+   "why": "The flagship of the world's most famous tonkotsu chain, in Hakata itself.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥1,000-1,500 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Buy a ticket, fill the preference sheet, and wait for a booth light."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "ramen",
+    "tonkotsu",
+    "nakasu",
+    "classic"
+   ],
+   "lat": 33.5936,
+   "lng": 130.4048,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ichiran%20Main%20Store%2C%20Nakasu%20%E4%B8%80%E8%98%AD%20%E6%9C%AC%E7%A4%BE%E7%B7%8F%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "shin-shin-tenjin",
+   "name": "Hakata Ramen Shin-Shin Tenjin",
+   "ja": "博多らーめん ShinShin 天神本店",
+   "cat": "restaurant",
+   "area": "Tenjin, Fukuoka",
+   "station": "Tenjin Station",
+   "order": "Light, creamy tonkotsu with ultra-thin noodles; add gyoza",
+   "why": "A local favourite for a cleaner, drinkable tonkotsu broth.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥900-1,400 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "ramen",
+    "tonkotsu",
+    "tenjin",
+    "queue"
+   ],
+   "lat": 33.5902,
+   "lng": 130.3978,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hakata%20Ramen%20Shin-Shin%20Tenjin%20%E5%8D%9A%E5%A4%9A%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%20ShinShin%20%E5%A4%A9%E7%A5%9E%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "ganso-mentaiju",
+   "name": "Ganso Hakata Mentaiju",
+   "ja": "元祖博多めんたい重",
+   "cat": "restaurant",
+   "area": "Nishinakasu, Fukuoka",
+   "station": "Nakasu-Kawabata Station",
+   "order": "Whole mentaiko (spicy cod roe) over rice with nori and sauce",
+   "why": "Mentaiko elevated to a main dish in a stylish old-house restaurant.",
+   "budgetJPY": 3000,
+   "budgetLabel": "About ¥2,500-3,800 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Queues form before opening; go early or mid-afternoon."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "mentaiko",
+    "rice",
+    "hakata",
+    "lunch"
+   ],
+   "lat": 33.593,
+   "lng": 130.4018,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ganso%20Hakata%20Mentaiju%20%E5%85%83%E7%A5%96%E5%8D%9A%E5%A4%9A%E3%82%81%E3%82%93%E3%81%9F%E3%81%84%E9%87%8D"
+  },
+  {
+   "id": "hanamidori-hakata",
+   "name": "Hakata Hanamidori",
+   "ja": "博多華味鳥",
+   "cat": "restaurant",
+   "area": "Nakasu, Fukuoka",
+   "station": "Nakasu-Kawabata Station",
+   "order": "Mizutaki chicken hot pot with rich collagen broth",
+   "why": "Fukuoka's other great hot pot: chicken simmered into a milky, nourishing soup.",
+   "budgetJPY": 5000,
+   "budgetLabel": "About ¥4,000-6,500 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Book ahead via the official site or booking channel, especially on weekends."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "mizutaki",
+    "hot-pot",
+    "chicken",
+    "dinner"
+   ],
+   "lat": 33.5925,
+   "lng": 130.4055,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hakata%20Hanamidori%20%E5%8D%9A%E5%A4%9A%E8%8F%AF%E5%91%B3%E9%B3%A5"
+  },
+  {
+   "id": "rakutenchi-motsunabe",
+   "name": "Motsunabe Rakutenchi",
+   "ja": "もつ鍋 楽天地",
+   "cat": "restaurant",
+   "area": "Tenjin, Fukuoka",
+   "station": "Tenjin Station",
+   "order": "Motsunabe (beef offal hot pot) with garlic, chives and champon noodles to finish",
+   "why": "The soul food of Hakata nights, best shared with beer and friends.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥3,000-4,500 per person with a drink",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Book ahead via the official site or booking channel, especially on weekends."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 105,
+   "tags": [
+    "motsunabe",
+    "hot-pot",
+    "tenjin",
+    "dinner"
+   ],
+   "lat": 33.5918,
+   "lng": 130.3985,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Motsunabe%20Rakutenchi%20%E3%82%82%E3%81%A4%E9%8D%8B%20%E6%A5%BD%E5%A4%A9%E5%9C%B0"
+  },
+  {
+   "id": "nakasu-yatai",
+   "name": "Nakasu Yatai Food Stalls",
+   "ja": "中洲屋台",
+   "cat": "sight",
+   "area": "Nakasu, Fukuoka",
+   "station": "Nakasu-Kawabata Station",
+   "order": "Ramen, yakitori and oden shoulder-to-shoulder at a riverside stall",
+   "why": "Fukuoka's famous open-air stalls along the Naka River; cash and conversation required.",
+   "budgetJPY": 3000,
+   "budgetLabel": "About ¥2,500-4,000 per person with drinks",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Ask prices before ordering extras, pay in cash, and do not linger after eating when others wait."
+   },
+   "closed": "Stalls open in the evening, weather permitting; check official site",
+   "durationMin": 90,
+   "tags": [
+    "yatai",
+    "street-food",
+    "nightlife",
+    "river"
+   ],
+   "lat": 33.5929,
+   "lng": 130.4058,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nakasu%20Yatai%20Food%20Stalls%20%E4%B8%AD%E6%B4%B2%E5%B1%8B%E5%8F%B0"
+  },
+  {
+   "id": "tetsunabe-gyoza",
+   "name": "Tetsunabe Gyoza, Nakasu",
+   "ja": "鉄なべ 中洲本店",
+   "cat": "restaurant",
+   "area": "Nakasu, Fukuoka",
+   "station": "Nakasu-Kawabata Station",
+   "order": "Bite-size iron-pan gyoza with a beer",
+   "why": "Hakata-style gyoza: small, crisp-bottomed and made for sharing by the pan.",
+   "budgetJPY": 2000,
+   "budgetLabel": "About ¥1,500-2,500 per person with a drink",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "gyoza",
+    "nightlife",
+    "nakasu",
+    "beer"
+   ],
+   "lat": 33.5933,
+   "lng": 130.406,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tetsunabe%20Gyoza%2C%20Nakasu%20%E9%89%84%E3%81%AA%E3%81%B9%20%E4%B8%AD%E6%B4%B2%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "kawataro-ika",
+   "name": "Kawataro (Live Squid), Nakasu",
+   "ja": "河太郎 中洲本店",
+   "cat": "restaurant",
+   "area": "Nakasu, Fukuoka",
+   "station": "Nakasu-Kawabata Station",
+   "order": "Live Yobuko squid sashimi, finished as tempura",
+   "why": "Squid so fresh it changes colour on the plate, a Genkai Sea specialty.",
+   "budgetJPY": 7000,
+   "budgetLabel": "About ¥5,500-9,000 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Live squid supply depends on weather and catch; reserve and confirm."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 105,
+   "tags": [
+    "squid",
+    "seafood",
+    "nightlife",
+    "splurge"
+   ],
+   "lat": 33.592,
+   "lng": 130.4045,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kawataro%20%28Live%20Squid%29%2C%20Nakasu%20%E6%B2%B3%E5%A4%AA%E9%83%8E%20%E4%B8%AD%E6%B4%B2%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "hyotan-sushi-tenjin",
+   "name": "Hyotan Sushi, Tenjin",
+   "ja": "ひょうたん寿司",
+   "cat": "restaurant",
+   "area": "Tenjin, Fukuoka",
+   "station": "Tenjin Station",
+   "order": "Generous nigiri sets with Kyushu fish at honest prices",
+   "why": "Tenjin's beloved value sushi counter; the queue tells the story.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥2,500-4,500 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sushi",
+    "tenjin",
+    "value",
+    "queue"
+   ],
+   "lat": 33.5898,
+   "lng": 130.3992,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hyotan%20Sushi%2C%20Tenjin%20%E3%81%B2%E3%82%87%E3%81%86%E3%81%9F%E3%82%93%E5%AF%BF%E5%8F%B8"
+  },
+  {
+   "id": "taira-udon",
+   "name": "Taira Udon, Hakata",
+   "ja": "平うどん",
+   "cat": "restaurant",
+   "area": "Hakata, Fukuoka",
+   "station": "Hakata Station",
+   "order": "Soft Hakata udon with burdock tempura (gobo-ten)",
+   "why": "Hakata udon is famously soft, the opposite of Sanuki chew; try it once.",
+   "budgetJPY": 900,
+   "budgetLabel": "About ¥700-1,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "udon",
+    "hakata",
+    "budget",
+    "lunch"
+   ],
+   "lat": 33.5905,
+   "lng": 130.4205,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taira%20Udon%2C%20Hakata%20%E5%B9%B3%E3%81%86%E3%81%A9%E3%82%93"
+  },
+  {
+   "id": "dazaifu-tenmangu",
+   "name": "Dazaifu Tenmangu Shrine",
+   "ja": "太宰府天満宮",
+   "cat": "sight",
+   "area": "Dazaifu",
+   "station": "Dazaifu Station",
+   "order": "The main shrine, plum trees and a warm umegae-mochi on the approach",
+   "why": "Kyushu's great shrine to the god of learning, lovely in plum and iris seasons.",
+   "budgetJPY": 500,
+   "budgetLabel": "Free; about ¥500 for snacks",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Open daily; check official site for hours",
+   "durationMin": 90,
+   "tags": [
+    "shrine",
+    "dazaifu",
+    "plum",
+    "classic"
+   ],
+   "lat": 33.5215,
+   "lng": 130.5349,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dazaifu%20Tenmangu%20Shrine%20%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE"
+  },
+  {
+   "id": "kyushu-national-museum",
+   "name": "Kyushu National Museum",
+   "ja": "九州国立博物館",
+   "cat": "sight",
+   "area": "Dazaifu",
+   "station": "Dazaifu Station",
+   "order": "Exhibitions on Japan's exchange with Asia, in a wave-roofed building",
+   "why": "A striking museum behind Dazaifu Tenmangu, reached by a moving walkway through the hill.",
+   "budgetJPY": 700,
+   "budgetLabel": "About ¥700 (adult, permanent); check official site",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; check official site, and book ahead on weekends if offered."
+   },
+   "closed": "Closed Mondays in principle; check official site",
+   "durationMin": 120,
+   "tags": [
+    "museum",
+    "dazaifu",
+    "history",
+    "rainy-day"
+   ],
+   "lat": 33.5186,
+   "lng": 130.5387,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kyushu%20National%20Museum%20%E4%B9%9D%E5%B7%9E%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

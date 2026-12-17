@@ -1,0 +1,347 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Shimane",
+ "prefectureJa": "島根県",
+ "courses": [],
+ "slug": "shimane",
+ "spots": [
+  {
+   "id": "haneya-izumo-soba",
+   "name": "Haneya Izumo Soba",
+   "ja": "羽根屋 本店",
+   "cat": "restaurant",
+   "area": "Izumo",
+   "station": "Izumoshi Station",
+   "order": "Warigo soba in stacked lacquer bowls",
+   "why": "A local favourite in Izumo where warigo soba in stacked lacquer bowls shows off Shimane flavours.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,200-1,950 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "soba",
+    "warigo",
+    "izumo"
+   ],
+   "lat": 35.365,
+   "lng": 132.756,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Haneya%20Izumo%20Soba%20%E7%BE%BD%E6%A0%B9%E5%B1%8B%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "soba-dokoro-kigakutei",
+   "name": "Soba-dokoro Kigakutei",
+   "ja": "そば処 喜楽亭",
+   "cat": "restaurant",
+   "area": "Izumo",
+   "station": "Izumo Taisha-mae Station",
+   "order": "Izumo soba near the great shrine",
+   "why": "A local favourite in Izumo where Izumo soba near the great shrine shows off Shimane flavours.",
+   "budgetJPY": 1400,
+   "budgetLabel": "About ¥1,120-1,820 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "soba",
+    "shrine",
+    "izumo"
+   ],
+   "lat": 35.4,
+   "lng": 132.685,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soba-dokoro%20Kigakutei%20%E3%81%9D%E3%81%B0%E5%87%A6%20%E5%96%9C%E6%A5%BD%E4%BA%AD"
+  },
+  {
+   "id": "arakiya-izumo-soba",
+   "name": "Arakiya Izumo Soba",
+   "ja": "荒木屋",
+   "cat": "restaurant",
+   "area": "Izumo",
+   "station": "Izumo Taisha-mae Station",
+   "order": "Historic Izumo soba by the shrine gate",
+   "why": "A local favourite in Izumo where historic Izumo soba by the shrine gate shows off Shimane flavours.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,200-1,950 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "soba",
+    "historic",
+    "shrine"
+   ],
+   "lat": 35.401,
+   "lng": 132.686,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arakiya%20Izumo%20Soba%20%E8%8D%92%E6%9C%A8%E5%B1%8B"
+  },
+  {
+   "id": "taisha-soba-oku-izumo",
+   "name": "Taisha Soba Oku Izumo",
+   "ja": "奥出雲そば",
+   "cat": "restaurant",
+   "area": "Okuizumo",
+   "station": "Izumo-Yokota Station",
+   "order": "Okuizumo soba from the mountain town",
+   "why": "A local favourite in Okuizumo where Okuizumo soba from the mountain town shows off Shimane flavours.",
+   "budgetJPY": 1400,
+   "budgetLabel": "About ¥1,120-1,820 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "soba",
+    "mountain",
+    "okuizumo"
+   ],
+   "lat": 35.18,
+   "lng": 133.09,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taisha%20Soba%20Oku%20Izumo%20%E5%A5%A5%E5%87%BA%E9%9B%B2%E3%81%9D%E3%81%B0"
+  },
+  {
+   "id": "matsue-jidori-restaurant",
+   "name": "Matsue Jidori Restaurant",
+   "ja": "松江地鶏",
+   "cat": "restaurant",
+   "area": "Matsue",
+   "station": "Matsue Station",
+   "order": "Grilled Matsue jidori chicken",
+   "why": "A local favourite in Matsue where grilled Matsue jidori chicken shows off Shimane flavours.",
+   "budgetJPY": 3000,
+   "budgetLabel": "About ¥2,400-3,900 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Check official site for booking rules and hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "jidori",
+    "chicken",
+    "matsue"
+   ],
+   "lat": 35.464,
+   "lng": 133.062,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsue%20Jidori%20Restaurant%20%E6%9D%BE%E6%B1%9F%E5%9C%B0%E9%B6%8F"
+  },
+  {
+   "id": "shijimi-soup-matsue",
+   "name": "Shijimi Soup Matsue",
+   "ja": "松江 しじみ汁",
+   "cat": "restaurant",
+   "area": "Matsue",
+   "station": "Matsue Station",
+   "order": "Lake Shinji shijimi clam soup",
+   "why": "A local favourite in Matsue where Lake Shinji shijimi clam soup shows off Shimane flavours.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥800-1,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "shijimi",
+    "soup",
+    "lake"
+   ],
+   "lat": 35.465,
+   "lng": 133.063,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shijimi%20Soup%20Matsue%20%E6%9D%BE%E6%B1%9F%20%E3%81%97%E3%81%98%E3%81%BF%E6%B1%81"
+  },
+  {
+   "id": "matsue-wagashi-cafe-food",
+   "name": "Matsue Wagashi Cafe Food",
+   "ja": "松江 和菓子",
+   "cat": "restaurant",
+   "area": "Matsue",
+   "station": "Matsue Station",
+   "order": "Wagashi with matcha, the Matsue tea culture",
+   "why": "A local favourite in Matsue where wagashi with matcha, the Matsue tea culture shows off Shimane flavours.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥800-1,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "wagashi",
+    "matcha",
+    "tea"
+   ],
+   "lat": 35.475,
+   "lng": 133.05,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsue%20Wagashi%20Cafe%20Food%20%E6%9D%BE%E6%B1%9F%20%E5%92%8C%E8%8F%93%E5%AD%90"
+  },
+  {
+   "id": "nodoguro-matsue",
+   "name": "Nodoguro Matsue",
+   "ja": "松江 のどぐろ",
+   "cat": "restaurant",
+   "area": "Matsue",
+   "station": "Matsue Station",
+   "order": "Grilled nodoguro from the Sea of Japan",
+   "why": "A local favourite in Matsue where grilled nodoguro from the Sea of Japan shows off Shimane flavours.",
+   "budgetJPY": 5000,
+   "budgetLabel": "About ¥4,000-6,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Check official site for booking rules and hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "nodoguro",
+    "grilled",
+    "sea"
+   ],
+   "lat": 35.466,
+   "lng": 133.064,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nodoguro%20Matsue%20%E6%9D%BE%E6%B1%9F%20%E3%81%AE%E3%81%A9%E3%81%90%E3%82%8D"
+  },
+  {
+   "id": "izumo-taisha-soba-street",
+   "name": "Izumo Taisha Soba Street",
+   "ja": "出雲大社 蕎麦",
+   "cat": "restaurant",
+   "area": "Izumo",
+   "station": "Izumo Taisha-mae Station",
+   "order": "Soba on the shrine approach street",
+   "why": "A local favourite in Izumo where soba on the shrine approach street shows off Shimane flavours.",
+   "budgetJPY": 1400,
+   "budgetLabel": "About ¥1,120-1,820 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "soba",
+    "approach",
+    "shrine"
+   ],
+   "lat": 35.402,
+   "lng": 132.687,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Izumo%20Taisha%20Soba%20Street%20%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE%20%E8%95%8E%E9%BA%A6"
+  },
+  {
+   "id": "izumo-taisha",
+   "name": "Izumo Taisha",
+   "ja": "出雲大社",
+   "cat": "sight",
+   "area": "Izumo",
+   "station": "Izumo Taisha-mae Station",
+   "order": "The great shrine of en-musubi and the giant shimenawa",
+   "why": "One of the defining sights of Izumo, best appreciated for the great shrine of en-musubi and the giant shimenawa.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free (check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "shrine",
+    "shimenawa",
+    "en-musubi"
+   ],
+   "lat": 35.402,
+   "lng": 132.686,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Izumo%20Taisha%20%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE"
+  },
+  {
+   "id": "inasa-beach",
+   "name": "Inasa Beach",
+   "ja": "稲佐の浜",
+   "cat": "sight",
+   "area": "Izumo",
+   "station": "Izumo Taisha-mae Station",
+   "order": "The beach where the gods arrive",
+   "why": "One of the defining sights of Izumo, best appreciated for the beach where the gods arrive.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free (check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "beach",
+    "gods",
+    "sunset"
+   ],
+   "lat": 35.41,
+   "lng": 132.67,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inasa%20Beach%20%E7%A8%B2%E4%BD%90%E3%81%AE%E6%B5%9C"
+  },
+  {
+   "id": "hinomisaki-shrine-and-lighthouse",
+   "name": "Hinomisaki Shrine and Lighthouse",
+   "ja": "日御碕神社・灯台",
+   "cat": "sight",
+   "area": "Izumo",
+   "station": "Izumoshi Station",
+   "order": "Vermilion shrine and white lighthouse",
+   "why": "One of the defining sights of Izumo, best appreciated for vermilion shrine and white lighthouse.",
+   "budgetJPY": 200,
+   "budgetLabel": "About ¥160-260 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "shrine",
+    "lighthouse",
+    "coast"
+   ],
+   "lat": 35.43,
+   "lng": 132.63,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinomisaki%20Shrine%20and%20Lighthouse%20%E6%97%A5%E5%BE%A1%E7%A2%95%E7%A5%9E%E7%A4%BE%E3%83%BB%E7%81%AF%E5%8F%B0"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

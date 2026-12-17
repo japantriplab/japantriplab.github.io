@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Aichi",
+ "prefectureJa": "愛知県",
+ "courses": [],
+ "slug": "aichi",
+ "spots": [
+  {
+   "id": "atsuta-horaiken-honten",
+   "name": "Atsuta Horaiken Honten",
+   "ja": "熱田蓬莱軒 本店",
+   "cat": "restaurant",
+   "area": "Atsuta, Nagoya",
+   "station": "Jingu-Nishi Station",
+   "order": "Hitsumabushi: grilled eel over rice eaten plain, then with condiments, then as ochazuke with dashi",
+   "why": "The restaurant credited with creating Nagoya's famous hitsumabushi, in a garden setting near Atsuta Shrine.",
+   "budgetJPY": 4600,
+   "budgetLabel": "About ¥3,700-6,000 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservations for regular seats in principle; arrive early and expect a long queue at lunch."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 75,
+   "tags": [
+    "hitsumabushi",
+    "eel",
+    "nagoya-meshi",
+    "queue"
+   ],
+   "lat": 35.1289,
+   "lng": 136.9108,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Atsuta%20Horaiken%20Honten%20%E7%86%B1%E7%94%B0%E8%93%AC%E8%8E%B1%E8%BB%92%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "hitsumabushi-bincho-lachic",
+   "name": "Hitsumabushi Bincho Lachic",
+   "ja": "ひつまぶし備長 ラシック店",
+   "cat": "restaurant",
+   "area": "Sakae, Nagoya",
+   "station": "Sakae Station",
+   "order": "Hitsumabushi set with crisp charcoal-grilled eel and clear soup",
+   "why": "A central Sakae branch for hitsumabushi without the trip to Atsuta, inside the Lachic building.",
+   "budgetJPY": 4300,
+   "budgetLabel": "About ¥3,400-5,600 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Branch inside a department-store building; check official site for booking and last-order times."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "hitsumabushi",
+    "eel",
+    "sakae",
+    "lunch"
+   ],
+   "lat": 35.1675,
+   "lng": 136.9078,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hitsumabushi%20Bincho%20Lachic%20%E3%81%B2%E3%81%A4%E3%81%BE%E3%81%B6%E3%81%97%E5%82%99%E9%95%B7%20%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF%E5%BA%97"
+  },
+  {
+   "id": "maruya-honten-meieki",
+   "name": "Maruya Honten Meieki",
+   "ja": "まるや本店 名駅店",
+   "cat": "restaurant",
+   "area": "Meieki, Nagoya",
+   "station": "Nagoya Station",
+   "order": "Hitsumabushi with eel grilled crisp, plus eel liver soup",
+   "why": "A well-known hitsumabushi name right by Nagoya Station, handy on arrival or departure day.",
+   "budgetJPY": 4200,
+   "budgetLabel": "About ¥3,400-5,500 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in; queues form at peak lunch and dinner, so go off-peak if you can."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "hitsumabushi",
+    "eel",
+    "nagoya-station",
+    "queue"
+   ],
+   "lat": 35.172,
+   "lng": 136.8845,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruya%20Honten%20Meieki%20%E3%81%BE%E3%82%8B%E3%82%84%E6%9C%AC%E5%BA%97%20%E5%90%8D%E9%A7%85%E5%BA%97"
+  },
+  {
+   "id": "yabaton-yabacho-honten",
+   "name": "Yabaton Yabacho Honten",
+   "ja": "矢場とん 矢場町本店",
+   "cat": "restaurant",
+   "area": "Yabacho, Nagoya",
+   "station": "Yabacho Station",
+   "order": "Miso-katsu: pork cutlet drowned in sweet red miso sauce, with rice and cabbage",
+   "why": "The flagship of Nagoya miso-katsu, famous for its pig mascot and rich Hatcho-miso sauce.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,400-2,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in; expect a queue at lunch. Sauce is poured at the table."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "miso-katsu",
+    "tonkatsu",
+    "nagoya-meshi",
+    "queue"
+   ],
+   "lat": 35.1638,
+   "lng": 136.9055,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yabaton%20Yabacho%20Honten%20%E7%9F%A2%E5%A0%B4%E3%81%A8%E3%82%93%20%E7%9F%A2%E5%A0%B4%E7%94%BA%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "ajidokoro-kanou",
+   "name": "Ajidokoro Kanou",
+   "ja": "味処 叶",
+   "cat": "restaurant",
+   "area": "Sakae, Nagoya",
+   "station": "Yabacho Station",
+   "order": "Miso-katsu donburi with a dark, deeply savoury miso sauce",
+   "why": "An old-school Sakae shop where miso-katsu is served as a rice bowl, a local favourite since decades ago.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,300-2,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Small shop with limited seats; check official site for hours and closing days."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "miso-katsu",
+    "donburi",
+    "old-shop",
+    "lunch"
+   ],
+   "lat": 35.1655,
+   "lng": 136.907,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ajidokoro%20Kanou%20%E5%91%B3%E5%87%A6%20%E5%8F%B6"
+  },
+  {
+   "id": "yamamotoya-honten-daimon",
+   "name": "Yamamotoya Honten Daimon",
+   "ja": "山本屋本店 大門本店",
+   "cat": "restaurant",
+   "area": "Daimon, Nagoya",
+   "station": "Nakamura Kuyakusho Station",
+   "order": "Miso nikomi udon simmered in an earthen pot with egg and chicken",
+   "why": "The classic address for miso nikomi, Nagoya's firm noodles in a bubbling red-miso broth.",
+   "budgetJPY": 1900,
+   "budgetLabel": "About ¥1,500-2,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Groups may book; check official site. Noodles are intentionally very firm."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "miso-nikomi",
+    "udon",
+    "nagoya-meshi",
+    "hot-pot"
+   ],
+   "lat": 35.1735,
+   "lng": 136.877,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamamotoya%20Honten%20Daimon%20%E5%B1%B1%E6%9C%AC%E5%B1%8B%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%96%80%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "yamamotoya-sohonke-kinshachi",
+   "name": "Yamamotoya Sohonke Kinshachi Yokocho",
+   "ja": "山本屋総本家 金シャチ横丁義直ゾーン店",
+   "cat": "restaurant",
+   "area": "Nagoya Castle, Nagoya",
+   "station": "Nagoya Castle Station",
+   "order": "Miso nikomi udon after visiting Nagoya Castle, in the Kinshachi Yokocho food street",
+   "why": "Miso nikomi right by the castle gates, easy to pair with a castle visit.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,400-2,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in; busiest at castle-visit lunch hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "miso-nikomi",
+    "udon",
+    "nagoya-castle",
+    "lunch"
+   ],
+   "lat": 35.183,
+   "lng": 136.902,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamamotoya%20Sohonke%20Kinshachi%20Yokocho%20%E5%B1%B1%E6%9C%AC%E5%B1%8B%E7%B7%8F%E6%9C%AC%E5%AE%B6%20%E9%87%91%E3%82%B7%E3%83%A3%E3%83%81%E6%A8%AA%E4%B8%81%E7%BE%A9%E7%9B%B4%E3%82%BE%E3%83%BC%E3%83%B3%E5%BA%97"
+  },
+  {
+   "id": "misen-yabacho",
+   "name": "Misen Yabacho",
+   "ja": "味仙 矢場店",
+   "cat": "restaurant",
+   "area": "Yabacho, Nagoya",
+   "station": "Yabacho Station",
+   "order": "Taiwan ramen: fiery minced-pork and chive ramen, plus spicy chicken wings",
+   "why": "The Nagoya-born Taiwan ramen is seriously spicy; order the American (milder) version if unsure.",
+   "budgetJPY": 1300,
+   "budgetLabel": "About ¥1,000-1,700 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in; lively and fast-moving. Spice level can be adjusted when ordering."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "taiwan-ramen",
+    "spicy",
+    "nagoya-meshi",
+    "dinner"
+   ],
+   "lat": 35.1635,
+   "lng": 136.9065,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Misen%20Yabacho%20%E5%91%B3%E4%BB%99%20%E7%9F%A2%E5%A0%B4%E5%BA%97"
+  },
+  {
+   "id": "sekai-no-yamachan-honten",
+   "name": "Sekai no Yamachan Honten",
+   "ja": "世界の山ちゃん 本店",
+   "cat": "restaurant",
+   "area": "Sakae, Nagoya",
+   "station": "Sakae Station",
+   "order": "Maboroshi no tebasaki: peppery fried chicken wings, eaten by hand with beer",
+   "why": "Nagoya's most famous tebasaki wings, coated in a peppery spice mix you will crave again.",
+   "budgetJPY": 2500,
+   "budgetLabel": "About ¥2,000-3,200 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Izakaya-style; booking helps for groups on weekends. Check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "tebasaki",
+    "chicken-wings",
+    "izakaya",
+    "beer"
+   ],
+   "lat": 35.166,
+   "lng": 136.91,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sekai%20no%20Yamachan%20Honten%20%E4%B8%96%E7%95%8C%E3%81%AE%E5%B1%B1%E3%81%A1%E3%82%83%E3%82%93%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "nagoya-castle",
+   "name": "Nagoya Castle",
+   "ja": "名古屋城",
+   "cat": "sight",
+   "area": "Nagoya Castle, Nagoya",
+   "station": "Nagoya Castle Station",
+   "order": "The golden shachihoko on the main keep and the reconstructed Honmaru Palace interiors",
+   "why": "Tokugawa Ieyasu's castle, symbol of Nagoya, with a lavishly rebuilt palace of painted screens.",
+   "budgetJPY": 500,
+   "budgetLabel": "About ¥500 adult admission; check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Buy tickets at the gate or online; check official site for opening days."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "castle",
+    "tokugawa",
+    "history",
+    "icon"
+   ],
+   "lat": 35.1856,
+   "lng": 136.8997,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagoya%20Castle%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E"
+  },
+  {
+   "id": "atsuta-jingu",
+   "name": "Atsuta Jingu",
+   "ja": "熱田神宮",
+   "cat": "sight",
+   "area": "Atsuta, Nagoya",
+   "station": "Jingu-mae Station",
+   "order": "The forested shrine grounds, main hall and treasure hall of one of Japan's most important shrines",
+   "why": "Atsuta enshrines the sacred sword Kusanagi and draws millions of worshippers each year.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free (treasure hall extra; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Free to enter the grounds; treasure hall has a separate fee. Check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "shrine",
+    "history",
+    "forest",
+    "free"
+   ],
+   "lat": 35.1275,
+   "lng": 136.9086,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Atsuta%20Jingu%20%E7%86%B1%E7%94%B0%E7%A5%9E%E5%AE%AE"
+  },
+  {
+   "id": "osu-kannon",
+   "name": "Osu Kannon (Hoshoin)",
+   "ja": "大須観音（宝生院）",
+   "cat": "sight",
+   "area": "Osu, Nagoya",
+   "station": "Osu Kannon Station",
+   "order": "The vermilion Kannon hall and the pigeons of the temple plaza",
+   "why": "The spiritual heart of Osu, fronting one of Nagoya's liveliest shopping districts.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Free to visit; be respectful during services."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 30,
+   "tags": [
+    "temple",
+    "osu",
+    "free",
+    "shopping"
+   ],
+   "lat": 35.1596,
+   "lng": 136.8993,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osu%20Kannon%20%28Hoshoin%29%20%E5%A4%A7%E9%A0%88%E8%A6%B3%E9%9F%B3%EF%BC%88%E5%AE%9D%E7%94%9F%E9%99%A2%EF%BC%89"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

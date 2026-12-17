@@ -1,0 +1,347 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Nagano",
+ "prefectureJa": "長野県",
+ "courses": [],
+ "slug": "nagano",
+ "spots": [
+  {
+   "id": "kobayashi-soba-matsumoto",
+   "name": "Kobayashi Soba Matsumoto",
+   "ja": "こばやし 本店",
+   "cat": "restaurant",
+   "area": "Matsumoto",
+   "station": "Matsumoto Station",
+   "order": "Shinshu soba with tempura",
+   "why": "A classic Matsumoto soba house near the castle town center.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "soba",
+    "matsumoto",
+    "classic"
+   ],
+   "lat": 36.235,
+   "lng": 137.968,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kobayashi%20Soba%20Matsumoto%20%E3%81%93%E3%81%B0%E3%82%84%E3%81%97%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "nomugi-soba-matsumoto",
+   "name": "Nomugi Soba",
+   "ja": "野麦",
+   "cat": "restaurant",
+   "area": "Matsumoto",
+   "station": "Matsumoto Station",
+   "order": "Handmade soba, limited daily quantity",
+   "why": "Small soba shop famous for selling out by early afternoon.",
+   "budgetJPY": 1300,
+   "budgetLabel": "About ¥1,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "soba",
+    "matsumoto",
+    "queue"
+   ],
+   "lat": 36.233,
+   "lng": 137.971,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nomugi%20Soba%20%E9%87%8E%E9%BA%A6"
+  },
+  {
+   "id": "matsumoto-karaage-center",
+   "name": "Matsumoto Karaage Center",
+   "ja": "松本からあげセンター",
+   "cat": "restaurant",
+   "area": "Matsumoto Station, Matsumoto",
+   "station": "Matsumoto Station",
+   "order": "Sanzoku-yaki fried chicken set",
+   "why": "Garlic fried chicken, Matsumoto's hearty local specialty.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥1,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "chicken",
+    "matsumoto",
+    "station"
+   ],
+   "lat": 36.231,
+   "lng": 137.964,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsumoto%20Karaage%20Center%20%E6%9D%BE%E6%9C%AC%E3%81%8B%E3%82%89%E3%81%82%E3%81%92%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC"
+  },
+  {
+   "id": "hikariya-nishi-matsumoto",
+   "name": "Hikariya Nishi",
+   "ja": "ヒカリヤ ニシ",
+   "cat": "restaurant",
+   "area": "Matsumoto",
+   "station": "Matsumoto Station",
+   "order": "French course in a restored storehouse",
+   "why": "Elegant French dining in a Meiji-era kura warehouse.",
+   "budgetJPY": 8000,
+   "budgetLabel": "About ¥8,000 per person",
+   "reservation": {
+    "level": "essential",
+    "leadDays": 14,
+    "opensRule": "",
+    "note": "Reservation strongly advised well in advance; check official site for booking rules and availability."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "french",
+    "kura",
+    "matsumoto"
+   ],
+   "lat": 36.234,
+   "lng": 137.972,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hikariya%20Nishi%20%E3%83%92%E3%82%AB%E3%83%AA%E3%83%A4%20%E3%83%8B%E3%82%B7"
+  },
+  {
+   "id": "zenkoji-soba-daimon",
+   "name": "Daimon Soba Nagano",
+   "ja": "大門そば",
+   "cat": "restaurant",
+   "area": "Zenkoji, Nagano City",
+   "station": "Bus from Nagano Station",
+   "order": "Togakushi-style soba near Zenkoji",
+   "why": "Soba on the Zenkoji approach street.",
+   "budgetJPY": 1400,
+   "budgetLabel": "About ¥1,400 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "soba",
+    "zenkoji",
+    "nagano"
+   ],
+   "lat": 36.657,
+   "lng": 138.187,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Daimon%20Soba%20Nagano%20%E5%A4%A7%E9%96%80%E3%81%9D%E3%81%B0"
+  },
+  {
+   "id": "oyaki-mura-nagano",
+   "name": "Iroha-do Oyaki",
+   "ja": "いろは堂 おやき",
+   "cat": "restaurant",
+   "area": "Nagano City",
+   "station": "Nagano Station",
+   "order": "Nozawana and pumpkin oyaki buns",
+   "why": "Shinshu oyaki, pan-fried buns stuffed with pickled greens.",
+   "budgetJPY": 350,
+   "budgetLabel": "About ¥350 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 20,
+   "tags": [
+    "oyaki",
+    "street-food",
+    "nagano"
+   ],
+   "lat": 36.643,
+   "lng": 138.189,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iroha-do%20Oyaki%20%E3%81%84%E3%82%8D%E3%81%AF%E5%A0%82%20%E3%81%8A%E3%82%84%E3%81%8D"
+  },
+  {
+   "id": "miso-ramen-nagano",
+   "name": "Misoya Nagano Ramen",
+   "ja": "みそ家",
+   "cat": "restaurant",
+   "area": "Nagano City",
+   "station": "Nagano Station",
+   "order": "Shinshu miso ramen",
+   "why": "Rich miso ramen using Nagano's famous miso.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥1,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "ramen",
+    "miso",
+    "nagano"
+   ],
+   "lat": 36.643,
+   "lng": 138.188,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Misoya%20Nagano%20Ramen%20%E3%81%BF%E3%81%9D%E5%AE%B6"
+  },
+  {
+   "id": "togakushi-soba-uzuraya",
+   "name": "Uzuraya Togakushi Soba",
+   "ja": "うずら家",
+   "cat": "restaurant",
+   "area": "Togakushi, Nagano City",
+   "station": "Bus from Nagano Station",
+   "order": "Bocchi-mori soba bundles",
+   "why": "Togakushi's most famous soba, served in neat bundles.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "soba",
+    "togakushi",
+    "queue"
+   ],
+   "lat": 36.742,
+   "lng": 138.085,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uzuraya%20Togakushi%20Soba%20%E3%81%86%E3%81%9A%E3%82%89%E5%AE%B6"
+  },
+  {
+   "id": "karuizawa-kawakami-an",
+   "name": "Kawakami-an Karuizawa",
+   "ja": "川上庵 軽井沢",
+   "cat": "restaurant",
+   "area": "Kyu-Karuizawa, Karuizawa",
+   "station": "Karuizawa Station",
+   "order": "Soba with walnut dipping sauce",
+   "why": "Stylish soba house on Karuizawa Ginza street.",
+   "budgetJPY": 2000,
+   "budgetLabel": "About ¥2,000 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 1,
+    "opensRule": "",
+    "note": "Walk-ins usually possible; booking ahead helps on weekends. Check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "soba",
+    "karuizawa",
+    "walnut"
+   ],
+   "lat": 36.356,
+   "lng": 138.633,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kawakami-an%20Karuizawa%20%E5%B7%9D%E4%B8%8A%E5%BA%B5%20%E8%BB%BD%E4%BA%95%E6%B2%A2"
+  },
+  {
+   "id": "matsumoto-castle",
+   "name": "Matsumoto Castle",
+   "ja": "松本城",
+   "cat": "sight",
+   "area": "Matsumoto",
+   "station": "Matsumoto Station",
+   "order": "Black keep, moat and Alps backdrop",
+   "why": "Japan's oldest five-story keep, jet black against the Alps.",
+   "budgetJPY": 1300,
+   "budgetLabel": "About ¥1,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "castle",
+    "matsumoto",
+    "alps"
+   ],
+   "lat": 36.239,
+   "lng": 137.969,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsumoto%20Castle%20%E6%9D%BE%E6%9C%AC%E5%9F%8E"
+  },
+  {
+   "id": "zenkoji",
+   "name": "Zenkoji Temple",
+   "ja": "善光寺",
+   "cat": "sight",
+   "area": "Nagano City",
+   "station": "Bus from Nagano Station",
+   "order": "Main hall, underground passage and Nakamise street",
+   "why": "A 1,400-year-old temple welcoming all faiths.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥1,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "temple",
+    "nagano",
+    "pilgrimage"
+   ],
+   "lat": 36.661,
+   "lng": 138.188,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zenkoji%20Temple%20%E5%96%84%E5%85%89%E5%AF%BA"
+  },
+  {
+   "id": "togakushi-shrine",
+   "name": "Togakushi Shrine Okusha",
+   "ja": "戸隠神社 奥社",
+   "cat": "sight",
+   "area": "Togakushi, Nagano City",
+   "station": "Bus from Nagano Station",
+   "order": "Cedar avenue to the inner shrine",
+   "why": "A 2km cedar-lined pilgrim path to the mountain shrine.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "shrine",
+    "cedar",
+    "forest"
+   ],
+   "lat": 36.754,
+   "lng": 138.068,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Togakushi%20Shrine%20Okusha%20%E6%88%B8%E9%9A%A0%E7%A5%9E%E7%A4%BE%20%E5%A5%A5%E7%A4%BE"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

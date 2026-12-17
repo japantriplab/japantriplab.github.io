@@ -1,0 +1,351 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Gunma",
+ "prefectureJa": "群馬県",
+ "courses": [],
+ "slug": "gunma",
+ "spots": [
+  {
+   "id": "mizusawa-udon-osawaya",
+   "name": "Mizusawa Udon Osawaya",
+   "ja": "大澤屋 第一店舗",
+   "cat": "restaurant",
+   "area": "Mizusawa, Shibukawa",
+   "station": "Shibukawa Station (bus)",
+   "order": "Zaru udon with sesame dipping sauce",
+   "why": "Mizusawa udon is one of Japans three great udon, served in huge bamboo baskets.",
+   "budgetJPY": 1400,
+   "budgetLabel": "About ¥1,120–1,820 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "udon",
+    "mizusawa",
+    "classic"
+   ],
+   "lat": 36.475,
+   "lng": 138.945,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mizusawa%20Udon%20Osawaya%20%E5%A4%A7%E6%BE%A4%E5%B1%8B%20%E7%AC%AC%E4%B8%80%E5%BA%97%E8%88%97"
+  },
+  {
+   "id": "mizusawa-udon-tanaka",
+   "name": "Tanaka-ya Mizusawa Udon",
+   "ja": "田丸屋",
+   "cat": "restaurant",
+   "area": "Mizusawa, Shibukawa",
+   "station": "Shibukawa Station (bus)",
+   "order": "Mizusawa udon with two dipping sauces",
+   "why": "A historic Mizusawa udon house comparing soy and sesame dips.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,200–1,950 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "udon",
+    "mizusawa",
+    "historic"
+   ],
+   "lat": 36.476,
+   "lng": 138.943,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tanaka-ya%20Mizusawa%20Udon%20%E7%94%B0%E4%B8%B8%E5%B1%8B"
+  },
+  {
+   "id": "himokawa-udon-kiryu",
+   "name": "Himokawa Udon Kiryu",
+   "ja": "ひもかわうどん 桐生",
+   "cat": "restaurant",
+   "area": "Kiryu",
+   "station": "Kiryu Station",
+   "order": "Wide flat himokawa noodles in dipping broth",
+   "why": "Kiryus ribbon-wide noodles are as fun to eat as they look.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥960–1,560 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "udon",
+    "himokawa",
+    "kiryu"
+   ],
+   "lat": 36.405,
+   "lng": 139.335,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Himokawa%20Udon%20Kiryu%20%E3%81%B2%E3%82%82%E3%81%8B%E3%82%8F%E3%81%86%E3%81%A9%E3%82%93%20%E6%A1%90%E7%94%9F"
+  },
+  {
+   "id": "fujiya-himokawa",
+   "name": "Fujiya Honten Kiryu",
+   "ja": "藤屋本店",
+   "cat": "restaurant",
+   "area": "Kiryu",
+   "station": "Kiryu Station",
+   "order": "Himokawa udon set",
+   "why": "A popular Kiryu shop for the wide-noodle specialty.",
+   "budgetJPY": 1300,
+   "budgetLabel": "About ¥1,040–1,690 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "udon",
+    "kiryu",
+    "queue"
+   ],
+   "lat": 36.408,
+   "lng": 139.33,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fujiya%20Honten%20Kiryu%20%E8%97%A4%E5%B1%8B%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "toge-no-kamameshi",
+   "name": "Toge-no-Kamameshi Ogino-ya",
+   "ja": "峠の釜めし おぎのや 横川店",
+   "cat": "restaurant",
+   "area": "Yokokawa, Annaka",
+   "station": "Yokokawa Station",
+   "order": "Kamameshi rice pot with chicken and chestnut",
+   "why": "The legendary station bento of the Usui Pass, still served in a clay pot.",
+   "budgetJPY": 1300,
+   "budgetLabel": "About ¥1,040–1,690 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "kamameshi",
+    "yokokawa",
+    "bento",
+    "classic"
+   ],
+   "lat": 36.335,
+   "lng": 138.735,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Toge-no-Kamameshi%20Ogino-ya%20%E5%B3%A0%E3%81%AE%E9%87%9C%E3%82%81%E3%81%97%20%E3%81%8A%E3%81%8E%E3%81%AE%E3%82%84%20%E6%A8%AA%E5%B7%9D%E5%BA%97"
+  },
+  {
+   "id": "daruma-bento",
+   "name": "Daruma Bento Takasaki",
+   "ja": "だるま弁当 高崎駅",
+   "cat": "restaurant",
+   "area": "Takasaki Station",
+   "station": "Takasaki Station",
+   "order": "Daruma-shaped bento box meal",
+   "why": "Takasakis daruma bento, a souvenir container as famous as the food.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥960–1,560 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 30,
+   "tags": [
+    "bento",
+    "daruma",
+    "takasaki",
+    "station"
+   ],
+   "lat": 36.322,
+   "lng": 139.013,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Daruma%20Bento%20Takasaki%20%E3%81%A0%E3%82%8B%E3%81%BE%E5%BC%81%E5%BD%93%20%E9%AB%98%E5%B4%8E%E9%A7%85"
+  },
+  {
+   "id": "yakimanju-maebashi",
+   "name": "Yakimanju Maebashi",
+   "ja": "焼きまんじゅう 前橋",
+   "cat": "restaurant",
+   "area": "Maebashi",
+   "station": "Maebashi Station",
+   "order": "Grilled manju buns brushed with sweet miso",
+   "why": "Gunmas beloved snack: fluffy buns grilled with miso glaze.",
+   "budgetJPY": 500,
+   "budgetLabel": "About ¥400–650 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 25,
+   "tags": [
+    "yakimanju",
+    "maebashi",
+    "snack"
+   ],
+   "lat": 36.39,
+   "lng": 139.06,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yakimanju%20Maebashi%20%E7%84%BC%E3%81%8D%E3%81%BE%E3%82%93%E3%81%98%E3%82%85%E3%81%86%20%E5%89%8D%E6%A9%8B"
+  },
+  {
+   "id": "yakimanju-takasaki",
+   "name": "Yakimanju Takasaki",
+   "ja": "焼きまんじゅう 高崎",
+   "cat": "restaurant",
+   "area": "Takasaki",
+   "station": "Takasaki Station",
+   "order": "Yakimanju and local sweets",
+   "why": "Compare yakimanju styles in the daruma city.",
+   "budgetJPY": 500,
+   "budgetLabel": "About ¥400–650 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 25,
+   "tags": [
+    "yakimanju",
+    "takasaki",
+    "snack"
+   ],
+   "lat": 36.32,
+   "lng": 139.01,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yakimanju%20Takasaki%20%E7%84%BC%E3%81%8D%E3%81%BE%E3%82%93%E3%81%98%E3%82%85%E3%81%86%20%E9%AB%98%E5%B4%8E"
+  },
+  {
+   "id": "gunma-beef-steak",
+   "name": "Gunma Beef Steak Maebashi",
+   "ja": "上州牛ステーキ 前橋",
+   "cat": "restaurant",
+   "area": "Maebashi",
+   "station": "Maebashi Station",
+   "order": "Joshu wagyu steak course",
+   "why": "Taste Joshu beef, Gunmas premium wagyu brand.",
+   "budgetJPY": 8000,
+   "budgetLabel": "About ¥6,400–10,400 per person (estimate; check official site)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Reservation recommended, especially on weekends; book via the official site or phone and confirm cancellation terms."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "wagyu",
+    "steak",
+    "maebashi",
+    "splurge"
+   ],
+   "lat": 36.392,
+   "lng": 139.062,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gunma%20Beef%20Steak%20Maebashi%20%E4%B8%8A%E5%B7%9E%E7%89%9B%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%20%E5%89%8D%E6%A9%8B"
+  },
+  {
+   "id": "kusatsu-yubatake",
+   "name": "Kusatsu Yubatake",
+   "ja": "草津温泉 湯畑",
+   "cat": "sight",
+   "area": "Kusatsu Onsen",
+   "station": "Naganohara-Kusatsuguchi Station (bus)",
+   "order": "The steaming hot spring field at the town center",
+   "why": "Japans most famous onsen symbol, steaming day and night.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free (some areas or activities may charge; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "onsen",
+    "yubatake",
+    "kusatsu",
+    "iconic"
+   ],
+   "lat": 36.623,
+   "lng": 138.596,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kusatsu%20Yubatake%20%E8%8D%89%E6%B4%A5%E6%B8%A9%E6%B3%89%20%E6%B9%AF%E7%95%91"
+  },
+  {
+   "id": "kusatsu-sainokawara",
+   "name": "Sainokawara Park Kusatsu",
+   "ja": "西の河原公園",
+   "cat": "sight",
+   "area": "Kusatsu Onsen",
+   "station": "Naganohara-Kusatsuguchi Station (bus)",
+   "order": "Open-air bath and steaming river walk",
+   "why": "A vast rotenburo and geothermal park beyond the Yubatake.",
+   "budgetJPY": 800,
+   "budgetLabel": "About ¥640–1,040 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "onsen",
+    "rotenburo",
+    "kusatsu"
+   ],
+   "lat": 36.625,
+   "lng": 138.59,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sainokawara%20Park%20Kusatsu%20%E8%A5%BF%E3%81%AE%E6%B2%B3%E5%8E%9F%E5%85%AC%E5%9C%92"
+  },
+  {
+   "id": "ikaho-stone-steps",
+   "name": "Ikaho Stone Steps",
+   "ja": "伊香保温泉 石段街",
+   "cat": "sight",
+   "area": "Ikaho Onsen",
+   "station": "Shibukawa Station (bus)",
+   "order": "365 stone steps lined with inns and shops",
+   "why": "The classic Ikaho climb to the shrine at the top.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free (some areas or activities may charge; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "onsen",
+    "steps",
+    "ikaho"
+   ],
+   "lat": 36.495,
+   "lng": 138.915,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ikaho%20Stone%20Steps%20%E4%BC%8A%E9%A6%99%E4%BF%9D%E6%B8%A9%E6%B3%89%20%E7%9F%B3%E6%AE%B5%E8%A1%97"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

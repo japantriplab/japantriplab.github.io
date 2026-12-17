@@ -1,0 +1,357 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Hyogo",
+ "prefectureJa": "兵庫県",
+ "courses": [],
+ "slug": "hyogo",
+ "spots": [
+  {
+   "id": "steakland-kobe-kan",
+   "name": "Steakland Kobe-kan",
+   "ja": "ステーキランド 神戸館",
+   "cat": "restaurant",
+   "area": "Sannomiya, Kobe",
+   "station": "Kobe-Sannomiya Station",
+   "order": "Kobe beef steak lunch or dinner set cooked on the teppan in front of you",
+   "why": "An accessible way to try genuine Kobe beef near Sannomiya without fine-dining prices.",
+   "budgetJPY": 6500,
+   "budgetLabel": "About ¥5,200-8,400 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Book ahead online or by phone, especially on weekends; check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 75,
+   "tags": [
+    "kobe-beef",
+    "teppanyaki",
+    "sannomiya",
+    "steak"
+   ],
+   "lat": 34.6946,
+   "lng": 135.1925,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Steakland%20Kobe-kan%20%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%E3%83%A9%E3%83%B3%E3%83%89%20%E7%A5%9E%E6%88%B8%E9%A4%A8"
+  },
+  {
+   "id": "mouriya-sannomiya",
+   "name": "Mouriya Sannomiya",
+   "ja": "モーリヤ 三宮店",
+   "cat": "restaurant",
+   "area": "Sannomiya, Kobe",
+   "station": "Kobe-Sannomiya Station",
+   "order": "A5 Kobe beef teppanyaki course with garlic rice",
+   "why": "A long-established Kobe beef specialist where the chef grills each cut to order.",
+   "budgetJPY": 15000,
+   "budgetLabel": "About ¥12,000-19,500 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 14,
+    "opensRule": "",
+    "note": "Book ahead online or by phone, especially on weekends; check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 105,
+   "tags": [
+    "kobe-beef",
+    "teppanyaki",
+    "fine-dining",
+    "sannomiya"
+   ],
+   "lat": 34.6932,
+   "lng": 135.1918,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mouriya%20Sannomiya%20%E3%83%A2%E3%83%BC%E3%83%AA%E3%83%A4%20%E4%B8%89%E5%AE%AE%E5%BA%97"
+  },
+  {
+   "id": "wakkoqu-kitanozaka",
+   "name": "Wakkoqu Kitanozaka",
+   "ja": "ワッコク 北野坂本店",
+   "cat": "restaurant",
+   "area": "Kitano, Kobe",
+   "station": "Kobe-Sannomiya Station",
+   "order": "Kobe beef steak course at the counter in the Kitano hillside dining room",
+   "why": "A refined Kitano institution for Kobe beef, handy after the ijinkan houses.",
+   "budgetJPY": 16000,
+   "budgetLabel": "About ¥12,800-20,800 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 14,
+    "opensRule": "",
+    "note": "Book ahead online or by phone, especially on weekends; check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 105,
+   "tags": [
+    "kobe-beef",
+    "teppanyaki",
+    "kitano",
+    "fine-dining"
+   ],
+   "lat": 34.6968,
+   "lng": 135.1912,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wakkoqu%20Kitanozaka%20%E3%83%AF%E3%83%83%E3%82%B3%E3%82%AF%20%E5%8C%97%E9%87%8E%E5%9D%82%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "ishida-ya-honten",
+   "name": "Kobe Beef Steak Ishida-ya Honten",
+   "ja": "神戸牛ステーキ 石田屋 本店",
+   "cat": "restaurant",
+   "area": "Sannomiya, Kobe",
+   "station": "Kobe-Sannomiya Station",
+   "order": "Kobe beef sirloin or fillet steak set with seasonal vegetables",
+   "why": "A well-known Sannomiya steak house focused squarely on certified Kobe beef.",
+   "budgetJPY": 14000,
+   "budgetLabel": "About ¥11,200-18,200 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 14,
+    "opensRule": "",
+    "note": "Book ahead online or by phone, especially on weekends; check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "kobe-beef",
+    "steak",
+    "sannomiya"
+   ],
+   "lat": 34.6927,
+   "lng": 135.1922,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kobe%20Beef%20Steak%20Ishida-ya%20Honten%20%E7%A5%9E%E6%88%B8%E7%89%9B%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%20%E7%9F%B3%E7%94%B0%E5%B1%8B%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "kobe-plaisir-honten",
+   "name": "Kobe Plaisir Honten",
+   "ja": "神戸プレジール 本店",
+   "cat": "restaurant",
+   "area": "Sannomiya, Kobe",
+   "station": "Kobe-Sannomiya Station",
+   "order": "Kobe beef teppanyaki or shabu-shabu course using Hyogo farm produce",
+   "why": "Run with local farm links, it pairs Kobe beef with Hyogo vegetables and sake.",
+   "budgetJPY": 13000,
+   "budgetLabel": "About ¥10,400-16,900 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 14,
+    "opensRule": "",
+    "note": "Book ahead online or by phone, especially on weekends; check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 105,
+   "tags": [
+    "kobe-beef",
+    "teppanyaki",
+    "shabu-shabu",
+    "sannomiya"
+   ],
+   "lat": 34.6919,
+   "lng": 135.1935,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kobe%20Plaisir%20Honten%20%E7%A5%9E%E6%88%B8%E3%83%97%E3%83%AC%E3%82%B8%E3%83%BC%E3%83%AB%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "kisshokichi-sannomiya",
+   "name": "Kobe Beef Kisshokichi Sannomiya",
+   "ja": "神戸牛 吉祥吉 三宮店",
+   "cat": "restaurant",
+   "area": "Sannomiya, Kobe",
+   "station": "Kobe-Sannomiya Station",
+   "order": "Kobe beef steak course, or the more casual Kobe beef bowl at lunch",
+   "why": "A popular Sannomiya name for Kobe beef with options across price levels.",
+   "budgetJPY": 9000,
+   "budgetLabel": "About ¥7,200-11,700 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Book ahead online or by phone, especially on weekends; check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "kobe-beef",
+    "steak",
+    "sannomiya",
+    "lunch"
+   ],
+   "lat": 34.6939,
+   "lng": 135.192,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kobe%20Beef%20Kisshokichi%20Sannomiya%20%E7%A5%9E%E6%88%B8%E7%89%9B%20%E5%90%89%E7%A5%A5%E5%90%89%20%E4%B8%89%E5%AE%AE%E5%BA%97"
+  },
+  {
+   "id": "gyudon-hiroshige",
+   "name": "Gyudon Hiroshige",
+   "ja": "牛丼 広重",
+   "cat": "restaurant",
+   "area": "Kitano, Kobe",
+   "station": "Kobe-Sannomiya Station",
+   "order": "Kobe beef gyudon (beef bowl) with miso soup and pickles",
+   "why": "A tiny Kitano shop famous for turning Kobe beef into a luxurious beef bowl.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥2,800-4,600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Very small shop and often a queue; arrive before opening and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "kobe-beef",
+    "gyudon",
+    "kitano",
+    "queue"
+   ],
+   "lat": 34.6975,
+   "lng": 135.1905,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gyudon%20Hiroshige%20%E7%89%9B%E4%B8%BC%20%E5%BA%83%E9%87%8D"
+  },
+  {
+   "id": "grill-ippei-sannomiya",
+   "name": "Grill Ippei Sannomiya",
+   "ja": "グリル一平 三宮店",
+   "cat": "restaurant",
+   "area": "Sannomiya, Kobe",
+   "station": "Kobe-Sannomiya Station",
+   "order": "Omurice or beef cutlet with demi-glace sauce, Kobe yoshoku style",
+   "why": "A classic Kobe Western-style grill loved for rich demi-glace and omurice.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,400-2,300 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservations are optional; book ahead on weekends if possible and check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "yoshoku",
+    "omurice",
+    "sannomiya",
+    "demi-glace"
+   ],
+   "lat": 34.6935,
+   "lng": 135.193,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Grill%20Ippei%20Sannomiya%20%E3%82%B0%E3%83%AA%E3%83%AB%E4%B8%80%E5%B9%B3%20%E4%B8%89%E5%AE%AE%E5%BA%97"
+  },
+  {
+   "id": "yoshoku-no-asahi",
+   "name": "Yoshoku no Asahi",
+   "ja": "洋食の朝日",
+   "cat": "restaurant",
+   "area": "Nishimotomachi, Kobe",
+   "station": "Nishimotomachi Station",
+   "order": "Beef cutlet (bifukatsu) set lunch with rice and miso soup",
+   "why": "A beloved neighborhood yoshoku shop whose beef cutlet draws lunchtime queues.",
+   "budgetJPY": 1700,
+   "budgetLabel": "About ¥1,400-2,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "yoshoku",
+    "beef-cutlet",
+    "lunch",
+    "queue"
+   ],
+   "lat": 34.6828,
+   "lng": 135.1745,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yoshoku%20no%20Asahi%20%E6%B4%8B%E9%A3%9F%E3%81%AE%E6%9C%9D%E6%97%A5"
+  },
+  {
+   "id": "himeji-castle",
+   "name": "Himeji Castle",
+   "ja": "姫路城",
+   "cat": "sight",
+   "area": "Himeji",
+   "station": "Himeji Station",
+   "order": "Climb the white main keep and walk the maze-like baileys and gates",
+   "why": "Japan's finest surviving original castle and a UNESCO World Heritage site.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥1,000 per adult; check official site for current admission",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservations are optional; book ahead on weekends if possible and check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 150,
+   "tags": [
+    "castle",
+    "unesco",
+    "himeji",
+    "history"
+   ],
+   "lat": 34.8394,
+   "lng": 134.6939,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Himeji%20Castle%20%E5%A7%AB%E8%B7%AF%E5%9F%8E"
+  },
+  {
+   "id": "koko-en-garden",
+   "name": "Koko-en Garden",
+   "ja": "好古園",
+   "cat": "sight",
+   "area": "Himeji",
+   "station": "Himeji Station",
+   "order": "Stroll nine Edo-style gardens and tea house beside Himeji Castle",
+   "why": "A serene garden complex that pairs perfectly with the castle next door.",
+   "budgetJPY": 310,
+   "budgetLabel": "About ¥310 per adult; check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "garden",
+    "himeji",
+    "tea-house"
+   ],
+   "lat": 34.8385,
+   "lng": 134.6908,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Koko-en%20Garden%20%E5%A5%BD%E5%8F%A4%E5%9C%92"
+  },
+  {
+   "id": "engyo-ji-shosha",
+   "name": "Engyo-ji Temple (Mt. Shosha)",
+   "ja": "書寫山圓教寺",
+   "cat": "sight",
+   "area": "Himeji",
+   "station": "Bus from Himeji Station, then ropeway",
+   "order": "Ride the ropeway and walk the forested temple halls of Mt. Shosha",
+   "why": "A mountaintop Tendai temple with cinematic wooden halls in deep forest.",
+   "budgetJPY": 500,
+   "budgetLabel": "About ¥500 per adult plus ropeway fare; check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 150,
+   "tags": [
+    "temple",
+    "mountain",
+    "himeji",
+    "ropeway"
+   ],
+   "lat": 34.889,
+   "lng": 134.658,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Engyo-ji%20Temple%20%28Mt.%20Shosha%29%20%E6%9B%B8%E5%AF%AB%E5%B1%B1%E5%9C%93%E6%95%99%E5%AF%BA"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

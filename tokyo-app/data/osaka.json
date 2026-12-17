@@ -1,0 +1,346 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Osaka",
+ "prefectureJa": "大阪府",
+ "courses": [],
+ "slug": "osaka",
+ "spots": [
+  {
+   "id": "mizuno",
+   "name": "Mizuno",
+   "ja": "お好み焼 美津の",
+   "cat": "restaurant",
+   "area": "Dotonbori",
+   "station": "Namba Station",
+   "order": "Yamaimo-yaki okonomiyaki with scallops and pork",
+   "why": "A Dotonbori institution for fluffy yam-based okonomiyaki cooked on the teppan in front of you.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,800 per person (estimate)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; walk in, and check official site for hours and closing days before going."
+   },
+   "closed": "Check official site for closing days",
+   "durationMin": 60,
+   "tags": [
+    "okonomiyaki",
+    "dotonbori",
+    "queue"
+   ],
+   "lat": 34.6687,
+   "lng": 135.5013,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mizuno+%E5%A4%A7%E9%98%AA"
+  },
+  {
+   "id": "chibo-dotonbori",
+   "name": "Chibo Dotonbori",
+   "ja": "千房 道頓堀ビル店",
+   "cat": "restaurant",
+   "area": "Dotonbori",
+   "station": "Namba Station",
+   "order": "Dotonbori-yaki okonomiyaki with mixed seafood and pork",
+   "why": "Polished counter okonomiyaki right on the canal, easy for a first Osaka teppan meal.",
+   "budgetJPY": 2200,
+   "budgetLabel": "About ¥2,200 per person (estimate)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Book ahead via the official site where possible; check official site for the booking window and cancellation policy."
+   },
+   "closed": "Open daily in principle; check official site",
+   "durationMin": 60,
+   "tags": [
+    "okonomiyaki",
+    "dotonbori",
+    "counter"
+   ],
+   "lat": 34.6689,
+   "lng": 135.5025,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chibo+Dotonbori+%E5%A4%A7%E9%98%AA"
+  },
+  {
+   "id": "ajinoya",
+   "name": "Ajinoya",
+   "ja": "味乃家 本店",
+   "cat": "restaurant",
+   "area": "Namba",
+   "station": "Namba Station",
+   "order": "Ajinoya mix okonomiyaki and negiyaki",
+   "why": "A long-queued Namba classic where staff cook a rich, sauce-and-mayo okonomiyaki to order.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,600 per person (estimate)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; walk in, and check official site for hours and closing days before going."
+   },
+   "closed": "Check official site for closing days",
+   "durationMin": 60,
+   "tags": [
+    "okonomiyaki",
+    "namba",
+    "queue"
+   ],
+   "lat": 34.6668,
+   "lng": 135.5005,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ajinoya+%E5%A4%A7%E9%98%AA"
+  },
+  {
+   "id": "fukutaro",
+   "name": "Fukutaro",
+   "ja": "福太郎 本店",
+   "cat": "restaurant",
+   "area": "Namba / Sennichimae",
+   "station": "Nippombashi Station",
+   "order": "Traditional okonomiyaki and negiyaki with beef tendon",
+   "why": "Small, old-school teppan shop loved for negiyaki loaded with green onions and tendon.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person (estimate)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; walk in, and check official site for hours and closing days before going."
+   },
+   "closed": "Check official site for closing days",
+   "durationMin": 50,
+   "tags": [
+    "okonomiyaki",
+    "negiyaki",
+    "local"
+   ],
+   "lat": 34.6658,
+   "lng": 135.5055,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fukutaro+%E5%A4%A7%E9%98%AA"
+  },
+  {
+   "id": "kiji-umeda",
+   "name": "Kiji",
+   "ja": "きじ 梅田スカイビル店",
+   "cat": "restaurant",
+   "area": "Umeda",
+   "station": "Osaka Station",
+   "order": "Modan-yaki with noodles and pork",
+   "why": "A beloved Umeda okonomiyaki name, good before or after the Umeda Sky Building.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,600 per person (estimate)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; walk in, and check official site for hours and closing days before going."
+   },
+   "closed": "Check official site for closing days",
+   "durationMin": 50,
+   "tags": [
+    "okonomiyaki",
+    "umeda",
+    "modan-yaki"
+   ],
+   "lat": 34.7055,
+   "lng": 135.4905,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kiji+%E5%A4%A7%E9%98%AA"
+  },
+  {
+   "id": "yukari-sonezaki",
+   "name": "Okonomiyaki Yukari Sonezaki",
+   "ja": "ゆかり 曽根崎本店",
+   "cat": "restaurant",
+   "area": "Umeda / Sonezaki",
+   "station": "Higashi-Umeda Station",
+   "order": "Special okonomiyaki with pork, shrimp and squid",
+   "why": "A long-running Umeda shop that shows the classic, generously topped Osaka style.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,800 per person (estimate)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 2,
+    "opensRule": "",
+    "note": "Walk-in is usually possible; booking via the official site can save waiting, check official site for current rules."
+   },
+   "closed": "Check official site for closing days",
+   "durationMin": 60,
+   "tags": [
+    "okonomiyaki",
+    "umeda"
+   ],
+   "lat": 34.6988,
+   "lng": 135.5018,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okonomiyaki+Yukari+Sonezaki+%E5%A4%A7%E9%98%AA"
+  },
+  {
+   "id": "wanaka-sennichimae",
+   "name": "Takoyaki Wanaka Sennichimae",
+   "ja": "たこ焼道楽 わなか 千日前本店",
+   "cat": "restaurant",
+   "area": "Namba / Sennichimae",
+   "station": "Namba Station",
+   "order": "Takoyaki with sauce, mayo and green onions, eaten standing",
+   "why": "Crisp-outside, molten-inside takoyaki from one of Namba's most reliable stands.",
+   "budgetJPY": 700,
+   "budgetLabel": "About ¥700 per person (estimate)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; walk in, and check official site for hours and closing days before going."
+   },
+   "closed": "Open daily in principle; check official site",
+   "durationMin": 20,
+   "tags": [
+    "takoyaki",
+    "street-food",
+    "namba"
+   ],
+   "lat": 34.6662,
+   "lng": 135.502,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Takoyaki+Wanaka+Sennichimae+%E5%A4%A7%E9%98%AA"
+  },
+  {
+   "id": "kukuru-dotonbori",
+   "name": "Kukuru Dotonbori",
+   "ja": "くくる 道頓堀本店",
+   "cat": "restaurant",
+   "area": "Dotonbori",
+   "station": "Namba Station",
+   "order": "Bikkuri takoyaki with a whole baby octopus in each ball",
+   "why": "The giant-octopus sign shop on Dotonbori for soft, dashi-rich takoyaki.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥1,000 per person (estimate)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; walk in, and check official site for hours and closing days before going."
+   },
+   "closed": "Open daily in principle; check official site",
+   "durationMin": 25,
+   "tags": [
+    "takoyaki",
+    "dotonbori",
+    "street-food"
+   ],
+   "lat": 34.6686,
+   "lng": 135.5008,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kukuru+Dotonbori+%E5%A4%A7%E9%98%AA"
+  },
+  {
+   "id": "aizuya",
+   "name": "Aizuya Honten",
+   "ja": "会津屋 本店",
+   "cat": "restaurant",
+   "area": "Tamade / Nishinari",
+   "station": "Kishinosato-Tamade Station",
+   "order": "Original takoyaki served plain, without sauce",
+   "why": "The shop credited with inventing takoyaki, serving them seasoned in the batter itself.",
+   "budgetJPY": 700,
+   "budgetLabel": "About ¥700 per person (estimate)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; walk in, and check official site for hours and closing days before going."
+   },
+   "closed": "Check official site for closing days",
+   "durationMin": 25,
+   "tags": [
+    "takoyaki",
+    "original",
+    "history"
+   ],
+   "lat": 34.6295,
+   "lng": 135.4915,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aizuya+Honten+%E5%A4%A7%E9%98%AA"
+  },
+  {
+   "id": "usj",
+   "name": "Universal Studios Japan",
+   "ja": "ユニバーサル・スタジオ・ジャパン",
+   "cat": "sight",
+   "area": "Bay Area / Konohana",
+   "station": "Universal-City Station",
+   "order": "Super Nintendo World, Harry Potter area and headline rides; buy dated tickets and Express Passes early",
+   "why": "Osaka's biggest theme park, worth a full day and advance planning for timed entry.",
+   "budgetJPY": 10000,
+   "budgetLabel": "About ¥10,000 per person (estimate; check official site)",
+   "reservation": {
+    "level": "required",
+    "leadDays": 30,
+    "opensRule": "",
+    "note": "Advance booking is essential; reserve as early as the official window allows and check official site for release rules and cancellation policy."
+   },
+   "closed": "Open daily in principle; check official site for hours and ticket rules",
+   "durationMin": 480,
+   "tags": [
+    "theme-park",
+    "family",
+    "full-day"
+   ],
+   "lat": 34.6654,
+   "lng": 135.4323,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+%E5%A4%A7%E9%98%AA"
+  },
+  {
+   "id": "kaiyukan",
+   "name": "Osaka Aquarium Kaiyukan",
+   "ja": "海遊館",
+   "cat": "sight",
+   "area": "Tempozan / Bay Area",
+   "station": "Osakako Station",
+   "order": "Whale shark tank and Pacific Rim exhibits; reserve dated entry online",
+   "why": "One of the world's great aquariums, built around a huge central Pacific tank.",
+   "budgetJPY": 2800,
+   "budgetLabel": "About ¥2,800 per person (estimate; check official site)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Book ahead via the official site where possible; check official site for the booking window and cancellation policy."
+   },
+   "closed": "Check official site for closing days and timed-entry rules",
+   "durationMin": 150,
+   "tags": [
+    "aquarium",
+    "family",
+    "bay-area"
+   ],
+   "lat": 34.6545,
+   "lng": 135.4289,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Aquarium+Kaiyukan+%E5%A4%A7%E9%98%AA"
+  },
+  {
+   "id": "osaka-castle",
+   "name": "Osaka Castle",
+   "ja": "大阪城天守閣",
+   "cat": "sight",
+   "area": "Osaka Castle Park",
+   "station": "Tanimachi 4-chome Station",
+   "order": "Castle tower museum, stone walls and park views",
+   "why": "Hideyoshi's castle and Osaka's defining landmark, best with time in the surrounding park.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥1,200 per person (estimate; check official site)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Walk-in is usually possible; booking via the official site can save waiting, check official site for current rules."
+   },
+   "closed": "Check official site for closing days",
+   "durationMin": 120,
+   "tags": [
+    "castle",
+    "history",
+    "park"
+   ],
+   "lat": 34.6873,
+   "lng": 135.5262,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Castle+%E5%A4%A7%E9%98%AA"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

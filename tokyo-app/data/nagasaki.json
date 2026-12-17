@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Nagasaki",
+ "prefectureJa": "長崎県",
+ "courses": [],
+ "slug": "nagasaki",
+ "spots": [
+  {
+   "id": "shikairo",
+   "name": "Shikairo",
+   "ja": "四海樓",
+   "cat": "restaurant",
+   "area": "Matsugae, Nagasaki City",
+   "station": "Oura-kaigan-dori tram stop",
+   "order": "Champon and sara udon",
+   "why": "The birthplace of champon, overlooking the harbour.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,200-2,000 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in possible; booking ahead helps at peak times - check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "champon",
+    "nagasaki-city",
+    "kyushu"
+   ],
+   "lat": 32.737,
+   "lng": 129.868,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shikairo%20%E5%9B%9B%E6%B5%B7%E6%A8%93"
+  },
+  {
+   "id": "kozanro",
+   "name": "Kozanro",
+   "ja": "江山楼",
+   "cat": "restaurant",
+   "area": "Shinchi Chinatown, Nagasaki City",
+   "station": "Tsukimachi tram stop",
+   "order": "Premium seafood champon",
+   "why": "A Chinatown institution for banquet-style champon.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,300-2,300 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in possible; booking ahead helps at peak times - check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "champon",
+    "nagasaki-city",
+    "kyushu"
+   ],
+   "lat": 32.741,
+   "lng": 129.876,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kozanro%20%E6%B1%9F%E5%B1%B1%E6%A5%BC"
+  },
+  {
+   "id": "horaiken-nagasaki",
+   "name": "Horaiken",
+   "ja": "寶來軒",
+   "cat": "restaurant",
+   "area": "Hirano-machi, Nagasaki City",
+   "station": "Atomic Bomb Museum tram stop",
+   "order": "Champon and seafood sara udon near the Peace Park",
+   "why": "Easy parking and generous seafood toppings.",
+   "budgetJPY": 1400,
+   "budgetLabel": "About ¥1,000-1,800 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "champon",
+    "nagasaki-city",
+    "kyushu"
+   ],
+   "lat": 32.772,
+   "lng": 129.863,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Horaiken%20%E5%AF%B6%E4%BE%86%E8%BB%92"
+  },
+  {
+   "id": "kairakuen",
+   "name": "Kairakuen",
+   "ja": "会楽園",
+   "cat": "restaurant",
+   "area": "Shinchi Chinatown, Nagasaki City",
+   "station": "Tsukimachi tram stop",
+   "order": "Champon in Nagasaki Shinchi Chinatown",
+   "why": "A long-running Chinatown dining room.",
+   "budgetJPY": 1300,
+   "budgetLabel": "About ¥900-1,600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "champon",
+    "nagasaki-city",
+    "kyushu"
+   ],
+   "lat": 32.741,
+   "lng": 129.875,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kairakuen%20%E4%BC%9A%E6%A5%BD%E5%9C%92"
+  },
+  {
+   "id": "soshurin",
+   "name": "Soshurin",
+   "ja": "蘇州林",
+   "cat": "restaurant",
+   "area": "Shinchi Chinatown, Nagasaki City",
+   "station": "Tsukimachi tram stop",
+   "order": "Champon and sara udon",
+   "why": "A Chinatown specialist in the two Nagasaki noodle classics.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥900-1,500 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "champon",
+    "nagasaki-city",
+    "kyushu"
+   ],
+   "lat": 32.74,
+   "lng": 129.876,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soshurin%20%E8%98%87%E5%B7%9E%E6%9E%97"
+  },
+  {
+   "id": "keikaen",
+   "name": "Keikaen",
+   "ja": "慶華園",
+   "cat": "restaurant",
+   "area": "Shinchi Chinatown, Nagasaki City",
+   "station": "Tsukimachi tram stop",
+   "order": "Chinese set meals and champon",
+   "why": "A Chinatown favourite beyond the headline dishes.",
+   "budgetJPY": 1400,
+   "budgetLabel": "About ¥1,000-1,800 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "chinese",
+    "nagasaki-city",
+    "kyushu"
+   ],
+   "lat": 32.741,
+   "lng": 129.874,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Keikaen%20%E6%85%B6%E8%8F%AF%E5%9C%92"
+  },
+  {
+   "id": "shianbashi-ramen",
+   "name": "Shianbashi Ramen",
+   "ja": "思案橋ラーメン",
+   "cat": "restaurant",
+   "area": "Shianbashi, Nagasaki City",
+   "station": "Shianbashi tram stop",
+   "order": "Bakudan champon with garlic",
+   "why": "The late-night bowl of Nagasaki's nightlife street.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥800-1,400 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "ramen",
+    "nagasaki-city",
+    "kyushu"
+   ],
+   "lat": 32.745,
+   "lng": 129.877,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shianbashi%20Ramen%20%E6%80%9D%E6%A1%88%E6%A9%8B%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
+  },
+  {
+   "id": "yossou",
+   "name": "Yossou",
+   "ja": "吉宗",
+   "cat": "restaurant",
+   "area": "Hamanomachi, Nagasaki City",
+   "station": "Shianbashi tram stop",
+   "order": "Giant chawanmushi and steamed sushi set",
+   "why": "Nagasaki's famous custard in a historic merchant house.",
+   "budgetJPY": 2000,
+   "budgetLabel": "About ¥1,500-2,600 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in possible; booking ahead helps at peak times - check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "chawanmushi",
+    "nagasaki-city",
+    "kyushu"
+   ],
+   "lat": 32.744,
+   "lng": 129.875,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yossou%20%E5%90%89%E5%AE%97"
+  },
+  {
+   "id": "kagetsu",
+   "name": "Kagetsu",
+   "ja": "花月",
+   "cat": "restaurant",
+   "area": "Maruyama, Nagasaki City",
+   "station": "Shianbashi tram stop",
+   "order": "Shippoku course mixing Japanese, Chinese and Dutch dishes",
+   "why": "A former geisha house serving multicultural Nagasaki cuisine.",
+   "budgetJPY": 12000,
+   "budgetLabel": "About ¥9,000-15,600 per person",
+   "reservation": {
+    "level": "essential",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Reservation essential in practice; book via official channels and check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "shippoku",
+    "nagasaki-city",
+    "kyushu"
+   ],
+   "lat": 32.745,
+   "lng": 129.882,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kagetsu%20%E8%8A%B1%E6%9C%88"
+  },
+  {
+   "id": "glover-garden",
+   "name": "Glover Garden",
+   "ja": "グラバー園",
+   "cat": "sight",
+   "area": "Minami-Yamate, Nagasaki City",
+   "station": "Oura-kaigan-dori tram stop",
+   "order": "Meiji Western houses and harbour views",
+   "why": "Nagasaki's hillside open-air museum of foreign residences.",
+   "budgetJPY": 620,
+   "budgetLabel": "About ¥620 per adult; check official site for current admission",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sight",
+    "garden",
+    "nagasaki-city",
+    "kyushu"
+   ],
+   "lat": 32.734,
+   "lng": 129.869,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Glover%20Garden%20%E3%82%B0%E3%83%A9%E3%83%90%E3%83%BC%E5%9C%92"
+  },
+  {
+   "id": "oura-cathedral",
+   "name": "Oura Cathedral",
+   "ja": "大浦天主堂",
+   "cat": "sight",
+   "area": "Minami-Yamate, Nagasaki City",
+   "station": "Oura-kaigan-dori tram stop",
+   "order": "Japan's oldest surviving Christian church",
+   "why": "A UNESCO-listed Gothic church below Glover Garden.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥1,000 per adult; check official site for current admission",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sight",
+    "church",
+    "nagasaki-city",
+    "kyushu"
+   ],
+   "lat": 32.734,
+   "lng": 129.87,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oura%20Cathedral%20%E5%A4%A7%E6%B5%A6%E5%A4%A9%E4%B8%BB%E5%A0%82"
+  },
+  {
+   "id": "nagasaki-peace-park",
+   "name": "Nagasaki Peace Park",
+   "ja": "長崎平和公園",
+   "cat": "sight",
+   "area": "Urakami, Nagasaki City",
+   "station": "Matsuyama-machi tram stop",
+   "order": "Peace Statue and memorial fountains",
+   "why": "The city's central place of remembrance.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "sight",
+    "peace",
+    "nagasaki-city",
+    "kyushu"
+   ],
+   "lat": 32.776,
+   "lng": 129.864,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagasaki%20Peace%20Park%20%E9%95%B7%E5%B4%8E%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

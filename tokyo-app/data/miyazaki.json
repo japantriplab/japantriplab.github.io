@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Miyazaki",
+ "prefectureJa": "宮崎県",
+ "courses": [],
+ "slug": "miyazaki",
+ "spots": [
+  {
+   "id": "ogura-honten",
+   "name": "Ogura Honten Chicken Nanban",
+   "ja": "おぐら 本店",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Chicken nanban with tartar sauce and rice",
+   "why": "Ogura is the restaurant most credited with popularising chicken nanban.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,200-2,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "chicken-nanban",
+    "tartar",
+    "classic",
+    "queue"
+   ],
+   "lat": 31.892,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ogura%20Honten%20Chicken%20Nanban%20%E3%81%8A%E3%81%90%E3%82%89%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "grill-ranman",
+   "name": "Grill Ranman",
+   "ja": "グリル爛漫",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Chicken nanban and Western-style set meals",
+   "why": "Ranman is the other historic name in Miyazaki nanban lore.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,200-2,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "chicken-nanban",
+    "yoshoku",
+    "classic",
+    "lunch"
+   ],
+   "lat": 31.896,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Grill%20Ranman%20%E3%82%B0%E3%83%AA%E3%83%AB%E7%88%9B%E6%BC%AB"
+  },
+  {
+   "id": "miyachiku-hitotsuba",
+   "name": "Miyachiku Hitotsuba",
+   "ja": "ミヤチク 一ツ葉",
+   "cat": "restaurant",
+   "area": "Hitotsuba, Miyazaki",
+   "station": "Miyazaki Station (bus)",
+   "order": "Miyazaki beef teppanyaki course by the sea",
+   "why": "Miyachiku is the flagship table for champion Miyazaki wagyu.",
+   "budgetJPY": 12000,
+   "budgetLabel": "About ¥9,000-15,600 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially at weekends; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "miyazaki-beef",
+    "teppanyaki",
+    "wagyu",
+    "special"
+   ],
+   "lat": 31.9,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Miyachiku%20Hitotsuba%20%E3%83%9F%E3%83%A4%E3%83%81%E3%82%AF%20%E4%B8%80%E3%83%84%E8%91%89"
+  },
+  {
+   "id": "maruman-yakitori",
+   "name": "Maruman Yakitori",
+   "ja": "丸万焼鳥 本店",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Charcoal jidori chicken, tataki and shochu",
+   "why": "Maruman's smoky jidori is Miyazaki nightlife on a plate.",
+   "budgetJPY": 4000,
+   "budgetLabel": "About ¥3,000-5,200 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially at weekends; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "yakitori",
+    "jidori",
+    "izakaya",
+    "shochu"
+   ],
+   "lat": 31.904,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruman%20Yakitori%20%E4%B8%B8%E4%B8%87%E7%84%BC%E9%B3%A5%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "gunkei-miyazaki",
+   "name": "Gunkei Jidori",
+   "ja": "ぐんけい 宮崎",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Miyazaki jidori charcoal grill and chicken sashimi",
+   "why": "Gunkei specialises in the prefecture's prized free-range chicken.",
+   "budgetJPY": 4500,
+   "budgetLabel": "About ¥3,400-5,800 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially at weekends; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "jidori",
+    "charcoal",
+    "chicken",
+    "izakaya"
+   ],
+   "lat": 31.908,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gunkei%20Jidori%20%E3%81%90%E3%82%93%E3%81%91%E3%81%84%20%E5%AE%AE%E5%B4%8E"
+  },
+  {
+   "id": "tsukada-nojo",
+   "name": "Tsukada Nojo Miyazaki",
+   "ja": "塚田農場 宮崎",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Jidori, vegetables and shochu in a farm izakaya",
+   "why": "The chain began in Miyazaki and still flies the local flag.",
+   "budgetJPY": 4500,
+   "budgetLabel": "About ¥3,400-5,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; booking helps at weekends and holidays."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "izakaya",
+    "jidori",
+    "shochu",
+    "group"
+   ],
+   "lat": 31.912,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsukada%20Nojo%20Miyazaki%20%E5%A1%9A%E7%94%B0%E8%BE%B2%E5%A0%B4%20%E5%AE%AE%E5%B4%8E"
+  },
+  {
+   "id": "rakui-miyazaki",
+   "name": "Honoh no Mai Rakui",
+   "ja": "炎の舞 らくい",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Charcoal jidori, Miyazaki beef and local shochu",
+   "why": "Rakui stages Miyazaki ingredients over open charcoal flame.",
+   "budgetJPY": 6000,
+   "budgetLabel": "About ¥4,500-7,800 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially at weekends; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "charcoal",
+    "jidori",
+    "beef",
+    "izakaya"
+   ],
+   "lat": 31.916,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Honoh%20no%20Mai%20Rakui%20%E7%82%8E%E3%81%AE%E8%88%9E%20%E3%82%89%E3%81%8F%E3%81%84"
+  },
+  {
+   "id": "togakushi-udon",
+   "name": "Togakushi Udon Miyazaki",
+   "ja": "戸隠 宮崎",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Kama-age udon with dipping sauce after drinks",
+   "why": "Togakushi is Miyazaki's beloved late-night udon finish.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥800-1,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "udon",
+    "kama-age",
+    "late-night",
+    "noodles"
+   ],
+   "lat": 31.92,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Togakushi%20Udon%20Miyazaki%20%E6%88%B8%E9%9A%A0%20%E5%AE%AE%E5%B4%8E"
+  },
+  {
+   "id": "kiccho-udon",
+   "name": "Kiccho Udon",
+   "ja": "きっちょううどん",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Soft Miyazaki udon with tempura and inari",
+   "why": "Miyazaki udon is famously soft and Kiccho is its everyday champion.",
+   "budgetJPY": 900,
+   "budgetLabel": "About ¥700-1,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "udon",
+    "soft",
+    "local",
+    "lunch"
+   ],
+   "lat": 31.924,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kiccho%20Udon%20%E3%81%8D%E3%81%A3%E3%81%A1%E3%82%87%E3%81%86%E3%81%86%E3%81%A9%E3%82%93"
+  },
+  {
+   "id": "aoshima-shrine",
+   "name": "Aoshima Shrine",
+   "ja": "青島神社",
+   "cat": "sight",
+   "area": "Aoshima, Miyazaki",
+   "station": "Aoshima Station",
+   "order": "Island shrine, ema and Devil's Washboard rocks",
+   "why": "Aoshima Shrine sits on a jungle island ringed by wave-cut rock.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free entry; small costs for offerings or parking",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 75,
+   "tags": [
+    "shrine",
+    "island",
+    "rocks",
+    "coast"
+   ],
+   "lat": 31.892,
+   "lng": 131.427,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aoshima%20Shrine%20%E9%9D%92%E5%B3%B6%E7%A5%9E%E7%A4%BE"
+  },
+  {
+   "id": "aoshima-beach",
+   "name": "Aoshima Beach",
+   "ja": "青島海水浴場",
+   "cat": "sight",
+   "area": "Aoshima, Miyazaki",
+   "station": "Aoshima Station",
+   "order": "Surf beach and palm-lined shore by the shrine",
+   "why": "Aoshima's surf beach is Miyazaki's summer front yard.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free entry; small costs for offerings or parking",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "beach",
+    "surf",
+    "palms",
+    "summer"
+   ],
+   "lat": 31.896,
+   "lng": 131.427,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aoshima%20Beach%20%E9%9D%92%E5%B3%B6%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4"
+  },
+  {
+   "id": "udo-jingu",
+   "name": "Udo Jingu",
+   "ja": "鵜戸神宮",
+   "cat": "sight",
+   "area": "Udo, Nichinan",
+   "station": "Udo Jingu bus stop",
+   "order": "Cave shrine, undama luck stones and cliff coast",
+   "why": "Udo Jingu's vermilion shrine hides inside a sea cave.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free entry; small costs for offerings or parking",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 75,
+   "tags": [
+    "shrine",
+    "cave",
+    "coast",
+    "luck"
+   ],
+   "lat": 31.593,
+   "lng": 131.382,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udo%20Jingu%20%E9%B5%9C%E6%88%B8%E7%A5%9E%E5%AE%AE"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

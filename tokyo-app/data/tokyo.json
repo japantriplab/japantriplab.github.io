@@ -8,8 +8,6 @@
   {
    "id": "fuunji",
    "name": "Fuunji",
-   "photo": "https://www.guide2japan.com/images/blog/best-ramen-tokyo/fuunji-tsukemen.jpg",
-   "photoSrc": "https://www.guide2japan.com/blog/best-ramen-tokyo/",
    "ja": "風雲児",
    "cat": "restaurant",
    "area": "Shinjuku",
@@ -34,13 +32,13 @@
    ],
    "lat": 35.6889,
    "lng": 139.6965,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A2%A8%E9%9B%B2%E5%85%90+%E6%9D%B1%E4%BA%AC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A2%A8%E9%9B%B2%E5%85%90+%E6%9D%B1%E4%BA%AC",
+   "photo": "https://www.guide2japan.com/images/blog/best-ramen-tokyo/fuunji-tsukemen.jpg",
+   "photoSrc": "https://www.guide2japan.com/blog/best-ramen-tokyo/"
   },
   {
    "id": "afuri-ebisu",
    "name": "AFURI Ebisu",
-   "photo": "https://shop.afuri.com/cdn/shop/files/hiyashi_yuzu_shio_49f6f900-4695-4567-a894-0e5cf7ce3060.jpg?v=1753074684&width=600",
-   "photoSrc": "https://shop.afuri.com/collections/ss",
    "ja": "AFURI 恵比寿",
    "cat": "restaurant",
    "area": "Ebisu",
@@ -65,13 +63,13 @@
    ],
    "lat": 35.6467,
    "lng": 139.71,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=AFURI+%E6%81%B5%E6%AF%94%E5%AF%BF+%E6%9D%B1%E4%BA%AC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=AFURI+%E6%81%B5%E6%AF%94%E5%AF%BF+%E6%9D%B1%E4%BA%AC",
+   "photo": "https://shop.afuri.com/cdn/shop/files/hiyashi_yuzu_shio_49f6f900-4695-4567-a894-0e5cf7ce3060.jpg?v=1753074684&width=600",
+   "photoSrc": "https://shop.afuri.com/collections/ss"
   },
   {
    "id": "nakiryu",
    "name": "Nakiryu",
-   "photo": "https://a0.cdn.japantravel.com/photo/53990-191303/1440x960%21/tokyo-nakiryu-ramen-191303.webp",
-   "photoSrc": "https://jal.japantravel.com/tokyo/nakiryu-ramen/53990",
    "ja": "鳴龍",
    "cat": "restaurant",
    "area": "Otsuka",
@@ -96,13 +94,13 @@
    ],
    "lat": 35.7316,
    "lng": 139.7285,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%B3%B4%E9%BE%8D+%E6%9D%B1%E4%BA%AC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%B3%B4%E9%BE%8D+%E6%9D%B1%E4%BA%AC",
+   "photo": "https://a0.cdn.japantravel.com/photo/53990-191303/1440x960%21/tokyo-nakiryu-ramen-191303.webp",
+   "photoSrc": "https://jal.japantravel.com/tokyo/nakiryu-ramen/53990"
   },
   {
    "id": "ginza-kagari",
    "name": "Ginza Kagari",
-   "photo": "https://ahboylikeramen.com/wp-content/uploads/2025/07/Japan-Tokyo-Ginza-Kagari-Special-Chicken-Paitan-Ramen-2.jpg",
-   "photoSrc": "https://ahboylikeramen.com/ginza-kagari-%E9%8A%80%E5%BA%A7%E7%AF%9D-tokyo-japan-95-100/",
    "ja": "銀座 篝",
    "cat": "restaurant",
    "area": "Ginza",
@@ -127,13 +125,13 @@
    ],
    "lat": 35.6717,
    "lng": 139.764,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%8A%80%E5%BA%A7+%E7%AF%9D+%E6%9D%B1%E4%BA%AC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%8A%80%E5%BA%A7+%E7%AF%9D+%E6%9D%B1%E4%BA%AC",
+   "photo": "https://ahboylikeramen.com/wp-content/uploads/2025/07/Japan-Tokyo-Ginza-Kagari-Special-Chicken-Paitan-Ramen-2.jpg",
+   "photoSrc": "https://ahboylikeramen.com/ginza-kagari-%E9%8A%80%E5%BA%A7%E7%AF%9D-tokyo-japan-95-100/"
   },
   {
    "id": "sushi-dai",
    "name": "Sushi Dai",
-   "photo": "https://finduheart.com/wp-content/uploads/2025/10/20251012160132_0_9ec506.jpg",
-   "photoSrc": "https://finduheart.com/tokyo-sushi-dai",
    "ja": "寿司大",
    "cat": "restaurant",
    "area": "Toyosu",
@@ -159,13 +157,13 @@
    ],
    "lat": 35.6455,
    "lng": 139.7855,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%AF%BF%E5%8F%B8%E5%A4%A7+%E6%9D%B1%E4%BA%AC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%AF%BF%E5%8F%B8%E5%A4%A7+%E6%9D%B1%E4%BA%AC",
+   "photo": "https://finduheart.com/wp-content/uploads/2025/10/20251012160132_0_9ec506.jpg",
+   "photoSrc": "https://finduheart.com/tokyo-sushi-dai"
   },
   {
    "id": "sushi-no-midori-ginza",
    "name": "Sushi no Midori Ginza",
-   "photo": "https://img.lavietaste.com/rcmd/61cb650be582340b44dd73742d2dfaa3_o.jpg",
-   "photoSrc": "https://www.lavietaste.com/en/restaurant/14790",
    "ja": "梅丘寿司の美登利 銀座店",
    "cat": "restaurant",
    "area": "Ginza",
@@ -190,13 +188,13 @@
    ],
    "lat": 35.6712,
    "lng": 139.7632,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E4%B8%98%E5%AF%BF%E5%8F%B8%E3%81%AE%E7%BE%8E%E7%99%BB%E5%88%A9+%E9%8A%80%E5%BA%A7%E5%BA%97+%E6%9D%B1%E4%BA%AC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E4%B8%98%E5%AF%BF%E5%8F%B8%E3%81%AE%E7%BE%8E%E7%99%BB%E5%88%A9+%E9%8A%80%E5%BA%A7%E5%BA%97+%E6%9D%B1%E4%BA%AC",
+   "photo": "https://img.lavietaste.com/rcmd/61cb650be582340b44dd73742d2dfaa3_o.jpg",
+   "photoSrc": "https://www.lavietaste.com/en/restaurant/14790"
   },
   {
    "id": "sushi-yoshitake",
    "name": "Sushi Yoshitake",
-   "photo": "https://www.wbpstars.com/wp-content/uploads/2021/02/Sushi-Yoshitake-photo601747689c3d9-1440x810.jpg?v=1612178630",
-   "photoSrc": "https://www.wbpstars.com/restaurant/sushi-yoshitake/",
    "ja": "鮨 よしたけ",
    "cat": "restaurant",
    "area": "Ginza",
@@ -221,13 +219,13 @@
    ],
    "lat": 35.6709,
    "lng": 139.7637,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%AE%A8+%E3%82%88%E3%81%97%E3%81%9F%E3%81%91+%E6%9D%B1%E4%BA%AC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%AE%A8+%E3%82%88%E3%81%97%E3%81%9F%E3%81%91+%E6%9D%B1%E4%BA%AC",
+   "photo": "https://www.wbpstars.com/wp-content/uploads/2021/02/Sushi-Yoshitake-photo601747689c3d9-1440x810.jpg?v=1612178630",
+   "photoSrc": "https://www.wbpstars.com/restaurant/sushi-yoshitake/"
   },
   {
    "id": "tsunahachi-shinjuku",
    "name": "Tsunahachi Shinjuku",
-   "photo": "https://i0.wp.com/www.springtomorrow.com/wp-content/uploads/2026/08/Tempura-Shinjuku-Tsunahachi-Tsunohazuan-24.jpg?resize=1440%2C1080&ssl=1",
-   "photoSrc": "https://www.springtomorrow.com/tempura-shinjuku-tsunahachi-tsunohazuan-review/",
    "ja": "つな八 新宿総本店",
    "cat": "restaurant",
    "area": "Shinjuku",
@@ -252,13 +250,13 @@
    ],
    "lat": 35.6918,
    "lng": 139.7035,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%81%AA%E5%85%AB+%E6%96%B0%E5%AE%BF%E7%B7%8F%E6%9C%AC%E5%BA%97+%E6%9D%B1%E4%BA%AC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%81%AA%E5%85%AB+%E6%96%B0%E5%AE%BF%E7%B7%8F%E6%9C%AC%E5%BA%97+%E6%9D%B1%E4%BA%AC",
+   "photo": "https://i0.wp.com/www.springtomorrow.com/wp-content/uploads/2026/08/Tempura-Shinjuku-Tsunahachi-Tsunohazuan-24.jpg?resize=1440%2C1080&ssl=1",
+   "photoSrc": "https://www.springtomorrow.com/tempura-shinjuku-tsunahachi-tsunohazuan-review/"
   },
   {
    "id": "bird-land-ginza",
    "name": "Bird Land Ginza",
-   "photo": "https://jw-webmagazine.com/wp-content/uploads/2025/04/GinzaRestarants-BirdLandGinza.jpg",
-   "photoSrc": "https://jw-webmagazine.com/tips/restaurants-in-ginza/",
    "ja": "バードランド 銀座",
    "cat": "restaurant",
    "area": "Ginza",
@@ -283,100 +281,96 @@
    ],
    "lat": 35.671,
    "lng": 139.7625,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%90%E3%83%BC%E3%83%89%E3%83%A9%E3%83%B3%E3%83%89+%E9%8A%80%E5%BA%A7+%E6%9D%B1%E4%BA%AC"
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%90%E3%83%BC%E3%83%89%E3%83%A9%E3%83%B3%E3%83%89+%E9%8A%80%E5%BA%A7+%E6%9D%B1%E4%BA%AC",
+   "photo": "https://jw-webmagazine.com/wp-content/uploads/2025/04/GinzaRestarants-BirdLandGinza.jpg",
+   "photoSrc": "https://jw-webmagazine.com/tips/restaurants-in-ginza/"
   },
   {
-   "id": "maisen-aoyama",
-   "name": "Maisen Aoyama",
-   "photo": "https://www.thetravelmentor.com/wp-content/uploads/2017/12/kurobuta_loin_pork_cutlet_set_tonkatsu_maisen_aoyama_honten_tokyo_japan.jpg",
-   "photoSrc": "https://www.thetravelmentor.com/tonkatsu-maisen-aoyama-honten-pork-cutlet-tokyo-japan/",
-   "ja": "まい泉 青山本店",
-   "cat": "restaurant",
-   "area": "Aoyama",
-   "station": "Omote-sando Station",
-   "order": "Kurobuta loin tonkatsu set with cabbage, rice and miso soup",
-   "why": "Tender, carefully fried tonkatsu in a former bathhouse, and the cabbage refills are part of the ritual.",
-   "budgetJPY": 3500,
-   "budgetLabel": "About ¥2,800-4,200 per person",
+   "id": "shibuya-sky",
+   "name": "SHIBUYA SKY",
+   "ja": "渋谷スカイ",
+   "cat": "sight",
+   "area": "Shibuya",
+   "station": "Shibuya Station",
+   "order": "Rooftop deck above Shibuya Crossing; go for the open-air corner and the crossing view below",
+   "why": "Tokyo's best open-air rooftop view, directly above the world's busiest crossing.",
+   "budgetJPY": 3050,
+   "budgetLabel": "¥2,700 online before 15:00 / ¥3,400 from 15:00 (adult)",
    "reservation": {
-    "level": "none",
-    "leadDays": 3,
-    "opensRule": "",
-    "note": "Walk-ins are possible, but weekend lunch queues are long."
+    "level": "required",
+    "leadDays": 14,
+    "opensRule": "Tickets for each date go on sale at 00:00 JST, 14 days before that date.",
+    "note": "Sunset slots sell out first; book the moment your date opens and bring the passport used for booking if asked."
    },
-   "closed": "Open daily in principle; check holiday hours",
+   "closed": "Open daily in principle; rooftop may close in bad weather",
    "durationMin": 60,
    "tags": [
-    "tonkatsu",
-    "pork",
-    "aoyama",
-    "lunch"
+    "view",
+    "rooftop",
+    "sunset",
+    "shibuya"
    ],
-   "lat": 35.6674,
-   "lng": 139.712,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%BE%E3%81%84%E6%B3%89+%E9%9D%92%E5%B1%B1%E6%9C%AC%E5%BA%97+%E6%9D%B1%E4%BA%AC"
+   "lat": 35.6585,
+   "lng": 139.7023,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AB%E3%82%A4+%E6%9D%B1%E4%BA%AC"
   },
   {
-   "id": "tonkatsu-yamabe-ueno",
-   "name": "Tonkatsu Yamabe Ueno",
-   "photo": "https://bobbytravel.tw/wp-content/uploads/pixnet/9a8c2cb35215c272c7a0551886338aa4.jpg",
-   "photoSrc": "https://bobbytravel.tw/tonkatsu-yamabe/",
-   "ja": "とんかつ 山家 上野店",
-   "cat": "restaurant",
-   "area": "Ueno",
-   "station": "Ueno Station",
-   "order": "Loin tonkatsu set (rosu-katsu teishoku)",
-   "why": "A no-frills, excellent-value tonkatsu that pairs naturally with a museum day in Ueno.",
-   "budgetJPY": 1300,
-   "budgetLabel": "About ¥1,100-1,500 per person",
+   "id": "teamlab-planets",
+   "name": "teamLab Planets TOKYO",
+   "ja": "チームラボプラネッツ TOKYO",
+   "cat": "sight",
+   "area": "Toyosu",
+   "station": "Shin-Toyosu Station",
+   "order": "Barefoot water rooms, the mirrored infinite crystal universe and the garden areas",
+   "why": "You walk through water and light rather than looking at art on walls, which makes it unforgettable.",
+   "budgetJPY": 4400,
+   "budgetLabel": "From ¥3,800 (adult, dynamic pricing by date and time)",
    "reservation": {
-    "level": "none",
-    "leadDays": null,
-    "opensRule": "",
-    "note": "Walk-in; expect a short queue at lunch and have cash or a payment backup ready."
+    "level": "required",
+    "leadDays": 30,
+    "opensRule": "Tickets are released roughly two months ahead; popular dates and times go first.",
+    "note": "Online timed tickets only in principle; wear shorts or trousers you can roll up and expect to go barefoot."
    },
-   "closed": "Check the weekly closing day before going",
-   "durationMin": 45,
+   "closed": "Closed on some days each month; check the official calendar",
+   "durationMin": 120,
    "tags": [
-    "tonkatsu",
-    "budget",
-    "ueno",
-    "lunch"
+    "digital-art",
+    "immersive",
+    "toyosu",
+    "rainy-day"
    ],
-   "lat": 35.7126,
-   "lng": 139.7765,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4+%E5%B1%B1%E5%AE%B6+%E4%B8%8A%E9%87%8E%E5%BA%97+%E6%9D%B1%E4%BA%AC"
+   "lat": 35.6488,
+   "lng": 139.7895,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%84+TOKYO+%E6%9D%B1%E4%BA%AC"
   },
   {
-   "id": "udon-shin",
-   "name": "Udon Shin",
-   "photo": "https://res-4.cloudinary.com/dbm1qiew0/image/upload/q_auto/v1/blog-images/rs1b5c1v.png",
-   "photoSrc": "https://www.magical-trip.com/media/discover-udon-shin-in-shinjuku-tokyos-best-handmade-udon-with-tempura-delights/",
-   "ja": "うどん 慎",
-   "cat": "restaurant",
-   "area": "Shinjuku",
-   "station": "Shinjuku Station",
-   "order": "Cold udon with tempura, or hot udon with butter, pepper and egg",
-   "why": "Hand-cut Sanuki-style noodles with real chew, a short walk from Shinjuku's busiest exits.",
-   "budgetJPY": 1800,
-   "budgetLabel": "About ¥1,500-2,100 per person",
+   "id": "teamlab-borderless",
+   "name": "teamLab Borderless",
+   "ja": "チームラボボーダレス",
+   "cat": "sight",
+   "area": "Azabudai Hills",
+   "station": "Kamiyacho Station",
+   "order": "Wander the mapless rooms, find the tea house, and revisit rooms as the art moves",
+   "why": "A museum without a map where artworks drift between rooms, so no two visits match.",
+   "budgetJPY": 4600,
+   "budgetLabel": "From ¥3,400 (adult, dynamic pricing by date and time)",
    "reservation": {
-    "level": "none",
-    "leadDays": null,
-    "opensRule": "",
-    "note": "Walk-in with a queue; the line moves steadily and staff may take your order while you wait."
+    "level": "required",
+    "leadDays": 30,
+    "opensRule": "Tickets are released roughly two months ahead; weekends sell out early.",
+    "note": "Book a timed ticket online; allow time to get lost on purpose rather than rushing room to room."
    },
-   "closed": "Check the weekly closing day before going",
-   "durationMin": 45,
+   "closed": "Closed on some days each month; check the official calendar",
+   "durationMin": 150,
    "tags": [
-    "udon",
-    "noodles",
-    "queue",
-    "lunch"
+    "digital-art",
+    "immersive",
+    "azabudai",
+    "rainy-day"
    ],
-   "lat": 35.6876,
-   "lng": 139.699,
-   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%81%A9%E3%82%93+%E6%85%8E+%E6%9D%B1%E4%BA%AC"
+   "lat": 35.6603,
+   "lng": 139.7405,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C%E3%83%9C%E3%83%BC%E3%83%80%E3%83%AC%E3%82%B9+%E6%9D%B1%E4%BA%AC"
   }
  ],
  "currentCount": 12,

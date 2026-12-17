@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Oita",
+ "prefectureJa": "大分県",
+ "courses": [],
+ "slug": "oita",
+ "spots": [
+  {
+   "id": "toyotsune-beppu",
+   "name": "Toyotsune Beppu",
+   "ja": "とよ常 別府駅前店",
+   "cat": "restaurant",
+   "area": "Beppu Station, Beppu",
+   "station": "Beppu Station",
+   "order": "Tokujo tendon with prawns and seasonal fish, plus toriten",
+   "why": "Beppu's beloved tempura shop serves crisp tendon a minute from the station.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,400-2,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "tempura",
+    "tendon",
+    "toriten",
+    "station"
+   ],
+   "lat": 33.268,
+   "lng": 131.475,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Toyotsune%20Beppu%20%E3%81%A8%E3%82%88%E5%B8%B8%20%E5%88%A5%E5%BA%9C%E9%A7%85%E5%89%8D%E5%BA%97"
+  },
+  {
+   "id": "toyoken-beppu",
+   "name": "Restaurant Toyoken",
+   "ja": "レストラン東洋軒",
+   "cat": "restaurant",
+   "area": "Beppu, Beppu",
+   "station": "Beppu Station (bus)",
+   "order": "Original toriten chicken tempura set with kabosu ponzu",
+   "why": "Toyoken is credited with inventing toriten, Oita's signature chicken tempura.",
+   "budgetJPY": 1700,
+   "budgetLabel": "About ¥1,300-2,200 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; booking helps at weekends and holidays."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "toriten",
+    "chicken",
+    "classic",
+    "local"
+   ],
+   "lat": 33.272,
+   "lng": 131.475,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Toyoken%20%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E6%9D%B1%E6%B4%8B%E8%BB%92"
+  },
+  {
+   "id": "jigoku-mushi-kobo",
+   "name": "Jigoku Mushi Kobo Kannawa",
+   "ja": "地獄蒸し工房 鉄輪",
+   "cat": "restaurant",
+   "area": "Kannawa, Beppu",
+   "station": "Kannawa bus stop",
+   "order": "Steam your own seafood, vegetables and eggs in onsen steam",
+   "why": "Cooking lunch in Kannawa's geothermal steam is Beppu at its most hands-on.",
+   "budgetJPY": 2500,
+   "budgetLabel": "About ¥1,900-3,200 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; booking helps at weekends and holidays."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 75,
+   "tags": [
+    "onsen-steam",
+    "seafood",
+    "experience-food",
+    "kannawa"
+   ],
+   "lat": 33.276,
+   "lng": 131.475,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jigoku%20Mushi%20Kobo%20Kannawa%20%E5%9C%B0%E7%8D%84%E8%92%B8%E3%81%97%E5%B7%A5%E6%88%BF%20%E9%89%84%E8%BC%AA"
+  },
+  {
+   "id": "amami-chaya-beppu",
+   "name": "Amami Chaya Beppu",
+   "ja": "甘味茶屋 別府",
+   "cat": "restaurant",
+   "area": "Beppu, Beppu",
+   "station": "Beppu Station (bus)",
+   "order": "Dango-jiru noodle soup, yaseuma dumplings and toriten",
+   "why": "This thatched-roof favourite is the classic stop for Oita home cooking.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,200-2,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "dango-jiru",
+    "toriten",
+    "traditional",
+    "family"
+   ],
+   "lat": 33.28,
+   "lng": 131.475,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amami%20Chaya%20Beppu%20%E7%94%98%E5%91%B3%E8%8C%B6%E5%B1%8B%20%E5%88%A5%E5%BA%9C"
+  },
+  {
+   "id": "rokusei-beppu",
+   "name": "Rokusei Beppu Reimen",
+   "ja": "六盛 別府",
+   "cat": "restaurant",
+   "area": "Beppu, Beppu",
+   "station": "Beppu Station",
+   "order": "Beppu reimen cold noodles with beef and kimchi",
+   "why": "Rokusei is a benchmark for Beppu's chewy, icy reimen noodles.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥800-1,400 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "reimen",
+    "noodles",
+    "cold",
+    "local"
+   ],
+   "lat": 33.284,
+   "lng": 131.475,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rokusei%20Beppu%20Reimen%20%E5%85%AD%E7%9B%9B%20%E5%88%A5%E5%BA%9C"
+  },
+  {
+   "id": "kogetsu-beppu",
+   "name": "Kogetsu Beppu Reimen",
+   "ja": "胡月 別府",
+   "cat": "restaurant",
+   "area": "Beppu, Beppu",
+   "station": "Beppu Station (bus)",
+   "order": "Reimen and onigiri in a no-frills local shop",
+   "why": "Locals queue for Kogetsu's springy noodles and sharp, cold broth.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥800-1,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "reimen",
+    "noodles",
+    "local",
+    "queue"
+   ],
+   "lat": 33.288,
+   "lng": 131.475,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kogetsu%20Beppu%20Reimen%20%E8%83%A1%E6%9C%88%20%E5%88%A5%E5%BA%9C"
+  },
+  {
+   "id": "okamotoya-myoban",
+   "name": "Okamotoya Myoban Onsen",
+   "ja": "明礬温泉 岡本屋売店",
+   "cat": "restaurant",
+   "area": "Myoban, Beppu",
+   "station": "Myoban bus stop",
+   "order": "Jigoku-mushi pudding, onsen eggs and toriten",
+   "why": "The steamed pudding at this Myoban landmark is a Beppu rite of passage.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥900-1,600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "pudding",
+    "onsen-egg",
+    "myoban",
+    "sweets"
+   ],
+   "lat": 33.292,
+   "lng": 131.475,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okamotoya%20Myoban%20Onsen%20%E6%98%8E%E7%A4%AC%E6%B8%A9%E6%B3%89%20%E5%B2%A1%E6%9C%AC%E5%B1%8B%E5%A3%B2%E5%BA%97"
+  },
+  {
+   "id": "kamesho-sushi-beppu",
+   "name": "Kamesho Kurukuru Sushi",
+   "ja": "亀正くるくる寿司",
+   "cat": "restaurant",
+   "area": "Beppu, Beppu",
+   "station": "Beppu Station (bus)",
+   "order": "Fatty tuna, local fish and daily specials",
+   "why": "A conveyor-belt shop famous for generous cuts at fair prices.",
+   "budgetJPY": 3000,
+   "budgetLabel": "About ¥2,200-3,900 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sushi",
+    "tuna",
+    "local-fish",
+    "queue"
+   ],
+   "lat": 33.296,
+   "lng": 131.475,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kamesho%20Kurukuru%20Sushi%20%E4%BA%80%E6%AD%A3%E3%81%8F%E3%82%8B%E3%81%8F%E3%82%8B%E5%AF%BF%E5%8F%B8"
+  },
+  {
+   "id": "suisen-beppu",
+   "name": "Suisen Beppu",
+   "ja": "水天 別府店",
+   "cat": "restaurant",
+   "area": "Beppu, Beppu",
+   "station": "Beppu Station (bus)",
+   "order": "Seki-aji, seki-saba and Bungo Channel nigiri",
+   "why": "Suisen showcases the prized mackerel and horse mackerel of the Bungo Channel.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥2,600-4,600 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; booking helps at weekends and holidays."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sushi",
+    "seki-aji",
+    "seki-saba",
+    "seafood"
+   ],
+   "lat": 33.3,
+   "lng": 131.475,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Suisen%20Beppu%20%E6%B0%B4%E5%A4%A9%20%E5%88%A5%E5%BA%9C%E5%BA%97"
+  },
+  {
+   "id": "umi-jigoku",
+   "name": "Umi Jigoku",
+   "ja": "海地獄",
+   "cat": "sight",
+   "area": "Kannawa, Beppu",
+   "station": "Kannawa bus stop",
+   "order": "Cobalt-blue hell pond and jigoku-mushi eggs",
+   "why": "Beppu's most photogenic hell is a steaming cobalt pool.",
+   "budgetJPY": 600,
+   "budgetLabel": "About ¥400-800 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "hells",
+    "onsen",
+    "blue",
+    "iconic"
+   ],
+   "lat": 33.268,
+   "lng": 131.495,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Umi%20Jigoku%20%E6%B5%B7%E5%9C%B0%E7%8D%84"
+  },
+  {
+   "id": "chinoike-jigoku",
+   "name": "Chinoike Jigoku",
+   "ja": "血の池地獄",
+   "cat": "sight",
+   "area": "Shibaseki, Beppu",
+   "station": "Chinoike Jigoku bus stop",
+   "order": "Blood-red hot mud pond and ointment shop",
+   "why": "Japan's oldest natural hell glows an alarming red.",
+   "budgetJPY": 500,
+   "budgetLabel": "About ¥400-600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "hells",
+    "red",
+    "onsen",
+    "classic"
+   ],
+   "lat": 33.272,
+   "lng": 131.495,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chinoike%20Jigoku%20%E8%A1%80%E3%81%AE%E6%B1%A0%E5%9C%B0%E7%8D%84"
+  },
+  {
+   "id": "tatsumaki-jigoku",
+   "name": "Tatsumaki Jigoku",
+   "ja": "龍巻地獄",
+   "cat": "sight",
+   "area": "Shibaseki, Beppu",
+   "station": "Tatsumaki Jigoku bus stop",
+   "order": "Timed geyser eruption behind a stone shelter",
+   "why": "A geyser that performs on schedule beside Chinoike.",
+   "budgetJPY": 500,
+   "budgetLabel": "About ¥400-600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "geyser",
+    "hells",
+    "eruption",
+    "classic"
+   ],
+   "lat": 33.276,
+   "lng": 131.495,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tatsumaki%20Jigoku%20%E9%BE%8D%E5%B7%BB%E5%9C%B0%E7%8D%84"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

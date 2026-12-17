@@ -213,8 +213,8 @@ details.fold .sub{color:var(--mut);font-size:14px}
    Codes are delivered automatically via Gumroad after purchase.
    ============================================================ */
 const FREE_LIMIT = 12;
-const MAX_DAYS = 14;
-const FREE_PREFECTURES = new Set(["hokkaido", "tokyo", "okinawa", "kyoto"]);
+const MAX_DAYS = 30;
+const FREE_PREFECTURES = new Set(["hokkaido","aomori","iwate","miyagi","akita","yamagata","fukushima","ibaraki","tochigi","gunma","saitama","chiba","tokyo","kanagawa","niigata","toyama","ishikawa","fukui","yamanashi","nagano","gifu","shizuoka","aichi","mie","shiga","kyoto","osaka","hyogo","nara","wakayama","tottori","shimane","okayama","hiroshima","yamaguchi","tokushima","kagawa","ehime","kochi","fukuoka","saga","nagasaki","kumamoto","oita","miyazaki","kagoshima","okinawa"]);
 const GUMROAD_PACK_URL = "https://seisaku3.gumroad.com/l/tokyo-bundle";
 const PHONE_BOOKING_URL = "https://seisaku3.gumroad.com/l/japan-restaurant-phone-booking";
 const LS = { codes:"jtl-unlock-codes-v2", wiz:"jtl-wizard-v4", prep:"jtl-prep-checklist-v1" };
@@ -240,8 +240,9 @@ function packLinksHtml(currentSlug) {
 }
 const PREF_ORDER = ["tokyo", "kyoto", "hokkaido", "okinawa"];
 /* All 47 prefectures (JIS order): slug, name, nameJa, region.
-   Only the 4 free ones ship plain data; the other 43 are locked packs
-   (100 spots each, $12) delivered as encrypted files after purchase. */
+   Every prefecture ships 12 free spots as plain data (at least 3 of
+   them sightseeing spots); the full pack (100 spots each, $12) is
+   delivered as encrypted files after purchase. */
 const ALL_PREFS = [
   ["hokkaido","Hokkaido","北海道","Hokkaido"],["aomori","Aomori","青森県","Tohoku"],["iwate","Iwate","岩手県","Tohoku"],
   ["miyagi","Miyagi","宮城県","Tohoku"],["akita","Akita","秋田県","Tohoku"],["yamagata","Yamagata","山形県","Tohoku"],
@@ -498,6 +499,26 @@ function driveInfo(a, b) {
   return { km: kmRoad, min: Math.max(3, Math.round(kmRoad / speed * 60)) };
 }
 function dayDriveMin(spots) { let t = 0; for (let i = 1; i < spots.length; i++) { const d = driveInfo(spots[i - 1], spots[i]); if (d) t += d.min; } return t; }
+/* ---------- transport cost estimates (rough — from map distance only) ----------
+   Taxi: Tokyo-style meter, ¥500 flagfall for the first ~1.1 km, then
+   about ¥400 per road km, rounded to the nearest ¥10. Per taxi, not
+   per person. Intercity (the day's prefecture changes): a blended
+   train/flight estimate of about ¥27 per straight-line km + ¥1,200,
+   rounded to ¥100, per person. Always labelled as estimates. */
+function taxiFareYen(kmRoad) { if (kmRoad == null || !isFinite(kmRoad)) return 0; const f = kmRoad <= 1.1 ? 500 : 500 + (kmRoad - 1.1) * 400; return Math.max(500, Math.round(f / 10) * 10); }
+function dayTaxiYen(spots) { let t = 0; for (let i = 1; i < spots.length; i++) { const d = driveInfo(spots[i - 1], spots[i]); if (d) t += taxiFareYen(d.km); } return t; }
+function prefCentroid(slug) {
+  const p = poolFor(slug).filter((s) => s.lat != null && s.lng != null);
+  if (!p.length) return null;
+  return { lat: p.reduce((a, s) => a + s.lat, 0) / p.length, lng: p.reduce((a, s) => a + s.lng, 0) / p.length };
+}
+function intercityInfo(fromPt, toPt) {
+  if (!fromPt || !toPt || fromPt.lat == null || toPt.lat == null) return null;
+  const kmStraight = haversineKm(fromPt, toPt);
+  if (!isFinite(kmStraight) || kmStraight >= 999) return null;
+  if (kmStraight < 30) { const d = driveInfo(fromPt, toPt); return d ? { yen: taxiFareYen(d.km), min: d.min, km: d.km, mode: "🚕 Taxi / drive" } : null; }
+  return { yen: Math.round((kmStraight * 27 + 1200) / 100) * 100, min: Math.round(kmStraight / 250 * 60) + 40, km: kmStraight, mode: "🚆 Intercity train / flight" };
+}
 function fmtMins(min) { if (min < 60) return min + " min"; const h = Math.floor(min / 60), m = min % 60; return m ? h + " h " + m + " min" : h + " h"; }
 /* ---------- recommendation engine (おすすめ) ----------
    "Recommend" here never means random. A spot's score comes from:
@@ -561,7 +582,13 @@ function buildPlan(state) {
     cand.filter((s) => pickSet.has(s._key))
       .sort((a, b) => (pickOrder.get(a._key) || 0) - (pickOrder.get(b._key) || 0))
       .forEach(tryAdd);
-    // 2) fill the rest with our recommended combination for that day
+    // 2) a recommended day always includes at least one sightseeing
+    //    spot (not just food) when one is open that day
+    if (perDay[d].length < 3 && !perDay[d].some((s) => s.cat === "sight")) {
+      const sights = cand.filter((s) => !used.has(s._key) && !s._closed.has(wd) && s.cat === "sight");
+      if (sights.length) tryAdd(diverseNext(perDay[d], sights));
+    }
+    // 3) fill the rest with our recommended combination for that day
     while (perDay[d].length < 3) {
       const rest = cand.filter((s) => !used.has(s._key) && !s._closed.has(wd));
       if (!rest.length) break;
@@ -703,6 +730,11 @@ function recommendShopKeys() {
     while (chosen.length < 3) {
       const rest = poolFor(slug).filter((s) => !used.has(s._key) && !s._closed.has(wd) && !chosen.includes(s));
       if (!rest.length) break;
+      // at least one sightseeing spot per recommended day, when one is open
+      if (!chosen.some((s) => s.cat === "sight")) {
+        const sights = rest.filter((s) => s.cat === "sight");
+        if (sights.length) { chosen.push(diverseNext(chosen, sights)); continue; }
+      }
       chosen.push(diverseNext(chosen, rest));
     }
     chosen.forEach((s) => { keys.push(s._key); used.add(s._key); });
@@ -857,22 +889,20 @@ function cityCard(slug) {
   const meta = prefMeta[slug] || { name: slug };
   const sel = (W.cities || []).includes(slug);
   const selTag = '<span class="sel-tag">✓ IN YOUR TRIP</span>';
-  if (FREE_PREFECTURES.has(slug)) {
+  if (prefLoaded(slug)) {
     const n = poolFor(slug).filter((s) => s._free).length || FREE_LIMIT;
+    const bg = PREF_PHOTO[slug]
+      ? "background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url('" + esc(PREF_PHOTO[slug]) + "')"
+      : "background-image:linear-gradient(rgba(0,0,0,.10),rgba(0,0,0,.45))," + prefGradient(slug);
     if (prefPackUnlocked(slug)) {
-      return '<div class="pref-card' + (sel ? " sel" : "") + '" data-pref="' + slug + '" role="button" tabindex="0" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url(\'' + esc(PREF_PHOTO[slug]) + '\')">' +
+      return '<div class="pref-card' + (sel ? " sel" : "") + '" data-pref="' + slug + '" role="button" tabindex="0" style="' + bg + '">' +
         '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + poolFor(slug).length + ' spots — full pack open</small></span>' +
         '<span class="free-tag">100 OPEN</span>' + selTag + '</div>';
     }
-    return '<div class="pref-card' + (sel ? " sel" : "") + '" data-pref="' + slug + '" role="button" tabindex="0" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url(\'' + esc(PREF_PHOTO[slug]) + '\')">' +
+    return '<div class="pref-card' + (sel ? " sel" : "") + '" data-pref="' + slug + '" role="button" tabindex="0" style="' + bg + '">' +
       '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + n + ' free · 100 spots with the pack</small></span>' +
       '<span class="free-tag">' + n + ' FREE</span>' + selTag +
       '<span class="card-unlock" data-card-unlock="' + slug + '" role="button" title="Unlock the full ' + esc(meta.name) + ' pack">🔓 Unlock all 100 places — $12</span></div>';
-  }
-  if (prefLoaded(slug)) {
-    return '<button type="button" class="pref-card' + (sel ? " sel" : "") + '" data-pref="' + slug + '" style="background-image:linear-gradient(rgba(0,0,0,.10),rgba(0,0,0,.45)),' + prefGradient(slug) + '">' +
-      '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + poolFor(slug).length + ' spots</small></span>' +
-      '<span class="open-tag">✓ OPEN</span>' + selTag + '</button>';
   }
   const region = (ALL_PREFS.find(([s]) => s === slug) || [])[3] || "";
   return '<button type="button" class="pref-card" data-locked="' + slug + '" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.40)),' + prefGradient(slug) + '">' +
@@ -941,7 +971,7 @@ function openPrefPicker() {
   sheetCloseHook = () => { if (W.step === 1) renderStep1(); };
   openSheet(
     '<h2>Pick your prefectures</h2>' +
-    '<p class="sub">All 47 prefectures, grouped by region. Tap to add or remove — pick as many as you like, then tap Done. 🔒 prefectures open with their pack ($12) — tap one to see how.</p>' +
+    '<p class="sub">All 47 prefectures, grouped by region. Tap to add or remove — pick as many as you like, then tap Done. Every prefecture starts free with 12 spots; its full pack of 100 spots is $12.</p>' +
     '<input type="search" id="pref-q" class="pick-search" placeholder="Search — e.g. Osaka, Kyoto, Hokkaido…" autocomplete="off" aria-label="Search prefectures">' +
     '<div id="pref-rows"></div>' +
     '<p class="echo" id="pref-count"></p>' +
@@ -962,11 +992,11 @@ function renderStep1() {
     [1,2,3,4,5].map((n) => '<button type="button" class="chip' + (W.days === n ? " sel" : "") + '" data-days="' + n + '">' + n + (n === 1 ? " day" : " days") + '</button>').join("") +
     '<select id="days-picker" class="days-picker' + (W.days > 5 ? " sel" : "") + '" aria-label="Choose 6 to ' + MAX_DAYS + ' days">' +
     '<option value=""' + (W.days <= 5 ? " selected" : "") + '>6–' + MAX_DAYS + ' days ▾</option>' +
-    [6,7,8,9,10,11,12,13,14].map((n) => '<option value="' + n + '"' + (W.days === n ? " selected" : "") + '>' + n + ' days</option>').join("") + '</select></div>' +
+    Array.from({ length: MAX_DAYS - 5 }, (_, i) => i + 6).map((n) => '<option value="' + n + '"' + (W.days === n ? " selected" : "") + '>' + n + ' days</option>').join("") + '</select></div>' +
     '<div class="step-label">3 · Which cities? — tap all you want to visit</div>' +
     '<button type="button" class="pickerbtn" id="open-pref-picker">🗾 Pick prefectures from the full list — all 47, with search</button>' +
     '<div class="pref-scroll">' + orderedSlugs.map(cityCard).join("") + '</div>' +
-    '<p class="pref-hint">Swipe → all 47 prefectures. Tap a city to add it, tap again to remove it — pick as many as you like. The 4 free ones show ' + FREE_LIMIT + ' spots each, and every prefecture (free ones included) has a full pack of <strong>100 spots</strong> ($12 each) that unlocks all of them. 🔒 = paid pack: tap it to see how to unlock.</p>' +
+    '<p class="pref-hint">Swipe → all 47 prefectures. Tap a city to add it, tap again to remove it — pick as many as you like. <strong>Every prefecture is free to start</strong>: ' + FREE_LIMIT + ' spots each (at least 3 of them sightseeing spots, not food). The full pack of <strong>100 spots</strong> ($12 per prefecture) unlocks the rest — tap “Unlock all 100 places” on a card.</p>' +
     '<button type="button" class="autobtn" id="rec-cities">✨ Recommend cities for me</button>' +
     '<p class="pref-hint">Not sure where to go? For a ' + W.days + '-day trip we recommend the classic route — the must-see cities first, in an order that makes sense on the map.</p>' +
     '<p class="echo" id="echo"></p>' +
@@ -1045,7 +1075,7 @@ function renderStep2() {
         '<button type="button" class="chip' + (slug === s ? " sel" : "") + '" data-dp="' + i + '" data-dpslug="' + s + '">' + esc((prefMeta[s] || {}).name || s) + '</button>').join("") + '</div></div>').join("") +
     '</div>' +
     '<button type="button" class="autobtn" id="rec-days">✨ Recommend the day split</button>' +
-    '<p class="pref-hint">Recommended for this trip: ' + esc(summarizeSplit(computeDaySplit(cities, W.days))) + '. Want a city that is not here? Go back and add it in step 1 (locked prefectures open with their pack, $12).</p>' +
+    '<p class="pref-hint">Recommended for this trip: ' + esc(summarizeSplit(computeDaySplit(cities, W.days))) + '. Want a city that is not here? Go back and add it in step 1 — every prefecture starts free with 12 spots, and the full pack of 100 is $12.</p>' +
     '<p class="echo" id="echo2"></p>';
   $("back1").addEventListener("click", () => renderStep1());
   document.querySelectorAll("[data-dp]").forEach((b) => b.addEventListener("click", () => {
@@ -1119,6 +1149,8 @@ function renderPlan() {
   const rows = deadlineRows();
   let total = 0;
   let grandDrive = 0;
+  let grandTaxi = 0;
+  let grandInter = 0;
   let html = '<h1>Your ' + (dayNames.length > 1 ? 'Japan' : esc(name)) + ' plan</h1>' +
     '<p class="lede">' + fmtFull(W.start) + ' – ' + fmtD(addDays(W.start, W.days - 1)) + (dayNames.length > 1 ? ' · ' + esc(dayNames.join(" → ")) : '') + ' · your route comes first, booking deadlines after. Make it yours: drag ⠿ to reorder or move a spot to another day, ✕ to remove it, ＋ to add your own — drive times update as you go.</p>' +
     '<button type="button" class="autobtn" id="auto-plan">✨ Recommend the shops — rebuild this plan</button>' +
@@ -1150,6 +1182,19 @@ function renderPlan() {
     total += dayTotal;
     const driveMin = dayDriveMin(dy.spots);
     grandDrive += driveMin;
+    const taxiYen = dayTaxiYen(dy.spots);
+    grandTaxi += taxiYen;
+    if (i > 0 && dayPref(i) !== dayPref(i - 1)) {
+      const prev = W.plan.days[i - 1];
+      const fromPt = prev.spots.length ? prev.spots[prev.spots.length - 1] : prefCentroid(dayPref(i - 1));
+      const toPt = dy.spots.length ? dy.spots[0] : prefCentroid(dayPref(i));
+      const mv = intercityInfo(fromPt, toPt);
+      if (mv) {
+        grandInter += mv.yen;
+        html += '<section class="box"><h2>' + mv.mode + ': ' + esc((prefMeta[dayPref(i - 1)] || {}).name || "") + ' → ' + esc((prefMeta[dayPref(i)] || {}).name || "") + '</h2>' +
+          '<p class="sub" style="margin:0">Moving between prefectures before Day ' + (i + 1) + ': ≈ <strong>¥' + mv.yen.toLocaleString() + '</strong>' + (mv.mode.indexOf("Intercity") === 0 ? ' per person' : ' per taxi') + ' · ≈ ' + fmtMins(mv.min) + ' · about ' + Math.round(mv.km) + ' km. <em>Rough estimate from map distance — actual fares vary by route and season.</em></p></section>';
+      }
+    }
     const dSlug = dayPref(i);
     const dName = (prefMeta[dSlug] || {}).name || name;
     html += '<section class="box"><div class="day-head"><h2>Day ' + (i + 1) + ' · ' + fmtD(dy.date) + ' · ' + esc(dName) + '</h2><span class="areas">' + esc(areas.join(" → ")) + '</span>' +
@@ -1164,7 +1209,7 @@ function renderPlan() {
       dy.spots.forEach((s, j) => {
         if (j > 0) {
           const dv = driveInfo(dy.spots[j - 1], s);
-          html += '<div class="drive-row"><span>🚗</span><span>' + (dv ? "~" + dv.min + " min drive · " + (dv.km < 10 ? dv.km.toFixed(1) : Math.round(dv.km)) + " km to the next stop" : "drive time n/a (no map pin for one of these)") + '</span></div>';
+          html += '<div class="drive-row"><span>🚗</span><span>' + (dv ? "~" + dv.min + " min drive · " + (dv.km < 10 ? dv.km.toFixed(1) : Math.round(dv.km)) + " km to the next stop · 🚕 taxi ≈ ¥" + taxiFareYen(dv.km).toLocaleString() + " (estimate)" : "drive time n/a (no map pin for one of these)") + '</span></div>';
           html += '<button type="button" class="insbtn" data-ins="' + i + '" data-pos="' + j + '">＋ Insert a spot here</button>';
         }
         const dl = deadlineFor(s, dy.date);
@@ -1178,7 +1223,7 @@ function renderPlan() {
     }
     html += '</div>';
     if (dy.spots.length) {
-      html += '<p class="day-drive">🚗 Driving between stops: ≈ ' + fmtMins(driveMin) + ' total today</p>' +
+      html += '<p class="day-drive">🚗 Driving between stops: ≈ ' + fmtMins(driveMin) + ' total today' + (taxiYen ? ' · 🚕 taxi fares ≈ ¥' + taxiYen.toLocaleString() + ' per taxi (estimate)' : '') + '</p>' +
         '<p style="margin:8px 0 0"><a class="btn" href="' + esc(mapsUrl(dy)) + '" target="_blank" rel="noopener">Open route in Google Maps →</a></p>';
     }
     html += '<button type="button" class="addbtn" data-add="' + i + '">＋ Add a spot to Day ' + (i + 1) + '</button>';
@@ -1191,7 +1236,11 @@ function renderPlan() {
     }
   });
   html += bookByHtml;
-  html += '<section class="box"><h2>Totals</h2><p class="sub" style="margin:0">Food & entry: ≈ <strong>¥' + total.toLocaleString() + ' per person</strong> for the spots above.<br>🚗 Driving between stops: ≈ <strong>' + fmtMins(grandDrive) + '</strong> in total across all days (estimated from map distance — traffic not included).</p></section>';
+  html += '<section class="box"><h2>Totals</h2><p class="sub" style="margin:0">Food & entry: ≈ <strong>¥' + total.toLocaleString() + ' per person</strong> for the spots above.<br>' +
+    (grandInter ? '🚆 Travel between prefectures: ≈ <strong>¥' + grandInter.toLocaleString() + ' per person</strong> (estimate).<br>' : '') +
+    '🚕 Taxis between stops: ≈ <strong>¥' + grandTaxi.toLocaleString() + ' per taxi</strong> for the whole trip (estimate — one taxi can be shared).<br>' +
+    '💴 Estimated total: ≈ <strong>¥' + (total + grandInter).toLocaleString() + ' per person</strong>' + (grandTaxi ? ' plus the taxis above' : '') + '.<br>' +
+    '🚗 Driving between stops: ≈ <strong>' + fmtMins(grandDrive) + '</strong> in total across all days. <em>All transport figures are rough estimates worked out from map distances — actual fares and times vary with traffic, route and season.</em></p></section>';
   html += '<details class="fold"><summary>🧳 Japan prep checklist — <span id="prep-progress">' + PREP_ITEMS.filter(([id]) => prepDone.has(id)).length + ' of ' + PREP_ITEMS.length + ' done</span></summary><p class="sub">Tap an item to tick it off — your ticks are saved on this device.</p>' +
     PREP_ITEMS.map(([id, t]) => '<label class="chk' + (prepDone.has(id) ? " done" : "") + '"><input type="checkbox" data-chk="' + id + '"' + (prepDone.has(id) ? " checked" : "") + '><span>' + t + '</span></label>').join("") + '</details>';
   html += '<div class="pagefoot">Photos show each spot\'s real food or place where available (sources kept with the data). Prices are planning estimates — always confirm with the venue.<br>' +
@@ -1529,7 +1578,7 @@ function openUnlockSheet(scope, slugOpt) {
   const name = (prefMeta[curSlug] || {}).name || "this prefecture";
   openSheet(
     '<h2>Unlock more of Japan</h2>' +
-    '<p class="sub">' + (scope === "pref" ? 'The full ' + esc(name) + ' pack: 100 spots, $12.' : 'One prefecture $12 · regional bundles $29–39 · all 47 prefectures $79.') + ' Pick a pack below — your unlock code arrives with the Gumroad download.</p>' +
+    '<p class="sub">' + (scope === "pref" ? 'You already have 12 free ' + esc(name) + ' spots. The full ' + esc(name) + ' pack opens all 100 spots — $12.' : 'Every prefecture starts free with 12 spots. One prefecture pack $12 · regional bundles $29–39 · all 47 prefectures $79.') + ' Pick a pack below — your unlock code arrives with the Gumroad download.</p>' +
     packLinksHtml(curSlug) +
     (unlockedUnits.size ? '<p class="sub">✓ Unlocked so far: ' + esc([...unlockedUnits.values()].join(", ")) + '</p>' : "") +
     '<div class="unlock-row"><input type="text" id="unlock-code" placeholder="Enter unlock code" autocomplete="off" aria-label="Unlock code">' +

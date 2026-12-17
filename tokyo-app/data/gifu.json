@@ -1,0 +1,347 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Gifu",
+ "prefectureJa": "岐阜県",
+ "courses": [],
+ "slug": "gifu",
+ "spots": [
+  {
+   "id": "hida-beef-sushi-takayama",
+   "name": "Hida Beef Sushi Takayama",
+   "ja": "飛騨牛にぎり 高山",
+   "cat": "restaurant",
+   "area": "Takayama Old Town, Takayama",
+   "station": "Takayama Station",
+   "order": "Hida beef nigiri on a rice cracker",
+   "why": "A5 Hida beef sushi eaten standing in the old town.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥1,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 20,
+   "tags": [
+    "hida-beef",
+    "sushi",
+    "street-food"
+   ],
+   "lat": 36.14,
+   "lng": 137.259,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hida%20Beef%20Sushi%20Takayama%20%E9%A3%9B%E9%A8%A8%E7%89%9B%E3%81%AB%E3%81%8E%E3%82%8A%20%E9%AB%98%E5%B1%B1"
+  },
+  {
+   "id": "kyoya-takayama",
+   "name": "Kyoya Takayama",
+   "ja": "京や 高山",
+   "cat": "restaurant",
+   "area": "Takayama",
+   "station": "Takayama Station",
+   "order": "Hida beef steak and hobamiso set",
+   "why": "Hida beef grilled with miso on a magnolia leaf.",
+   "budgetJPY": 6000,
+   "budgetLabel": "About ¥6,000 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially on weekends and holidays; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 80,
+   "tags": [
+    "hida-beef",
+    "hobamiso",
+    "takayama"
+   ],
+   "lat": 36.141,
+   "lng": 137.257,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kyoya%20Takayama%20%E4%BA%AC%E3%82%84%20%E9%AB%98%E5%B1%B1"
+  },
+  {
+   "id": "suzuya-takayama",
+   "name": "Suzuya Takayama",
+   "ja": "寿々や 高山",
+   "cat": "restaurant",
+   "area": "Takayama",
+   "station": "Takayama Station",
+   "order": "Hoba miso set with local vegetables",
+   "why": "Magnolia-leaf miso grilling, Hida's signature dish.",
+   "budgetJPY": 2500,
+   "budgetLabel": "About ¥2,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 1,
+    "opensRule": "",
+    "note": "Walk-ins usually possible; booking ahead helps on weekends. Check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "hobamiso",
+    "takayama",
+    "local"
+   ],
+   "lat": 36.14,
+   "lng": 137.258,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Suzuya%20Takayama%20%E5%AF%BF%E3%80%85%E3%82%84%20%E9%AB%98%E5%B1%B1"
+  },
+  {
+   "id": "takayama-ramen-tsuzumi",
+   "name": "Tsuzumi Ramen Takayama",
+   "ja": "つづみそば 高山",
+   "cat": "restaurant",
+   "area": "Takayama",
+   "station": "Takayama Station",
+   "order": "Takayama ramen, soy broth and thin curly noodles",
+   "why": "The original Takayama ramen style since 1956.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥1,000 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "ramen",
+    "takayama",
+    "classic"
+   ],
+   "lat": 36.143,
+   "lng": 137.253,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsuzumi%20Ramen%20Takayama%20%E3%81%A4%E3%81%A5%E3%81%BF%E3%81%9D%E3%81%B0%20%E9%AB%98%E5%B1%B1"
+  },
+  {
+   "id": "menya-shirakawa",
+   "name": "Menya Shirakawa",
+   "ja": "麺屋しらかわ",
+   "cat": "restaurant",
+   "area": "Takayama",
+   "station": "Takayama Station",
+   "order": "Takayama ramen with char siu",
+   "why": "A queue-worthy Takayama ramen favorite.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥1,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "ramen",
+    "takayama",
+    "queue"
+   ],
+   "lat": 36.141,
+   "lng": 137.256,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Menya%20Shirakawa%20%E9%BA%BA%E5%B1%8B%E3%81%97%E3%82%89%E3%81%8B%E3%82%8F"
+  },
+  {
+   "id": "hida-beef-maruaki",
+   "name": "Maruaki Hida Beef",
+   "ja": "丸明 高山店",
+   "cat": "restaurant",
+   "area": "Takayama",
+   "station": "Takayama Station",
+   "order": "Hida beef yakiniku",
+   "why": "Butcher-run yakiniku for top-grade Hida beef.",
+   "budgetJPY": 7000,
+   "budgetLabel": "About ¥7,000 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially on weekends and holidays; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 100,
+   "tags": [
+    "hida-beef",
+    "yakiniku",
+    "takayama"
+   ],
+   "lat": 36.144,
+   "lng": 137.25,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruaki%20Hida%20Beef%20%E4%B8%B8%E6%98%8E%20%E9%AB%98%E5%B1%B1%E5%BA%97"
+  },
+  {
+   "id": "shirakawa-go-soba",
+   "name": "Shirakawa-go Soba",
+   "ja": "白川郷 そば",
+   "cat": "restaurant",
+   "area": "Shirakawa-go, Shirakawa Village",
+   "station": "Bus from Takayama Station",
+   "order": "Soba and tochi mochi in a gassho house",
+   "why": "Mountain soba inside a thatched-roof village.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "soba",
+    "shirakawa-go",
+    "gassho"
+   ],
+   "lat": 36.257,
+   "lng": 136.906,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shirakawa-go%20Soba%20%E7%99%BD%E5%B7%9D%E9%83%B7%20%E3%81%9D%E3%81%B0"
+  },
+  {
+   "id": "gero-onsen-keichan",
+   "name": "Gero Keichan Chicken",
+   "ja": "下呂 けいちゃん",
+   "cat": "restaurant",
+   "area": "Gero Onsen, Gero",
+   "station": "Gero Station",
+   "order": "Keichan miso chicken on a griddle",
+   "why": "Gero's miso-marinated chicken, grilled with cabbage.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,600 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 1,
+    "opensRule": "",
+    "note": "Walk-ins usually possible; booking ahead helps on weekends. Check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 55,
+   "tags": [
+    "keichan",
+    "chicken",
+    "gero"
+   ],
+   "lat": 35.806,
+   "lng": 137.243,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gero%20Keichan%20Chicken%20%E4%B8%8B%E5%91%82%20%E3%81%91%E3%81%84%E3%81%A1%E3%82%83%E3%82%93"
+  },
+  {
+   "id": "gero-onsen-hida-beef",
+   "name": "Gero Hida Beef",
+   "ja": "下呂 飛騨牛",
+   "cat": "restaurant",
+   "area": "Gero Onsen, Gero",
+   "station": "Gero Station",
+   "order": "Hida beef set after onsen bathing",
+   "why": "Hida beef in one of Japan's three famous hot springs.",
+   "budgetJPY": 6000,
+   "budgetLabel": "About ¥6,000 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially on weekends and holidays; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "hida-beef",
+    "gero",
+    "onsen"
+   ],
+   "lat": 35.807,
+   "lng": 137.244,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gero%20Hida%20Beef%20%E4%B8%8B%E5%91%82%20%E9%A3%9B%E9%A8%A8%E7%89%9B"
+  },
+  {
+   "id": "shirakawa-go-village",
+   "name": "Shirakawa-go Gassho Village",
+   "ja": "白川郷 合掌造り集落",
+   "cat": "sight",
+   "area": "Shirakawa Village",
+   "station": "Bus from Takayama Station",
+   "order": "Gassho-zukuri farmhouses and Shiroyama viewpoint",
+   "why": "UNESCO thatched-roof village, magical in snow.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 180,
+   "tags": [
+    "unesco",
+    "gassho",
+    "village"
+   ],
+   "lat": 36.257,
+   "lng": 136.906,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shirakawa-go%20Gassho%20Village%20%E7%99%BD%E5%B7%9D%E9%83%B7%20%E5%90%88%E6%8E%8C%E9%80%A0%E3%82%8A%E9%9B%86%E8%90%BD"
+  },
+  {
+   "id": "takayama-old-town",
+   "name": "Takayama Old Town Sanmachi",
+   "ja": "高山 古い町並み 三町",
+   "cat": "sight",
+   "area": "Takayama",
+   "station": "Takayama Station",
+   "order": "Edo merchant streets and sake breweries",
+   "why": "Preserved Edo streetscape in the Hida mountains.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "old-town",
+    "edo",
+    "takayama"
+   ],
+   "lat": 36.14,
+   "lng": 137.259,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Takayama%20Old%20Town%20Sanmachi%20%E9%AB%98%E5%B1%B1%20%E5%8F%A4%E3%81%84%E7%94%BA%E4%B8%A6%E3%81%BF%20%E4%B8%89%E7%94%BA"
+  },
+  {
+   "id": "takayama-jinya",
+   "name": "Takayama Jinya",
+   "ja": "高山陣屋",
+   "cat": "sight",
+   "area": "Takayama",
+   "station": "Takayama Station",
+   "order": "Edo government office and rice storehouse",
+   "why": "The only surviving Edo magistrate office in Japan.",
+   "budgetJPY": 440,
+   "budgetLabel": "About ¥440 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "history",
+    "edo",
+    "takayama"
+   ],
+   "lat": 36.139,
+   "lng": 137.258,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Takayama%20Jinya%20%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

@@ -1,0 +1,350 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Ehime",
+ "prefectureJa": "愛媛県",
+ "courses": [],
+ "slug": "ehime",
+ "spots": [
+  {
+   "id": "kadoya-okaido",
+   "name": "Kadoya Okaido",
+   "ja": "郷土料理 かどや 大街道店",
+   "cat": "restaurant",
+   "area": "Okaido, Matsuyama",
+   "station": "Okaido Tram Stop",
+   "order": "Uwajima-style tai meshi with raw sea bream, egg and dashi over rice",
+   "why": "The most convenient place in central Matsuyama to compare Ehime's two tai meshi styles.",
+   "budgetJPY": 2200,
+   "budgetLabel": "About ¥1,500-3,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "tai-meshi",
+    "sea-bream",
+    "local",
+    "central"
+   ],
+   "lat": 33.839,
+   "lng": 132.766,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kadoya%20Okaido%20%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86%20%E3%81%8B%E3%81%A9%E3%82%84%20%E5%A4%A7%E8%A1%97%E9%81%93%E5%BA%97"
+  },
+  {
+   "id": "gansui-dogo",
+   "name": "Gansui Dogo",
+   "ja": "丸水 道後店",
+   "cat": "restaurant",
+   "area": "Dogo, Matsuyama",
+   "station": "Dogo Onsen Tram Stop",
+   "order": "Tai meshi set with local sea bream and jakoten",
+   "why": "A polished Dogo dining room specialising in Ehime sea bream.",
+   "budgetJPY": 2800,
+   "budgetLabel": "About ¥2,000-3,900 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "tai-meshi",
+    "dogo",
+    "sea-bream"
+   ],
+   "lat": 33.852,
+   "lng": 132.785,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gansui%20Dogo%20%E4%B8%B8%E6%B0%B4%20%E9%81%93%E5%BE%8C%E5%BA%97"
+  },
+  {
+   "id": "motoyama-taimeshi",
+   "name": "Tai Meshi Motoyama",
+   "ja": "鯛めし もとやま",
+   "cat": "restaurant",
+   "area": "Central Matsuyama",
+   "station": "Matsuyama City Station",
+   "order": "Matsuyama-style tai meshi cooked with whole sea bream in the pot",
+   "why": "The classic cooked-in-the-pot version, fragrant with dashi and bream.",
+   "budgetJPY": 2000,
+   "budgetLabel": "About ¥1,400-2,800 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "tai-meshi",
+    "local",
+    "classic"
+   ],
+   "lat": 33.84,
+   "lng": 132.762,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tai%20Meshi%20Motoyama%20%E9%AF%9B%E3%82%81%E3%81%97%20%E3%82%82%E3%81%A8%E3%82%84%E3%81%BE"
+  },
+  {
+   "id": "kotori-nabeyaki-udon",
+   "name": "Kotori Nabeyaki Udon",
+   "ja": "ことり",
+   "cat": "restaurant",
+   "area": "Central Matsuyama",
+   "station": "Matsuyama City Station",
+   "order": "Nabeyaki udon in a small aluminium pot with egg and beef",
+   "why": "Matsuyama's beloved sweet-dashi nabeyaki udon, unchanged for decades.",
+   "budgetJPY": 900,
+   "budgetLabel": "About ¥600-1,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "udon",
+    "nabeyaki",
+    "local",
+    "cheap-eats"
+   ],
+   "lat": 33.838,
+   "lng": 132.763,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kotori%20Nabeyaki%20Udon%20%E3%81%93%E3%81%A8%E3%82%8A"
+  },
+  {
+   "id": "asahi-nabeyaki-udon",
+   "name": "Asahi Nabeyaki Udon",
+   "ja": "アサヒ",
+   "cat": "restaurant",
+   "area": "Central Matsuyama",
+   "station": "Matsuyama City Station",
+   "order": "Nabeyaki udon with inari sushi on the side",
+   "why": "The other half of Matsuyama's nabeyaki udon rivalry, with a sweeter broth.",
+   "budgetJPY": 900,
+   "budgetLabel": "About ¥600-1,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "udon",
+    "nabeyaki",
+    "local"
+   ],
+   "lat": 33.839,
+   "lng": 132.764,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Asahi%20Nabeyaki%20Udon%20%E3%82%A2%E3%82%B5%E3%83%92"
+  },
+  {
+   "id": "goshiki-somen",
+   "name": "Goshiki Somen",
+   "ja": "五志喜",
+   "cat": "restaurant",
+   "area": "Okaido, Matsuyama",
+   "station": "Okaido Tram Stop",
+   "order": "Five-colour somen noodles with sea bream and seasonal toppings",
+   "why": "Matsuyama somen coloured with natural ingredients, a local gift staple served fresh.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,100-2,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "somen",
+    "noodles",
+    "local"
+   ],
+   "lat": 33.84,
+   "lng": 132.767,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Goshiki%20Somen%20%E4%BA%94%E5%BF%97%E5%96%9C"
+  },
+  {
+   "id": "yasuoka-kamaboko",
+   "name": "Yasuoka Kamaboko",
+   "ja": "安岡蒲鉾店",
+   "cat": "restaurant",
+   "area": "Yawatahama",
+   "station": "Yawatahama Station",
+   "order": "Fresh jakoten fish cakes fried to order",
+   "why": "Hot, peppery jakoten straight from a Yawatahama maker beats any souvenir pack.",
+   "budgetJPY": 600,
+   "budgetLabel": "About ¥400-800 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "jakoten",
+    "fish-cake",
+    "street-food"
+   ],
+   "lat": 33.463,
+   "lng": 132.423,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yasuoka%20Kamaboko%20%E5%AE%89%E5%B2%A1%E8%92%B2%E9%89%BE%E5%BA%97"
+  },
+  {
+   "id": "hakurakuten-imabari",
+   "name": "Hakurakuten Imabari",
+   "ja": "白楽天 今治本店",
+   "cat": "restaurant",
+   "area": "Imabari",
+   "station": "Imabari Station",
+   "order": "Yakibuta tamago meshi, grilled pork and fried eggs over rice",
+   "why": "Imabari's signature soul food, sweet-savoury and deeply satisfying.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥700-1,400 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "yakibuta",
+    "imabari",
+    "local",
+    "cheap-eats"
+   ],
+   "lat": 34.066,
+   "lng": 133.0,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hakurakuten%20Imabari%20%E7%99%BD%E6%A5%BD%E5%A4%A9%20%E4%BB%8A%E6%B2%BB%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "yowatari-imabari",
+   "name": "Yowatari Yakitori",
+   "ja": "世渡",
+   "cat": "restaurant",
+   "area": "Imabari",
+   "station": "Imabari Station",
+   "order": "Imabari-style yakitori pressed flat on an iron plate",
+   "why": "Imabari yakitori is grilled under a weight for crisp skin and juicy meat.",
+   "budgetJPY": 2500,
+   "budgetLabel": "About ¥1,800-3,500 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "yakitori",
+    "imabari",
+    "izakaya"
+   ],
+   "lat": 34.067,
+   "lng": 132.999,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yowatari%20Yakitori%20%E4%B8%96%E6%B8%A1"
+  },
+  {
+   "id": "matsuyama-castle",
+   "name": "Matsuyama Castle",
+   "ja": "松山城",
+   "cat": "sight",
+   "area": "Central Matsuyama",
+   "station": "Okaido Tram Stop",
+   "order": "Climb the original keep for views over Matsuyama and the Seto Inland Sea",
+   "why": "One of Japan's twelve original castles, crowning the city centre.",
+   "budgetJPY": 520,
+   "budgetLabel": "About ¥520 admission per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "castle",
+    "original",
+    "view"
+   ],
+   "lat": 33.845,
+   "lng": 132.765,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsuyama%20Castle%20%E6%9D%BE%E5%B1%B1%E5%9F%8E"
+  },
+  {
+   "id": "dogo-onsen-honkan",
+   "name": "Dogo Onsen Honkan",
+   "ja": "道後温泉本館",
+   "cat": "sight",
+   "area": "Dogo, Matsuyama",
+   "station": "Dogo Onsen Tram Stop",
+   "order": "Bathe in the Meiji-era wooden bathhouse that inspired Spirited Away",
+   "why": "Japan's most storied hot spring building, in use for over a century.",
+   "budgetJPY": 700,
+   "budgetLabel": "About ¥700 admission per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "onsen",
+    "historic",
+    "dogo"
+   ],
+   "lat": 33.852,
+   "lng": 132.786,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dogo%20Onsen%20Honkan%20%E9%81%93%E5%BE%8C%E6%B8%A9%E6%B3%89%E6%9C%AC%E9%A4%A8"
+  },
+  {
+   "id": "isaniwa-jinja",
+   "name": "Isaniwa Jinja",
+   "ja": "伊佐爾波神社",
+   "cat": "sight",
+   "area": "Dogo, Matsuyama",
+   "station": "Dogo Onsen Tram Stop",
+   "order": "Climb the long stone steps to the vermilion Hachiman shrine",
+   "why": "A striking vermilion shrine above Dogo with city views.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "shrine",
+    "dogo",
+    "steps"
+   ],
+   "lat": 33.85,
+   "lng": 132.789,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Isaniwa%20Jinja%20%E4%BC%8A%E4%BD%90%E7%88%BE%E6%B3%A2%E7%A5%9E%E7%A4%BE"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

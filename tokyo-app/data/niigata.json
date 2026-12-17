@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Niigata",
+ "prefectureJa": "新潟県",
+ "courses": [],
+ "slug": "niigata",
+ "spots": [
+  {
+   "id": "benkei-sushi-pia-bandai",
+   "name": "Benkei Sushi Pia Bandai",
+   "ja": "廻転寿司 弁慶 新潟ピア万代店",
+   "cat": "restaurant",
+   "area": "Pia Bandai, Niigata City",
+   "station": "Niigata Station",
+   "order": "Nodoguro, sweet shrimp and Sado Island seasonal nigiri",
+   "why": "Conveyor-belt sushi using fish landed across Niigata at prices locals happily queue for.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥3,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; booking ahead helps at peak times, check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sushi",
+    "nodoguro",
+    "market",
+    "queue"
+   ],
+   "lat": 37.925,
+   "lng": 139.062,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Benkei%20Sushi%20Pia%20Bandai%20%E5%BB%BB%E8%BB%A2%E5%AF%BF%E5%8F%B8%20%E5%BC%81%E6%85%B6%20%E6%96%B0%E6%BD%9F%E3%83%94%E3%82%A2%E4%B8%87%E4%BB%A3%E5%BA%97"
+  },
+  {
+   "id": "minato-shokudo",
+   "name": "Minato Shokudo",
+   "ja": "港食堂",
+   "cat": "restaurant",
+   "area": "Pia Bandai, Niigata City",
+   "station": "Niigata Station",
+   "order": "Seafood donburi topped with the morning catch",
+   "why": "Simple market-hall bowls piled with Niigata seafood next to the wholesale stalls.",
+   "budgetJPY": 2000,
+   "budgetLabel": "About ¥2,000 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; booking ahead helps at peak times, check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "seafood",
+    "donburi",
+    "market",
+    "lunch"
+   ],
+   "lat": 37.925,
+   "lng": 139.062,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minato%20Shokudo%20%E6%B8%AF%E9%A3%9F%E5%A0%82"
+  },
+  {
+   "id": "bandai-soba",
+   "name": "Bandai Soba",
+   "ja": "万代そば",
+   "cat": "restaurant",
+   "area": "Bandai, Niigata City",
+   "station": "Niigata Station",
+   "order": "Famous yellow curry rice, medium spicy",
+   "why": "Niigata soul food: retro station-stand curry with a nostalgic, gently spiced sauce.",
+   "budgetJPY": 700,
+   "budgetLabel": "About ¥700 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; booking ahead helps at peak times, check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "curry",
+    "soul-food",
+    "cheap",
+    "station"
+   ],
+   "lat": 37.916,
+   "lng": 139.063,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandai%20Soba%20%E4%B8%87%E4%BB%A3%E3%81%9D%E3%81%B0"
+  },
+  {
+   "id": "tonkatsu-taro",
+   "name": "Tonkatsu Taro",
+   "ja": "とんかつ太郎",
+   "cat": "restaurant",
+   "area": "Furumachi, Niigata City",
+   "station": "Niigata Station",
+   "order": "Tare-katsu don with thin pork cutlets in sweet soy sauce",
+   "why": "Birthplace-style Niigata tare-katsu, crisp cutlets soaked in a glossy sweet-savory tare.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; booking ahead helps at peak times, check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "tare-katsu",
+    "pork",
+    "local",
+    "classic"
+   ],
+   "lat": 37.921,
+   "lng": 139.053,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tonkatsu%20Taro%20%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E5%A4%AA%E9%83%8E"
+  },
+  {
+   "id": "masaya-tare-katsu",
+   "name": "Masaya Tare Katsu",
+   "ja": "政家 新潟駅前店",
+   "cat": "restaurant",
+   "area": "Niigata Station, Niigata City",
+   "station": "Niigata Station",
+   "order": "Tare-katsu don and hegi soba set",
+   "why": "An easy station-front introduction to two Niigata staples in one tray.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,600 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; booking ahead helps at peak times, check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "tare-katsu",
+    "hegi-soba",
+    "station",
+    "set"
+   ],
+   "lat": 37.912,
+   "lng": 139.061,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Masaya%20Tare%20Katsu%20%E6%94%BF%E5%AE%B6%20%E6%96%B0%E6%BD%9F%E9%A7%85%E5%89%8D%E5%BA%97"
+  },
+  {
+   "id": "mikazuki-italian-bandai",
+   "name": "Mikazuki Italian Bandai",
+   "ja": "みかづき 万代店",
+   "cat": "restaurant",
+   "area": "Bandai, Niigata City",
+   "station": "Niigata Station",
+   "order": "Italian yakisoba with meat sauce and pickled ginger",
+   "why": "Niigata's beloved 'Italian' is fried noodles under tomato meat sauce, unlike anything in Italy.",
+   "budgetJPY": 600,
+   "budgetLabel": "About ¥600 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; booking ahead helps at peak times, check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "italian",
+    "soul-food",
+    "cheap",
+    "retro"
+   ],
+   "lat": 37.917,
+   "lng": 139.064,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mikazuki%20Italian%20Bandai%20%E3%81%BF%E3%81%8B%E3%81%A5%E3%81%8D%20%E4%B8%87%E4%BB%A3%E5%BA%97"
+  },
+  {
+   "id": "sushi-tokiwa",
+   "name": "Sushi Tokiwa",
+   "ja": "鮨 登喜和",
+   "cat": "restaurant",
+   "area": "Niigata City",
+   "station": "Niigata Station",
+   "order": "Chef's omakase with Niigata and Sado fish",
+   "why": "Refined counter sushi celebrating the Sea of Japan catch and local sake pairings.",
+   "budgetJPY": 20000,
+   "budgetLabel": "About ¥20,000 per person",
+   "reservation": {
+    "level": "hard",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Very hard to book; check official reservation release rules and book as early as allowed."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sushi",
+    "omakase",
+    "counter",
+    "sake"
+   ],
+   "lat": 37.918,
+   "lng": 139.055,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sushi%20Tokiwa%20%E9%AE%A8%20%E7%99%BB%E5%96%9C%E5%92%8C"
+  },
+  {
+   "id": "kyodai-sushi",
+   "name": "Kyodai Sushi",
+   "ja": "兄弟寿し",
+   "cat": "restaurant",
+   "area": "Furumachi, Niigata City",
+   "station": "Niigata Station",
+   "order": "Omakase nigiri with local white fish and nodoguro",
+   "why": "A long-loved Furumachi counter where Niigata fish meets polished Edo technique.",
+   "budgetJPY": 15000,
+   "budgetLabel": "About ¥15,000 per person",
+   "reservation": {
+    "level": "essential",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Reservation essential; book via official site or phone well ahead."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sushi",
+    "omakase",
+    "furumachi",
+    "counter"
+   ],
+   "lat": 37.921,
+   "lng": 139.052,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kyodai%20Sushi%20%E5%85%84%E5%BC%9F%E5%AF%BF%E3%81%97"
+  },
+  {
+   "id": "ikiya-ryotei",
+   "name": "Ikiya Ryotei",
+   "ja": "行形亭",
+   "cat": "restaurant",
+   "area": "Furumachi, Niigata City",
+   "station": "Niigata Station",
+   "order": "Seasonal kaiseki in a historic merchant house",
+   "why": "Niigata's classic ryotei dining in a preserved townhouse with a garden view.",
+   "budgetJPY": 15000,
+   "budgetLabel": "About ¥15,000 per person",
+   "reservation": {
+    "level": "essential",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Reservation essential; book via official site or phone well ahead."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "kaiseki",
+    "ryotei",
+    "garden",
+    "historic"
+   ],
+   "lat": 37.923,
+   "lng": 139.05,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ikiya%20Ryotei%20%E8%A1%8C%E5%BD%A2%E4%BA%AD"
+  },
+  {
+   "id": "bandai-bridge",
+   "name": "Bandai Bridge",
+   "ja": "萬代橋",
+   "cat": "sight",
+   "area": "Bandai, Niigata City",
+   "station": "Niigata Station",
+   "order": "Walk the six-arch bridge at sunset over the Shinano River",
+   "why": "Niigata's symbol since 1929, best photographed from the riverbanks at dusk.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free entry; check official site for any fees",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 75,
+   "tags": [
+    "bridge",
+    "landmark",
+    "river",
+    "sunset"
+   ],
+   "lat": 37.919,
+   "lng": 139.057,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandai%20Bridge%20%E8%90%AC%E4%BB%A3%E6%A9%8B"
+  },
+  {
+   "id": "minatopia-niigata-history-museum",
+   "name": "Minatopia Niigata History Museum",
+   "ja": "新潟市歴史博物館 みなとぴあ",
+   "cat": "sight",
+   "area": "Minato, Niigata City",
+   "station": "Niigata Station",
+   "order": "Port history exhibits in the old customs house",
+   "why": "Niigata's port-city story told inside a handsome Meiji-era customs building.",
+   "budgetJPY": 500,
+   "budgetLabel": "About ¥500 per person (admission varies; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 75,
+   "tags": [
+    "museum",
+    "history",
+    "port",
+    "architecture"
+   ],
+   "lat": 37.928,
+   "lng": 139.056,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minatopia%20Niigata%20History%20Museum%20%E6%96%B0%E6%BD%9F%E5%B8%82%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%B4%E3%81%82"
+  },
+  {
+   "id": "northern-culture-museum",
+   "name": "Northern Culture Museum",
+   "ja": "北方文化博物館",
+   "cat": "sight",
+   "area": "Konan, Niigata City",
+   "station": "Niigata Station (bus)",
+   "order": "Tour the Ito family mansion and its great wisteria garden",
+   "why": "A wealthy farming family's estate with a vast hall and celebrated garden.",
+   "budgetJPY": 800,
+   "budgetLabel": "About ¥800 per person (admission varies; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 75,
+   "tags": [
+    "museum",
+    "garden",
+    "mansion",
+    "historic"
+   ],
+   "lat": 37.8,
+   "lng": 139.11,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Northern%20Culture%20Museum%20%E5%8C%97%E6%96%B9%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

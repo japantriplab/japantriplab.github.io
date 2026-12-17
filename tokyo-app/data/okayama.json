@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Okayama",
+ "prefectureJa": "岡山県",
+ "courses": [],
+ "slug": "okayama",
+ "spots": [
+  {
+   "id": "azuma-zushi-okayama",
+   "name": "Azuma Zushi",
+   "ja": "吾妻寿司",
+   "cat": "restaurant",
+   "area": "Okayama, Okayama",
+   "station": "Okayama Station",
+   "order": "Barazushi scattered sushi with local fish",
+   "why": "Okayama's festive barazushi at a historic shop.",
+   "budgetJPY": 2500,
+   "budgetLabel": "About ¥2,000-3,200 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "okayama",
+    "okayama",
+    "local-food"
+   ],
+   "lat": 34.666,
+   "lng": 133.919,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Azuma%20Zushi%20%E5%90%BE%E5%A6%BB%E5%AF%BF%E5%8F%B8"
+  },
+  {
+   "id": "okayama-barazushi",
+   "name": "Okayama Barazushi Dining",
+   "ja": "岡山 ばら寿司処",
+   "cat": "restaurant",
+   "area": "Okayama, Okayama",
+   "station": "Okayama Station",
+   "order": "Barazushi topped with seafood and vegetables",
+   "why": "The prefecture's signature celebratory sushi.",
+   "budgetJPY": 2200,
+   "budgetLabel": "About ¥1,700-2,900 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "okayama",
+    "okayama",
+    "local-food"
+   ],
+   "lat": 34.6662,
+   "lng": 133.9192,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okayama%20Barazushi%20Dining%20%E5%B2%A1%E5%B1%B1%20%E3%81%B0%E3%82%89%E5%AF%BF%E5%8F%B8%E5%87%A6"
+  },
+  {
+   "id": "kakioko-hinase",
+   "name": "Hinase Kakioko",
+   "ja": "日生 カキオコ",
+   "cat": "restaurant",
+   "area": "Hinase, Bizen",
+   "station": "Hinase Station",
+   "order": "Oyster okonomiyaki, Hinase style",
+   "why": "Oyster-packed okonomiyaki in the oyster town.",
+   "budgetJPY": 1300,
+   "budgetLabel": "About ¥800-2,000 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "hinase",
+    "okayama",
+    "local-food"
+   ],
+   "lat": 34.73,
+   "lng": 134.28,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinase%20Kakioko%20%E6%97%A5%E7%94%9F%20%E3%82%AB%E3%82%AD%E3%82%AA%E3%82%B3"
+  },
+  {
+   "id": "hinase-seafood",
+   "name": "Hinase Seafood Dining",
+   "ja": "日生 海鮮食堂",
+   "cat": "restaurant",
+   "area": "Hinase, Bizen",
+   "station": "Hinase Station",
+   "order": "Oyster and seafood set meal",
+   "why": "Fresh oysters from Hinase Bay.",
+   "budgetJPY": 2500,
+   "budgetLabel": "About ¥2,000-3,200 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "hinase",
+    "okayama",
+    "local-food"
+   ],
+   "lat": 34.7302,
+   "lng": 134.2802,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinase%20Seafood%20Dining%20%E6%97%A5%E7%94%9F%20%E6%B5%B7%E9%AE%AE%E9%A3%9F%E5%A0%82"
+  },
+  {
+   "id": "kurashiki-bukkake-udon",
+   "name": "Bukkake Udon Furuichi",
+   "ja": "ぶっかけうどん ふるいち",
+   "cat": "restaurant",
+   "area": "Kurashiki, Kurashiki",
+   "station": "Kurashiki Station",
+   "order": "Bukkake udon with tempura",
+   "why": "Kurashiki-born bukkake udon chain's home turf.",
+   "budgetJPY": 900,
+   "budgetLabel": "About ¥400-1,600 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "kurashiki",
+    "okayama",
+    "local-food"
+   ],
+   "lat": 34.595,
+   "lng": 133.765,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bukkake%20Udon%20Furuichi%20%E3%81%B6%E3%81%A3%E3%81%8B%E3%81%91%E3%81%86%E3%81%A9%E3%82%93%20%E3%81%B5%E3%82%8B%E3%81%84%E3%81%A1"
+  },
+  {
+   "id": "kurashiki-mamakari",
+   "name": "Mamakari Sushi Kurashiki",
+   "ja": "ままかり寿司 倉敷",
+   "cat": "restaurant",
+   "area": "Kurashiki, Kurashiki",
+   "station": "Kurashiki Station",
+   "order": "Mamakari vinegared fish sushi",
+   "why": "Okayama's mamakari fish sushi.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,300-2,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "kurashiki",
+    "okayama",
+    "local-food"
+   ],
+   "lat": 34.5952,
+   "lng": 133.7652,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mamakari%20Sushi%20Kurashiki%20%E3%81%BE%E3%81%BE%E3%81%8B%E3%82%8A%E5%AF%BF%E5%8F%B8%20%E5%80%89%E6%95%B7"
+  },
+  {
+   "id": "tsuyama-horumon-udon",
+   "name": "Tsuyama Horumon Udon",
+   "ja": "津山 ホルモンうどん",
+   "cat": "restaurant",
+   "area": "Tsuyama, Tsuyama",
+   "station": "Tsuyama Station",
+   "order": "Offal udon stir-fried in sauce",
+   "why": "Tsuyama's beloved horumon udon.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥600-1,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "tsuyama",
+    "okayama",
+    "local-food"
+   ],
+   "lat": 35.065,
+   "lng": 134.0,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsuyama%20Horumon%20Udon%20%E6%B4%A5%E5%B1%B1%20%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3%E3%81%86%E3%81%A9%E3%82%93"
+  },
+  {
+   "id": "hashino-shokudo-tsuyama",
+   "name": "Hashino Shokudo",
+   "ja": "橋野食堂",
+   "cat": "restaurant",
+   "area": "Tsuyama, Tsuyama",
+   "station": "Tsuyama Station",
+   "order": "Horumon udon at a famous local shop",
+   "why": "A pilgrimage spot for horumon udon fans.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥600-1,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "tsuyama",
+    "okayama",
+    "local-food"
+   ],
+   "lat": 35.0652,
+   "lng": 134.0002,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hashino%20Shokudo%20%E6%A9%8B%E9%87%8E%E9%A3%9F%E5%A0%82"
+  },
+  {
+   "id": "soja-dining",
+   "name": "Soja Dining",
+   "ja": "総社 食堂",
+   "cat": "restaurant",
+   "area": "Soja, Soja",
+   "station": "Soja Station",
+   "order": "Local set meal",
+   "why": "Food in the Kibi plain city.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥700-1,900 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "soja",
+    "okayama",
+    "local-food"
+   ],
+   "lat": 34.675,
+   "lng": 133.745,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soja%20Dining%20%E7%B7%8F%E7%A4%BE%20%E9%A3%9F%E5%A0%82"
+  },
+  {
+   "id": "korakuen-garden",
+   "name": "Okayama Korakuen Garden",
+   "ja": "岡山後楽園",
+   "cat": "sight",
+   "area": "Okayama, Okayama",
+   "station": "Shiroshita tram stop",
+   "order": "One of Japan's three great landscape gardens",
+   "why": "A vast daimyo garden beside the castle.",
+   "budgetJPY": 410,
+   "budgetLabel": "About ¥100-1,110 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation normally needed; check official site for hours, admission and temporary closures."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sight",
+    "okayama",
+    "okayama",
+    "must-see"
+   ],
+   "lat": 34.6673,
+   "lng": 133.936,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okayama%20Korakuen%20Garden%20%E5%B2%A1%E5%B1%B1%E5%BE%8C%E6%A5%BD%E5%9C%92"
+  },
+  {
+   "id": "okayama-castle",
+   "name": "Okayama Castle",
+   "ja": "岡山城",
+   "cat": "sight",
+   "area": "Okayama, Okayama",
+   "station": "Shiroshita tram stop",
+   "order": "Black Crow Castle keep",
+   "why": "A striking black castle across from Korakuen.",
+   "budgetJPY": 400,
+   "budgetLabel": "About ¥100-1,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation normally needed; check official site for hours, admission and temporary closures."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sight",
+    "okayama",
+    "okayama",
+    "must-see"
+   ],
+   "lat": 34.665,
+   "lng": 133.936,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okayama%20Castle%20%E5%B2%A1%E5%B1%B1%E5%9F%8E"
+  },
+  {
+   "id": "kurashiki-bikan",
+   "name": "Kurashiki Bikan Historical Quarter",
+   "ja": "倉敷美観地区",
+   "cat": "sight",
+   "area": "Kurashiki, Kurashiki",
+   "station": "Kurashiki Station",
+   "order": "White-walled storehouses along the canal",
+   "why": "Japan's best-preserved merchant canal quarter.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation normally needed; check official site for hours, admission and temporary closures."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sight",
+    "kurashiki",
+    "okayama",
+    "must-see"
+   ],
+   "lat": 34.596,
+   "lng": 133.766,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kurashiki%20Bikan%20Historical%20Quarter%20%E5%80%89%E6%95%B7%E7%BE%8E%E8%A6%B3%E5%9C%B0%E5%8C%BA"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

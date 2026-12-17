@@ -7,21 +7,279 @@
    "currentCount": 12
   },
   {
+   "slug": "aomori",
+   "prefecture": "Aomori",
+   "file": "aomori.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "iwate",
+   "prefecture": "Iwate",
+   "file": "iwate.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "miyagi",
+   "prefecture": "Miyagi",
+   "file": "miyagi.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "akita",
+   "prefecture": "Akita",
+   "file": "akita.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "yamagata",
+   "prefecture": "Yamagata",
+   "file": "yamagata.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "fukushima",
+   "prefecture": "Fukushima",
+   "file": "fukushima.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "ibaraki",
+   "prefecture": "Ibaraki",
+   "file": "ibaraki.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "tochigi",
+   "prefecture": "Tochigi",
+   "file": "tochigi.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "gunma",
+   "prefecture": "Gunma",
+   "file": "gunma.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "saitama",
+   "prefecture": "Saitama",
+   "file": "saitama.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "chiba",
+   "prefecture": "Chiba",
+   "file": "chiba.json",
+   "currentCount": 12
+  },
+  {
    "slug": "tokyo",
    "prefecture": "Tokyo",
    "file": "tokyo.json",
    "currentCount": 12
   },
   {
-   "slug": "okinawa",
-   "prefecture": "Okinawa",
-   "file": "okinawa.json",
+   "slug": "kanagawa",
+   "prefecture": "Kanagawa",
+   "file": "kanagawa.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "niigata",
+   "prefecture": "Niigata",
+   "file": "niigata.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "toyama",
+   "prefecture": "Toyama",
+   "file": "toyama.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "ishikawa",
+   "prefecture": "Ishikawa",
+   "file": "ishikawa.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "fukui",
+   "prefecture": "Fukui",
+   "file": "fukui.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "yamanashi",
+   "prefecture": "Yamanashi",
+   "file": "yamanashi.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "nagano",
+   "prefecture": "Nagano",
+   "file": "nagano.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "gifu",
+   "prefecture": "Gifu",
+   "file": "gifu.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "shizuoka",
+   "prefecture": "Shizuoka",
+   "file": "shizuoka.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "aichi",
+   "prefecture": "Aichi",
+   "file": "aichi.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "mie",
+   "prefecture": "Mie",
+   "file": "mie.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "shiga",
+   "prefecture": "Shiga",
+   "file": "shiga.json",
    "currentCount": 12
   },
   {
    "slug": "kyoto",
    "prefecture": "Kyoto",
    "file": "kyoto.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "osaka",
+   "prefecture": "Osaka",
+   "file": "osaka.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "hyogo",
+   "prefecture": "Hyogo",
+   "file": "hyogo.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "nara",
+   "prefecture": "Nara",
+   "file": "nara.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "wakayama",
+   "prefecture": "Wakayama",
+   "file": "wakayama.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "tottori",
+   "prefecture": "Tottori",
+   "file": "tottori.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "shimane",
+   "prefecture": "Shimane",
+   "file": "shimane.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "okayama",
+   "prefecture": "Okayama",
+   "file": "okayama.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "hiroshima",
+   "prefecture": "Hiroshima",
+   "file": "hiroshima.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "yamaguchi",
+   "prefecture": "Yamaguchi",
+   "file": "yamaguchi.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "tokushima",
+   "prefecture": "Tokushima",
+   "file": "tokushima.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "kagawa",
+   "prefecture": "Kagawa",
+   "file": "kagawa.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "ehime",
+   "prefecture": "Ehime",
+   "file": "ehime.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "kochi",
+   "prefecture": "Kochi",
+   "file": "kochi.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "fukuoka",
+   "prefecture": "Fukuoka",
+   "file": "fukuoka.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "saga",
+   "prefecture": "Saga",
+   "file": "saga.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "nagasaki",
+   "prefecture": "Nagasaki",
+   "file": "nagasaki.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "kumamoto",
+   "prefecture": "Kumamoto",
+   "file": "kumamoto.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "oita",
+   "prefecture": "Oita",
+   "file": "oita.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "miyazaki",
+   "prefecture": "Miyazaki",
+   "file": "miyazaki.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "kagoshima",
+   "prefecture": "Kagoshima",
+   "file": "kagoshima.json",
+   "currentCount": 12
+  },
+  {
+   "slug": "okinawa",
+   "prefecture": "Okinawa",
+   "file": "okinawa.json",
    "currentCount": 12
   }
  ]

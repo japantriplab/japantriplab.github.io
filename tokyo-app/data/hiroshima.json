@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Hiroshima",
+ "prefectureJa": "広島県",
+ "courses": [],
+ "slug": "hiroshima",
+ "spots": [
+  {
+   "id": "okonomimura",
+   "name": "Okonomimura",
+   "ja": "お好み村",
+   "cat": "restaurant",
+   "area": "Shintenchi, Hiroshima",
+   "station": "Hatchobori Station (tram)",
+   "order": "Hiroshima-style okonomiyaki with noodles, egg and your choice of fillings at one of the counters",
+   "why": "A whole building of okonomiyaki counters where you can compare cooks side by side.",
+   "budgetJPY": 1400,
+   "budgetLabel": "About ¥1,100-1,800 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "okonomiyaki",
+    "hiroshima-style",
+    "counter",
+    "dinner"
+   ],
+   "lat": 34.3917,
+   "lng": 132.4628,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okonomimura%20%E3%81%8A%E5%A5%BD%E3%81%BF%E6%9D%91"
+  },
+  {
+   "id": "nagataya-okonomiyaki",
+   "name": "Nagataya",
+   "ja": "長田屋",
+   "cat": "restaurant",
+   "area": "Kamiyacho, Hiroshima",
+   "station": "Genbaku Dome-mae Station (tram)",
+   "order": "Tokusen okonomiyaki with squid, shrimp and plenty of green onion",
+   "why": "One of the city's most loved okonomiyaki shops, a short walk from the Peace Memorial Park.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,200-2,000 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "okonomiyaki",
+    "queue",
+    "peace-park",
+    "lunch"
+   ],
+   "lat": 34.3928,
+   "lng": 132.4552,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagataya%20%E9%95%B7%E7%94%B0%E5%B1%8B"
+  },
+  {
+   "id": "hassho-yagenbori",
+   "name": "Hassho Yagenbori",
+   "ja": "薬研堀 八昌",
+   "cat": "restaurant",
+   "area": "Yagenbori, Hiroshima",
+   "station": "Kanayama-cho Station (tram)",
+   "order": "Sobameshi or okonomiyaki with crisped noodles and a fried egg on top",
+   "why": "The Yagenbori original famed for crunchy noodle texture and a lively teppan counter.",
+   "budgetJPY": 1700,
+   "budgetLabel": "About ¥1,300-2,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 70,
+   "tags": [
+    "okonomiyaki",
+    "teppan",
+    "dinner",
+    "queue"
+   ],
+   "lat": 34.3896,
+   "lng": 132.464,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hassho%20Yagenbori%20%E8%96%AC%E7%A0%94%E5%A0%80%20%E5%85%AB%E6%98%8C"
+  },
+  {
+   "id": "micchan-sohonten",
+   "name": "Micchan Sohonten Hatchobori",
+   "ja": "みっちゃん総本店 八丁堀本店",
+   "cat": "restaurant",
+   "area": "Hatchobori, Hiroshima",
+   "station": "Hatchobori Station (tram)",
+   "order": "Special okonomiyaki with mochi, cheese or squid toppings",
+   "why": "A founding name of Hiroshima okonomiyaki, still drawing lines at its Hatchobori home.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,100-1,900 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "okonomiyaki",
+    "classic",
+    "hatchobori",
+    "lunch"
+   ],
+   "lat": 34.3935,
+   "lng": 132.4635,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Micchan%20Sohonten%20Hatchobori%20%E3%81%BF%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93%E7%B7%8F%E6%9C%AC%E5%BA%97%20%E5%85%AB%E4%B8%81%E5%A0%80%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "henkutsuya",
+   "name": "Henkutsuya",
+   "ja": "へんくつや",
+   "cat": "restaurant",
+   "area": "Shintenchi, Hiroshima",
+   "station": "Hatchobori Station (tram)",
+   "order": "Okonomiyaki with udon noodles instead of soba, plus horumon (offal) topping",
+   "why": "An old-school counter known for udon-noodle okonomiyaki and offal variations.",
+   "budgetJPY": 1400,
+   "budgetLabel": "About ¥1,100-1,800 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 55,
+   "tags": [
+    "okonomiyaki",
+    "udon",
+    "old-school",
+    "counter"
+   ],
+   "lat": 34.3912,
+   "lng": 132.4622,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Henkutsuya%20%E3%81%B8%E3%82%93%E3%81%8F%E3%81%A4%E3%82%84"
+  },
+  {
+   "id": "reichan-okonomiyaki",
+   "name": "Rei-chan",
+   "ja": "麗ちゃん",
+   "cat": "restaurant",
+   "area": "Hiroshima Station area",
+   "station": "Hiroshima Station",
+   "order": "Okonomiyaki with squid tempura (ikaten) and green onion",
+   "why": "A station-area favourite since the postwar stalls, handy before or after a train.",
+   "budgetJPY": 1400,
+   "budgetLabel": "About ¥1,100-1,800 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "okonomiyaki",
+    "station",
+    "ikaten",
+    "quick"
+   ],
+   "lat": 34.3975,
+   "lng": 132.4755,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rei-chan%20%E9%BA%97%E3%81%A1%E3%82%83%E3%82%93"
+  },
+  {
+   "id": "koshida-okonomiyaki",
+   "name": "Koshida",
+   "ja": "越田",
+   "cat": "restaurant",
+   "area": "Kamiyacho, Hiroshima",
+   "station": "Kamiyacho-nishi Station (tram)",
+   "order": "Okonomiyaki finished with a generous layer of green onion and shiso",
+   "why": "A refined take on the local classic, popular with office workers at lunch.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,200-1,900 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 55,
+   "tags": [
+    "okonomiyaki",
+    "shiso",
+    "lunch",
+    "kamiyacho"
+   ],
+   "lat": 34.393,
+   "lng": 132.4578,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Koshida%20%E8%B6%8A%E7%94%B0"
+  },
+  {
+   "id": "denkosekka",
+   "name": "Denkosekka Ekimae Hiroba",
+   "ja": "電光石火 駅前ひろば店",
+   "cat": "restaurant",
+   "area": "Hiroshima Station area",
+   "station": "Hiroshima Station",
+   "order": "Dome-shaped okonomiyaki wrapped in egg with green onion on top",
+   "why": "Its fluffy, egg-wrapped dome shape looks different from every other shop in town.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,300-2,000 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 55,
+   "tags": [
+    "okonomiyaki",
+    "egg",
+    "station",
+    "modern"
+   ],
+   "lat": 34.3968,
+   "lng": 132.4748,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Denkosekka%20Ekimae%20Hiroba%20%E9%9B%BB%E5%85%89%E7%9F%B3%E7%81%AB%20%E9%A7%85%E5%89%8D%E3%81%B2%E3%82%8D%E3%81%B0%E5%BA%97"
+  },
+  {
+   "id": "lopez-okonomiyaki",
+   "name": "Lopez",
+   "ja": "ロペズ",
+   "cat": "restaurant",
+   "area": "Yokogawa, Hiroshima",
+   "station": "Yokogawa Station",
+   "order": "Okonomiyaki with jalapenos and other Latin-inspired toppings",
+   "why": "A beloved Yokogawa shop where a Guatemalan-born chef puts his own spin on the classic.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,200-1,900 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "okonomiyaki",
+    "jalapeno",
+    "yokogawa",
+    "unique"
+   ],
+   "lat": 34.4075,
+   "lng": 132.447,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lopez%20%E3%83%AD%E3%83%9A%E3%82%BA"
+  },
+  {
+   "id": "atomic-bomb-dome",
+   "name": "Atomic Bomb Dome",
+   "ja": "原爆ドーム",
+   "cat": "sight",
+   "area": "Nakajima-cho, Hiroshima",
+   "station": "Genbaku Dome-mae Station (tram)",
+   "order": "Walk the riverside around the preserved ruin and read the plaques",
+   "why": "The skeletal dome above the hypocenter is Hiroshima's enduring symbol of peace.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any timed-entry rules."
+   },
+   "closed": "Outdoor site; check official site for access information",
+   "durationMin": 30,
+   "tags": [
+    "unesco",
+    "history",
+    "peace",
+    "landmark"
+   ],
+   "lat": 34.3955,
+   "lng": 132.4536,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Atomic%20Bomb%20Dome%20%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0"
+  },
+  {
+   "id": "peace-memorial-park",
+   "name": "Hiroshima Peace Memorial Park",
+   "ja": "平和記念公園",
+   "cat": "sight",
+   "area": "Nakajima-cho, Hiroshima",
+   "station": "Genbaku Dome-mae Station (tram)",
+   "order": "Cenotaph, Flame of Peace and the Memorial Hall in one slow walk",
+   "why": "A park of remembrance laid out on the former city centre destroyed in 1945.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any timed-entry rules."
+   },
+   "closed": "Outdoor site; check official site for facility hours",
+   "durationMin": 60,
+   "tags": [
+    "peace",
+    "park",
+    "history",
+    "memorial"
+   ],
+   "lat": 34.3925,
+   "lng": 132.4525,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hiroshima%20Peace%20Memorial%20Park%20%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92"
+  },
+  {
+   "id": "peace-memorial-museum",
+   "name": "Hiroshima Peace Memorial Museum",
+   "ja": "広島平和記念資料館",
+   "cat": "sight",
+   "area": "Nakajima-cho, Hiroshima",
+   "station": "Genbaku Dome-mae Station (tram)",
+   "order": "Main Building exhibition on the bombing and survivors' belongings",
+   "why": "Essential, sobering context for understanding Hiroshima and the call for peace.",
+   "budgetJPY": 200,
+   "budgetLabel": "About ¥200 adult; check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any timed-entry rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "museum",
+    "history",
+    "peace",
+    "essential"
+   ],
+   "lat": 34.3915,
+   "lng": 132.4538,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hiroshima%20Peace%20Memorial%20Museum%20%E5%BA%83%E5%B3%B6%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

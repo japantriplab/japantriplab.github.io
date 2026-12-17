@@ -1,14 +1,687 @@
 <!doctype html>
-<html lang="ja">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Japan Pick-and-Plan — Japan Trip Lab</title>
-<link rel="canonical" href="./app-publish-free/">
-<meta http-equiv="refresh" content="0; url=./app-publish-free/">
-<script>location.replace("./app-publish-free/");</script>
+<title>Japan Trip Lab — Pick. Plan. Go.</title>
+<meta name="description" content="Pick a prefecture and your travel dates — get a day-by-day Japan food plan with booking deadlines, in a few taps.">
+<script data-goatcounter="https://japantriplab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+:root{--ink:#1d1d1f;--mut:#6e6e73;--red:#d33;--red-d:#b02a2a;--bg:#f6f5f2;--card:#fff;--line:#e8e6e1}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);padding:10px 16px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:17px;letter-spacing:-.01em}
+.logo span{color:var(--red)}
+.dots{display:flex;gap:6px;margin-left:auto}
+.dot{width:8px;height:8px;border-radius:50%;background:#ddd}
+.dot.on{background:var(--red)}
+#edit-dates{display:none;margin-left:10px;font-size:13px;font-weight:700;padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-family:inherit}
+main{padding:18px 16px 110px;max-width:560px;margin:0 auto}
+h1{font-size:25px;line-height:1.2;margin:2px 0 6px;letter-spacing:-.01em}
+.lede{color:var(--mut);margin:0 0 18px;font-size:15px}
+.step-label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin:22px 0 8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pref-card{position:relative;height:118px;border-radius:16px;color:#fff;font-weight:800;font-size:19px;display:flex;align-items:flex-end;padding:12px;border:3px solid transparent;background:#666 center/cover;cursor:pointer;text-align:left;width:100%;font-family:inherit;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.pref-card small{display:block;font-weight:600;font-size:12px;opacity:.95}
+.pref-card.sel{border-color:var(--red)}
+.pref-card .free-tag{position:absolute;top:8px;right:8px;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;text-shadow:none}
+input[type=date]{font-size:17px;padding:12px;border-radius:12px;border:1px solid #ccc;width:100%;background:#fff;color:var(--ink);font-family:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0}
+.chip{padding:10px 15px;border-radius:999px;border:1px solid #ccc;background:#fff;font-size:15px;cursor:pointer;font-family:inherit}
+.chip.sel{background:var(--ink);color:#fff;border-color:var(--ink)}
+.echo{color:var(--mut);margin-top:14px;font-size:15px;min-height:22px}
+.echo strong{color:var(--ink)}
+.locked-strip{margin-top:20px;width:100%;text-align:left;background:#fff;border:1px dashed #c9c4bb;border-radius:14px;padding:12px 14px;font-size:14px;color:var(--mut);cursor:pointer;font-family:inherit}
+.locked-strip strong{color:var(--ink)}
+footer#actionbar{position:fixed;bottom:0;left:0;right:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);z-index:20}
+#cta{width:100%;max-width:528px;display:block;margin:0 auto;padding:16px;font-size:17px;font-weight:800;border:0;border-radius:14px;background:var(--red);color:#fff;cursor:pointer;font-family:inherit}
+#cta:disabled{background:#ccc}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{position:relative;height:92px;border-radius:14px;color:#fff;font-weight:700;font-size:16px;display:flex;align-items:flex-end;padding:10px;border:3px solid transparent;background:#666 center/cover;cursor:pointer;text-align:left;width:100%;font-family:inherit;text-shadow:0 1px 4px rgba(0,0,0,.7)}
+.tile.sel{border-color:var(--red)}
+.tile .cnt{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.55);font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;text-shadow:none}
+.box{background:var(--card);border-radius:16px;padding:16px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.box h2{font-size:18px;margin:0 0 4px}
+.box .sub{color:var(--mut);font-size:14px;margin:0 0 8px}
+.bk-row{padding:11px 0;border-top:1px solid #f0f0f0}
+.bk-row:first-of-type{border-top:0}
+.bk-row .top{display:flex;gap:9px;align-items:center}
+.bk-row .act{margin-top:8px;text-align:right}
+.b{font-size:12px;font-weight:800;padding:3px 8px;border-radius:6px;white-space:nowrap}
+.late,.today{background:#fde2e2;color:#b00}
+.urgent{background:#fff0d6;color:#a60}
+.opens{background:#e6f0ff;color:#235}
+.okb{background:#eee;color:#555}
+.bk-row .grow{flex:1;min-width:0}
+.bk-row .nm{font-weight:700;font-size:15px}
+.bk-row .dt{color:var(--mut);font-size:13px}
+a.btn,button.btn{font-size:13px;font-weight:700;padding:8px 11px;border-radius:9px;border:1px solid #ccc;background:#fff;color:var(--ink);text-decoration:none;cursor:pointer;font-family:inherit;white-space:nowrap}
+a.btn.call,button.btn.call{background:var(--red);border-color:var(--red);color:#fff}
+.day-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.day-head h2{font-size:18px;margin:0}
+.day-head .areas{color:var(--mut);font-size:13px}
+.day-total{margin-left:auto;font-weight:800;font-size:15px}
+.spot{display:flex;gap:11px;padding:12px 0;border-top:1px solid #f0f0f0}
+.spot img{width:74px;height:74px;border-radius:12px;object-fit:cover;flex:none;background:#ddd}
+.num{width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:800;flex:none;margin-top:2px}
+.spot .grow{flex:1;min-width:0}
+.spot .nm{font-weight:700;font-size:16px}
+.spot .order{font-size:14px;color:#333}
+.spot .meta{font-size:13px;color:var(--mut)}
+.note{background:#fff8e1;border-radius:10px;padding:9px 11px;font-size:14px;margin-top:10px}
+.paywall{border:2px dashed var(--red);background:#fffafa}
+.paywall h2{color:var(--red-d)}
+details.fold{background:#fff;border-radius:16px;padding:14px 16px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+details.fold summary{font-weight:800;cursor:pointer;font-size:16px}
+details.fold .sub{color:var(--mut);font-size:14px}
+.unlock-row{display:flex;gap:8px;margin-top:10px}
+.unlock-row input{flex:1;padding:12px;border-radius:10px;border:1px solid #ccc;font-size:15px;text-transform:uppercase;letter-spacing:.05em;font-weight:700;font-family:inherit;min-width:0}
+.msg{font-size:14px;margin-top:8px;min-height:18px}
+.msg.ok{color:#177245}.msg.err{color:#b00}
+.check li{margin:6px 0}
+.pagefoot{max-width:560px;margin:0 auto;padding:0 16px 40px;color:var(--mut);font-size:13px}
+.pagefoot a{color:var(--mut)}
+#sheet-wrap{position:fixed;inset:0;z-index:40;display:none}
+#sheet-wrap.open{display:block}
+#sheet-bg{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+#sheet{position:absolute;left:0;right:0;bottom:0;max-height:78vh;overflow:auto;background:#fff;border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto}
+#sheet h2{margin:0 0 4px;font-size:19px}
+#sheet .sub{color:var(--mut);font-size:14px;margin:0 0 10px}
+.alt{display:flex;gap:11px;align-items:center;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;margin:8px 0;cursor:pointer;font-family:inherit;color:var(--ink)}
+.alt img{width:56px;height:56px;border-radius:10px;object-fit:cover;background:#ddd;flex:none}
+.alt .nm{font-weight:700}
+.alt .meta{font-size:13px;color:var(--mut)}
+.hidden{display:none!important}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;z-index:50;display:none;max-width:90vw;text-align:center}
+</style>
 </head>
 <body>
-<p>移動しました。自動で移動しない場合は <a href="./app-publish-free/">こちら</a> を開いてください。</p>
+<header>
+  <div class="logo">Japan Trip <span>Lab</span></div>
+  <button id="edit-dates" type="button">✎ Dates</button>
+  <div class="dots" id="dots"><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div>
+</header>
+<main id="app"></main>
+<div id="sheet-wrap" aria-hidden="true">
+  <div id="sheet-bg"></div>
+  <div id="sheet" role="dialog" aria-modal="true"></div>
+</div>
+<div class="toast" id="toast"></div>
+<footer id="actionbar"><button id="cta" type="button">Next →</button></footer>
+
+<script>
+"use strict";
+/* ============================================================
+   Japan Trip Lab — Pick. Plan. Go. (v4: 3-step wizard)
+   Flow: 1) Where & when  2) What you like  3) Your plan.
+   Trip dates drive everything: spots are assigned to real days,
+   closed days are avoided, and every reservation gets a concrete
+   "Book by <date>" from leadDays / opensRule.
+   Unlock (production): paid prefecture data is published only as
+   AES-256-GCM encrypted files (data/<unit>.enc.json; PBKDF2 600k).
+   data/unlock-index.json maps SHA-256(normalized code) -> unit.
+   Codes are delivered automatically via Gumroad after purchase.
+   ============================================================ */
+const FREE_LIMIT = 12;
+const FREE_PREFECTURES = new Set(["hokkaido", "tokyo", "okinawa", "kyoto"]);
+const GUMROAD_PACK_URL = "https://seisaku3.gumroad.com/l/tokyo-bundle";
+const PHONE_BOOKING_URL = "https://seisaku3.gumroad.com/l/japan-restaurant-phone-booking";
+const LS = { codes:"jtl-unlock-codes-v2", wiz:"jtl-wizard-v4" };
+const PREF_ORDER = ["tokyo", "kyoto", "hokkaido", "okinawa"];
+const PREF_PHOTO = {
+  tokyo:"https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=800",
+  kyoto:"https://images.pexels.com/photos/402028/pexels-photo-402028.jpeg?auto=compress&cs=tinysrgb&w=800",
+  hokkaido:"https://images.pexels.com/photos/31415757/pexels-photo-31415757.jpeg?auto=compress&cs=tinysrgb&w=800",
+  okinawa:"https://images.pexels.com/photos/8582260/pexels-photo-8582260.jpeg?auto=compress&cs=tinysrgb&w=800"
+};
+const LOCKED_NAMES = ["Osaka","Fukuoka","Nagoya","Nara","Kobe","Hiroshima","Kanazawa","Sendai"];
+
+/* ---------- helpers ---------- */
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function track(name) {
+  try {
+    const send = () => { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/tokyo-app/" + name, title: name, event: true }); };
+    if (window.goatcounter && window.goatcounter.count) send(); else setTimeout(send, 1200);
+  } catch(e) {}
+}
+function toast(msg) { const t = $("toast"); t.textContent = msg; t.style.display = "block"; setTimeout(() => { t.style.display = "none"; }, 2400); }
+function slugify(v) { return String(v || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
+
+/* ---------- dates (all math on YYYY-MM-DD in UTC) ---------- */
+const WD = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const WD3 = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const MO3 = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function parseD(s) { const p = String(s).split("-").map(Number); return new Date(Date.UTC(p[0], p[1] - 1, p[2])); }
+function dstr(d) { return d.toISOString().slice(0, 10); }
+function addDays(s, n) { const d = parseD(s); d.setUTCDate(d.getUTCDate() + n); return dstr(d); }
+function diffDays(a, b) { return Math.round((parseD(a) - parseD(b)) / 86400000); }
+function fmtD(s) { const d = parseD(s); return WD3[d.getUTCDay()] + " " + MO3[d.getUTCMonth()] + " " + d.getUTCDate(); }
+function fmtFull(s) { const d = parseD(s); return WD[d.getUTCDay()] + ", " + MO3[d.getUTCMonth()] + " " + d.getUTCDate(); }
+function todayJST() { return new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10); }
+
+/* ---------- cuisines ---------- */
+const CUISINES = [
+  { id:"ramen",   label:"Ramen",        emoji:"🍜", keys:["ramen","tsukemen","tantanmen"] },
+  { id:"sushi",   label:"Sushi",        emoji:"🍣", keys:["sushi"] },
+  { id:"kaiseki", label:"Kaiseki",      emoji:"🍱", keys:["kaiseki"] },
+  { id:"noodles", label:"Soba & udon",  emoji:"🥢", keys:["soba","udon"] },
+  { id:"grill",   label:"Grill & BBQ",  emoji:"🥩", keys:["yakiniku","yakitori","bbq","lamb","jingisukan","grill"] },
+  { id:"fried",   label:"Tempura & tonkatsu", emoji:"🍤", keys:["tempura","tonkatsu"] },
+  { id:"tofu",    label:"Tofu & shojin", emoji:"🫘", keys:["tofu","yudofu","shojin"] },
+  { id:"seafood", label:"Seafood",      emoji:"🦀", keys:["seafood","kaisendon"] },
+  { id:"local",   label:"Local specials", emoji:"🍲", keys:["soup-curry","okinawa-soba","onigiri","izakaya"] },
+  { id:"sweets",  label:"Café & sweets", emoji:"🍦", keys:["cafe","ice-cream","sweets","coffee"] },
+  { id:"sights",  label:"Sights & views", emoji:"🏯", keys:[] }
+];
+function spotCuisines(spot) {
+  const tags = (spot.tags || []).map((t) => String(t).toLowerCase());
+  const text = [spot.name, spot.ja, spot.order, tags.join(" ")].join(" ").toLowerCase();
+  const out = [];
+  for (const c of CUISINES) {
+    if (c.id === "sights") { if (spot.cat === "sight") out.push("sights"); continue; }
+    if (c.keys.some((k) => tags.includes(k) || text.includes(k))) out.push(c.id);
+  }
+  if (out.includes("ramen") && !tags.includes("soba") && !tags.includes("udon")) return out.filter((id) => id !== "noodles");
+  return out;
+}
+function closedWeekdays(spot) {
+  const t = String(spot.closed || "").toLowerCase();
+  const out = new Set();
+  WD.forEach((name, i) => { const n = name.toLowerCase(); if (t.includes(n) || t.includes(n + "s")) out.add(i); });
+  return out;
+}
+
+/* ---------- data ---------- */
+let allSpots = [];
+let prefMeta = {};
+let unlockedUnits = new Map();
+let savedCodes = {};
+try { savedCodes = JSON.parse(localStorage.getItem(LS.codes) || "{}"); } catch(e) { savedCodes = {}; }
+const ALL_UNITS = new Set(["all-personal", "all-commercial"]);
+let allUnlocked = false;
+
+function normalizePack(data, imported) {
+  const slug = slugify(data.slug || data.prefecture || "");
+  const name = data.prefecture || slug;
+  prefMeta[slug] = { name, nameJa: data.prefectureJa || "" };
+  return (data.spots || []).map((raw, i) => {
+    const s = { ...raw };
+    s._key = slug + ":" + String(s.id);
+    s._pref = slug; s._prefName = name;
+    s._free = FREE_PREFECTURES.has(slug) && i < FREE_LIMIT && !imported;
+    s._cuisines = spotCuisines(s);
+    s._closed = closedWeekdays(s);
+    return s;
+  });
+}
+function mergeData(data, imported) {
+  const incoming = normalizePack(data, imported);
+  if (!incoming.length) return;
+  const slug = incoming[0]._pref;
+  const seen = new Set(allSpots.map((s) => s._key));
+  const fresh = incoming.filter((s) => !seen.has(s._key));
+  if (imported) { // full pack replaces the free sample of the same prefecture set
+    allSpots = allSpots.concat(fresh);
+  } else {
+    allSpots = allSpots.concat(fresh);
+  }
+}
+async function loadFree() {
+  const idx = await (await fetch("data/index.json", { cache:"no-cache" })).json();
+  for (const p of (idx.prefectures || [])) {
+    try { const d = await (await fetch("data/" + p.file, { cache:"no-cache" })).json(); mergeData(d, false); } catch(e) {}
+  }
+}
+function poolFor(slug) { return allSpots.filter((s) => s._pref === slug); }
+function photoFor(spot) { return (spot && spot.photo) || PREF_PHOTO[spot ? spot._pref : "tokyo"] || ""; }
+function imgTag(spot, cls) {
+  const src = photoFor(spot);
+  return '<img loading="lazy" alt="" src="' + esc(src) + '" onerror="this.onerror=null;this.src=\'' + esc(PREF_PHOTO[spot._pref] || "") + '\'">';
+}
+
+/* ---------- unlock (production crypto, unchanged scheme) ---------- */
+let unlockIndexCache = null;
+const normCode = (s) => String(s || "").normalize("NFKC").replace(/[\s-]/g, "").toUpperCase();
+const b64d = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+async function sha256hex(s) {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+async function loadUnlockIndex() {
+  if (unlockIndexCache) return unlockIndexCache;
+  const res = await fetch("data/unlock-index.json", { cache:"no-cache" });
+  if (!res.ok) throw new Error("unlock index HTTP " + res.status);
+  unlockIndexCache = await res.json();
+  return unlockIndexCache;
+}
+async function decryptUnit(unit, code) {
+  const res = await fetch("data/" + unit.file, { cache:"no-cache" });
+  if (!res.ok) throw new Error("pack HTTP " + res.status);
+  const p = await res.json();
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(normCode(code)), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({ name:"PBKDF2", salt:b64d(p.salt), iterations:p.iter, hash:"SHA-256" }, base, { name:"AES-GCM", length:256 }, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({ name:"AES-GCM", iv:b64d(p.iv) }, key, b64d(p.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+function applyUnlockedData(data) {
+  const packs = Array.isArray(data.packs) ? data.packs : [data];
+  packs.forEach((pack) => mergeData(pack, true));
+}
+async function unlockWithCode(rawCode) {
+  const code = normCode(rawCode);
+  if (!code) throw new Error("empty");
+  const index = await loadUnlockIndex();
+  const hash = await sha256hex(code);
+  const unit = (index.units || []).find((u) => u.hash === hash);
+  if (!unit) throw new Error("unknown-code");
+  if (unlockedUnits.has(unit.id)) return unit;
+  const data = await decryptUnit(unit, code);
+  applyUnlockedData(data);
+  unlockedUnits.set(unit.id, unit.label);
+  if (ALL_UNITS.has(unit.id)) allUnlocked = true;
+  savedCodes[unit.id] = code;
+  localStorage.setItem(LS.codes, JSON.stringify(savedCodes));
+  return unit;
+}
+async function restoreUnlocks() {
+  const entries = Object.entries(savedCodes || {});
+  if (!entries.length) return;
+  const index = await loadUnlockIndex().catch(() => null);
+  if (!index) return;
+  for (const [unitId, code] of entries) {
+    const unit = (index.units || []).find((u) => u.id === unitId);
+    if (!unit) continue;
+    try {
+      const data = await decryptUnit(unit, code);
+      applyUnlockedData(data);
+      unlockedUnits.set(unit.id, unit.label);
+      if (ALL_UNITS.has(unit.id)) allUnlocked = true;
+    } catch(e) { delete savedCodes[unitId]; localStorage.setItem(LS.codes, JSON.stringify(savedCodes)); }
+  }
+}
+
+/* ---------- booking deadlines (trip-date driven) ---------- */
+function opensDateFor(spot, visit) {
+  const rule = String((spot.reservation || {}).opensRule || "").trim();
+  if (!rule) return null;
+  let m = rule.match(/daysBefore:(\d+)/);
+  if (m) return addDays(visit, -Number(m[1]));
+  m = rule.match(/monthStart:(\d+)/);
+  if (m) { const d = parseD(visit); d.setUTCDate(1); d.setUTCMonth(d.getUTCMonth() - Number(m[1])); return dstr(d); }
+  m = rule.match(/fixed:(\d{4}-\d{2}-\d{2})/);
+  if (m) return m[1];
+  return null;
+}
+function deadlineFor(spot, visit) {
+  const r = spot.reservation || {};
+  const level = r.level || "none";
+  if (level === "none") return null;
+  const lead = (r.leadDays == null) ? (level === "required" ? 14 : 3) : Number(r.leadDays);
+  const opens = opensDateFor(spot, visit);
+  const bookBy = (level === "required" && opens) ? opens : addDays(visit, -lead);
+  const T = todayJST();
+  const daysLeft = diffDays(bookBy, T);
+  let state;
+  if (opens && diffDays(opens, T) > 0) state = "opens"; // window not open yet — can never be "late"
+  else if (daysLeft < 0 && diffDays(visit, T) >= 0) state = "late";
+  else if (daysLeft === 0) state = "today";
+  else if (daysLeft <= 7) state = "urgent";
+  else state = "ok";
+  return { level, lead, opens, bookBy, daysLeft, state };
+}
+const STATE_RANK = { late:0, today:1, urgent:2, opens:3, ok:4 };
+const STATE_BADGE = { late:["🔴 Late","late"], today:["🔴 Book today","today"], urgent:["🟠 Book soon","urgent"], opens:["⏰ Not open yet","opens"], ok:["Book by","okb"] };
+function icsFor(spot, dl) {
+  const dt = dl.bookBy.replace(/-/g, "") + "T000000Z";
+  const body = ["BEGIN:VCALENDAR","VERSION:2.0","BEGIN:VEVENT","DTSTART:" + dt,
+    "SUMMARY:Book: " + spot.name + " (" + spot._prefName + ")",
+    "DESCRIPTION:Booking deadline for your Japan trip plan. " + ((spot.reservation || {}).note || ""),
+    "END:VEVENT","END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([body], { type:"text/calendar" }));
+  a.download = "book-" + slugify(spot.name) + ".ics"; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+
+/* ---------- plan builder ---------- */
+function haversineKm(a, b) {
+  if (a.lat == null || b.lat == null) return 999;
+  const R = 6371, t = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * t, dLng = (b.lng - a.lng) * t;
+  const h = Math.sin(dLat/2) ** 2 + Math.cos(a.lat * t) * Math.cos(b.lat * t) * Math.sin(dLng/2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+function scoreSpot(spot, wanted) {
+  let s = 0;
+  spot._cuisines.forEach((c) => { if (wanted.has(c)) s += 3; });
+  if ((spot.reservation || {}).level === "required") s += 1;
+  if (spot.cat === "sight") s += 0.5;
+  return s;
+}
+function buildPlan(state) {
+  const pool = poolFor(state.pref).slice();
+  const wanted = new Set(state.cuisines);
+  const notes = [];
+  const days = [];
+  const used = new Set();
+  const dates = [];
+  for (let i = 0; i < state.days; i++) dates.push(addDays(state.start, i));
+  // candidates sorted by score; closed-day conflicts resolved by day assignment below
+  const cand = pool.map((s) => ({ s, sc: scoreSpot(s, wanted) })).sort((a, b) => b.sc - a.sc).map((x) => x.s);
+  const perDay = dates.map(() => []);
+  const dayMin = dates.map(() => 0);
+  // first pass: place each candidate on the earliest day it is open, max 3/day, <= 7.5h
+  for (const spot of cand) {
+    let placed = false;
+    for (let d = 0; d < dates.length; d++) {
+      const wd = parseD(dates[d]).getUTCDay();
+      if (spot._closed.has(wd)) continue;
+      if (perDay[d].length >= 3) continue;
+      if (dayMin[d] + (spot.durationMin || 60) > 450 && perDay[d].length >= 2) continue;
+      perDay[d].push(spot); dayMin[d] += (spot.durationMin || 60); used.add(spot._key); placed = true; break;
+    }
+    if (!placed) {
+      // was it blocked only by a closed day?
+      const blocked = dates.every((dt) => spot._closed.has(parseD(dt).getUTCDay()));
+      if (blocked && scoreSpot(spot, wanted) >= 3 && notes.length < 3) {
+        notes.push(esc(spot.name) + " is closed on your travel days — left out of this plan.");
+      }
+    }
+  }
+  // route order within each day: nearest-neighbour from the first spot; note closed-day moves
+  dates.forEach((date, d) => {
+    let list = perDay[d];
+    if (list.length > 1) {
+      const ordered = [list[0]]; const rest = list.slice(1);
+      while (rest.length) {
+        let bi = 0, bd = Infinity;
+        rest.forEach((sp, i) => { const km = haversineKm(ordered[ordered.length - 1], sp); if (km < bd) { bd = km; bi = i; } });
+        ordered.push(rest.splice(bi, 1)[0]);
+      }
+      list = ordered;
+    }
+    days.push({ date, spots: list });
+  });
+  // closed-day move notes: top pick that landed on a later day because of closure
+  for (const spot of cand.slice(0, 6)) {
+    if (!used.has(spot._key)) continue;
+    const di = days.findIndex((dy) => dy.spots.includes(spot));
+    if (di > 0 && spot._closed.has(parseD(dates[0]).getUTCDay()) && notes.length < 3) {
+      notes.push(esc(spot.name) + " is closed on " + WD[parseD(dates[0]).getUTCDay()] + "s — moved to " + fmtD(dates[di]) + ".");
+    }
+  }
+  const overflow = dates.length > 0 && days.some((dy) => dy.spots.length === 0);
+  return { days, notes, overflow, poolSize: pool.length };
+}
+function mapsUrl(day) {
+  const pts = day.spots.filter((s) => s.lat != null);
+  if (!pts.length) return day.spots.length ? day.spots[0].mapsUrl : "#";
+  const q = (s) => s.lat + "," + s.lng;
+  let u = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(q(pts[pts.length - 1]));
+  if (pts.length > 1) u += "&origin=" + encodeURIComponent(q(pts[0]));
+  if (pts.length > 2) u += "&waypoints=" + encodeURIComponent(pts.slice(1, -1).map(q).join("|"));
+  return u;
+}
+
+/* ---------- wizard state ---------- */
+let W = { step: 1, pref: "", start: addDays(todayJST(), 28), days: 2, cuisines: [], plan: null, swaps: {} };
+try {
+  const saved = JSON.parse(localStorage.getItem(LS.wiz) || "null");
+  if (saved && saved.pref) W = { ...W, ...saved, step: 1, plan: null };
+  const h = location.hash.slice(1);
+  if (h) { const q = new URLSearchParams(h); if (q.get("p")) { W.pref = q.get("p"); W.start = q.get("s") || W.start; W.days = Number(q.get("d") || 2); W.cuisines = (q.get("c") || "").split(",").filter(Boolean); } }
+} catch(e) {}
+function saveW() { try { localStorage.setItem(LS.wiz, JSON.stringify({ pref: W.pref, start: W.start, days: W.days, cuisines: W.cuisines })); } catch(e) {} }
+function setStep(n) {
+  W.step = n;
+  document.querySelectorAll(".dot").forEach((el, i) => el.classList.toggle("on", i < n));
+  $("edit-dates").style.display = n === 3 ? "block" : "none";
+  window.scrollTo({ top: 0 });
+}
+function setCTA(label, fn, disabled) {
+  const c = $("cta"); c.textContent = label; c.disabled = !!disabled; c.onclick = fn;
+}
+
+/* ---------- step 1: where & when ---------- */
+function renderStep1() {
+  setStep(1);
+  const cards = PREF_ORDER.map((slug) => {
+    const meta = prefMeta[slug] || { name: slug };
+    const n = poolFor(slug).filter((s) => s._free).length || 12;
+    return '<button type="button" class="pref-card' + (W.pref === slug ? " sel" : "") + '" data-pref="' + slug + '" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url(\'' + esc(PREF_PHOTO[slug]) + '\')">' +
+      '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '</span><span class="free-tag">' + n + ' FREE</span></button>';
+  }).join("");
+  $("app").innerHTML =
+    '<h1>Where in Japan — and when?</h1>' +
+    '<p class="lede">Two taps and your dates. We build the food plan, in the right order, with every booking deadline worked out.</p>' +
+    '<div class="step-label">1 · Pick a place</div><div class="grid">' + cards + '</div>' +
+    '<div class="step-label">2 · First day there</div>' +
+    '<input type="date" id="start-date" value="' + esc(W.start) + '" min="' + todayJST() + '">' +
+    '<div class="step-label">3 · How many days?</div><div class="chips" id="day-chips">' +
+    [1,2,3,4,5].map((n) => '<button type="button" class="chip' + (W.days === n ? " sel" : "") + '" data-days="' + n + '">' + n + (n === 1 ? " day" : " days") + '</button>').join("") + '</div>' +
+    '<p class="echo" id="echo"></p>' +
+    '<button type="button" class="locked-strip" id="locked-strip">🔒 Also in the full app: <strong>' + LOCKED_NAMES.join(", ") + ' + 35 more prefectures</strong> — 100 spots each, from $12. Tap if you have a code.</button>';
+  const echo = () => {
+    const name = W.pref ? (prefMeta[W.pref] || {}).name : "";
+    $("echo").innerHTML = W.pref && W.start
+      ? "<strong>" + fmtFull(W.start) + " – " + fmtD(addDays(W.start, W.days - 1)) + "</strong> · " + W.days + (W.days === 1 ? " day" : " days") + " in " + esc(name) + "."
+      : "Pick a place to continue.";
+    setCTA("Next →", goStep2, !(W.pref && W.start));
+  };
+  document.querySelectorAll("[data-pref]").forEach((b) => b.addEventListener("click", () => {
+    if (W.pref !== b.dataset.pref) W.cuisines = [];
+    W.pref = b.dataset.pref; saveW();
+    document.querySelectorAll("[data-pref]").forEach((x) => x.classList.toggle("sel", x === b));
+    echo();
+  }));
+  $("start-date").addEventListener("change", (e) => { W.start = e.target.value; saveW(); echo(); });
+  document.querySelectorAll("[data-days]").forEach((b) => b.addEventListener("click", () => {
+    W.days = Number(b.dataset.days); saveW();
+    document.querySelectorAll("[data-days]").forEach((x) => x.classList.toggle("sel", x === b));
+    echo();
+  }));
+  $("locked-strip").addEventListener("click", () => openUnlockSheet("all"));
+  echo();
+}
+
+/* ---------- step 2: what you like ---------- */
+function cuisineCounts(slug) {
+  const pool = poolFor(slug);
+  return CUISINES.map((c) => ({ ...c, spots: pool.filter((s) => s._cuisines.includes(c.id)) }))
+    .filter((c) => c.spots.length > 0).sort((a, b) => b.spots.length - a.spots.length).slice(0, 8);
+}
+function goStep2() {
+  track("pref_select");
+  const counts = cuisineCounts(W.pref);
+  if (!W.cuisines.length) W.cuisines = counts.slice(0, 2).map((c) => c.id);
+  setStep(2);
+  const name = (prefMeta[W.pref] || {}).name || "";
+  $("app").innerHTML =
+    '<h1>What are you craving in ' + esc(name) + '?</h1>' +
+    '<p class="lede">' + fmtD(W.start) + ' – ' + fmtD(addDays(W.start, W.days - 1)) + '. Tap what sounds good — we do the picking, the ordering and the deadline math.</p>' +
+    '<div class="tiles">' + counts.map((c) => {
+      const photo = (c.spots.find((s) => s.photo) || {}).photo || PREF_PHOTO[W.pref];
+      return '<button type="button" class="tile' + (W.cuisines.includes(c.id) ? " sel" : "") + '" data-cuisine="' + c.id + '" style="background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.45)),url(\'' + esc(photo) + '\')">' +
+        '<span>' + c.emoji + ' ' + esc(c.label) + '</span><span class="cnt">' + c.spots.length + ' spots</span></button>';
+    }).join("") + '</div>' +
+    '<p class="echo">Nothing tapped? The two most popular are already picked for you.</p>';
+  document.querySelectorAll("[data-cuisine]").forEach((b) => b.addEventListener("click", () => {
+    const id = b.dataset.cuisine;
+    W.cuisines = W.cuisines.includes(id) ? W.cuisines.filter((x) => x !== id) : W.cuisines.concat(id);
+    b.classList.toggle("sel"); saveW();
+  }));
+  setCTA("Build my " + W.days + "-day plan ✨", goStep3, false);
+}
+
+/* ---------- step 3: your plan ---------- */
+function goStep3() {
+  track("result_view");
+  setStep(3);
+  W.plan = buildPlan(W);
+  renderPlan();
+}
+function deadlineRows() {
+  const rows = [];
+  W.plan.days.forEach((dy) => dy.spots.forEach((s) => {
+    const dl = deadlineFor(s, dy.date);
+    if (dl) rows.push({ spot: s, date: dy.date, dl });
+  }));
+  rows.sort((a, b) => (STATE_RANK[a.dl.state] - STATE_RANK[b.dl.state]) || (a.dl.bookBy < b.dl.bookBy ? -1 : 1));
+  return rows;
+}
+function renderPlan() {
+  const name = (prefMeta[W.pref] || {}).name || "";
+  const rows = deadlineRows();
+  let total = 0;
+  let html = '<h1>Your ' + esc(name) + ' plan</h1>' +
+    '<p class="lede">' + fmtFull(W.start) + ' – ' + fmtD(addDays(W.start, W.days - 1)) + ' · built around what you tapped. Swap anything you don\'t love.</p>';
+  if (rows.length) {
+    html += '<section class="box"><h2>⏰ Book by…</h2><p class="sub">Worked out from your dates. Red = act now.</p>' +
+      rows.map(({ spot, date, dl }) => {
+        const [label, cls] = STATE_BADGE[dl.state];
+        let action = "";
+        if ((dl.state === "late" || dl.state === "today") && dl.level === "required")
+          action = '<a class="btn call" href="' + PHONE_BOOKING_URL + '" target="_blank" rel="noopener">$19 — we call in Japanese</a>';
+        else if (dl.state === "opens")
+          action = '<button type="button" class="btn" data-remind="' + esc(spot._key) + '">Remind me</button>';
+        else if (spot.mapsUrl)
+          action = '<a class="btn" href="' + esc(spot.mapsUrl) + '" target="_blank" rel="noopener">Details</a>';
+        const note = String((spot.reservation || {}).note || "");
+        const shortNote = note.length > 120 ? (note.split(". ")[0].replace(/\.+$/, "") + ".") : note;
+        return '<div class="bk-row"><div class="top"><span class="b ' + cls + '">' + label + (dl.state === "ok" || dl.state === "urgent" ? " " + fmtD(dl.bookBy) : "") + '</span>' +
+          '<span class="nm">' + esc(spot.name) + '</span></div>' +
+          '<div class="dt">' + (dl.state === "opens" ? "Booking opens " + fmtD(dl.opens) + " · " : "") + 'Visit ' + fmtD(date) + (shortNote ? ' · ' + esc(shortNote) : "") + '</div>' +
+          (action ? '<div class="act">' + action + '</div>' : "") + '</div>';
+      }).join("") + '</section>';
+  }
+  if (W.plan.notes.length) html += '<div class="note">' + W.plan.notes.join("<br>") + '</div>';
+  W.plan.days.forEach((dy, i) => {
+    const areas = [...new Set(dy.spots.map((s) => String(s.area || "").split(",")[0]))].filter(Boolean);
+    const dayTotal = dy.spots.reduce((a, s) => a + (s.budgetJPY || 0), 0);
+    total += dayTotal;
+    html += '<section class="box"><div class="day-head"><h2>Day ' + (i + 1) + ' · ' + fmtD(dy.date) + '</h2><span class="areas">' + esc(areas.join(" → ")) + '</span>' +
+      (dy.spots.length ? '<span class="day-total">≈ ¥' + dayTotal.toLocaleString() + '</span>' : "") + '</div>';
+    if (!dy.spots.length) {
+      html += '<p class="sub">Free picks for ' + esc(name) + ' ran out — here\'s the fix:</p>' +
+        '<p>🌿 Take a slow morning: revisit a favourite from an earlier day, or wander the area around your hotel.</p>' +
+        '<p><strong>Or fill this day properly:</strong> the full ' + esc(name) + ' pack has ' + (W.plan.poolSize ? "100" : "many more") + ' spots.</p>' +
+        '<button type="button" class="btn call" data-unlock="pref">Unlock ' + esc(name) + ' — $12</button>';
+    } else {
+      html += dy.spots.map((s, j) => {
+        const dl = deadlineFor(s, dy.date);
+        return '<div class="spot"><span class="num">' + (j + 1) + '</span>' + imgTag(s) +
+          '<span class="grow"><span class="nm">' + esc(s.name) + '</span><br><span class="order">' + esc(s.order || "") + '</span><br>' +
+          '<span class="meta">' + esc(s.area || "") + ' · ≈ ¥' + (s.budgetJPY || 0).toLocaleString() + ' · ' + (s.durationMin || 60) + ' min' +
+          (dl ? ' · <strong>Book by ' + fmtD(dl.bookBy) + '</strong>' : '') + '</span></span>' +
+          '<button type="button" class="btn swap" data-swap="' + esc(s._key) + '" data-day="' + i + '">Swap</button></div>';
+      }).join("") +
+      '<p style="margin:12px 0 0"><a class="btn" href="' + esc(mapsUrl(dy)) + '" target="_blank" rel="noopener">Open route in Google Maps →</a></p>';
+    }
+    html += '</section>';
+    if (i === 0 && W.plan.days.length > 1) {
+      html += '<section class="box paywall"><h2>Want more choice in ' + esc(name) + '?</h2>' +
+        '<p class="sub">This plan uses the ' + poolFor(W.pref).filter((s) => s._free).length + ' free spots. The full pack has 100 — swap in far more, and every other prefecture unlocks the same way.</p>' +
+        '<button type="button" class="btn call" data-unlock="pref">Unlock ' + esc(name) + ' — $12</button> ' +
+        '<button type="button" class="btn" data-unlock="all">All 47 prefectures — $79</button></section>';
+    }
+  });
+  html += '<section class="box"><h2>Total food budget</h2><p class="sub" style="margin:0">≈ <strong>¥' + total.toLocaleString() + ' per person</strong> for the spots above (food & entry only).</p></section>';
+  html += '<details class="fold"><summary>🧳 Japan prep checklist</summary><p class="sub">The boring-but-important list, kept out of your way.</p><ul class="check">' +
+    ["Book the red/amber spots above first — the rest can wait","Reserve trains between cities once dates are fixed","Carry some cash: small restaurants are often cash-only","Get an eSIM or pocket Wi-Fi before you land","Download offline maps for each city","Screenshot your hotel address in Japanese for taxi drivers"].map((t) => "<li>" + t + "</li>").join("") + '</ul></details>';
+  html += '<div class="pagefoot">Photos show each spot\'s real food or place where available (sources kept with the data). Prices are planning estimates — always confirm with the venue.<br>' +
+    'Unlocked so far: ' + (unlockedUnits.size ? esc([...unlockedUnits.values()].join(", ")) : "free tier only") + ' · <a href="' + GUMROAD_PACK_URL + '" target="_blank" rel="noopener">Prefecture Packs on Gumroad</a> · <a href="' + PHONE_BOOKING_URL + '" target="_blank" rel="noopener">Phone booking in Japanese — $19</a></div>';
+  $("app").innerHTML = html;
+  document.querySelectorAll("[data-swap]").forEach((b) => b.addEventListener("click", () => openSwap(Number(b.dataset.day), b.dataset.swap)));
+  document.querySelectorAll("[data-unlock]").forEach((b) => b.addEventListener("click", () => openUnlockSheet(b.dataset.unlock)));
+  document.querySelectorAll("[data-remind]").forEach((b) => b.addEventListener("click", () => {
+    const row = deadlineRows().find((r) => r.spot._key === b.dataset.remind);
+    if (row) { icsFor(row.spot, row.dl); toast("Reminder saved for " + fmtD(row.dl.bookBy)); }
+  }));
+  setCTA("Share this plan 🔗", sharePlan, false);
+}
+async function sharePlan() {
+  const url = location.origin + location.pathname + "#p=" + encodeURIComponent(W.pref) + "&s=" + W.start + "&d=" + W.days + "&c=" + W.cuisines.join(",");
+  try { await navigator.clipboard.writeText(url); toast("Plan link copied — send it to your travel buddy"); }
+  catch(e) { prompt("Copy your plan link:", url); }
+  track("share_click");
+}
+
+/* ---------- swap sheet ---------- */
+function openSheet(html) { $("sheet").innerHTML = html; $("sheet-wrap").classList.add("open"); $("sheet-wrap").setAttribute("aria-hidden", "false"); }
+function closeSheet() { $("sheet-wrap").classList.remove("open"); $("sheet-wrap").setAttribute("aria-hidden", "true"); }
+$("sheet-bg").addEventListener("click", closeSheet);
+function openSwap(dayIdx, key) {
+  const day = W.plan.days[dayIdx];
+  const cur = day.spots.find((s) => s._key === key);
+  if (!cur) return;
+  const inPlan = new Set(W.plan.days.flatMap((d) => d.spots.map((s) => s._key)));
+  const alts = poolFor(W.pref).filter((s) => !inPlan.has(s._key))
+    .sort((a, b) => (scoreSpot(b, new Set(W.cuisines)) - scoreSpot(a, new Set(W.cuisines))));
+  let html = '<h2>Swap ' + esc(cur.name) + '?</h2><p class="sub">' + fmtD(day.date) + ' · same day, no deadline surprises — we re-check closed days.</p>';
+  const ok = alts.filter((s) => !s._closed.has(parseD(day.date).getUTCDay())).slice(0, 5);
+  if (ok.length) {
+    html += ok.map((s) => '<button type="button" class="alt" data-alt="' + esc(s._key) + '">' + imgTag(s) +
+      '<span><span class="nm">' + esc(s.name) + '</span><br><span class="meta">' + esc(s.order || "") + ' · ≈ ¥' + (s.budgetJPY || 0).toLocaleString() + '</span></span></button>').join("");
+  } else {
+    html += '<p>No free alternatives left for this day.</p>';
+  }
+  const lockedCount = 100 - poolFor(W.pref).length;
+  if (lockedCount > 0) {
+    html += '<section class="box paywall"><h2>' + lockedCount + ' more spots in ' + esc((prefMeta[W.pref] || {}).name || "") + '</h2>' +
+      '<p class="sub">The full pack opens all of them for swapping — and for longer trips.</p>' +
+      '<button type="button" class="btn call" id="sheet-unlock">Unlock — $12</button></section>';
+  }
+  openSheet(html);
+  document.querySelectorAll("[data-alt]").forEach((b) => b.addEventListener("click", () => {
+    const alt = poolFor(W.pref).find((s) => s._key === b.dataset.alt);
+    const i = day.spots.indexOf(cur);
+    if (alt && i >= 0) { day.spots[i] = alt; closeSheet(); renderPlan(); toast("Swapped in " + alt.name); }
+  }));
+  const su = $("sheet-unlock"); if (su) su.addEventListener("click", () => openUnlockSheet("pref"));
+}
+
+/* ---------- unlock sheet ---------- */
+function openUnlockSheet(scope) {
+  track("locked_pref_click");
+  const name = (prefMeta[W.pref] || {}).name || "this prefecture";
+  openSheet(
+    '<h2>Unlock more of Japan</h2>' +
+    '<p class="sub">' + (scope === "pref" ? 'The full ' + esc(name) + ' pack: 100 spots, $12.' : 'One prefecture $12 · regional bundles $29–39 · all 47 prefectures $79.') + ' Buy on Gumroad and your code arrives on the receipt — enter it here and the spots open instantly.</p>' +
+    '<p><a class="btn call" href="' + GUMROAD_PACK_URL + '" target="_blank" rel="noopener">Get a pack on Gumroad →</a></p>' +
+    (unlockedUnits.size ? '<p class="sub">✓ Unlocked so far: ' + esc([...unlockedUnits.values()].join(", ")) + '</p>' : "") +
+    '<div class="unlock-row"><input type="text" id="unlock-code" placeholder="Enter unlock code" autocomplete="off" aria-label="Unlock code">' +
+    '<button class="btn call" type="button" id="unlock-btn">Unlock</button></div>' +
+    '<div class="msg" id="unlock-msg" role="status"></div>' +
+    '<p class="sub">Codes stay saved on this device only.</p>');
+  const go = async () => {
+    const msg = $("unlock-msg"), btn = $("unlock-btn");
+    btn.disabled = true; msg.className = "msg"; msg.textContent = "Checking your code…";
+    try {
+      const unit = await unlockWithCode($("unlock-code").value);
+      track("code_unlock");
+      msg.className = "msg ok"; msg.textContent = "Unlocked: " + unit.label + " 🎉 Rebuilding your plan…";
+      setTimeout(() => { closeSheet(); if (W.step === 3) goStep3(); else if (W.step === 2) goStep2(); else renderStep1(); }, 700);
+    } catch(e) {
+      msg.className = "msg err"; msg.textContent = "That code doesn't match. Check the code in your Gumroad receipt / library and try again.";
+    } finally { btn.disabled = false; }
+  };
+  $("unlock-btn").addEventListener("click", go);
+  $("unlock-code").addEventListener("keydown", (e) => { if (e.key === "Enter") go(); });
+}
+
+/* ---------- boot ---------- */
+$("edit-dates").addEventListener("click", () => renderStep1());
+(async function boot() {
+  setCTA("Loading spots…", null, true);
+  try { await loadFree(); } catch(e) {}
+  try { await restoreUnlocks(); } catch(e) {}
+  track("app_open");
+  if (location.hash.includes("p=") && W.pref && poolFor(W.pref).length) goStep3(); // shared plan link lands on the plan
+  else renderStep1();
+})();
+</script>
 </body>
 </html>

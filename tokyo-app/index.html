@@ -225,6 +225,11 @@ details.fold .sub{color:var(--mut);font-size:14px}
    Codes are delivered automatically via Gumroad after purchase.
    ============================================================ */
 const FREE_LIMIT = 12;
+/* Exception (2026-12-18, for the Gumroad test purchase): Okayama ships
+   ALL 100 spots free. Every other prefecture stays at FREE_LIMIT. */
+const FREE_FULL_PREFECTURES = new Set(["okayama"]);
+function freeLimitFor(slug) { return FREE_FULL_PREFECTURES.has(slug) ? 100 : FREE_LIMIT; }
+function prefFullyFree(slug) { return FREE_FULL_PREFECTURES.has(slug); }
 const MAX_DAYS = 30;
 const FREE_PREFECTURES = new Set(["hokkaido","aomori","iwate","miyagi","akita","yamagata","fukushima","ibaraki","tochigi","gunma","saitama","chiba","tokyo","kanagawa","niigata","toyama","ishikawa","fukui","yamanashi","nagano","gifu","shizuoka","aichi","mie","shiga","kyoto","osaka","hyogo","nara","wakayama","tottori","shimane","okayama","hiroshima","yamaguchi","tokushima","kagawa","ehime","kochi","fukuoka","saga","nagasaki","kumamoto","oita","miyazaki","kagoshima","okinawa"]);
 const GUMROAD_PACK_URL = "https://seisaku3.gumroad.com/l/tokyo-bundle";
@@ -254,7 +259,8 @@ const PREF_ORDER = ["tokyo", "kyoto", "hokkaido", "okinawa"];
 /* All 47 prefectures (JIS order): slug, name, nameJa, region.
    Every prefecture ships 12 free spots as plain data (at least 3 of
    them sightseeing spots); the full pack (100 spots each, $12) is
-   delivered as encrypted files after purchase. */
+   delivered as encrypted files after purchase.
+   Exception: Okayama ships all 100 spots free (FREE_FULL_PREFECTURES). */
 const ALL_PREFS = [
   ["hokkaido","Hokkaido","北海道","Hokkaido"],["aomori","Aomori","青森県","Tohoku"],["iwate","Iwate","岩手県","Tohoku"],
   ["miyagi","Miyagi","宮城県","Tohoku"],["akita","Akita","秋田県","Tohoku"],["yamagata","Yamagata","山形県","Tohoku"],
@@ -276,7 +282,7 @@ const ALL_PREFS = [
 const PREF_GRADIENTS = ["linear-gradient(135deg,#4a6fa5,#2c4a73)","linear-gradient(135deg,#7a5c9e,#4e3a6b)","linear-gradient(135deg,#3f7d6b,#26503f)","linear-gradient(135deg,#a55a4a,#73392c)","linear-gradient(135deg,#5c7a4a,#3a5526)","linear-gradient(135deg,#4a7d8c,#2c5563)","linear-gradient(135deg,#8c6d3f,#63502c)","linear-gradient(135deg,#6b5b7a,#463a52)"];
 function prefGradient(slug) { let h = 0; for (const c of slug) h = (h * 31 + c.charCodeAt(0)) >>> 0; return PREF_GRADIENTS[h % PREF_GRADIENTS.length]; }
 function prefLoaded(slug) { return poolFor(slug).length > 0; }
-function prefPackUnlocked(slug) { return poolFor(slug).length > FREE_LIMIT; }
+function prefPackUnlocked(slug) { return !prefFullyFree(slug) && poolFor(slug).length > FREE_LIMIT; }
 const PREF_PHOTO = {
   tokyo:"https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=800",
   kyoto:"https://images.pexels.com/photos/402028/pexels-photo-402028.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -414,7 +420,7 @@ function normalizePack(data, imported) {
     s._key = slug + ":" + String(s.id);
     s._pref = slug; s._prefName = name;
     s._rank = i;
-    s._free = FREE_PREFECTURES.has(slug) && i < FREE_LIMIT && !imported;
+    s._free = FREE_PREFECTURES.has(slug) && i < freeLimitFor(slug) && !imported;
     s._cuisines = spotCuisines(s);
     s._closed = closedWeekdays(s);
     return s;
@@ -961,7 +967,7 @@ function renderSpotList() {
   const dayTabs = W.days > 1 ?
     '<div class="list-tabs" role="tablist">' + (W.dayPrefs || []).map((ds, i) =>
       '<button type="button" class="chip' + (i === listDay ? " sel" : "") + '" data-listday="' + i + '">Day ' + (i + 1) + ' · ' + esc((prefMeta[ds] || {}).name || ds) + '</button>').join("") + '</div>' : "";
-  const upsell = (FREE_PREFECTURES.has(slug) && !prefPackUnlocked(slug)) ?
+  const upsell = (FREE_PREFECTURES.has(slug) && !prefPackUnlocked(slug) && !prefFullyFree(slug)) ?
     '<div class="pack-upsell"><h3>⛩ ' + esc(name) + ' has 100 spots in the full pack</h3>' +
     '<p>You are browsing the ' + poolAll.length + ' free ' + esc(name) + ' spots. Unlock the ' + esc(name) + ' pack ($12) and all 100 spots open here — more to pick, change and add.</p>' +
     '<button type="button" class="btn call" data-list-unlock="' + slug + '">Unlock ' + esc(name) + ' — 100 spots · $12</button></div>' : "";
@@ -1027,6 +1033,11 @@ function cityCard(slug) {
     const photo = prefPhotoFor(slug);
     const bg = "background-image:linear-gradient(rgba(0,0,0,.10),rgba(0,0,0,.45))," + prefGradient(slug);
     var bgAttr = photo ? ' data-bg="' + esc(photo) + '"' : "";
+    if (prefFullyFree(slug)) {
+      return '<div class="pref-card' + (sel ? " sel" : "") + '" data-pref="' + slug + '"' + bgAttr + ' role="button" tabindex="0" style="' + bg + '">' +
+        '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + poolFor(slug).length + ' spots — all free</small></span>' +
+        '<span class="free-tag">' + poolFor(slug).length + ' FREE</span>' + selTag + '</div>';
+    }
     if (prefPackUnlocked(slug)) {
       return '<div class="pref-card' + (sel ? " sel" : "") + '" data-pref="' + slug + '"' + bgAttr + ' role="button" tabindex="0" style="' + bg + '">' +
         '<span><small>' + esc(meta.nameJa || "") + '</small>' + esc(meta.name) + '<small class="sub2">' + poolFor(slug).length + ' spots — full pack open</small></span>' +
@@ -1048,7 +1059,9 @@ function prefRowHtml(slug) {
   const added = (W.cities || []).includes(slug);
   let sub, state, attr;
   if (prefLoaded(slug)) {
-    if (FREE_PREFECTURES.has(slug) && !prefPackUnlocked(slug)) {
+    if (prefFullyFree(slug)) {
+      sub = poolFor(slug).length + " spots — all free ✓";
+    } else if (FREE_PREFECTURES.has(slug) && !prefPackUnlocked(slug)) {
       const n = poolFor(slug).filter((s) => s._free).length || FREE_LIMIT;
       sub = n + " spots free · full pack of 100 — $12";
     } else {
@@ -1135,7 +1148,7 @@ function renderStep1() {
     '<div class="step-label">4 · Which cities? — tap all you want to visit</div>' +
     '<button type="button" class="pickerbtn" id="open-pref-picker">🗾 Pick prefectures from the full list — all 47, with search</button>' +
     '<div class="pref-scroll">' + orderedSlugs.map(cityCard).join("") + '</div>' +
-    '<p class="pref-hint">Swipe → all 47 prefectures. Tap a city to add it, tap again to remove it — pick as many as you like. <strong>Every prefecture is free to start</strong>: ' + FREE_LIMIT + ' spots each (at least 3 of them sightseeing spots, not food). The full pack of <strong>100 spots</strong> ($12 per prefecture) unlocks the rest — tap “Unlock all 100 places” on a card.</p>' +
+    '<p class="pref-hint">Swipe → all 47 prefectures. Tap a city to add it, tap again to remove it — pick as many as you like. <strong>Every prefecture is free to start</strong>: ' + FREE_LIMIT + ' spots each (at least 3 of them sightseeing spots, not food). The full pack of <strong>100 spots</strong> ($12 per prefecture) unlocks the rest — tap “Unlock all 100 places” on a card. <strong>Okayama is fully free: all 100 spots.</strong></p>' +
     '<button type="button" class="autobtn" id="rec-cities">✨ Recommend cities for me</button>' +
     '<p class="pref-hint">Not sure where to go? For a ' + W.days + '-day trip we recommend the classic route — the must-see cities first, in an order that makes sense on the map.</p>' +
     '<p class="echo" id="echo"></p>' +
@@ -1409,7 +1422,7 @@ function renderPlan() {
     }
     html += '<button type="button" class="addbtn" data-add="' + i + '">＋ Add a spot to Day ' + (i + 1) + '</button>';
     html += '</section>';
-    if (i === 0 && W.plan.days.length > 1) {
+    if (i === 0 && W.plan.days.length > 1 && !prefFullyFree(W.pref)) {
       html += '<section class="box paywall"><h2>Want more choice in ' + esc(name) + '?</h2>' +
         '<p class="sub">This plan uses the ' + poolFor(W.pref).filter((s) => s._free).length + ' free spots. The full pack has 100 — far more to change into. Packs for Tokyo, Kyoto, Osaka, Fukuoka, regional bundles and all 47 prefectures are all in the pack list.</p>' +
         '<button type="button" class="btn call" data-unlock="pref">Unlock ' + esc(name) + ' — $12</button> ' +
@@ -1772,7 +1785,7 @@ function openUnlockSheet(scope, slugOpt) {
   const name = (prefMeta[curSlug] || {}).name || "this prefecture";
   openSheet(
     '<h2>Unlock more of Japan</h2>' +
-    '<p class="sub">' + (scope === "pref" ? 'You already have 12 free ' + esc(name) + ' spots. The full ' + esc(name) + ' pack opens all 100 spots — $12.' : 'Every prefecture starts free with 12 spots. One prefecture pack $12 · regional bundles $29–39 · all 47 prefectures $79.') + ' Pick a pack below — your unlock code arrives with the Gumroad download.</p>' +
+    '<p class="sub">' + (scope === "pref" ? 'You already have ' + (poolFor(curSlug).filter((s) => s._free).length || 12) + ' free ' + esc(name) + ' spots. The full ' + esc(name) + ' pack opens all 100 spots — $12.' : 'Every prefecture starts free with 12 spots. One prefecture pack $12 · regional bundles $29–39 · all 47 prefectures $79.') + ' Pick a pack below — your unlock code arrives with the Gumroad download.</p>' +
     packLinksHtml(curSlug) +
     (unlockedUnits.size ? '<p class="sub">✓ Unlocked so far: ' + esc([...unlockedUnits.values()].join(", ")) + '</p>' : "") +
     '<div class="unlock-row"><input type="text" id="unlock-code" placeholder="Enter unlock code" autocomplete="off" aria-label="Unlock code">' +

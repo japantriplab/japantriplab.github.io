@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Kumamoto",
+ "prefectureJa": "熊本県",
+ "slug": "kumamoto",
+ "courses": [],
+ "spots": [
+  {
+   "id": "kokutei",
+   "name": "Kokutei Honten",
+   "ja": "黒亭 本店",
+   "cat": "restaurant",
+   "area": "Nishi-ku, Kumamoto City",
+   "station": "JR Kumamoto Station (walk)",
+   "order": "Kumamoto ramen with burnt garlic oil and egg",
+   "why": "The defining bowl of Kumamoto ramen.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥800-1,400 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "ramen",
+    "kumamoto-city",
+    "kyushu"
+   ],
+   "lat": 32.789,
+   "lng": 130.688,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kokutei%20Honten%20%E9%BB%92%E4%BA%AD%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "komurasaki-kumamoto",
+   "name": "Komurasaki Kamitori",
+   "ja": "こむらさき 上通中央店",
+   "cat": "restaurant",
+   "area": "Kamitori, Kumamoto City",
+   "station": "Torichosuji tram stop",
+   "order": "Mild roasted-garlic ramen",
+   "why": "A pioneer of garlic in Kumamoto ramen.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥700-1,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "ramen",
+    "kumamoto-city",
+    "kyushu"
+   ],
+   "lat": 32.804,
+   "lng": 130.711,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Komurasaki%20Kamitori%20%E3%81%93%E3%82%80%E3%82%89%E3%81%95%E3%81%8D%20%E4%B8%8A%E9%80%9A%E4%B8%AD%E5%A4%AE%E5%BA%97"
+  },
+  {
+   "id": "keika-ramen",
+   "name": "Keika Ramen Honten",
+   "ja": "桂花ラーメン 本店",
+   "cat": "restaurant",
+   "area": "Central Kumamoto City",
+   "station": "Torichosuji tram stop",
+   "order": "Ta-rou men with pork and cabbage",
+   "why": "The Kumamoto ramen that spread nationwide.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥800-1,400 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "ramen",
+    "central-kumamoto-city",
+    "kyushu"
+   ],
+   "lat": 32.803,
+   "lng": 130.708,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Keika%20Ramen%20Honten%20%E6%A1%82%E8%8A%B1%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "bunryu",
+   "name": "Hinodekuni Bunryu",
+   "ja": "火の国 文龍",
+   "cat": "restaurant",
+   "area": "Higashi-ku, Kumamoto City",
+   "station": "Bus/taxi from JR Kumamoto Station",
+   "order": "Rich tonkotsu ramen",
+   "why": "Kumamoto's famously intense, queue-forming ramen.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥800-1,400 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "ramen",
+    "kumamoto-city",
+    "kyushu"
+   ],
+   "lat": 32.82,
+   "lng": 130.75,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinodekuni%20Bunryu%20%E7%81%AB%E3%81%AE%E5%9B%BD%20%E6%96%87%E9%BE%8D"
+  },
+  {
+   "id": "ajisen-kumamoto",
+   "name": "Ajisen Ramen",
+   "ja": "味千ラーメン",
+   "cat": "restaurant",
+   "area": "Central Kumamoto City",
+   "station": "Torichosuji tram stop",
+   "order": "Kumamoto ramen with garlic chips",
+   "why": "The Kumamoto-born chain now across Asia.",
+   "budgetJPY": 900,
+   "budgetLabel": "About ¥600-1,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "ramen",
+    "central-kumamoto-city",
+    "kyushu"
+   ],
+   "lat": 32.801,
+   "lng": 130.71,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ajisen%20Ramen%20%E5%91%B3%E5%8D%83%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
+  },
+  {
+   "id": "senryu-tamana",
+   "name": "Tamana Ramen Senryu",
+   "ja": "玉名ラーメン 千龍",
+   "cat": "restaurant",
+   "area": "Tamana",
+   "station": "JR Tamana Station (walk)",
+   "order": "Tamana ramen with garlic chips",
+   "why": "The queue-forming king of Tamana ramen.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥700-1,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "ramen",
+    "tamana",
+    "kyushu"
+   ],
+   "lat": 32.931,
+   "lng": 130.566,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tamana%20Ramen%20Senryu%20%E7%8E%89%E5%90%8D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E5%8D%83%E9%BE%8D"
+  },
+  {
+   "id": "suganoya",
+   "name": "Suganoya Ginza-dori",
+   "ja": "菅乃屋 銀座通り店",
+   "cat": "restaurant",
+   "area": "Ginza-dori, Kumamoto City",
+   "station": "Hanabatacho tram stop",
+   "order": "Basashi horse sashimi course",
+   "why": "An Edo-era house for Kumamoto's horse meat.",
+   "budgetJPY": 8000,
+   "budgetLabel": "About ¥6,000-10,400 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Reservation recommended; check official site for booking window and hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "basashi",
+    "kumamoto-city",
+    "kyushu"
+   ],
+   "lat": 32.801,
+   "lng": 130.707,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Suganoya%20Ginza-dori%20%E8%8F%85%E4%B9%83%E5%B1%8B%20%E9%8A%80%E5%BA%A7%E9%80%9A%E3%82%8A%E5%BA%97"
+  },
+  {
+   "id": "uma-sakura",
+   "name": "Uma Sakura",
+   "ja": "馬桜",
+   "cat": "restaurant",
+   "area": "Shimotori, Kumamoto City",
+   "station": "Hanabatacho tram stop",
+   "order": "Basashi, horse yakiniku and shabu-shabu",
+   "why": "Many cuts of horse in a stylish dining room.",
+   "budgetJPY": 6000,
+   "budgetLabel": "About ¥4,500-7,800 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Reservation recommended; check official site for booking window and hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "basashi",
+    "kumamoto-city",
+    "kyushu"
+   ],
+   "lat": 32.8,
+   "lng": 130.708,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uma%20Sakura%20%E9%A6%AC%E6%A1%9C"
+  },
+  {
+   "id": "kenzo-basashi",
+   "name": "Kenzo",
+   "ja": "馬肉郷土料理 けんぞう",
+   "cat": "restaurant",
+   "area": "Central Kumamoto City",
+   "station": "Hanabatacho tram stop",
+   "order": "Premium basashi in a quiet adult dining room",
+   "why": "A hideaway for top-grade horse meat.",
+   "budgetJPY": 9000,
+   "budgetLabel": "About ¥6,700-11,700 per person",
+   "reservation": {
+    "level": "essential",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Reservation essential in practice; book via official channels and check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "basashi",
+    "central-kumamoto-city",
+    "kyushu"
+   ],
+   "lat": 32.801,
+   "lng": 130.706,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kenzo%20%E9%A6%AC%E8%82%89%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86%20%E3%81%91%E3%82%93%E3%81%9E%E3%81%86"
+  },
+  {
+   "id": "mutsugoro",
+   "name": "Mutsugoro",
+   "ja": "むつ五郎",
+   "cat": "restaurant",
+   "area": "Central Kumamoto City",
+   "station": "Hanabatacho tram stop",
+   "order": "Basashi and local izakaya dishes",
+   "why": "A beloved Kumamoto izakaya for horse sashimi.",
+   "budgetJPY": 5000,
+   "budgetLabel": "About ¥3,700-6,500 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Reservation recommended; check official site for booking window and hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "basashi",
+    "central-kumamoto-city",
+    "kyushu"
+   ],
+   "lat": 32.8,
+   "lng": 130.709,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mutsugoro%20%E3%82%80%E3%81%A4%E4%BA%94%E9%83%8E"
+  },
+  {
+   "id": "korantei",
+   "name": "Korantei Shimotori Honten",
+   "ja": "紅蘭亭 下通本店",
+   "cat": "restaurant",
+   "area": "Shimotori, Kumamoto City",
+   "station": "Torichosuji tram stop",
+   "order": "Taipien glass-noodle soup",
+   "why": "The 1934 home of Kumamoto's taipien.",
+   "budgetJPY": 1300,
+   "budgetLabel": "About ¥900-1,600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "taipien",
+    "kumamoto-city",
+    "kyushu"
+   ],
+   "lat": 32.801,
+   "lng": 130.709,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Korantei%20Shimotori%20Honten%20%E7%B4%85%E8%98%AD%E4%BA%AD%20%E4%B8%8B%E9%80%9A%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "katsuretsutei",
+   "name": "Katsuretsutei Shinshigai",
+   "ja": "勝烈亭 新市街本店",
+   "cat": "restaurant",
+   "area": "Shinshigai, Kumamoto City",
+   "station": "Karashimacho tram stop",
+   "order": "Rokuhaku kurobuta tonkatsu",
+   "why": "Kumamoto's celebrated tonkatsu, no reservations.",
+   "budgetJPY": 2500,
+   "budgetLabel": "About ¥1,800-3,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "tonkatsu",
+    "kumamoto-city",
+    "kyushu"
+   ],
+   "lat": 32.8,
+   "lng": 130.705,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Katsuretsutei%20Shinshigai%20%E5%8B%9D%E7%83%88%E4%BA%AD%20%E6%96%B0%E5%B8%82%E8%A1%97%E6%9C%AC%E5%BA%97"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

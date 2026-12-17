@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Hokkaido",
+ "prefectureJa": "北海道",
+ "slug": "hokkaido",
+ "courses": [],
+ "spots": [
+  {
+   "id": "ganso-ramen-yokocho",
+   "name": "Ganso Ramen Yokocho",
+   "ja": "元祖さっぽろラーメン横丁",
+   "cat": "restaurant",
+   "area": "Susukino, Sapporo",
+   "station": "Susukino Station",
+   "order": "Miso ramen with butter and corn at one of the tiny counters",
+   "why": "The narrow alley where Sapporo miso ramen became famous; pick a counter and compare styles.",
+   "budgetJPY": 1300,
+   "budgetLabel": "About ¥1,100-1,600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "ramen",
+    "miso",
+    "susukino",
+    "late-night"
+   ],
+   "lat": 43.0556,
+   "lng": 141.3536,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ganso%20Ramen%20Yokocho%20%E5%85%83%E7%A5%96%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%A8%AA%E4%B8%81"
+  },
+  {
+   "id": "soup-curry-garaku",
+   "name": "Soup Curry GARAKU",
+   "ja": "スープカリー GARAKU",
+   "cat": "restaurant",
+   "area": "Central Sapporo",
+   "station": "Odori Station",
+   "order": "Chicken leg soup curry, choose your spice level and rice size",
+   "why": "Sapporo's signature soup curry: a spiced broth with big vegetables and fall-apart chicken.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,500-2,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Expect a queue at lunch; take a number and return when called."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "soup-curry",
+    "spicy",
+    "lunch",
+    "queue"
+   ],
+   "lat": 43.0585,
+   "lng": 141.3505,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soup%20Curry%20GARAKU%20%E3%82%B9%E3%83%BC%E3%83%97%E3%82%AB%E3%83%AA%E3%83%BC%20GARAKU"
+  },
+  {
+   "id": "jingisukan-daruma",
+   "name": "Jingisukan Daruma Honten",
+   "ja": "成吉思汗 だるま 本店",
+   "cat": "restaurant",
+   "area": "Susukino, Sapporo",
+   "station": "Susukino Station",
+   "order": "Jingisukan (grilled mutton/lamb) with vegetables on the dome-shaped grill",
+   "why": "Hokkaido's beloved lamb barbecue, cooked by you over charcoal in a smoky counter shop.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥3,000-4,500 per person with a drink",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservations in principle; queue early in the evening."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 75,
+   "tags": [
+    "lamb",
+    "bbq",
+    "susukino",
+    "dinner"
+   ],
+   "lat": 43.055,
+   "lng": 141.355,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jingisukan%20Daruma%20Honten%20%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%20%E3%81%A0%E3%82%8B%E3%81%BE%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "sapporo-beer-garden",
+   "name": "Sapporo Beer Garden",
+   "ja": "サッポロビール園",
+   "cat": "restaurant",
+   "area": "Higashi-ku, Sapporo",
+   "station": "Bus from Sapporo Station",
+   "order": "All-you-can-eat jingisukan with freshly poured Sapporo beer in the brick hall",
+   "why": "Dine inside the historic red-brick brewery complex; the hall itself is the attraction.",
+   "budgetJPY": 5500,
+   "budgetLabel": "About ¥4,500-6,500 per person depending on plan",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Book the hall and plan online, especially on weekends."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "beer",
+    "lamb",
+    "group",
+    "historic"
+   ],
+   "lat": 43.0716,
+   "lng": 141.3686,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sapporo%20Beer%20Garden%20%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%9C%92"
+  },
+  {
+   "id": "nijo-market",
+   "name": "Nijo Market",
+   "ja": "二条市場",
+   "cat": "sight",
+   "area": "Central Sapporo",
+   "station": "Odori Station",
+   "order": "Kaisendon (seafood rice bowl) with uni, ikura and crab at a market eatery",
+   "why": "Sapporo's downtown seafood market since the Meiji era, ideal for a lavish breakfast bowl.",
+   "budgetJPY": 3500,
+   "budgetLabel": "Free to browse; bowls about ¥2,500-5,000",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Many shops close in the afternoon; check official site",
+   "durationMin": 60,
+   "tags": [
+    "seafood",
+    "market",
+    "breakfast",
+    "kaisendon"
+   ],
+   "lat": 43.0598,
+   "lng": 141.3565,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nijo%20Market%20%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4"
+  },
+  {
+   "id": "hanamaru-sapporo",
+   "name": "Nemuro Hanamaru Sapporo Stellar Place",
+   "ja": "回転寿司 根室花まる JRタワーステラプレイス店",
+   "cat": "restaurant",
+   "area": "Sapporo Station",
+   "station": "Sapporo Station",
+   "order": "Hokkaido seasonal nigiri: sanma, scallop, crab and salmon roe",
+   "why": "Top-tier conveyor-belt sushi from Nemuro, using Hokkaido fish at friendly prices.",
+   "budgetJPY": 3000,
+   "budgetLabel": "About ¥2,500-4,000 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Take a queue ticket first; waits of an hour are common at peak times."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sushi",
+    "conveyor",
+    "station",
+    "queue"
+   ],
+   "lat": 43.0686,
+   "lng": 141.3508,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nemuro%20Hanamaru%20Sapporo%20Stellar%20Place%20%E5%9B%9E%E8%BB%A2%E5%AF%BF%E5%8F%B8%20%E6%A0%B9%E5%AE%A4%E8%8A%B1%E3%81%BE%E3%82%8B%20JR%E3%82%BF%E3%83%AF%E3%83%BC%E3%82%B9%E3%83%86%E3%83%A9%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9%E5%BA%97"
+  },
+  {
+   "id": "sumire-sapporo",
+   "name": "Sumire Sapporo (Nakajima Park)",
+   "ja": "すみれ 札幌店",
+   "cat": "restaurant",
+   "area": "Nakajima Park, Sapporo",
+   "station": "Horohira-bashi Station",
+   "order": "Miso ramen with the signature lard-sealed, piping-hot broth",
+   "why": "One of the definitive bowls of Sapporo miso ramen, rich and intensely savoury.",
+   "budgetJPY": 1400,
+   "budgetLabel": "About ¥1,200-1,600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "ramen",
+    "miso",
+    "classic",
+    "queue"
+   ],
+   "lat": 43.0479,
+   "lng": 141.3543,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sumire%20Sapporo%20%28Nakajima%20Park%29%20%E3%81%99%E3%81%BF%E3%82%8C%20%E6%9C%AD%E5%B9%8C%E5%BA%97"
+  },
+  {
+   "id": "odori-park",
+   "name": "Odori Park",
+   "ja": "大通公園",
+   "cat": "sight",
+   "area": "Central Sapporo",
+   "station": "Odori Station",
+   "order": "Stroll the 1.5 km park strip; corn on the cob from a cart in summer",
+   "why": "The green spine of Sapporo, hosting the Snow Festival in February and beer gardens in summer.",
+   "budgetJPY": 500,
+   "budgetLabel": "Free; about ¥500 for snacks",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Open daily; event dates vary, check official site",
+   "durationMin": 60,
+   "tags": [
+    "park",
+    "central",
+    "snow-festival",
+    "free"
+   ],
+   "lat": 43.0609,
+   "lng": 141.3544,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Odori%20Park%20%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92"
+  },
+  {
+   "id": "sapporo-tv-tower",
+   "name": "Sapporo TV Tower",
+   "ja": "さっぽろテレビ塔",
+   "cat": "sight",
+   "area": "Odori, Sapporo",
+   "station": "Odori Station",
+   "order": "Observation deck view straight down Odori Park toward Mt Moiwa",
+   "why": "The classic postcard view of Sapporo, especially at dusk and during the Snow Festival.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥1,000 (adult); check official site",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; check official site, and book ahead on weekends if offered."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "view",
+    "tower",
+    "odori",
+    "sunset"
+   ],
+   "lat": 43.0612,
+   "lng": 141.3564,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sapporo%20TV%20Tower%20%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%86%E3%83%AC%E3%83%93%E5%A1%94"
+  },
+  {
+   "id": "akarenga-government-office",
+   "name": "Former Hokkaido Government Office (Akarenga)",
+   "ja": "北海道庁旧本庁舎（赤れんが庁舎）",
+   "cat": "sight",
+   "area": "Central Sapporo",
+   "station": "Sapporo Station",
+   "order": "The red-brick facade, pond garden and exhibits on Hokkaido history",
+   "why": "A Meiji-era American-style brick landmark surrounded by gardens in the city centre.",
+   "budgetJPY": 600,
+   "budgetLabel": "Garden free; interior about ¥600, check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "historic",
+    "architecture",
+    "garden",
+    "central"
+   ],
+   "lat": 43.0639,
+   "lng": 141.348,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Former%20Hokkaido%20Government%20Office%20%28Akarenga%29%20%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%81%E6%97%A7%E6%9C%AC%E5%BA%81%E8%88%8E%EF%BC%88%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8C%E5%BA%81%E8%88%8E%EF%BC%89"
+  },
+  {
+   "id": "moerenuma-park",
+   "name": "Moerenuma Park",
+   "ja": "モエレ沼公園",
+   "cat": "sight",
+   "area": "Higashi-ku, Sapporo",
+   "station": "Bus from Kanjo-dori-higashi Station",
+   "order": "Isamu Noguchi's Glass Pyramid, Mt Moere and the Sea Fountain",
+   "why": "A vast sculptural park designed by Isamu Noguchi; rent a bike to cover it.",
+   "budgetJPY": 500,
+   "budgetLabel": "Free; bike rental and pyramid entry extra, check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 150,
+   "tags": [
+    "park",
+    "art",
+    "noguchi",
+    "cycling"
+   ],
+   "lat": 43.1236,
+   "lng": 141.4272,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moerenuma%20Park%20%E3%83%A2%E3%82%A8%E3%83%AC%E6%B2%BC%E5%85%AC%E5%9C%92"
+  },
+  {
+   "id": "mt-moiwa-ropeway",
+   "name": "Mt Moiwa Ropeway",
+   "ja": "もいわ山ロープウェイ",
+   "cat": "sight",
+   "area": "Minami-ku, Sapporo",
+   "station": "Ropeway Iriguchi tram stop",
+   "order": "Summit observatory for the night view over Sapporo's grid of lights",
+   "why": "One of Japan's celebrated night views, reached by ropeway plus mini cable car.",
+   "budgetJPY": 2100,
+   "budgetLabel": "About ¥2,100 round trip (adult); check official site",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; check official site, and book ahead on weekends if offered."
+   },
+   "closed": "Closed for maintenance periods; check official site",
+   "durationMin": 90,
+   "tags": [
+    "view",
+    "night-view",
+    "ropeway",
+    "sunset"
+   ],
+   "lat": 43.0218,
+   "lng": 141.3239,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mt%20Moiwa%20Ropeway%20%E3%82%82%E3%81%84%E3%82%8F%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

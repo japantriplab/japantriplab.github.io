@@ -1,0 +1,376 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Okinawa",
+ "prefectureJa": "沖縄県",
+ "slug": "okinawa",
+ "courses": [
+  {
+   "id": "naha-heritage-day",
+   "title": "Naha Heritage Day: Castle, Market and Pottery",
+   "theme": "Ryukyu capital on foot and monorail",
+   "durationMin": 540,
+   "spotIds": [
+    "shuri-castle",
+    "shuri-soba",
+    "tsuboya-pottery",
+    "makishi-market",
+    "kokusai-dori",
+    "yunangi-naha"
+   ],
+   "transport": "Yui Rail monorail plus walking",
+   "note": "Castle first while it is cool, soba before it sells out, market and pottery in the afternoon, izakaya dinner to finish."
+  }
+ ],
+ "spots": [
+  {
+   "id": "shuri-castle",
+   "name": "Shuri Castle",
+   "ja": "首里城",
+   "cat": "sight",
+   "area": "Shuri, Naha",
+   "station": "Shuri Station (Yui Rail)",
+   "order": "Castle gates, stone walls and the reconstruction of the main hall",
+   "why": "The Ryukyu Kingdom's palace, being rebuilt after the 2019 fire; the grounds remain powerful.",
+   "budgetJPY": 400,
+   "budgetLabel": "About ¥400 (adult) for paid area; check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Check official site for which areas are open during reconstruction."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "castle",
+    "ryukyu",
+    "unesco",
+    "naha"
+   ],
+   "lat": 26.217,
+   "lng": 127.7195,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shuri%20Castle%20%E9%A6%96%E9%87%8C%E5%9F%8E"
+  },
+  {
+   "id": "kokusai-dori",
+   "name": "Kokusai Dori, Naha",
+   "ja": "国際通り",
+   "cat": "sight",
+   "area": "Naha",
+   "station": "Miebashi / Makishi Station (Yui Rail)",
+   "order": "Souvenir shops, Okinawan snacks and people-watching on the main street",
+   "why": "Naha's 'Miracle Mile', rebuilt after the war into Okinawa's busiest street.",
+   "budgetJPY": 2000,
+   "budgetLabel": "Free to walk; about ¥2,000 grazing/shopping",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Shops open daily in principle; hours vary",
+   "durationMin": 90,
+   "tags": [
+    "shopping",
+    "street",
+    "naha",
+    "souvenirs"
+   ],
+   "lat": 26.2145,
+   "lng": 127.6863,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kokusai%20Dori%2C%20Naha%20%E5%9B%BD%E9%9A%9B%E9%80%9A%E3%82%8A"
+  },
+  {
+   "id": "makishi-market",
+   "name": "Makishi Public Market",
+   "ja": "第一牧志公設市場",
+   "cat": "sight",
+   "area": "Naha",
+   "station": "Makishi Station (Yui Rail)",
+   "order": "Buy tropical fish downstairs, have it cooked upstairs",
+   "why": "Naha's kitchen: parrotfish, giant clams and island vegetables under one roof.",
+   "budgetJPY": 3000,
+   "budgetLabel": "Free to browse; cooking fees plus fish, about ¥2,500-4,000",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Closed some Sundays; check official site",
+   "durationMin": 90,
+   "tags": [
+    "market",
+    "seafood",
+    "naha",
+    "local"
+   ],
+   "lat": 26.2149,
+   "lng": 127.6889,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Makishi%20Public%20Market%20%E7%AC%AC%E4%B8%80%E7%89%A7%E5%BF%97%E5%85%AC%E8%A8%AD%E5%B8%82%E5%A0%B4"
+  },
+  {
+   "id": "tsuboya-pottery",
+   "name": "Tsuboya Pottery Street",
+   "ja": "壺屋やちむん通り",
+   "cat": "sight",
+   "area": "Naha",
+   "station": "Makishi Station (Yui Rail)",
+   "order": "Yachimun pottery shops and kilns on a stone-paved lane",
+   "why": "Okinawa's pottery quarter since the Ryukyu era; buy a cup where it was fired.",
+   "budgetJPY": 3000,
+   "budgetLabel": "Free to walk; about ¥3,000 for pottery",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Shops open daily in principle; hours vary",
+   "durationMin": 75,
+   "tags": [
+    "pottery",
+    "craft",
+    "naha",
+    "shopping"
+   ],
+   "lat": 26.2119,
+   "lng": 127.6887,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsuboya%20Pottery%20Street%20%E5%A3%BA%E5%B1%8B%E3%82%84%E3%81%A1%E3%82%80%E3%82%93%E9%80%9A%E3%82%8A"
+  },
+  {
+   "id": "shuri-soba",
+   "name": "Shuri Soba",
+   "ja": "首里そば",
+   "cat": "restaurant",
+   "area": "Shuri, Naha",
+   "station": "Shuri Station (Yui Rail)",
+   "order": "Okinawa soba with handmade noodles in a quiet old house",
+   "why": "A benchmark bowl of Okinawa soba near the castle; sells out early.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥800-1,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Go before noon; noodles can sell out."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "okinawa-soba",
+    "naha",
+    "lunch",
+    "queue"
+   ],
+   "lat": 26.219,
+   "lng": 127.717,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shuri%20Soba%20%E9%A6%96%E9%87%8C%E3%81%9D%E3%81%B0"
+  },
+  {
+   "id": "yunangi-naha",
+   "name": "Yunangi, Naha",
+   "ja": "ゆうなんぎい",
+   "cat": "restaurant",
+   "area": "Naha",
+   "station": "Miebashi Station (Yui Rail)",
+   "order": "Goya champuru, rafute pork and island home cooking",
+   "why": "A beloved izakaya for classic Okinawan home dishes near Kokusai Dori.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥3,000-4,500 per person with a drink",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Book ahead via the official site or booking channel, especially on weekends."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 105,
+   "tags": [
+    "izakaya",
+    "goya",
+    "rafute",
+    "dinner"
+   ],
+   "lat": 26.2165,
+   "lng": 127.6855,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yunangi%2C%20Naha%20%E3%82%86%E3%81%86%E3%81%AA%E3%82%93%E3%81%8E%E3%81%84"
+  },
+  {
+   "id": "pork-tamago-onigiri",
+   "name": "Pork Tamago Onigiri Honten, Makishi",
+   "ja": "ポーたま 牧志市場店",
+   "cat": "restaurant",
+   "area": "Naha",
+   "station": "Makishi Station (Yui Rail)",
+   "order": "Spam-and-egg onigiri sandwich, made to order",
+   "why": "Okinawa's comfort snack elevated into a queue-worthy specialty shop.",
+   "budgetJPY": 700,
+   "budgetLabel": "About ¥500-900 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 30,
+   "tags": [
+    "onigiri",
+    "spam",
+    "snack",
+    "breakfast"
+   ],
+   "lat": 26.2147,
+   "lng": 127.6885,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pork%20Tamago%20Onigiri%20Honten%2C%20Makishi%20%E3%83%9D%E3%83%BC%E3%81%9F%E3%81%BE%20%E7%89%A7%E5%BF%97%E5%B8%82%E5%A0%B4%E5%BA%97"
+  },
+  {
+   "id": "blue-seal-kokusai",
+   "name": "Blue Seal Ice Cream, Kokusai Dori",
+   "ja": "ブルーシール 国際通り店",
+   "cat": "cafe",
+   "area": "Naha",
+   "station": "Miebashi Station (Yui Rail)",
+   "order": "Beni-imo (purple sweet potato) and salt-chinsuko ice cream",
+   "why": "Okinawa's own ice-cream brand with island flavours you cannot get elsewhere.",
+   "budgetJPY": 600,
+   "budgetLabel": "About ¥500-800 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 30,
+   "tags": [
+    "ice-cream",
+    "cafe",
+    "naha",
+    "sweets"
+   ],
+   "lat": 26.214,
+   "lng": 127.6858,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Blue%20Seal%20Ice%20Cream%2C%20Kokusai%20Dori%20%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B7%E3%83%BC%E3%83%AB%20%E5%9B%BD%E9%9A%9B%E9%80%9A%E3%82%8A%E5%BA%97"
+  },
+  {
+   "id": "naminoue-shrine",
+   "name": "Naminoue Shrine and Beach",
+   "ja": "波上宮・波の上ビーチ",
+   "cat": "sight",
+   "area": "Naha",
+   "station": "Asahibashi Station (Yui Rail) / walk",
+   "order": "Clifftop shrine above Naha's city beach",
+   "why": "Okinawa's top shrine perched over a small beach near the port.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Open daily; check official site for hours",
+   "durationMin": 60,
+   "tags": [
+    "shrine",
+    "beach",
+    "naha",
+    "view"
+   ],
+   "lat": 26.2206,
+   "lng": 127.6713,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Naminoue%20Shrine%20and%20Beach%20%E6%B3%A2%E4%B8%8A%E5%AE%AE%E3%83%BB%E6%B3%A2%E3%81%AE%E4%B8%8A%E3%83%93%E3%83%BC%E3%83%81"
+  },
+  {
+   "id": "fukushuen-garden",
+   "name": "Fukushuen Garden, Naha",
+   "ja": "福州園",
+   "cat": "sight",
+   "area": "Naha",
+   "station": "Asahibashi Station (Yui Rail)",
+   "order": "Chinese-style walled garden with ponds and pavilions",
+   "why": "A gift from Fuzhou, Naha's sister city, and a calm escape near the port.",
+   "budgetJPY": 200,
+   "budgetLabel": "About ¥200 (adult); check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Closed Wednesdays in principle; check official site",
+   "durationMin": 60,
+   "tags": [
+    "garden",
+    "chinese",
+    "naha",
+    "quiet"
+   ],
+   "lat": 26.2168,
+   "lng": 127.6755,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fukushuen%20Garden%2C%20Naha%20%E7%A6%8F%E5%B7%9E%E5%9C%92"
+  },
+  {
+   "id": "umikaji-terrace",
+   "name": "Senagajima Umikaji Terrace",
+   "ja": "瀬長島ウミカジテラス",
+   "cat": "sight",
+   "area": "Tomigusuku",
+   "station": "Bus from Naha Airport",
+   "order": "Whitewashed terraces of cafes facing the runway and sunset sea",
+   "why": "Plane-spotting, sunset and island sweets on a tiny island by the airport.",
+   "budgetJPY": 2000,
+   "budgetLabel": "Free to walk; about ¥2,000 for cafe",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Shops open daily in principle; hours vary",
+   "durationMin": 120,
+   "tags": [
+    "cafe",
+    "sunset",
+    "airport",
+    "sea"
+   ],
+   "lat": 26.1747,
+   "lng": 127.6466,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Senagajima%20Umikaji%20Terrace%20%E7%80%AC%E9%95%B7%E5%B3%B6%E3%82%A6%E3%83%9F%E3%82%AB%E3%82%B8%E3%83%86%E3%83%A9%E3%82%B9"
+  },
+  {
+   "id": "churaumi-aquarium",
+   "name": "Okinawa Churaumi Aquarium",
+   "ja": "沖縄美ら海水族館",
+   "cat": "sight",
+   "area": "Motobu",
+   "station": "Bus from Naha / Nago",
+   "order": "Whale sharks in the Kuroshio Sea tank and the ocean park outside",
+   "why": "One of the world's great aquariums, in Ocean Expo Park on the Motobu Peninsula.",
+   "budgetJPY": 2180,
+   "budgetLabel": "About ¥2,180 (adult); check official site",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Book tickets ahead in peak season and arrive at opening for the big tank in calm."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 180,
+   "tags": [
+    "aquarium",
+    "whale-shark",
+    "motobu",
+    "family"
+   ],
+   "lat": 26.6943,
+   "lng": 127.8779,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Okinawa%20Churaumi%20Aquarium%20%E6%B2%96%E7%B8%84%E7%BE%8E%E3%82%89%E6%B5%B7%E6%B0%B4%E6%97%8F%E9%A4%A8"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

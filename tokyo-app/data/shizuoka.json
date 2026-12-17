@@ -1,0 +1,349 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Shizuoka",
+ "prefectureJa": "静岡県",
+ "slug": "shizuoka",
+ "courses": [],
+ "spots": [
+  {
+   "id": "sawayaka-gotemba",
+   "name": "Sawayaka Gotemba Inter",
+   "ja": "さわやか 御殿場インター店",
+   "cat": "restaurant",
+   "area": "Gotemba",
+   "station": "Bus from Gotemba Station",
+   "order": "Genkotsu hamburger steak, cut and seared at the table",
+   "why": "Shizuoka's beloved beef hamburger chain, worth the famous queue.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,800 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 75,
+   "tags": [
+    "hamburger",
+    "beef",
+    "queue",
+    "local-chain"
+   ],
+   "lat": 35.301,
+   "lng": 138.949,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sawayaka%20Gotemba%20Inter%20%E3%81%95%E3%82%8F%E3%82%84%E3%81%8B%20%E5%BE%A1%E6%AE%BF%E5%A0%B4%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E5%BA%97"
+  },
+  {
+   "id": "ishimatsu-gyoza-hamamatsu",
+   "name": "Ishimatsu Gyoza Main Store",
+   "ja": "石松餃子 本店",
+   "cat": "restaurant",
+   "area": "Hamamatsu",
+   "station": "Bus from Hamamatsu Station",
+   "order": "Hamamatsu gyoza with bean sprouts in the center",
+   "why": "The original Hamamatsu gyoza specialist, light and cabbage-sweet.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥1,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "gyoza",
+    "hamamatsu",
+    "local"
+   ],
+   "lat": 34.739,
+   "lng": 137.72,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ishimatsu%20Gyoza%20Main%20Store%20%E7%9F%B3%E6%9D%BE%E9%A4%83%E5%AD%90%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "mutsugiku-gyoza",
+   "name": "Mutsugiku",
+   "ja": "むつぎく",
+   "cat": "restaurant",
+   "area": "Hamamatsu Station, Hamamatsu",
+   "station": "Hamamatsu Station",
+   "order": "Pan-fried gyoza set with rice and soup",
+   "why": "A station-front gyoza institution with a loyal lunch queue.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥1,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "gyoza",
+    "station",
+    "lunch"
+   ],
+   "lat": 34.703,
+   "lng": 137.734,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mutsugiku%20%E3%82%80%E3%81%A4%E3%81%8E%E3%81%8F"
+  },
+  {
+   "id": "unagi-fujita-hamamatsu",
+   "name": "Unagi Fujita Hamamatsu Ekimae",
+   "ja": "うなぎ藤田 浜松駅前店",
+   "cat": "restaurant",
+   "area": "Hamamatsu Station, Hamamatsu",
+   "station": "Hamamatsu Station",
+   "order": "Unaju grilled eel over rice, Kansai-style",
+   "why": "Lake Hamana eel grilled crisp, the city's signature splurge.",
+   "budgetJPY": 4500,
+   "budgetLabel": "About ¥4,500 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially on weekends and holidays; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 70,
+   "tags": [
+    "unagi",
+    "eel",
+    "hamamatsu",
+    "splurge"
+   ],
+   "lat": 34.705,
+   "lng": 137.734,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Unagi%20Fujita%20Hamamatsu%20Ekimae%20%E3%81%86%E3%81%AA%E3%81%8E%E8%97%A4%E7%94%B0%20%E6%B5%9C%E6%9D%BE%E9%A7%85%E5%89%8D%E5%BA%97"
+  },
+  {
+   "id": "atsumi-unagi",
+   "name": "Unagi Ryori Atsumi",
+   "ja": "うなぎ料理 あつみ",
+   "cat": "restaurant",
+   "area": "Hamamatsu",
+   "station": "Hamamatsu Station",
+   "order": "Unaju and eel liver soup",
+   "why": "A long-running eel house near the station serving Lake Hamana eel.",
+   "budgetJPY": 4800,
+   "budgetLabel": "About ¥4,800 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially on weekends and holidays; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 70,
+   "tags": [
+    "unagi",
+    "eel",
+    "classic"
+   ],
+   "lat": 34.707,
+   "lng": 137.729,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Unagi%20Ryori%20Atsumi%20%E3%81%86%E3%81%AA%E3%81%8E%E6%96%99%E7%90%86%20%E3%81%82%E3%81%A4%E3%81%BF"
+  },
+  {
+   "id": "kurasawaya-yui",
+   "name": "Kurasawaya",
+   "ja": "くらさわや",
+   "cat": "restaurant",
+   "area": "Yui, Shizuoka City",
+   "station": "Yui Station",
+   "order": "Sakura shrimp kakiage and raw sakura shrimp bowl",
+   "why": "Suruga Bay sakura shrimp at the source in the port town of Yui.",
+   "budgetJPY": 2200,
+   "budgetLabel": "About ¥2,200 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 1,
+    "opensRule": "",
+    "note": "Walk-ins usually possible; booking ahead helps on weekends. Check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sakura-shrimp",
+    "seafood",
+    "port"
+   ],
+   "lat": 35.093,
+   "lng": 138.563,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kurasawaya%20%E3%81%8F%E3%82%89%E3%81%95%E3%82%8F%E3%82%84"
+  },
+  {
+   "id": "numazu-uogashi-sushi",
+   "name": "Numazu Uogashi Sushi Main Store",
+   "ja": "沼津魚がし鮨 本店",
+   "cat": "restaurant",
+   "area": "Numazu Port, Numazu",
+   "station": "Bus from Numazu Station",
+   "order": "Local nigiri set with aji, kinmedai and raw shirasu",
+   "why": "Port-side sushi with Suruga Bay fish landed steps away.",
+   "budgetJPY": 3000,
+   "budgetLabel": "About ¥3,000 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 1,
+    "opensRule": "",
+    "note": "Walk-ins usually possible; booking ahead helps on weekends. Check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sushi",
+    "port",
+    "numazu"
+   ],
+   "lat": 35.083,
+   "lng": 138.856,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Numazu%20Uogashi%20Sushi%20Main%20Store%20%E6%B2%BC%E6%B4%A5%E9%AD%9A%E3%81%8C%E3%81%97%E9%AE%A8%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "maruten-numazu",
+   "name": "Maruten Numazu Port",
+   "ja": "まる天 沼津港店",
+   "cat": "restaurant",
+   "area": "Numazu Port, Numazu",
+   "station": "Bus from Numazu Station",
+   "order": "Tako-bo fried fish cake on a stick",
+   "why": "Hot fried seafood cakes made for eating while strolling the port.",
+   "budgetJPY": 600,
+   "budgetLabel": "About ¥600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 20,
+   "tags": [
+    "street-food",
+    "seafood",
+    "port"
+   ],
+   "lat": 35.083,
+   "lng": 138.857,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruten%20Numazu%20Port%20%E3%81%BE%E3%82%8B%E5%A4%A9%20%E6%B2%BC%E6%B4%A5%E6%B8%AF%E5%BA%97"
+  },
+  {
+   "id": "irorichaya-atami",
+   "name": "Irorichaya",
+   "ja": "囲炉茶屋",
+   "cat": "restaurant",
+   "area": "Atami",
+   "station": "Atami Station",
+   "order": "Kinmedai simmered in sweet soy and local sashimi",
+   "why": "An old Atami seafood house famous for simmered golden-eye snapper.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥3,500 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially on weekends and holidays; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 70,
+   "tags": [
+    "seafood",
+    "kinmedai",
+    "atami"
+   ],
+   "lat": 35.099,
+   "lng": 139.077,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Irorichaya%20%E5%9B%B2%E7%82%89%E8%8C%B6%E5%B1%8B"
+  },
+  {
+   "id": "mumessan-fujinomiya",
+   "name": "Mumessan",
+   "ja": "むめさん",
+   "cat": "restaurant",
+   "area": "Fujinomiya",
+   "station": "Fujinomiya Station",
+   "order": "Fujinomiya yakisoba with pork and sardine powder",
+   "why": "Chewy local yakisoba from a beloved Fujinomiya shop.",
+   "budgetJPY": 900,
+   "budgetLabel": "About ¥900 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "yakisoba",
+    "fujinomiya",
+    "local"
+   ],
+   "lat": 35.22,
+   "lng": 138.621,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mumessan%20%E3%82%80%E3%82%81%E3%81%95%E3%82%93"
+  },
+  {
+   "id": "uruoitei-fujinomiya",
+   "name": "Uruoitei",
+   "ja": "うるおいてい",
+   "cat": "restaurant",
+   "area": "Fujinomiya",
+   "station": "Bus from Fujinomiya Station",
+   "order": "Fujinomiya yakisoba and okonomiyaki cooked on the griddle",
+   "why": "A celebrated yakisoba counter where regulars order the negi version.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥1,000 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "yakisoba",
+    "griddle",
+    "local"
+   ],
+   "lat": 35.237,
+   "lng": 138.62,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uruoitei%20%E3%81%86%E3%82%8B%E3%81%8A%E3%81%84%E3%81%A6%E3%81%84"
+  },
+  {
+   "id": "ogawa-oden-shizuoka",
+   "name": "Oden Ogawa",
+   "ja": "おでん おがわ",
+   "cat": "restaurant",
+   "area": "Shizuoka City",
+   "station": "Shizuoka Station",
+   "order": "Black-broth Shizuoka oden with beef tendon and hanpen",
+   "why": "Shizuoka oden in dark dashi, dusted with sardine powder.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "oden",
+    "shizuoka",
+    "local"
+   ],
+   "lat": 34.978,
+   "lng": 138.389,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oden%20Ogawa%20%E3%81%8A%E3%81%A7%E3%82%93%20%E3%81%8A%E3%81%8C%E3%82%8F"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

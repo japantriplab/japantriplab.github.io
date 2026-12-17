@@ -1,0 +1,376 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Kanagawa",
+ "prefectureJa": "神奈川県",
+ "slug": "kanagawa",
+ "courses": [
+  {
+   "id": "yokohama-waterfront-day",
+   "title": "Yokohama Waterfront: Chinatown to Minato Mirai",
+   "theme": "Harbour city walk",
+   "durationMin": 540,
+   "spotIds": [
+    "yokohama-chinatown",
+    "heichinro-yokohama",
+    "yamashita-park",
+    "yokohama-red-brick",
+    "cup-noodles-museum",
+    "minato-mirai-cosmo-clock"
+   ],
+   "transport": "Minatomirai Line and walking along the waterfront",
+   "note": "Reserve the Cup Noodles workshop ahead; finish on the Ferris wheel after dark."
+  }
+ ],
+ "spots": [
+  {
+   "id": "yokohama-chinatown",
+   "name": "Yokohama Chinatown",
+   "ja": "横浜中華街",
+   "cat": "sight",
+   "area": "Chinatown, Yokohama",
+   "station": "Motomachi-Chukagai Station",
+   "order": "Street snacks: xiaolongbao, panda buns, then a Cantonese lunch",
+   "why": "Japan's largest Chinatown, packed with restaurants and snack stalls under ornate gates.",
+   "budgetJPY": 2500,
+   "budgetLabel": "About ¥1,500-3,500 per person grazing",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Shops open daily in principle; check individual shops",
+   "durationMin": 120,
+   "tags": [
+    "chinatown",
+    "street-food",
+    "yokohama",
+    "walk"
+   ],
+   "lat": 35.4427,
+   "lng": 139.6458,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yokohama%20Chinatown%20%E6%A8%AA%E6%B5%9C%E4%B8%AD%E8%8F%AF%E8%A1%97"
+  },
+  {
+   "id": "heichinro-yokohama",
+   "name": "Heichinro Honten, Yokohama Chinatown",
+   "ja": "聘珍樓 横浜本店",
+   "cat": "restaurant",
+   "area": "Chinatown, Yokohama",
+   "station": "Motomachi-Chukagai Station",
+   "order": "Cantonese course or dim sum lunch in the historic dining room",
+   "why": "A grand old Cantonese house founded in the 19th century, the Chinatown benchmark.",
+   "budgetJPY": 6000,
+   "budgetLabel": "About ¥4,000-8,000 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Book ahead via the official site or booking channel, especially on weekends."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "cantonese",
+    "dim-sum",
+    "chinatown",
+    "classic"
+   ],
+   "lat": 35.4435,
+   "lng": 139.646,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Heichinro%20Honten%2C%20Yokohama%20Chinatown%20%E8%81%98%E7%8F%8D%E6%A8%93%20%E6%A8%AA%E6%B5%9C%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "yamashita-park",
+   "name": "Yamashita Park",
+   "ja": "山下公園",
+   "cat": "sight",
+   "area": "Waterfront, Yokohama",
+   "station": "Motomachi-Chukagai Station",
+   "order": "Seafront promenade, the Hikawa Maru liner and rose garden",
+   "why": "Yokohama's harbour-front park, made for an evening stroll facing the bay.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Open daily",
+   "durationMin": 60,
+   "tags": [
+    "park",
+    "waterfront",
+    "yokohama",
+    "free"
+   ],
+   "lat": 35.4459,
+   "lng": 139.6513,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamashita%20Park%20%E5%B1%B1%E4%B8%8B%E5%85%AC%E5%9C%92"
+  },
+  {
+   "id": "minato-mirai-cosmo-clock",
+   "name": "Minato Mirai and Cosmo Clock 21",
+   "ja": "みなとみらい・コスモクロック21",
+   "cat": "sight",
+   "area": "Minato Mirai, Yokohama",
+   "station": "Minatomirai Station",
+   "order": "Giant Ferris wheel ride and the illuminated skyline",
+   "why": "Yokohama's futuristic waterfront; the clock-faced wheel is its icon.",
+   "budgetJPY": 1000,
+   "budgetLabel": "Ferris wheel about ¥1,000; check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "ferris-wheel",
+    "skyline",
+    "night-view",
+    "yokohama"
+   ],
+   "lat": 35.4552,
+   "lng": 139.6368,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minato%20Mirai%20and%20Cosmo%20Clock%2021%20%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84%E3%83%BB%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF21"
+  },
+  {
+   "id": "cup-noodles-museum",
+   "name": "Cup Noodles Museum Yokohama",
+   "ja": "カップヌードルミュージアム 横浜",
+   "cat": "sight",
+   "area": "Minato Mirai, Yokohama",
+   "station": "Minatomirai Station",
+   "order": "Make your own Cup Noodles with custom soup and toppings",
+   "why": "A playful museum on instant ramen invention, with a make-your-own workshop.",
+   "budgetJPY": 1500,
+   "budgetLabel": "Entry about ¥500 plus workshop fee; check official site",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 14,
+    "opensRule": "",
+    "note": "Workshop slots fill on weekends; reserve via the official site."
+   },
+   "closed": "Closed Tuesdays in principle; check official site",
+   "durationMin": 120,
+   "tags": [
+    "museum",
+    "ramen",
+    "family",
+    "workshop"
+   ],
+   "lat": 35.4556,
+   "lng": 139.6388,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cup%20Noodles%20Museum%20Yokohama%20%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%20%E6%A8%AA%E6%B5%9C"
+  },
+  {
+   "id": "yokohama-red-brick",
+   "name": "Yokohama Red Brick Warehouse",
+   "ja": "横浜赤レンガ倉庫",
+   "cat": "sight",
+   "area": "Shinko, Yokohama",
+   "station": "Bashamichi Station",
+   "order": "Shops and cafes in Meiji-era brick warehouses by the pier",
+   "why": "Historic customs warehouses turned into Yokohama's most atmospheric mall.",
+   "budgetJPY": 1500,
+   "budgetLabel": "Free to enter; about ¥1,500 for cafe/shopping",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "shopping",
+    "historic",
+    "waterfront",
+    "yokohama"
+   ],
+   "lat": 35.4526,
+   "lng": 139.6428,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yokohama%20Red%20Brick%20Warehouse%20%E6%A8%AA%E6%B5%9C%E8%B5%A4%E3%83%AC%E3%83%B3%E3%82%AC%E5%80%89%E5%BA%AB"
+  },
+  {
+   "id": "sankeien-garden",
+   "name": "Sankeien Garden",
+   "ja": "三溪園",
+   "cat": "sight",
+   "area": "Honmoku, Yokohama",
+   "station": "Bus from Yokohama Station",
+   "order": "Historic buildings relocated into a vast strolling garden",
+   "why": "A silk merchant's garden with pagodas and tea houses gathered from across Japan.",
+   "budgetJPY": 900,
+   "budgetLabel": "About ¥900 (adult); check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "garden",
+    "historic",
+    "yokohama",
+    "quiet"
+   ],
+   "lat": 35.4176,
+   "lng": 139.6589,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sankeien%20Garden%20%E4%B8%89%E6%BA%AA%E5%9C%92"
+  },
+  {
+   "id": "shin-yokohama-ramen-museum",
+   "name": "Shin-Yokohama Ramen Museum",
+   "ja": "新横浜ラーメン博物館",
+   "cat": "sight",
+   "area": "Shin-Yokohama",
+   "station": "Shin-Yokohama Station",
+   "order": "Mini bowls from regional ramen shops in a 1958 streetscape",
+   "why": "Taste ramen from across Japan in one retro basement street.",
+   "budgetJPY": 1800,
+   "budgetLabel": "Entry about ¥450 plus bowls; check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "ramen",
+    "museum",
+    "retro",
+    "food-hall"
+   ],
+   "lat": 35.5098,
+   "lng": 139.6147,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shin-Yokohama%20Ramen%20Museum%20%E6%96%B0%E6%A8%AA%E6%B5%9C%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%8D%9A%E7%89%A9%E9%A4%A8"
+  },
+  {
+   "id": "yoshimuraya-iekei",
+   "name": "Yoshimuraya (Iekei Ramen)",
+   "ja": "家系総本山 吉村家",
+   "cat": "restaurant",
+   "area": "Yokohama Station area",
+   "station": "Yokohama Station",
+   "order": "Iekei ramen: rich pork-soy broth, thick noodles, spinach and nori",
+   "why": "The founding shop of iekei ramen, Yokohama's own style; expect a serious queue.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥900-1,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Buy a ticket, join the queue, and state noodle firmness and oil level when asked."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "ramen",
+    "iekei",
+    "yokohama",
+    "queue"
+   ],
+   "lat": 35.4648,
+   "lng": 139.6193,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yoshimuraya%20%28Iekei%20Ramen%29%20%E5%AE%B6%E7%B3%BB%E7%B7%8F%E6%9C%AC%E5%B1%B1%20%E5%90%89%E6%9D%91%E5%AE%B6"
+  },
+  {
+   "id": "motomachi-yokohama",
+   "name": "Motomachi Shopping Street, Yokohama",
+   "ja": "横浜元町商店街",
+   "cat": "sight",
+   "area": "Motomachi, Yokohama",
+   "station": "Motomachi-Chukagai Station",
+   "order": "Boutiques, bakeries and the Bluff houses above the street",
+   "why": "Yokohama's elegant old shopping street beneath the foreign residents' Bluff.",
+   "budgetJPY": 2000,
+   "budgetLabel": "Free to browse; about ¥2,000 for cafe/shopping",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Shops open daily in principle; hours vary",
+   "durationMin": 90,
+   "tags": [
+    "shopping",
+    "motomachi",
+    "yokohama",
+    "walk"
+   ],
+   "lat": 35.4406,
+   "lng": 139.6503,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Motomachi%20Shopping%20Street%2C%20Yokohama%20%E6%A8%AA%E6%B5%9C%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97"
+  },
+  {
+   "id": "tsurugaoka-hachimangu",
+   "name": "Tsurugaoka Hachimangu",
+   "ja": "鶴岡八幡宮",
+   "cat": "sight",
+   "area": "Kamakura",
+   "station": "Kamakura Station",
+   "order": "The grand stairway, main shrine and lotus ponds",
+   "why": "Kamakura's spiritual centre, founded by the Minamoto shogunate.",
+   "budgetJPY": 500,
+   "budgetLabel": "Free; museum and ponds extra, check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Open daily; check official site for hours",
+   "durationMin": 75,
+   "tags": [
+    "shrine",
+    "kamakura",
+    "history",
+    "classic"
+   ],
+   "lat": 35.3259,
+   "lng": 139.5564,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsurugaoka%20Hachimangu%20%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE"
+  },
+  {
+   "id": "kotoku-in-great-buddha",
+   "name": "Kotoku-in (Great Buddha of Kamakura)",
+   "ja": "高徳院（鎌倉大仏）",
+   "cat": "sight",
+   "area": "Hase, Kamakura",
+   "station": "Hase Station (Enoden)",
+   "order": "The 13 m bronze Great Buddha, open to the sky since a tsunami washed its hall away",
+   "why": "Kamakura's iconic Buddha, serene in all weather and seasons.",
+   "budgetJPY": 300,
+   "budgetLabel": "About ¥300 (adult); check official site",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "buddha",
+    "temple",
+    "kamakura",
+    "iconic"
+   ],
+   "lat": 35.3168,
+   "lng": 139.5358,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kotoku-in%20%28Great%20Buddha%20of%20Kamakura%29%20%E9%AB%98%E5%BE%B3%E9%99%A2%EF%BC%88%E9%8E%8C%E5%80%89%E5%A4%A7%E4%BB%8F%EF%BC%89"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

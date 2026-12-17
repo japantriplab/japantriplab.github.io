@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Miyazaki",
+ "prefectureJa": "宮崎県",
+ "slug": "miyazaki",
+ "courses": [],
+ "spots": [
+  {
+   "id": "ogura-honten",
+   "name": "Ogura Honten Chicken Nanban",
+   "ja": "おぐら 本店",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Chicken nanban with tartar sauce and rice",
+   "why": "Ogura is the restaurant most credited with popularising chicken nanban.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,200-2,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "chicken-nanban",
+    "tartar",
+    "classic",
+    "queue"
+   ],
+   "lat": 31.892,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ogura%20Honten%20Chicken%20Nanban%20%E3%81%8A%E3%81%90%E3%82%89%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "grill-ranman",
+   "name": "Grill Ranman",
+   "ja": "グリル爛漫",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Chicken nanban and Western-style set meals",
+   "why": "Ranman is the other historic name in Miyazaki nanban lore.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,200-2,100 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "chicken-nanban",
+    "yoshoku",
+    "classic",
+    "lunch"
+   ],
+   "lat": 31.896,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Grill%20Ranman%20%E3%82%B0%E3%83%AA%E3%83%AB%E7%88%9B%E6%BC%AB"
+  },
+  {
+   "id": "miyachiku-hitotsuba",
+   "name": "Miyachiku Hitotsuba",
+   "ja": "ミヤチク 一ツ葉",
+   "cat": "restaurant",
+   "area": "Hitotsuba, Miyazaki",
+   "station": "Miyazaki Station (bus)",
+   "order": "Miyazaki beef teppanyaki course by the sea",
+   "why": "Miyachiku is the flagship table for champion Miyazaki wagyu.",
+   "budgetJPY": 12000,
+   "budgetLabel": "About ¥9,000-15,600 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially at weekends; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "miyazaki-beef",
+    "teppanyaki",
+    "wagyu",
+    "special"
+   ],
+   "lat": 31.9,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Miyachiku%20Hitotsuba%20%E3%83%9F%E3%83%A4%E3%83%81%E3%82%AF%20%E4%B8%80%E3%83%84%E8%91%89"
+  },
+  {
+   "id": "maruman-yakitori",
+   "name": "Maruman Yakitori",
+   "ja": "丸万焼鳥 本店",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Charcoal jidori chicken, tataki and shochu",
+   "why": "Maruman's smoky jidori is Miyazaki nightlife on a plate.",
+   "budgetJPY": 4000,
+   "budgetLabel": "About ¥3,000-5,200 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially at weekends; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "yakitori",
+    "jidori",
+    "izakaya",
+    "shochu"
+   ],
+   "lat": 31.904,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruman%20Yakitori%20%E4%B8%B8%E4%B8%87%E7%84%BC%E9%B3%A5%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "gunkei-miyazaki",
+   "name": "Gunkei Jidori",
+   "ja": "ぐんけい 宮崎",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Miyazaki jidori charcoal grill and chicken sashimi",
+   "why": "Gunkei specialises in the prefecture's prized free-range chicken.",
+   "budgetJPY": 4500,
+   "budgetLabel": "About ¥3,400-5,800 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially at weekends; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "jidori",
+    "charcoal",
+    "chicken",
+    "izakaya"
+   ],
+   "lat": 31.908,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gunkei%20Jidori%20%E3%81%90%E3%82%93%E3%81%91%E3%81%84%20%E5%AE%AE%E5%B4%8E"
+  },
+  {
+   "id": "tsukada-nojo",
+   "name": "Tsukada Nojo Miyazaki",
+   "ja": "塚田農場 宮崎",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Jidori, vegetables and shochu in a farm izakaya",
+   "why": "The chain began in Miyazaki and still flies the local flag.",
+   "budgetJPY": 4500,
+   "budgetLabel": "About ¥3,400-5,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in usually possible; booking helps at weekends and holidays."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "izakaya",
+    "jidori",
+    "shochu",
+    "group"
+   ],
+   "lat": 31.912,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsukada%20Nojo%20Miyazaki%20%E5%A1%9A%E7%94%B0%E8%BE%B2%E5%A0%B4%20%E5%AE%AE%E5%B4%8E"
+  },
+  {
+   "id": "rakui-miyazaki",
+   "name": "Honoh no Mai Rakui",
+   "ja": "炎の舞 らくい",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Charcoal jidori, Miyazaki beef and local shochu",
+   "why": "Rakui stages Miyazaki ingredients over open charcoal flame.",
+   "budgetJPY": 6000,
+   "budgetLabel": "About ¥4,500-7,800 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially at weekends; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "charcoal",
+    "jidori",
+    "beef",
+    "izakaya"
+   ],
+   "lat": 31.916,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Honoh%20no%20Mai%20Rakui%20%E7%82%8E%E3%81%AE%E8%88%9E%20%E3%82%89%E3%81%8F%E3%81%84"
+  },
+  {
+   "id": "togakushi-udon",
+   "name": "Togakushi Udon Miyazaki",
+   "ja": "戸隠 宮崎",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Kama-age udon with dipping sauce after drinks",
+   "why": "Togakushi is Miyazaki's beloved late-night udon finish.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥800-1,300 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "udon",
+    "kama-age",
+    "late-night",
+    "noodles"
+   ],
+   "lat": 31.92,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Togakushi%20Udon%20Miyazaki%20%E6%88%B8%E9%9A%A0%20%E5%AE%AE%E5%B4%8E"
+  },
+  {
+   "id": "kiccho-udon",
+   "name": "Kiccho Udon",
+   "ja": "きっちょううどん",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Soft Miyazaki udon with tempura and inari",
+   "why": "Miyazaki udon is famously soft and Kiccho is its everyday champion.",
+   "budgetJPY": 900,
+   "budgetLabel": "About ¥700-1,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "udon",
+    "soft",
+    "local",
+    "lunch"
+   ],
+   "lat": 31.924,
+   "lng": 131.407,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kiccho%20Udon%20%E3%81%8D%E3%81%A3%E3%81%A1%E3%82%87%E3%81%86%E3%81%86%E3%81%A9%E3%82%93"
+  },
+  {
+   "id": "shigenoi-udon",
+   "name": "Shigenoi Kama-age Udon",
+   "ja": "釜揚げうどん 重乃井",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Kama-age udon, fish sushi and tempura",
+   "why": "Shigenoi is a pilgrimage stop for Miyazaki kama-age udon.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥900-1,600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "udon",
+    "kama-age",
+    "classic",
+    "queue"
+   ],
+   "lat": 31.892,
+   "lng": 131.411,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shigenoi%20Kama-age%20Udon%20%E9%87%9C%E6%8F%9A%E3%81%92%E3%81%86%E3%81%A9%E3%82%93%20%E9%87%8D%E4%B9%83%E4%BA%95"
+  },
+  {
+   "id": "masumoto-karamen",
+   "name": "Masumoto Karamen Miyazaki",
+   "ja": "辛麺屋 桝元 宮崎",
+   "cat": "restaurant",
+   "area": "Central, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Spicy karamen with egg, garlic and konjac noodles",
+   "why": "Karamen was born in Miyazaki and Masumoto spread it nationwide.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥900-1,600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "karamen",
+    "spicy",
+    "noodles",
+    "local"
+   ],
+   "lat": 31.896,
+   "lng": 131.411,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Masumoto%20Karamen%20Miyazaki%20%E8%BE%9B%E9%BA%BA%E5%B1%8B%20%E6%A1%9D%E5%85%83%20%E5%AE%AE%E5%B4%8E"
+  },
+  {
+   "id": "miyazaki-beef-bowl",
+   "name": "Miyazaki Beef Bowl at Miyazaki Station",
+   "ja": "宮崎牛丼 宮崎駅",
+   "cat": "restaurant",
+   "area": "Miyazaki Station, Miyazaki",
+   "station": "Miyazaki Station",
+   "order": "Miyazaki beef rice bowl with local pickles",
+   "why": "A station-side taste of Miyazaki wagyu without a reservation.",
+   "budgetJPY": 2500,
+   "budgetLabel": "About ¥1,900-3,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "beef",
+    "bowl",
+    "station",
+    "lunch"
+   ],
+   "lat": 31.9,
+   "lng": 131.411,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Miyazaki%20Beef%20Bowl%20at%20Miyazaki%20Station%20%E5%AE%AE%E5%B4%8E%E7%89%9B%E4%B8%BC%20%E5%AE%AE%E5%B4%8E%E9%A7%85"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

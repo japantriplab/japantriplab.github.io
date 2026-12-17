@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Akita",
+ "prefectureJa": "秋田県",
+ "slug": "akita",
+ "courses": [],
+ "spots": [
+  {
+   "id": "akita-kiritanpo-ya",
+   "name": "Akita Kiritanpo-ya",
+   "ja": "秋田きりたんぽ屋",
+   "cat": "restaurant",
+   "area": "Akita City",
+   "station": "Akita City area (nearest station or bus stop; check official site)",
+   "order": "Try the kiritanpo hot pot; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Akita Kiritanpo-ya is a good place in Akita City to taste Akita flavours, especially kiritanpo hot pot, in a local setting.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "akita-city",
+    "akita",
+    "lunch-or-dinner"
+   ],
+   "lat": 39.7005,
+   "lng": 140.0795,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Kiritanpo-ya%20%E7%A7%8B%E7%94%B0%E3%81%8D%E3%82%8A%E3%81%9F%E3%82%93%E3%81%BD%E5%B1%8B"
+  },
+  {
+   "id": "akita-station-local-food-restaurants",
+   "name": "Akita Station Local Food Restaurants",
+   "ja": "秋田駅郷土料理",
+   "cat": "restaurant",
+   "area": "Akita City",
+   "station": "Akita City area (nearest station or bus stop; check official site)",
+   "order": "Try the Inaniwa udon; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Akita Station Local Food Restaurants is a good place in Akita City to taste Akita flavours, especially Inaniwa udon, in a local setting.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "akita-city",
+    "akita",
+    "lunch-or-dinner"
+   ],
+   "lat": 39.725,
+   "lng": 140.0885,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Station%20Local%20Food%20Restaurants%20%E7%A7%8B%E7%94%B0%E9%A7%85%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86"
+  },
+  {
+   "id": "kiritanpo-hot-pot-restaurants-akita",
+   "name": "Kiritanpo Hot Pot Restaurants Akita",
+   "ja": "きりたんぽ鍋",
+   "cat": "restaurant",
+   "area": "Akita City",
+   "station": "Akita City area (nearest station or bus stop; check official site)",
+   "order": "Try the Akita beef; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Kiritanpo Hot Pot Restaurants Akita is a good place in Akita City to taste Akita flavours, especially Akita beef, in a local setting.",
+   "budgetJPY": 2200,
+   "budgetLabel": "About ¥2,200 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservations are recommended, especially on weekends; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "akita-city",
+    "akita",
+    "lunch-or-dinner"
+   ],
+   "lat": 39.711,
+   "lng": 140.0975,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kiritanpo%20Hot%20Pot%20Restaurants%20Akita%20%E3%81%8D%E3%82%8A%E3%81%9F%E3%82%93%E3%81%BD%E9%8D%8B"
+  },
+  {
+   "id": "inaniwa-udon-restaurants-akita",
+   "name": "Inaniwa Udon Restaurants Akita",
+   "ja": "稲庭うどん",
+   "cat": "restaurant",
+   "area": "Akita City",
+   "station": "Akita City area (nearest station or bus stop; check official site)",
+   "order": "Try the hatahata sandfish; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Inaniwa Udon Restaurants Akita is a good place in Akita City to taste Akita flavours, especially hatahata sandfish, in a local setting.",
+   "budgetJPY": 2800,
+   "budgetLabel": "About ¥2,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "akita-city",
+    "akita",
+    "lunch-or-dinner"
+   ],
+   "lat": 39.7355,
+   "lng": 140.1065,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inaniwa%20Udon%20Restaurants%20Akita%20%E7%A8%B2%E5%BA%AD%E3%81%86%E3%81%A9%E3%82%93"
+  },
+  {
+   "id": "akita-beef-restaurants",
+   "name": "Akita Beef Restaurants",
+   "ja": "秋田牛",
+   "cat": "restaurant",
+   "area": "Akita City",
+   "station": "Akita City area (nearest station or bus stop; check official site)",
+   "order": "Try the shottsuru fish sauce hot pot; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Akita Beef Restaurants is a good place in Akita City to taste Akita flavours, especially shottsuru fish sauce hot pot, in a local setting.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥3,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "akita-city",
+    "akita",
+    "lunch-or-dinner"
+   ],
+   "lat": 39.7215,
+   "lng": 140.1155,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Beef%20Restaurants%20%E7%A7%8B%E7%94%B0%E7%89%9B"
+  },
+  {
+   "id": "shottsuru-hot-pot-restaurants",
+   "name": "Shottsuru Hot Pot Restaurants",
+   "ja": "しょっつる鍋",
+   "cat": "restaurant",
+   "area": "Akita City",
+   "station": "Akita City area (nearest station or bus stop; check official site)",
+   "order": "Try the Yokote yakisoba; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Shottsuru Hot Pot Restaurants is a good place in Akita City to taste Akita flavours, especially Yokote yakisoba, in a local setting.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥1,200 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservations are recommended, especially on weekends; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "akita-city",
+    "akita",
+    "lunch-or-dinner"
+   ],
+   "lat": 39.7075,
+   "lng": 140.1245,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shottsuru%20Hot%20Pot%20Restaurants%20%E3%81%97%E3%82%87%E3%81%A3%E3%81%A4%E3%82%8B%E9%8D%8B"
+  },
+  {
+   "id": "akita-port-seafood-restaurants",
+   "name": "Akita Port Seafood Restaurants",
+   "ja": "秋田港海鮮",
+   "cat": "restaurant",
+   "area": "Akita City",
+   "station": "Akita City area (nearest station or bus stop; check official site)",
+   "order": "Try the junさい water shield; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Akita Port Seafood Restaurants is a good place in Akita City to taste Akita flavours, especially junさい water shield, in a local setting.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "akita-city",
+    "akita",
+    "lunch-or-dinner"
+   ],
+   "lat": 39.732,
+   "lng": 140.084,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akita%20Port%20Seafood%20Restaurants%20%E7%A7%8B%E7%94%B0%E6%B8%AF%E6%B5%B7%E9%AE%AE"
+  },
+  {
+   "id": "senshu-park-area-restaurants",
+   "name": "Senshu Park Area Restaurants",
+   "ja": "千秋公園周辺",
+   "cat": "restaurant",
+   "area": "Akita City",
+   "station": "Akita City area (nearest station or bus stop; check official site)",
+   "order": "Try the iburigakko smoked pickles; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Senshu Park Area Restaurants is a good place in Akita City to taste Akita flavours, especially iburigakko smoked pickles, in a local setting.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "akita-city",
+    "akita",
+    "lunch-or-dinner"
+   ],
+   "lat": 39.718,
+   "lng": 140.093,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Senshu%20Park%20Area%20Restaurants%20%E5%8D%83%E7%A7%8B%E5%85%AC%E5%9C%92%E5%91%A8%E8%BE%BA"
+  },
+  {
+   "id": "kakunodate-samurai-district-restaurants",
+   "name": "Kakunodate Samurai District Restaurants",
+   "ja": "角館武家屋敷通り",
+   "cat": "restaurant",
+   "area": "Kakunodate",
+   "station": "Kakunodate area (nearest station or bus stop; check official site)",
+   "order": "Try the Akita sake and local snacks; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Kakunodate Samurai District Restaurants is a good place in Kakunodate to taste Akita flavours, especially Akita sake and local snacks, in a local setting.",
+   "budgetJPY": 2200,
+   "budgetLabel": "About ¥2,200 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservations are recommended, especially on weekends; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "kakunodate",
+    "akita",
+    "lunch-or-dinner"
+   ],
+   "lat": 39.584,
+   "lng": 140.564,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kakunodate%20Samurai%20District%20Restaurants%20%E8%A7%92%E9%A4%A8%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A"
+  },
+  {
+   "id": "kakunodate-inaniwa-udon-restaurants",
+   "name": "Kakunodate Inaniwa Udon Restaurants",
+   "ja": "角館稲庭うどん",
+   "cat": "restaurant",
+   "area": "Kakunodate",
+   "station": "Kakunodate area (nearest station or bus stop; check official site)",
+   "order": "Try the Oga seafood and namahage cuisine; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Kakunodate Inaniwa Udon Restaurants is a good place in Kakunodate to taste Akita flavours, especially Oga seafood and namahage cuisine, in a local setting.",
+   "budgetJPY": 2800,
+   "budgetLabel": "About ¥2,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "kakunodate",
+    "akita",
+    "lunch-or-dinner"
+   ],
+   "lat": 39.6085,
+   "lng": 140.573,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kakunodate%20Inaniwa%20Udon%20Restaurants%20%E8%A7%92%E9%A4%A8%E7%A8%B2%E5%BA%AD%E3%81%86%E3%81%A9%E3%82%93"
+  },
+  {
+   "id": "lake-tazawa-local-restaurants",
+   "name": "Lake Tazawa Local Restaurants",
+   "ja": "田沢湖郷土料理",
+   "cat": "restaurant",
+   "area": "Senboku Lake Tazawa",
+   "station": "Senboku Lake Tazawa area (nearest station or bus stop; check official site)",
+   "order": "Try the kiritanpo hot pot; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Lake Tazawa Local Restaurants is a good place in Senboku Lake Tazawa to taste Akita flavours, especially kiritanpo hot pot, in a local setting.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥3,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "senboku-lake-tazawa",
+    "akita",
+    "lunch-or-dinner"
+   ],
+   "lat": 39.7155,
+   "lng": 140.676,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lake%20Tazawa%20Local%20Restaurants%20%E7%94%B0%E6%B2%A2%E6%B9%96%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86"
+  },
+  {
+   "id": "nyuto-onsen-dining",
+   "name": "Nyuto Onsen Dining",
+   "ja": "乳頭温泉郷",
+   "cat": "restaurant",
+   "area": "Semboku",
+   "station": "Semboku area (nearest station or bus stop; check official site)",
+   "order": "Try the Inaniwa udon; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Nyuto Onsen Dining is a good place in Semboku to taste Akita flavours, especially Inaniwa udon, in a local setting.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥1,200 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservations are recommended, especially on weekends; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "semboku",
+    "akita",
+    "lunch-or-dinner"
+   ],
+   "lat": 39.6825,
+   "lng": 140.6775,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nyuto%20Onsen%20Dining%20%E4%B9%B3%E9%A0%AD%E6%B8%A9%E6%B3%89%E9%83%B7"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

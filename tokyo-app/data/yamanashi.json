@@ -1,0 +1,347 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Yamanashi",
+ "prefectureJa": "山梨県",
+ "slug": "yamanashi",
+ "courses": [],
+ "spots": [
+  {
+   "id": "houtou-fudou-kawaguchiko",
+   "name": "Houtou Fudou Kawaguchiko",
+   "ja": "ほうとう不動 河口湖",
+   "cat": "restaurant",
+   "area": "Kawaguchiko, Fujikawaguchiko",
+   "station": "Kawaguchiko Station",
+   "order": "Houtou miso noodle stew with pumpkin",
+   "why": "Yamanashi's soul food in a cloud-shaped building.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 55,
+   "tags": [
+    "houtou",
+    "kawaguchiko",
+    "local"
+   ],
+   "lat": 35.503,
+   "lng": 138.765,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Houtou%20Fudou%20Kawaguchiko%20%E3%81%BB%E3%81%86%E3%81%A8%E3%81%86%E4%B8%8D%E5%8B%95%20%E6%B2%B3%E5%8F%A3%E6%B9%96"
+  },
+  {
+   "id": "kosaku-kawaguchiko",
+   "name": "Kosaku Kawaguchiko",
+   "ja": "小作 河口湖店",
+   "cat": "restaurant",
+   "area": "Kawaguchiko, Fujikawaguchiko",
+   "station": "Kawaguchiko Station",
+   "order": "Houtou and basashi set",
+   "why": "A houtou specialist with lake-area seating.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 1,
+    "opensRule": "",
+    "note": "Walk-ins usually possible; booking ahead helps on weekends. Check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "houtou",
+    "basashi",
+    "kawaguchiko"
+   ],
+   "lat": 35.499,
+   "lng": 138.759,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kosaku%20Kawaguchiko%20%E5%B0%8F%E4%BD%9C%20%E6%B2%B3%E5%8F%A3%E6%B9%96%E5%BA%97"
+  },
+  {
+   "id": "houtou-fudou-higashi",
+   "name": "Houtou Fudou Higashi Koiji",
+   "ja": "ほうとう不動 東恋路店",
+   "cat": "restaurant",
+   "area": "Fujikawaguchiko",
+   "station": "Bus from Kawaguchiko Station",
+   "order": "Houtou in the igloo-like dome restaurant",
+   "why": "The famous dome houtou house near Lake Kawaguchi.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 55,
+   "tags": [
+    "houtou",
+    "architecture",
+    "kawaguchiko"
+   ],
+   "lat": 35.51,
+   "lng": 138.775,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Houtou%20Fudou%20Higashi%20Koiji%20%E3%81%BB%E3%81%86%E3%81%A8%E3%81%86%E4%B8%8D%E5%8B%95%20%E6%9D%B1%E6%81%8B%E8%B7%AF%E5%BA%97"
+  },
+  {
+   "id": "yoshida-udon-fujiyoshida",
+   "name": "Yoshida Udon Fujiyoshida",
+   "ja": "吉田のうどん 富士吉田",
+   "cat": "restaurant",
+   "area": "Fujiyoshida",
+   "station": "Fujisan Station",
+   "order": "Firm Yoshida udon with cabbage and horse meat",
+   "why": "Japan's firmest udon, Fujiyoshida's local pride.",
+   "budgetJPY": 800,
+   "budgetLabel": "About ¥800 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "udon",
+    "fujiyoshida",
+    "local"
+   ],
+   "lat": 35.487,
+   "lng": 138.807,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yoshida%20Udon%20Fujiyoshida%20%E5%90%89%E7%94%B0%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93%20%E5%AF%8C%E5%A3%AB%E5%90%89%E7%94%B0"
+  },
+  {
+   "id": "kofu-torimotsu",
+   "name": "Kofu Torimotsu Izakaya",
+   "ja": "甲府 鳥もつ煮",
+   "cat": "restaurant",
+   "area": "Kofu",
+   "station": "Kofu Station",
+   "order": "Torimotsu simmered chicken offal",
+   "why": "Kofu's B-grade gourmet champion, sweet-savory offal.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 1,
+    "opensRule": "",
+    "note": "Walk-ins usually possible; booking ahead helps on weekends. Check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "torimotsu",
+    "kofu",
+    "izakaya"
+   ],
+   "lat": 35.663,
+   "lng": 138.568,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kofu%20Torimotsu%20Izakaya%20%E7%94%B2%E5%BA%9C%20%E9%B3%A5%E3%82%82%E3%81%A4%E7%85%AE"
+  },
+  {
+   "id": "kofu-houtou-kosaku",
+   "name": "Kosaku Kofu",
+   "ja": "小作 甲府駅前店",
+   "cat": "restaurant",
+   "area": "Kofu",
+   "station": "Kofu Station",
+   "order": "Houtou near Kofu Station",
+   "why": "Houtou without leaving the prefectural capital.",
+   "budgetJPY": 1600,
+   "budgetLabel": "About ¥1,600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 55,
+   "tags": [
+    "houtou",
+    "kofu",
+    "station"
+   ],
+   "lat": 35.662,
+   "lng": 138.567,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kosaku%20Kofu%20%E5%B0%8F%E4%BD%9C%20%E7%94%B2%E5%BA%9C%E9%A7%85%E5%89%8D%E5%BA%97"
+  },
+  {
+   "id": "katsunuma-winery-restaurant",
+   "name": "Katsunuma Winery Restaurant",
+   "ja": "勝沼 ワイナリーレストラン",
+   "cat": "restaurant",
+   "area": "Katsunuma, Koshu",
+   "station": "Katsunuma-budokyo Station",
+   "order": "Koshu wine and French lunch among vines",
+   "why": "Wine-country dining in Japan's oldest wine region.",
+   "budgetJPY": 5000,
+   "budgetLabel": "About ¥5,000 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially on weekends and holidays; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 100,
+   "tags": [
+    "wine",
+    "katsunuma",
+    "french"
+   ],
+   "lat": 35.665,
+   "lng": 138.732,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Katsunuma%20Winery%20Restaurant%20%E5%8B%9D%E6%B2%BC%20%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3"
+  },
+  {
+   "id": "lumiere-winery",
+   "name": "Lumiere Winery Restaurant",
+   "ja": "ルミエール ワイナリー",
+   "cat": "restaurant",
+   "area": "Fuefuki",
+   "station": "Isawa-onsen Station",
+   "order": "Wine tasting and lunch at a stone winery",
+   "why": "A historic winery with a stone fermenting cellar.",
+   "budgetJPY": 4500,
+   "budgetLabel": "About ¥4,500 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservation recommended, especially on weekends and holidays; check official site for booking rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 100,
+   "tags": [
+    "wine",
+    "fuefuki",
+    "tasting"
+   ],
+   "lat": 35.65,
+   "lng": 138.66,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lumiere%20Winery%20Restaurant%20%E3%83%AB%E3%83%9F%E3%82%A8%E3%83%BC%E3%83%AB%20%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC"
+  },
+  {
+   "id": "marufuji-winery",
+   "name": "Marufuji Winery",
+   "ja": "丸藤葡萄酒工業",
+   "cat": "restaurant",
+   "area": "Katsunuma, Koshu",
+   "station": "Katsunuma-budokyo Station",
+   "order": "Koshu wine tasting",
+   "why": "A family winery making Koshu wine since 1890.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 1,
+    "opensRule": "",
+    "note": "Walk-ins usually possible; booking ahead helps on weekends. Check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "wine",
+    "tasting",
+    "katsunuma"
+   ],
+   "lat": 35.664,
+   "lng": 138.73,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marufuji%20Winery%20%E4%B8%B8%E8%97%A4%E8%91%A1%E8%90%84%E9%85%92%E5%B7%A5%E6%A5%AD"
+  },
+  {
+   "id": "isawa-onsen-kaiseki",
+   "name": "Isawa Onsen Ryokan Kaiseki",
+   "ja": "石和温泉 旅館会席",
+   "cat": "restaurant",
+   "area": "Isawa Onsen, Fuefuki",
+   "station": "Isawa-onsen Station",
+   "order": "Kaiseki with Koshu beef and wine",
+   "why": "Onsen ryokan dinner in Yamanashi's resort town.",
+   "budgetJPY": 9000,
+   "budgetLabel": "About ¥9,000 per person",
+   "reservation": {
+    "level": "essential",
+    "leadDays": 14,
+    "opensRule": "",
+    "note": "Reservation strongly advised well in advance; check official site for booking rules and availability."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "kaiseki",
+    "onsen",
+    "isawa"
+   ],
+   "lat": 35.649,
+   "lng": 138.647,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Isawa%20Onsen%20Ryokan%20Kaiseki%20%E7%9F%B3%E5%92%8C%E6%B8%A9%E6%B3%89%20%E6%97%85%E9%A4%A8%E4%BC%9A%E5%B8%AD"
+  },
+  {
+   "id": "kiyosato-seisenryo",
+   "name": "Seisenryo Jersey Hall",
+   "ja": "清泉寮 ジャージーハット",
+   "cat": "restaurant",
+   "area": "Kiyosato, Hokuto",
+   "station": "Kiyosato Station",
+   "order": "Jersey milk soft serve and farm lunch",
+   "why": "The famous highland soft serve of Kiyosato.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥1,200 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect queues at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "soft-serve",
+    "kiyosato",
+    "farm"
+   ],
+   "lat": 35.921,
+   "lng": 138.43,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Seisenryo%20Jersey%20Hall%20%E6%B8%85%E6%B3%89%E5%AF%AE%20%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%B8%E3%83%BC%E3%83%8F%E3%83%83%E3%83%88"
+  },
+  {
+   "id": "moegi-no-mura-restaurant",
+   "name": "Moegi no Mura Restaurant",
+   "ja": "萌木の村 レストラン",
+   "cat": "restaurant",
+   "area": "Kiyosato, Hokuto",
+   "station": "Kiyosato Station",
+   "order": "Rock craft beer and curry",
+   "why": "Craft beer hall in Kiyosato's Moegi village.",
+   "budgetJPY": 2200,
+   "budgetLabel": "About ¥2,200 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 1,
+    "opensRule": "",
+    "note": "Walk-ins usually possible; booking ahead helps on weekends. Check official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 70,
+   "tags": [
+    "beer",
+    "curry",
+    "kiyosato"
+   ],
+   "lat": 35.918,
+   "lng": 138.425,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moegi%20no%20Mura%20Restaurant%20%E8%90%8C%E6%9C%A8%E3%81%AE%E6%9D%91%20%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

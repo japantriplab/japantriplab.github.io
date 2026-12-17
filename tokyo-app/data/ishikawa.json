@@ -1,0 +1,351 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Ishikawa",
+ "prefectureJa": "石川県",
+ "slug": "ishikawa",
+ "courses": [],
+ "spots": [
+  {
+   "id": "mori-mori-sushi-kanazawa",
+   "name": "Mori Mori Sushi Kanazawa Ekimae",
+   "ja": "もりもり寿し 金沢駅前店",
+   "cat": "restaurant",
+   "area": "Kanazawa Station, Kanazawa",
+   "station": "Kanazawa Station",
+   "order": "Nodoguro, sweet shrimp and the daily local white-fish nigiri",
+   "why": "Conveyor-belt sushi with Toyama Bay and Noto fish quality that rivals far pricier counters.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥2,600-4,600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect a queue at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sushi",
+    "nodoguro",
+    "station",
+    "queue"
+   ],
+   "lat": 36.578,
+   "lng": 136.648,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mori%20Mori%20Sushi%20Kanazawa%20Ekimae%20%E3%82%82%E3%82%8A%E3%82%82%E3%82%8A%E5%AF%BF%E3%81%97%20%E9%87%91%E6%B2%A2%E9%A7%85%E5%89%8D%E5%BA%97"
+  },
+  {
+   "id": "maimon-sushi-honten",
+   "name": "Kanazawa Maimon Sushi Honten",
+   "ja": "金沢まいもん寿司 本店",
+   "cat": "restaurant",
+   "area": "Ekini-shi, Kanazawa",
+   "station": "Bus from Kanazawa Station",
+   "order": "Premium local set with nodoguro, gasu shrimp and uni when in season",
+   "why": "A polished local chain built around Hokuriku seafood, good for a first Kanazawa sushi meal.",
+   "budgetJPY": 4000,
+   "budgetLabel": "About ¥3,000-5,200 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Book ahead via official channels; confirm cancellation policy, hours and current location before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "sushi",
+    "seafood",
+    "local-chain"
+   ],
+   "lat": 36.589,
+   "lng": 136.64,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kanazawa%20Maimon%20Sushi%20Honten%20%E9%87%91%E6%B2%A2%E3%81%BE%E3%81%84%E3%82%82%E3%82%93%E5%AF%BF%E5%8F%B8%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "ikiiki-tei-omicho",
+   "name": "Iki Iki Tei Omicho",
+   "ja": "いきいき亭 近江町店",
+   "cat": "restaurant",
+   "area": "Omicho Market, Kanazawa",
+   "station": "Bus from Kanazawa Station to Musashigatsuji",
+   "order": "The Iki Iki-don seafood bowl with the morning catch",
+   "why": "A tiny market counter serving generous kaisendon steps from the fish stalls.",
+   "budgetJPY": 3000,
+   "budgetLabel": "About ¥2,200-3,900 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect a queue at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "kaisendon",
+    "market",
+    "seafood",
+    "queue"
+   ],
+   "lat": 36.5715,
+   "lng": 136.6565,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iki%20Iki%20Tei%20Omicho%20%E3%81%84%E3%81%8D%E3%81%84%E3%81%8D%E4%BA%AD%20%E8%BF%91%E6%B1%9F%E7%94%BA%E5%BA%97"
+  },
+  {
+   "id": "yamasan-sushi-honten",
+   "name": "Yamasan Sushi Honten",
+   "ja": "山さん寿司 本店",
+   "cat": "restaurant",
+   "area": "Omicho Market, Kanazawa",
+   "station": "Bus from Kanazawa Station to Musashigatsuji",
+   "order": "Kaisendon topped with uni, ikura and seasonal sashimi",
+   "why": "Omicho's famous jewel-box seafood bowl, best eaten early before it sells out.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥2,600-4,600 per person",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; expect a queue at peak times and check official site for hours."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "kaisendon",
+    "uni",
+    "market",
+    "queue"
+   ],
+   "lat": 36.5718,
+   "lng": 136.656,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yamasan%20Sushi%20Honten%20%E5%B1%B1%E3%81%95%E3%82%93%E5%AF%BF%E5%8F%B8%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "otome-sushi",
+   "name": "Otome Sushi",
+   "ja": "乙女寿司",
+   "cat": "restaurant",
+   "area": "Korinbo, Kanazawa",
+   "station": "Bus from Kanazawa Station to Korinbo",
+   "order": "Chef's omakase nigiri course, especially nodoguro and local white fish",
+   "why": "One of Kanazawa's most respected sushi counters for pristine Hokuriku fish.",
+   "budgetJPY": 18000,
+   "budgetLabel": "About ¥13,500-23,400 per person",
+   "reservation": {
+    "level": "essential",
+    "leadDays": 30,
+    "opensRule": "",
+    "note": "Book ahead via official channels; confirm cancellation policy, hours and current location before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "sushi",
+    "omakase",
+    "fine-dining"
+   ],
+   "lat": 36.561,
+   "lng": 136.655,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Otome%20Sushi%20%E4%B9%99%E5%A5%B3%E5%AF%BF%E5%8F%B8"
+  },
+  {
+   "id": "mekumi-nonoichi",
+   "name": "Mekumi",
+   "ja": "めくみ",
+   "cat": "restaurant",
+   "area": "Nonoichi",
+   "station": "Nonoichi Station (bus/taxi from Kanazawa)",
+   "order": "Omakase nigiri built entirely around the day's Hokuriku catch",
+   "why": "A destination sushi counter near Kanazawa that seafood obsessives book trips around.",
+   "budgetJPY": 25000,
+   "budgetLabel": "About ¥18,800-32,500 per person",
+   "reservation": {
+    "level": "hard",
+    "leadDays": 60,
+    "opensRule": "",
+    "note": "Book ahead via official channels; confirm cancellation policy, hours and current location before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "sushi",
+    "omakase",
+    "hard-to-book"
+   ],
+   "lat": 36.522,
+   "lng": 136.612,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mekumi%20%E3%82%81%E3%81%8F%E3%81%BF"
+  },
+  {
+   "id": "tempura-koizumi",
+   "name": "Tempura Koizumi",
+   "ja": "天ぷら小泉",
+   "cat": "restaurant",
+   "area": "Katamachi, Kanazawa",
+   "station": "Bus from Kanazawa Station to Katamachi",
+   "order": "Tempura course of shrimp, seasonal vegetables and local fish",
+   "why": "Feather-light tempura fried piece by piece in a calm Kanazawa dining room.",
+   "budgetJPY": 12000,
+   "budgetLabel": "About ¥9,000-15,600 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 14,
+    "opensRule": "",
+    "note": "Book ahead via official channels; confirm cancellation policy, hours and current location before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "tempura",
+    "fine-dining",
+    "seasonal"
+   ],
+   "lat": 36.558,
+   "lng": 136.65,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempura%20Koizumi%20%E5%A4%A9%E3%81%B7%E3%82%89%E5%B0%8F%E6%B3%89"
+  },
+  {
+   "id": "respiracion-kanazawa",
+   "name": "Respiracion",
+   "ja": "レスピラシオン",
+   "cat": "restaurant",
+   "area": "Higashiyama, Kanazawa",
+   "station": "Bus from Kanazawa Station to Hashiba-cho",
+   "order": "Spanish tasting course using Noto and Kaga ingredients",
+   "why": "Creative Spanish cooking in a restored machiya, among Kanazawa's hardest tables.",
+   "budgetJPY": 20000,
+   "budgetLabel": "About ¥15,000-26,000 per person",
+   "reservation": {
+    "level": "hard",
+    "leadDays": 45,
+    "opensRule": "",
+    "note": "Book ahead via official channels; confirm cancellation policy, hours and current location before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 150,
+   "tags": [
+    "spanish",
+    "tasting-menu",
+    "machiya"
+   ],
+   "lat": 36.5725,
+   "lng": 136.666,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Respiracion%20%E3%83%AC%E3%82%B9%E3%83%94%E3%83%A9%E3%82%B7%E3%82%AA%E3%83%B3"
+  },
+  {
+   "id": "asadaya-ryotei",
+   "name": "Asadaya",
+   "ja": "浅田屋",
+   "cat": "restaurant",
+   "area": "Jutoku, Kanazawa",
+   "station": "Bus from Kanazawa Station to Korinbo",
+   "order": "Kaga kaiseki course featuring jibuni duck stew",
+   "why": "A historic ryotei serving refined Kaga cuisine in a traditional setting.",
+   "budgetJPY": 20000,
+   "budgetLabel": "About ¥15,000-26,000 per person",
+   "reservation": {
+    "level": "essential",
+    "leadDays": 21,
+    "opensRule": "",
+    "note": "Book ahead via official channels; confirm cancellation policy, hours and current location before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "kaiseki",
+    "kaga-cuisine",
+    "ryotei"
+   ],
+   "lat": 36.559,
+   "lng": 136.66,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Asadaya%20%E6%B5%85%E7%94%B0%E5%B1%8B"
+  },
+  {
+   "id": "zeniya-kanazawa",
+   "name": "Zeniya",
+   "ja": "銭屋",
+   "cat": "restaurant",
+   "area": "Katamachi, Kanazawa",
+   "station": "Bus from Kanazawa Station to Katamachi",
+   "order": "Kaga kaiseki course with seasonal Hokuriku seafood and vegetables",
+   "why": "Elegant, deeply seasonal Kaga cooking from a long-established Kanazawa house.",
+   "budgetJPY": 18000,
+   "budgetLabel": "About ¥13,500-23,400 per person",
+   "reservation": {
+    "level": "essential",
+    "leadDays": 21,
+    "opensRule": "",
+    "note": "Book ahead via official channels; confirm cancellation policy, hours and current location before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "kaiseki",
+    "kaga-cuisine",
+    "fine-dining"
+   ],
+   "lat": 36.5575,
+   "lng": 136.651,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zeniya%20%E9%8A%AD%E5%B1%8B"
+  },
+  {
+   "id": "otomoro-ryotei",
+   "name": "Otomoro",
+   "ja": "大友楼",
+   "cat": "restaurant",
+   "area": "Owaricho, Kanazawa",
+   "station": "Bus from Kanazawa Station to Owari-cho",
+   "order": "Kaga kaiseki course in a former samurai-era residence",
+   "why": "Dine on formal Kaga cuisine in one of Kanazawa's grand old ryotei buildings.",
+   "budgetJPY": 18000,
+   "budgetLabel": "About ¥13,500-23,400 per person",
+   "reservation": {
+    "level": "essential",
+    "leadDays": 21,
+    "opensRule": "",
+    "note": "Book ahead via official channels; confirm cancellation policy, hours and current location before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 120,
+   "tags": [
+    "kaiseki",
+    "ryotei",
+    "historic"
+   ],
+   "lat": 36.568,
+   "lng": 136.66,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Otomoro%20%E5%A4%A7%E5%8F%8B%E6%A5%BC"
+  },
+  {
+   "id": "itaru-honten",
+   "name": "Itaru Honten",
+   "ja": "いたる 本店",
+   "cat": "restaurant",
+   "area": "Katamachi, Kanazawa",
+   "station": "Bus from Kanazawa Station to Katamachi",
+   "order": "Sashimi platter, nodoguro and local sake",
+   "why": "The izakaya locals recommend first for Kanazawa seafood and sake.",
+   "budgetJPY": 6000,
+   "budgetLabel": "About ¥4,500-7,800 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Book ahead via official channels; confirm cancellation policy, hours and current location before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "izakaya",
+    "sashimi",
+    "sake",
+    "nodoguro"
+   ],
+   "lat": 36.5585,
+   "lng": 136.6505,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Itaru%20Honten%20%E3%81%84%E3%81%9F%E3%82%8B%20%E6%9C%AC%E5%BA%97"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

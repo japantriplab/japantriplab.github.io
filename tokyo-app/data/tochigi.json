@@ -1,0 +1,353 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Tochigi",
+ "prefectureJa": "栃木県",
+ "slug": "tochigi",
+ "courses": [],
+ "spots": [
+  {
+   "id": "masashi-gyoza",
+   "name": "Masashi Gyoza Miyajimacho",
+   "ja": "正嗣 宮島町本店",
+   "cat": "restaurant",
+   "area": "Utsunomiya",
+   "station": "Utsunomiya Station",
+   "order": "Yaki-gyoza and sui-gyoza, plain and simple",
+   "why": "The minimalist benchmark for Utsunomiya gyoza, focused entirely on crisp pan-fried and boiled dumplings.",
+   "budgetJPY": 900,
+   "budgetLabel": "About ¥720–1,170 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "gyoza",
+    "utsunomiya",
+    "queue",
+    "lunch"
+   ],
+   "lat": 36.553,
+   "lng": 139.883,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Masashi%20Gyoza%20Miyajimacho%20%E6%AD%A3%E5%97%A3%20%E5%AE%AE%E5%B3%B6%E7%94%BA%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "minmin-honten",
+   "name": "Utsunomiya Minmin Honten",
+   "ja": "宇都宮みんみん 本店",
+   "cat": "restaurant",
+   "area": "Utsunomiya",
+   "station": "Tobu-Utsunomiya Station",
+   "order": "Yaki-gyoza, age-gyoza and sui-gyoza set",
+   "why": "One of the founding names of Utsunomiya gyoza, best for comparing fried, deep-fried and boiled styles.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥880–1,430 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "gyoza",
+    "utsunomiya",
+    "classic",
+    "queue"
+   ],
+   "lat": 36.563,
+   "lng": 139.888,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Utsunomiya%20Minmin%20Honten%20%E5%AE%87%E9%83%BD%E5%AE%AE%E3%81%BF%E3%82%93%E3%81%BF%E3%82%93%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "aogen-gyoza",
+   "name": "Aogen Miso to Gyoza",
+   "ja": "青源 味噌と餃子 パセオ店",
+   "cat": "restaurant",
+   "area": "Utsunomiya Station",
+   "station": "Utsunomiya Station",
+   "order": "Negi-miso gyoza with green onion and miso sauce",
+   "why": "A miso shop twist on gyoza, topped generously with green onions and savory miso.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥880–1,430 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "gyoza",
+    "miso",
+    "station",
+    "lunch"
+   ],
+   "lat": 36.559,
+   "lng": 139.898,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aogen%20Miso%20to%20Gyoza%20%E9%9D%92%E6%BA%90%20%E5%91%B3%E5%99%8C%E3%81%A8%E9%A4%83%E5%AD%90%20%E3%83%91%E3%82%BB%E3%82%AA%E5%BA%97"
+  },
+  {
+   "id": "kirasse",
+   "name": "Utsunomiya Gyoza Kirasse",
+   "ja": "来らっせ 本店",
+   "cat": "restaurant",
+   "area": "Utsunomiya",
+   "station": "Tobu-Utsunomiya Station",
+   "order": "A mixed plate sampling several famous gyoza shops",
+   "why": "A gyoza theme hall where multiple Utsunomiya shops serve side by side for easy comparison.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,200–1,950 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "gyoza",
+    "sampling",
+    "groups",
+    "lunch"
+   ],
+   "lat": 36.561,
+   "lng": 139.888,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Utsunomiya%20Gyoza%20Kirasse%20%E6%9D%A5%E3%82%89%E3%81%A3%E3%81%9B%20%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "gyoza-kan-higashiguchi",
+   "name": "Utsunomiya Gyoza-kan Higashiguchi",
+   "ja": "宇都宮餃子館 東口店",
+   "cat": "restaurant",
+   "area": "Utsunomiya Station",
+   "station": "Utsunomiya Station",
+   "order": "12-piece assorted gyoza plate",
+   "why": "A convenient station-side stop for a broad gyoza assortment before or after the train.",
+   "budgetJPY": 1300,
+   "budgetLabel": "About ¥1,040–1,690 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "gyoza",
+    "station",
+    "assortment"
+   ],
+   "lat": 36.559,
+   "lng": 139.9,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Utsunomiya%20Gyoza-kan%20Higashiguchi%20%E5%AE%87%E9%83%BD%E5%AE%AE%E9%A4%83%E5%AD%90%E9%A4%A8%20%E6%9D%B1%E5%8F%A3%E5%BA%97"
+  },
+  {
+   "id": "menya-yosuke",
+   "name": "Menya Yosuke",
+   "ja": "麺屋ようすけ",
+   "cat": "restaurant",
+   "area": "Sano",
+   "station": "Sano Station",
+   "order": "Shoyu ramen with hand-beaten noodles and chashu",
+   "why": "A leading Sano ramen shop, famous for springy bamboo-beaten noodles in a clear soy broth.",
+   "budgetJPY": 1100,
+   "budgetLabel": "About ¥880–1,430 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "ramen",
+    "sano",
+    "queue",
+    "lunch"
+   ],
+   "lat": 36.324,
+   "lng": 139.575,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Menya%20Yosuke%20%E9%BA%BA%E5%B1%8B%E3%82%88%E3%81%86%E3%81%99%E3%81%91"
+  },
+  {
+   "id": "hinataya-sano",
+   "name": "Hinataya",
+   "ja": "日向屋",
+   "cat": "restaurant",
+   "area": "Sano",
+   "station": "Sano Station",
+   "order": "Chashu-men Sano ramen",
+   "why": "Another Sano ramen favorite where delicate noodles and rich chashu define the bowl.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥960–1,560 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "ramen",
+    "sano",
+    "chashu"
+   ],
+   "lat": 36.315,
+   "lng": 139.58,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hinataya%20%E6%97%A5%E5%90%91%E5%B1%8B"
+  },
+  {
+   "id": "morita-ya-sano",
+   "name": "Moritaya Sohonten",
+   "ja": "森田屋総本店",
+   "cat": "restaurant",
+   "area": "Sano",
+   "station": "Sano Station",
+   "order": "Chuka soba with hand-made noodles",
+   "why": "An old-school Sano ramen house serving a nostalgic, light soy ramen.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥800–1,300 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "ramen",
+    "sano",
+    "classic"
+   ],
+   "lat": 36.312,
+   "lng": 139.585,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moritaya%20Sohonten%20%E6%A3%AE%E7%94%B0%E5%B1%8B%E7%B7%8F%E6%9C%AC%E5%BA%97"
+  },
+  {
+   "id": "yamato-sano",
+   "name": "Sano Ramen Yamato",
+   "ja": "青竹手打ちラーメン 大和",
+   "cat": "restaurant",
+   "area": "Sano",
+   "station": "Sano Station",
+   "order": "Shoyu ramen and big gyoza",
+   "why": "Hand-beaten noodles plus oversized gyoza make this a satisfying Sano combination.",
+   "budgetJPY": 1400,
+   "budgetLabel": "About ¥1,120–1,820 per person (estimate; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "No reservation needed in principle; check official site for hours and any ticket rules before going."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 50,
+   "tags": [
+    "ramen",
+    "gyoza",
+    "sano"
+   ],
+   "lat": 36.33,
+   "lng": 139.56,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sano%20Ramen%20Yamato%20%E9%9D%92%E7%AB%B9%E6%89%8B%E6%89%93%E3%81%A1%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E5%A4%A7%E5%92%8C"
+  },
+  {
+   "id": "nikko-yuba-sunfield",
+   "name": "Sun Field Yuba",
+   "ja": "さんフィールド",
+   "cat": "restaurant",
+   "area": "Nikko",
+   "station": "Tobu-Nikko Station",
+   "order": "Yuba sashimi and yuba set meal",
+   "why": "Nikko is yuba country, and this is a straightforward place to taste fresh tofu skin several ways.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,440–2,340 per person (estimate; check official site)",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; reservations may be accepted or queues form at peak times, so check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "yuba",
+    "nikko",
+    "vegetarian-friendly"
+   ],
+   "lat": 36.747,
+   "lng": 139.62,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sun%20Field%20Yuba%20%E3%81%95%E3%82%93%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89"
+  },
+  {
+   "id": "nikko-yuba-zen",
+   "name": "Yuba Zen",
+   "ja": "ゆば膳",
+   "cat": "restaurant",
+   "area": "Nikko",
+   "station": "Tobu-Nikko Station",
+   "order": "Yuba gozen set with simmered and fried yuba",
+   "why": "A refined yuba set meal near the shrines, showing how versatile tofu skin can be.",
+   "budgetJPY": 2800,
+   "budgetLabel": "About ¥2,240–3,640 per person (estimate; check official site)",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; reservations may be accepted or queues form at peak times, so check official site."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 75,
+   "tags": [
+    "yuba",
+    "nikko",
+    "set-meal"
+   ],
+   "lat": 36.752,
+   "lng": 139.605,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yuba%20Zen%20%E3%82%86%E3%81%B0%E8%86%B3"
+  },
+  {
+   "id": "meiji-no-yakata",
+   "name": "Meiji-no-Yakata",
+   "ja": "明治の館",
+   "cat": "restaurant",
+   "area": "Nikko",
+   "station": "Tobu-Nikko Station",
+   "order": "Omurice and Western-style course in a Meiji-era house",
+   "why": "A historic stone villa restaurant serving yoshoku classics a short walk from Toshogu.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥2,800–4,550 per person (estimate; check official site)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Reservation recommended, especially on weekends; book via the official site or phone and confirm cancellation terms."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "yoshoku",
+    "historic",
+    "nikko",
+    "omurice"
+   ],
+   "lat": 36.754,
+   "lng": 139.597,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Meiji-no-Yakata%20%E6%98%8E%E6%B2%BB%E3%81%AE%E9%A4%A8"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

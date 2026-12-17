@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Aomori",
+ "prefectureJa": "青森県",
+ "slug": "aomori",
+ "courses": [],
+ "spots": [
+  {
+   "id": "aomori-gyosai-center-nokkedon-stalls",
+   "name": "Aomori Gyosai Center Nokkedon Stalls",
+   "ja": "青森魚菜センター",
+   "cat": "restaurant",
+   "area": "Aomori City",
+   "station": "Aomori City area (nearest station or bus stop; check official site)",
+   "order": "Try the nokkedon seafood rice bowl; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Aomori Gyosai Center Nokkedon Stalls is a good place in Aomori City to taste Aomori flavours, especially nokkedon seafood rice bowl, in a local setting.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "aomori-city",
+    "aomori",
+    "lunch-or-dinner"
+   ],
+   "lat": 40.8065,
+   "lng": 140.7175,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aomori%20Gyosai%20Center%20Nokkedon%20Stalls%20%E9%9D%92%E6%A3%AE%E9%AD%9A%E8%8F%9C%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC"
+  },
+  {
+   "id": "osanai-shokudo",
+   "name": "Osanai Shokudo",
+   "ja": "お食事処おさない",
+   "cat": "restaurant",
+   "area": "Aomori City",
+   "station": "Aomori City area (nearest station or bus stop; check official site)",
+   "order": "Try the miso curry milk ramen; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Osanai Shokudo is a good place in Aomori City to taste Aomori flavours, especially miso curry milk ramen, in a local setting.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "aomori-city",
+    "aomori",
+    "lunch-or-dinner"
+   ],
+   "lat": 40.831,
+   "lng": 140.7265,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osanai%20Shokudo%20%E3%81%8A%E9%A3%9F%E4%BA%8B%E5%87%A6%E3%81%8A%E3%81%95%E3%81%AA%E3%81%84"
+  },
+  {
+   "id": "aji-no-sapporo-onishi",
+   "name": "Aji no Sapporo Onishi",
+   "ja": "味の札幌 大西",
+   "cat": "restaurant",
+   "area": "Aomori City",
+   "station": "Aomori City area (nearest station or bus stop; check official site)",
+   "order": "Try the Tsugaru soba; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Aji no Sapporo Onishi is a good place in Aomori City to taste Aomori flavours, especially Tsugaru soba, in a local setting.",
+   "budgetJPY": 2200,
+   "budgetLabel": "About ¥2,200 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservations are recommended, especially on weekends; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "aomori-city",
+    "aomori",
+    "lunch-or-dinner"
+   ],
+   "lat": 40.817,
+   "lng": 140.7355,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aji%20no%20Sapporo%20Onishi%20%E5%91%B3%E3%81%AE%E6%9C%AD%E5%B9%8C%20%E5%A4%A7%E8%A5%BF"
+  },
+  {
+   "id": "nagao-chukasoba",
+   "name": "Nagao Chukasoba",
+   "ja": "長尾中華そば",
+   "cat": "restaurant",
+   "area": "Aomori City",
+   "station": "Aomori City area (nearest station or bus stop; check official site)",
+   "order": "Try the scallop dishes from Mutsu Bay; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Nagao Chukasoba is a good place in Aomori City to taste Aomori flavours, especially scallop dishes from Mutsu Bay, in a local setting.",
+   "budgetJPY": 2800,
+   "budgetLabel": "About ¥2,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "aomori-city",
+    "aomori",
+    "lunch-or-dinner"
+   ],
+   "lat": 40.8415,
+   "lng": 140.7445,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nagao%20Chukasoba%20%E9%95%B7%E5%B0%BE%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0"
+  },
+  {
+   "id": "marukai-ramen",
+   "name": "Marukai Ramen",
+   "ja": "まるかいらーめん",
+   "cat": "restaurant",
+   "area": "Aomori City",
+   "station": "Aomori City area (nearest station or bus stop; check official site)",
+   "order": "Try the Towada barayaki grilled beef; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Marukai Ramen is a good place in Aomori City to taste Aomori flavours, especially Towada barayaki grilled beef, in a local setting.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥3,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "aomori-city",
+    "aomori",
+    "lunch-or-dinner"
+   ],
+   "lat": 40.8275,
+   "lng": 140.7535,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marukai%20Ramen%20%E3%81%BE%E3%82%8B%E3%81%8B%E3%81%84%E3%82%89%E3%83%BC%E3%82%81%E3%82%93"
+  },
+  {
+   "id": "hirakoya-ramen",
+   "name": "Hirakoya Ramen",
+   "ja": "ひらこ屋",
+   "cat": "restaurant",
+   "area": "Aomori City",
+   "station": "Aomori City area (nearest station or bus stop; check official site)",
+   "order": "Try the Hachinohe senbei-jiru soup; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Hirakoya Ramen is a good place in Aomori City to taste Aomori flavours, especially Hachinohe senbei-jiru soup, in a local setting.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥1,200 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservations are recommended, especially on weekends; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "aomori-city",
+    "aomori",
+    "lunch-or-dinner"
+   ],
+   "lat": 40.8135,
+   "lng": 140.7625,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hirakoya%20Ramen%20%E3%81%B2%E3%82%89%E3%81%93%E5%B1%8B"
+  },
+  {
+   "id": "kudou-ramen",
+   "name": "Kudou Ramen",
+   "ja": "工藤ラーメン",
+   "cat": "restaurant",
+   "area": "Aomori City",
+   "station": "Aomori City area (nearest station or bus stop; check official site)",
+   "order": "Try the apple pie and apple sweets; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Kudou Ramen is a good place in Aomori City to taste Aomori flavours, especially apple pie and apple sweets, in a local setting.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "aomori-city",
+    "aomori",
+    "lunch-or-dinner"
+   ],
+   "lat": 40.838,
+   "lng": 140.722,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kudou%20Ramen%20%E5%B7%A5%E8%97%A4%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
+  },
+  {
+   "id": "a-factory-cidre-and-food-hall",
+   "name": "A-Factory Cidre and Food Hall",
+   "ja": "A-FACTORY",
+   "cat": "restaurant",
+   "area": "Aomori City",
+   "station": "Aomori City area (nearest station or bus stop; check official site)",
+   "order": "Try the Oma tuna sashimi; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "A-Factory Cidre and Food Hall is a good place in Aomori City to taste Aomori flavours, especially Oma tuna sashimi, in a local setting.",
+   "budgetJPY": 1800,
+   "budgetLabel": "About ¥1,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "aomori-city",
+    "aomori",
+    "lunch-or-dinner"
+   ],
+   "lat": 40.824,
+   "lng": 140.731,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=A-Factory%20Cidre%20and%20Food%20Hall%20A-FACTORY"
+  },
+  {
+   "id": "aspam-local-food-floor",
+   "name": "ASPAM Local Food Floor",
+   "ja": "青森県観光物産館アスパム",
+   "cat": "restaurant",
+   "area": "Aomori City",
+   "station": "Aomori City area (nearest station or bus stop; check official site)",
+   "order": "Try the Kuroishi tsuyu yakisoba; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "ASPAM Local Food Floor is a good place in Aomori City to taste Aomori flavours, especially Kuroishi tsuyu yakisoba, in a local setting.",
+   "budgetJPY": 2200,
+   "budgetLabel": "About ¥2,200 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservations are recommended, especially on weekends; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "aomori-city",
+    "aomori",
+    "lunch-or-dinner"
+   ],
+   "lat": 40.81,
+   "lng": 140.74,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ASPAM%20Local%20Food%20Floor%20%E9%9D%92%E6%A3%AE%E7%9C%8C%E8%A6%B3%E5%85%89%E7%89%A9%E7%94%A3%E9%A4%A8%E3%82%A2%E3%82%B9%E3%83%91%E3%83%A0"
+  },
+  {
+   "id": "asamushi-onsen-seafood-restaurants",
+   "name": "Asamushi Onsen Seafood Restaurants",
+   "ja": "浅虫温泉",
+   "cat": "restaurant",
+   "area": "Aomori City",
+   "station": "Aomori City area (nearest station or bus stop; check official site)",
+   "order": "Try the ichigoni sea urchin and abalone soup; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Asamushi Onsen Seafood Restaurants is a good place in Aomori City to taste Aomori flavours, especially ichigoni sea urchin and abalone soup, in a local setting.",
+   "budgetJPY": 2800,
+   "budgetLabel": "About ¥2,800 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "aomori-city",
+    "aomori",
+    "lunch-or-dinner"
+   ],
+   "lat": 40.8345,
+   "lng": 140.749,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Asamushi%20Onsen%20Seafood%20Restaurants%20%E6%B5%85%E8%99%AB%E6%B8%A9%E6%B3%89"
+  },
+  {
+   "id": "hasshoku-center",
+   "name": "Hasshoku Center",
+   "ja": "八食センター",
+   "cat": "restaurant",
+   "area": "Hachinohe",
+   "station": "Hachinohe area (nearest station or bus stop; check official site)",
+   "order": "Try the nokkedon seafood rice bowl; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Hasshoku Center is a good place in Hachinohe to taste Aomori flavours, especially nokkedon seafood rice bowl, in a local setting.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥3,500 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Usually no reservation is needed; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "hachinohe",
+    "aomori",
+    "lunch-or-dinner"
+   ],
+   "lat": 40.5085,
+   "lng": 141.506,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hasshoku%20Center%20%E5%85%AB%E9%A3%9F%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC"
+  },
+  {
+   "id": "miroku-yokocho",
+   "name": "Miroku Yokocho",
+   "ja": "みろく横丁",
+   "cat": "restaurant",
+   "area": "Hachinohe",
+   "station": "Hachinohe area (nearest station or bus stop; check official site)",
+   "order": "Try the miso curry milk ramen; if it is sold out, ask for the seasonal local special and a regional side dish.",
+   "why": "Miroku Yokocho is a good place in Hachinohe to taste Aomori flavours, especially miso curry milk ramen, in a local setting.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥1,200 per person",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Reservations are recommended, especially on weekends; check the official site for current rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "local-food",
+    "hachinohe",
+    "aomori",
+    "lunch-or-dinner"
+   ],
+   "lat": 40.4945,
+   "lng": 141.4655,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Miroku%20Yokocho%20%E3%81%BF%E3%82%8D%E3%81%8F%E6%A8%AA%E4%B8%81"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

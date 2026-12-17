@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Wakayama",
+ "prefectureJa": "和歌山県",
+ "slug": "wakayama",
+ "courses": [],
+ "spots": [
+  {
+   "id": "ide-shoten-ramen",
+   "name": "Ide Shoten",
+   "ja": "井出商店",
+   "cat": "restaurant",
+   "area": "Wakayama, Wakayama",
+   "station": "Wakayama Station",
+   "order": "Wakayama ramen with rich pork-soy broth",
+   "why": "The most famous Wakayama ramen shop in Japan.",
+   "budgetJPY": 1000,
+   "budgetLabel": "About ¥500-1,700 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "wakayama",
+    "wakayama",
+    "local-food"
+   ],
+   "lat": 34.232,
+   "lng": 135.191,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ide%20Shoten%20%E4%BA%95%E5%87%BA%E5%95%86%E5%BA%97"
+  },
+  {
+   "id": "maruasa-ramen",
+   "name": "Maruasa",
+   "ja": "丸高中華そば",
+   "cat": "restaurant",
+   "area": "Wakayama, Wakayama",
+   "station": "Wakayama Station",
+   "order": "Chuka soba Wakayama ramen",
+   "why": "A classic old-style Wakayama ramen.",
+   "budgetJPY": 900,
+   "budgetLabel": "About ¥400-1,600 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "wakayama",
+    "wakayama",
+    "local-food"
+   ],
+   "lat": 34.23,
+   "lng": 135.19,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maruasa%20%E4%B8%B8%E9%AB%98%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0"
+  },
+  {
+   "id": "hayasushi-wakayama",
+   "name": "Hayasushi at Wakayama Ramen Shops",
+   "ja": "早すし",
+   "cat": "restaurant",
+   "area": "Wakayama, Wakayama",
+   "station": "Wakayama Station",
+   "order": "Mackerel hayasushi eaten with ramen",
+   "why": "The local custom: sushi first, ramen after.",
+   "budgetJPY": 400,
+   "budgetLabel": "About ¥100-1,100 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "wakayama",
+    "wakayama",
+    "local-food"
+   ],
+   "lat": 34.231,
+   "lng": 135.1905,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hayasushi%20at%20Wakayama%20Ramen%20Shops%20%E6%97%A9%E3%81%99%E3%81%97"
+  },
+  {
+   "id": "kuroshio-market",
+   "name": "Kuroshio Market",
+   "ja": "黒潮市場",
+   "cat": "restaurant",
+   "area": "Wakayama Marina City, Wakayama",
+   "station": "Bus from Wakayama Station",
+   "order": "Tuna cutting show and seafood barbecue",
+   "why": "Fresh tuna and seafood at Marina City.",
+   "budgetJPY": 3000,
+   "budgetLabel": "About ¥2,500-3,700 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "wakayama-marina-city",
+    "wakayama",
+    "local-food"
+   ],
+   "lat": 34.165,
+   "lng": 135.175,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kuroshio%20Market%20%E9%BB%92%E6%BD%AE%E5%B8%82%E5%A0%B4"
+  },
+  {
+   "id": "wakayama-seafood-market",
+   "name": "Wakayama Port Seafood Dining",
+   "ja": "和歌山港 海鮮食堂",
+   "cat": "restaurant",
+   "area": "Wakayama, Wakayama",
+   "station": "Wakayama-shi Station",
+   "order": "Daily sashimi set meal",
+   "why": "Port-fresh fish in the capital city.",
+   "budgetJPY": 2000,
+   "budgetLabel": "About ¥1,500-2,700 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "wakayama",
+    "wakayama",
+    "local-food"
+   ],
+   "lat": 34.22,
+   "lng": 135.16,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wakayama%20Port%20Seafood%20Dining%20%E5%92%8C%E6%AD%8C%E5%B1%B1%E6%B8%AF%20%E6%B5%B7%E9%AE%AE%E9%A3%9F%E5%A0%82"
+  },
+  {
+   "id": "yuasa-soy-sauce-dining",
+   "name": "Yuasa Soy Sauce Dining",
+   "ja": "湯浅 醤油食堂",
+   "cat": "restaurant",
+   "area": "Yuasa, Yuasa",
+   "station": "Yuasa Station",
+   "order": "Set meal with Yuasa soy sauce",
+   "why": "Birthplace of Japanese soy sauce.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,000-2,200 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "yuasa",
+    "wakayama",
+    "local-food"
+   ],
+   "lat": 34.04,
+   "lng": 135.18,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yuasa%20Soy%20Sauce%20Dining%20%E6%B9%AF%E6%B5%85%20%E9%86%A4%E6%B2%B9%E9%A3%9F%E5%A0%82"
+  },
+  {
+   "id": "arida-mikan-dining",
+   "name": "Arida Mikan Dining",
+   "ja": "有田 みかん食堂",
+   "cat": "restaurant",
+   "area": "Arida, Arida",
+   "station": "Kii-Miyahara Station",
+   "order": "Local set meal with Arida mikan products",
+   "why": "Citrus country cooking.",
+   "budgetJPY": 1500,
+   "budgetLabel": "About ¥1,000-2,200 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "arida",
+    "wakayama",
+    "local-food"
+   ],
+   "lat": 34.08,
+   "lng": 135.14,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arida%20Mikan%20Dining%20%E6%9C%89%E7%94%B0%20%E3%81%BF%E3%81%8B%E3%82%93%E9%A3%9F%E5%A0%82"
+  },
+  {
+   "id": "gobo-dining",
+   "name": "Gobo Dining",
+   "ja": "御坊 食堂",
+   "cat": "restaurant",
+   "area": "Gobo, Gobo",
+   "station": "Gobo Station",
+   "order": "Local set meal",
+   "why": "Everyday food in central Wakayama.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥700-1,900 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "gobo",
+    "wakayama",
+    "local-food"
+   ],
+   "lat": 33.89,
+   "lng": 135.16,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gobo%20Dining%20%E5%BE%A1%E5%9D%8A%20%E9%A3%9F%E5%A0%82"
+  },
+  {
+   "id": "tanabe-seafood",
+   "name": "Tanabe Seafood Dining",
+   "ja": "田辺 海鮮食堂",
+   "cat": "restaurant",
+   "area": "Tanabe, Tanabe",
+   "station": "Kii-Tanabe Station",
+   "order": "Sashimi and grilled fish set",
+   "why": "Seafood at the Kumano gateway town.",
+   "budgetJPY": 2200,
+   "budgetLabel": "About ¥1,700-2,900 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "tanabe",
+    "wakayama",
+    "local-food"
+   ],
+   "lat": 33.73,
+   "lng": 135.38,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tanabe%20Seafood%20Dining%20%E7%94%B0%E8%BE%BA%20%E6%B5%B7%E9%AE%AE%E9%A3%9F%E5%A0%82"
+  },
+  {
+   "id": "shirahama-seafood",
+   "name": "Shirahama Seafood Dining",
+   "ja": "白浜 海鮮食堂",
+   "cat": "restaurant",
+   "area": "Shirahama, Shirahama",
+   "station": "Bus from Shirahama Station",
+   "order": "Ise lobster and sashimi set",
+   "why": "Resort seafood by the white sand beach.",
+   "budgetJPY": 3500,
+   "budgetLabel": "About ¥3,000-4,200 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "shirahama",
+    "wakayama",
+    "local-food"
+   ],
+   "lat": 33.68,
+   "lng": 135.34,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shirahama%20Seafood%20Dining%20%E7%99%BD%E6%B5%9C%20%E6%B5%B7%E9%AE%AE%E9%A3%9F%E5%A0%82"
+  },
+  {
+   "id": "toretore-market",
+   "name": "Toretore Market",
+   "ja": "とれとれ市場",
+   "cat": "restaurant",
+   "area": "Shirahama, Shirahama",
+   "station": "Bus from Shirahama Station",
+   "order": "Seafood barbecue and sashimi bowls",
+   "why": "Western Japan's big seafood market in Shirahama.",
+   "budgetJPY": 3000,
+   "budgetLabel": "About ¥2,500-3,700 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "shirahama",
+    "wakayama",
+    "local-food"
+   ],
+   "lat": 33.69,
+   "lng": 135.37,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Toretore%20Market%20%E3%81%A8%E3%82%8C%E3%81%A8%E3%82%8C%E5%B8%82%E5%A0%B4"
+  },
+  {
+   "id": "katsuura-tuna",
+   "name": "Katsuura Tuna Dining",
+   "ja": "勝浦 まぐろ食堂",
+   "cat": "restaurant",
+   "area": "Nachikatsuura, Nachikatsuura",
+   "station": "Kii-Katsuura Station",
+   "order": "Fresh tuna sashimi set, never frozen",
+   "why": "Katsuura lands Japan's top fresh tuna catch.",
+   "budgetJPY": 2500,
+   "budgetLabel": "About ¥2,000-3,200 per person",
+   "reservation": {
+    "level": "optional",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Booking ahead is safer at lunch and dinner peaks; check official site for hours and reservation rules."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "restaurant",
+    "nachikatsuura",
+    "wakayama",
+    "local-food"
+   ],
+   "lat": 33.63,
+   "lng": 135.94,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Katsuura%20Tuna%20Dining%20%E5%8B%9D%E6%B5%A6%20%E3%81%BE%E3%81%90%E3%82%8D%E9%A3%9F%E5%A0%82"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

@@ -1,0 +1,343 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Kyoto",
+ "prefectureJa": "京都府",
+ "courses": [],
+ "slug": "kyoto",
+ "spots": [
+  {
+   "id": "hyotei",
+   "name": "Hyotei",
+   "ja": "瓢亭",
+   "cat": "restaurant",
+   "area": "Nanzen-ji",
+   "station": "Keage Station",
+   "order": "Kaiseki course, including the famous Hyotei egg",
+   "why": "A centuries-old kaiseki house by Nanzen-ji for a formal, seasonal Kyoto meal.",
+   "budgetJPY": 30000,
+   "budgetLabel": "About ¥30,000 per person (approx.; check official site)",
+   "reservation": {
+    "level": "required",
+    "leadDays": 30,
+    "opensRule": "",
+    "note": "Reservation essential in practice; book as early as the official window allows and confirm the cancellation policy. Check official site for the exact opening rule."
+   },
+   "closed": "Closed days and hours vary; check official site before going",
+   "durationMin": 150,
+   "tags": [
+    "kaiseki",
+    "fine-dining",
+    "splurge"
+   ],
+   "lat": 35.0113,
+   "lng": 135.7938,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%93%A2%E4%BA%AD+京都"
+  },
+  {
+   "id": "kikunoi-roan",
+   "name": "Kikunoi Roan",
+   "ja": "菊乃井 露庵",
+   "cat": "restaurant",
+   "area": "Gion / Kiyamachi",
+   "station": "Gion-Shijo Station",
+   "order": "Counter kaiseki course",
+   "why": "Accessible counter kaiseki from the Kikunoi family in central Kyoto.",
+   "budgetJPY": 18000,
+   "budgetLabel": "About ¥18,000 per person (approx.; check official site)",
+   "reservation": {
+    "level": "required",
+    "leadDays": 30,
+    "opensRule": "",
+    "note": "Reservation essential in practice; book as early as the official window allows and confirm the cancellation policy. Check official site for the exact opening rule."
+   },
+   "closed": "Closed days and hours vary; check official site before going",
+   "durationMin": 120,
+   "tags": [
+    "kaiseki",
+    "counter"
+   ],
+   "lat": 35.0036,
+   "lng": 135.7708,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8F%8A%E4%B9%83%E4%BA%95%20%E9%9C%B2%E5%BA%B5+京都"
+  },
+  {
+   "id": "gion-sasaki",
+   "name": "Gion Sasaki",
+   "ja": "祇園さゝ木",
+   "cat": "restaurant",
+   "area": "Gion",
+   "station": "Gion-Shijo Station",
+   "order": "Chef's kaiseki course at the counter",
+   "why": "Inventive, theatrical kaiseki served around a lively open kitchen.",
+   "budgetJPY": 30000,
+   "budgetLabel": "About ¥30,000 per person (approx.; check official site)",
+   "reservation": {
+    "level": "required",
+    "leadDays": 60,
+    "opensRule": "",
+    "note": "Very hard to book; use the official booking channel as soon as your dates are fixed, have backup dates, and check official site for the exact opening rule."
+   },
+   "closed": "Closed days and hours vary; check official site before going",
+   "durationMin": 150,
+   "tags": [
+    "kaiseki",
+    "fine-dining",
+    "splurge"
+   ],
+   "lat": 35.0039,
+   "lng": 135.7758,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A5%87%E5%9C%92%E3%81%95%E3%82%9D%E6%9C%A8+京都"
+  },
+  {
+   "id": "tankuma-kitamise",
+   "name": "Tankuma Kitamise",
+   "ja": "たん熊北店",
+   "cat": "restaurant",
+   "area": "Central / Kawaramachi",
+   "station": "Karasuma Oike Station",
+   "order": "Kaiseki course, lunch if dinner is full",
+   "why": "A classic Kyoto kaiseki institution with polished, traditional courses.",
+   "budgetJPY": 25000,
+   "budgetLabel": "About ¥25,000 per person (approx.; check official site)",
+   "reservation": {
+    "level": "required",
+    "leadDays": 30,
+    "opensRule": "",
+    "note": "Reservation essential in practice; book as early as the official window allows and confirm the cancellation policy. Check official site for the exact opening rule."
+   },
+   "closed": "Closed days and hours vary; check official site before going",
+   "durationMin": 120,
+   "tags": [
+    "kaiseki",
+    "classic"
+   ],
+   "lat": 35.0095,
+   "lng": 135.7633,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%9F%E3%82%93%E7%86%8A%E5%8C%97%E5%BA%97+京都"
+  },
+  {
+   "id": "kitcho-arashiyama",
+   "name": "Kyoto Kitcho Arashiyama",
+   "ja": "京都吉兆 嵐山本店",
+   "cat": "restaurant",
+   "area": "Arashiyama",
+   "station": "Arashiyama Station (Hankyu)",
+   "order": "Full kaiseki course in a private room",
+   "why": "One of Japan's most celebrated kaiseki restaurants, set in Arashiyama.",
+   "budgetJPY": 45000,
+   "budgetLabel": "About ¥45,000 per person (approx.; check official site)",
+   "reservation": {
+    "level": "required",
+    "leadDays": 60,
+    "opensRule": "",
+    "note": "Very hard to book; use the official booking channel as soon as your dates are fixed, have backup dates, and check official site for the exact opening rule."
+   },
+   "closed": "Closed days and hours vary; check official site before going",
+   "durationMin": 180,
+   "tags": [
+    "kaiseki",
+    "splurge",
+    "arashiyama"
+   ],
+   "lat": 35.0136,
+   "lng": 135.6722,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E5%90%89%E5%85%86%20%E5%B5%90%E5%B1%B1%E6%9C%AC%E5%BA%97+京都"
+  },
+  {
+   "id": "honke-owariya",
+   "name": "Honke Owariya",
+   "ja": "本家尾張屋 本店",
+   "cat": "restaurant",
+   "area": "Central / Karasuma",
+   "station": "Karasuma Oike Station",
+   "order": "Hourai soba: stacked trays with assorted toppings",
+   "why": "Historic soba house famous for its tiered Hourai soba presentation.",
+   "budgetJPY": 2500,
+   "budgetLabel": "About ¥2,500 per person (approx.; check official site)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Walk-ins are usually possible; booking ahead helps at weekends. Check official site for the current booking rule."
+   },
+   "closed": "Closed days and hours vary; check official site before going",
+   "durationMin": 60,
+   "tags": [
+    "soba",
+    "historic",
+    "lunch"
+   ],
+   "lat": 35.0103,
+   "lng": 135.7615,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AC%E5%AE%B6%E5%B0%BE%E5%BC%B5%E5%B1%8B%20%E6%9C%AC%E5%BA%97+京都"
+  },
+  {
+   "id": "kawamichiya",
+   "name": "Misoka-an Kawamichiya",
+   "ja": "晦庵 河道屋",
+   "cat": "restaurant",
+   "area": "Central / Fuyacho",
+   "station": "Karasuma Oike Station",
+   "order": "Soba noodles, hot or cold, with tempura",
+   "why": "A long-standing soba shop in a machiya townhouse near the centre.",
+   "budgetJPY": 2000,
+   "budgetLabel": "About ¥2,000 per person (approx.; check official site)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Walk-ins are usually possible; booking ahead helps at weekends. Check official site for the current booking rule."
+   },
+   "closed": "Closed days and hours vary; check official site before going",
+   "durationMin": 60,
+   "tags": [
+    "soba",
+    "machiya"
+   ],
+   "lat": 35.0089,
+   "lng": 135.7628,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%99%A6%E5%BA%B5%20%E6%B2%B3%E9%81%93%E5%B1%8B+京都"
+  },
+  {
+   "id": "honke-tagoto",
+   "name": "Honke Tagoto",
+   "ja": "本家田ごと 本店",
+   "cat": "restaurant",
+   "area": "Central / Shijo",
+   "station": "Karasuma Station",
+   "order": "Soba and seasonal Kyoto side dishes",
+   "why": "Reliable central soba and Kyoto-style dishes since the Meiji era.",
+   "budgetJPY": 2500,
+   "budgetLabel": "About ¥2,500 per person (approx.; check official site)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 3,
+    "opensRule": "",
+    "note": "Walk-ins are usually possible; booking ahead helps at weekends. Check official site for the current booking rule."
+   },
+   "closed": "Closed days and hours vary; check official site before going",
+   "durationMin": 60,
+   "tags": [
+    "soba",
+    "central"
+   ],
+   "lat": 35.0037,
+   "lng": 135.7617,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AC%E5%AE%B6%E7%94%B0%E3%81%94%E3%81%A8%20%E6%9C%AC%E5%BA%97+京都"
+  },
+  {
+   "id": "izusen-daijiin",
+   "name": "Izusen Daijiin",
+   "ja": "泉仙 大慈院店",
+   "cat": "restaurant",
+   "area": "Daitoku-ji / Murasakino",
+   "station": "Kitaoji Station",
+   "order": "Shojin ryori (Buddhist vegetarian course)",
+   "why": "Temple-style vegetarian cooking inside the Daitoku-ji complex.",
+   "budgetJPY": 6000,
+   "budgetLabel": "About ¥6,000 per person (approx.; check official site)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Reservation recommended, especially at weekends; check official site for how far ahead bookings open."
+   },
+   "closed": "Closed days and hours vary; check official site before going",
+   "durationMin": 90,
+   "tags": [
+    "shojin",
+    "vegetarian",
+    "temple"
+   ],
+   "lat": 35.0443,
+   "lng": 135.7466,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B3%89%E4%BB%99%20%E5%A4%A7%E6%85%88%E9%99%A2%E5%BA%97+京都"
+  },
+  {
+   "id": "shigetsu",
+   "name": "Shigetsu (Tenryu-ji)",
+   "ja": "篩月",
+   "cat": "restaurant",
+   "area": "Arashiyama",
+   "station": "Arashiyama Station (Randen)",
+   "order": "Shojin ryori set in the temple grounds",
+   "why": "Zen vegetarian cuisine served within Tenryu-ji, Arashiyama's great temple.",
+   "budgetJPY": 5000,
+   "budgetLabel": "About ¥5,000 per person (approx.; check official site)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Reservation recommended, especially at weekends; check official site for how far ahead bookings open."
+   },
+   "closed": "Closed days and hours vary; check official site before going",
+   "durationMin": 75,
+   "tags": [
+    "shojin",
+    "vegetarian",
+    "arashiyama"
+   ],
+   "lat": 35.016,
+   "lng": 135.6743,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%AF%A9%E6%9C%88+京都"
+  },
+  {
+   "id": "yudofu-sagano",
+   "name": "Yudofu Sagano",
+   "ja": "嵯峨野",
+   "cat": "restaurant",
+   "area": "Arashiyama / Saga",
+   "station": "Saga-Arashiyama Station",
+   "order": "Yudofu (simmered tofu) set meal",
+   "why": "Silky Kyoto tofu simmered at the table in a garden setting.",
+   "budgetJPY": 4500,
+   "budgetLabel": "About ¥4,500 per person (approx.; check official site)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Reservation recommended, especially at weekends; check official site for how far ahead bookings open."
+   },
+   "closed": "Closed days and hours vary; check official site before going",
+   "durationMin": 75,
+   "tags": [
+    "tofu",
+    "yudofu",
+    "arashiyama"
+   ],
+   "lat": 35.0178,
+   "lng": 135.6725,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B5%AF%E5%B3%A8%E9%87%8E+京都"
+  },
+  {
+   "id": "okutan-nanzenji",
+   "name": "Okutan Nanzenji",
+   "ja": "奥丹 南禅寺店",
+   "cat": "restaurant",
+   "area": "Nanzen-ji",
+   "station": "Keage Station",
+   "order": "Yudofu set with sesame tofu and tempura",
+   "why": "A famous tofu house on the approach to Nanzen-ji temple.",
+   "budgetJPY": 4500,
+   "budgetLabel": "About ¥4,500 per person (approx.; check official site)",
+   "reservation": {
+    "level": "recommended",
+    "leadDays": 7,
+    "opensRule": "",
+    "note": "Reservation recommended, especially at weekends; check official site for how far ahead bookings open."
+   },
+   "closed": "Closed days and hours vary; check official site before going",
+   "durationMin": 75,
+   "tags": [
+    "tofu",
+    "yudofu",
+    "nanzenji"
+   ],
+   "lat": 35.011,
+   "lng": 135.793,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A5%A5%E4%B8%B9%20%E5%8D%97%E7%A6%85%E5%AF%BA%E5%BA%97+京都"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

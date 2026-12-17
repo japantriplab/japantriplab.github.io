@@ -1,0 +1,359 @@
+{
+ "checked": "2026-12-17",
+ "prefecture": "Nara",
+ "prefectureJa": "奈良県",
+ "slug": "nara",
+ "courses": [],
+ "spots": [
+  {
+   "id": "todai-ji",
+   "name": "Todai-ji Temple",
+   "ja": "東大寺",
+   "cat": "sight",
+   "area": "Nara Park, Nara City",
+   "station": "Bus from Kintetsu Nara Station",
+   "order": "Enter the Great Buddha Hall (Daibutsuden) and walk around the 15-metre bronze Vairocana Buddha",
+   "why": "Nara's defining sight: one of the world's largest wooden buildings housing the Great Buddha.",
+   "budgetJPY": 800,
+   "budgetLabel": "About ¥800 per adult (approx.; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "temple",
+    "great-buddha",
+    "unesco",
+    "iconic"
+   ],
+   "lat": 34.6889,
+   "lng": 135.8398,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Todai-ji%20Temple%20%E6%9D%B1%E5%A4%A7%E5%AF%BA"
+  },
+  {
+   "id": "todai-ji-nigatsudo",
+   "name": "Todai-ji Nigatsudo Hall",
+   "ja": "東大寺二月堂",
+   "cat": "sight",
+   "area": "Nara Park, Nara City",
+   "station": "Bus from Kintetsu Nara Station",
+   "order": "Climb to the balcony of Nigatsudo for the view over Nara at sunset",
+   "why": "A quieter, elevated hall above Todai-ji, famous for the Omizutori fire ceremony in March.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 30,
+   "tags": [
+    "temple",
+    "view",
+    "sunset",
+    "historic"
+   ],
+   "lat": 34.6906,
+   "lng": 135.8416,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Todai-ji%20Nigatsudo%20Hall%20%E6%9D%B1%E5%A4%A7%E5%AF%BA%E4%BA%8C%E6%9C%88%E5%A0%82"
+  },
+  {
+   "id": "kasuga-taisha",
+   "name": "Kasuga Taisha Shrine",
+   "ja": "春日大社",
+   "cat": "sight",
+   "area": "Nara Park, Nara City",
+   "station": "Bus from Kintetsu Nara Station",
+   "order": "Walk the lantern-lined approach through primeval forest to the vermilion shrine buildings",
+   "why": "Thousands of stone and bronze lanterns line the paths of Nara's most important Shinto shrine.",
+   "budgetJPY": 500,
+   "budgetLabel": "About ¥500 per adult (approx.; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "shrine",
+    "lanterns",
+    "unesco",
+    "forest"
+   ],
+   "lat": 34.6814,
+   "lng": 135.8485,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kasuga%20Taisha%20Shrine%20%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE"
+  },
+  {
+   "id": "kofuku-ji",
+   "name": "Kofuku-ji Temple",
+   "ja": "興福寺",
+   "cat": "sight",
+   "area": "Central Nara City",
+   "station": "Kintetsu Nara Station",
+   "order": "See the five-storey pagoda and the National Treasure Hall's Ashura statue",
+   "why": "The Fujiwara clan temple anchors central Nara, with superb Buddhist sculpture in its museum hall.",
+   "budgetJPY": 900,
+   "budgetLabel": "About ¥900 per adult (approx.; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "temple",
+    "pagoda",
+    "unesco",
+    "museum"
+   ],
+   "lat": 34.6828,
+   "lng": 135.8319,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kofuku-ji%20Temple%20%E8%88%88%E7%A6%8F%E5%AF%BA"
+  },
+  {
+   "id": "nara-park",
+   "name": "Nara Park",
+   "ja": "奈良公園",
+   "cat": "sight",
+   "area": "Nara City",
+   "station": "Kintetsu Nara Station",
+   "order": "Stroll the lawns and meet the free-roaming sika deer between the temples",
+   "why": "Over a thousand wild deer roam this vast park linking Todai-ji, Kasuga Taisha and Kofuku-ji.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "deer",
+    "park",
+    "walking",
+    "iconic"
+   ],
+   "lat": 34.6851,
+   "lng": 135.843,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nara%20Park%20%E5%A5%88%E8%89%AF%E5%85%AC%E5%9C%92"
+  },
+  {
+   "id": "isuien-garden",
+   "name": "Isuien Garden",
+   "ja": "依水園",
+   "cat": "sight",
+   "area": "Nara Park, Nara City",
+   "station": "Bus from Kintetsu Nara Station",
+   "order": "Follow the pond circuit and look for the borrowed view of Todai-ji's Nandaimon roof",
+   "why": "A refined Meiji-era stroll garden that frames Nara's landmarks as borrowed scenery.",
+   "budgetJPY": 1200,
+   "budgetLabel": "About ¥1,200 per adult (approx.; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 45,
+   "tags": [
+    "garden",
+    "pond",
+    "quiet",
+    "tea"
+   ],
+   "lat": 34.6877,
+   "lng": 135.8375,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Isuien%20Garden%20%E4%BE%9D%E6%B0%B4%E5%9C%92"
+  },
+  {
+   "id": "yoshikien-garden",
+   "name": "Yoshikien Garden",
+   "ja": "吉城園",
+   "cat": "sight",
+   "area": "Nara Park, Nara City",
+   "station": "Bus from Kintetsu Nara Station",
+   "order": "Walk the pond, moss and tea-ceremony garden sections beside Isuien",
+   "why": "A former temple garden with three distinct styles, usually far quieter than the park crowds.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 30,
+   "tags": [
+    "garden",
+    "moss",
+    "quiet",
+    "free"
+   ],
+   "lat": 34.6873,
+   "lng": 135.8383,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yoshikien%20Garden%20%E5%90%89%E5%9F%8E%E5%9C%92"
+  },
+  {
+   "id": "naramachi",
+   "name": "Naramachi Old Town",
+   "ja": "ならまち",
+   "cat": "sight",
+   "area": "Naramachi, Nara City",
+   "station": "Kintetsu Nara Station",
+   "order": "Wander the lattice-fronted machiya lanes south of Sarusawa Pond",
+   "why": "Nara's preserved merchant quarter of townhouses, small museums, cafes and craft shops.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "old-town",
+    "machiya",
+    "walking",
+    "shopping"
+   ],
+   "lat": 34.6779,
+   "lng": 135.8317,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Naramachi%20Old%20Town%20%E3%81%AA%E3%82%89%E3%81%BE%E3%81%A1"
+  },
+  {
+   "id": "gango-ji",
+   "name": "Gango-ji Temple",
+   "ja": "元興寺",
+   "cat": "sight",
+   "area": "Naramachi, Nara City",
+   "station": "Kintetsu Nara Station",
+   "order": "See the Gokurakubo hall with roof tiles dating to the temple's Asuka origins",
+   "why": "One of Japan's oldest temples, tucked into Naramachi with a World Heritage main hall.",
+   "budgetJPY": 600,
+   "budgetLabel": "About ¥600 per adult (approx.; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 40,
+   "tags": [
+    "temple",
+    "unesco",
+    "naramachi",
+    "historic"
+   ],
+   "lat": 34.6775,
+   "lng": 135.8303,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gango-ji%20Temple%20%E5%85%83%E8%88%88%E5%AF%BA"
+  },
+  {
+   "id": "nara-national-museum",
+   "name": "Nara National Museum",
+   "ja": "奈良国立博物館",
+   "cat": "sight",
+   "area": "Nara Park, Nara City",
+   "station": "Bus from Kintetsu Nara Station",
+   "order": "See the Buddhist sculpture galleries; in autumn, the Shosoin treasures exhibition",
+   "why": "Japan's finest museum of Buddhist art, in a grand Meiji-era building on the park edge.",
+   "budgetJPY": 700,
+   "budgetLabel": "About ¥700 per adult (approx.; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 90,
+   "tags": [
+    "museum",
+    "buddhist-art",
+    "rainy-day",
+    "exhibition"
+   ],
+   "lat": 34.6836,
+   "lng": 135.837,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nara%20National%20Museum%20%E5%A5%88%E8%89%AF%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+  },
+  {
+   "id": "mount-wakakusa",
+   "name": "Mount Wakakusa",
+   "ja": "若草山",
+   "cat": "sight",
+   "area": "Nara Park, Nara City",
+   "station": "Bus from Kintetsu Nara Station",
+   "order": "Climb the grassy slope (open seasonally) for the panorama over Nara and the Yamato plain",
+   "why": "A gentle grass-covered hill behind Todai-ji with the classic view over the ancient capital.",
+   "budgetJPY": 150,
+   "budgetLabel": "About ¥150 per adult (approx.; check official site)",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 60,
+   "tags": [
+    "view",
+    "hiking",
+    "deer",
+    "sunset"
+   ],
+   "lat": 34.6917,
+   "lng": 135.8495,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mount%20Wakakusa%20%E8%8B%A5%E8%8D%89%E5%B1%B1"
+  },
+  {
+   "id": "sarusawa-pond-ukimido",
+   "name": "Sarusawa Pond and Ukimido Pavilion",
+   "ja": "猿沢池・浮見堂",
+   "cat": "sight",
+   "area": "Central Nara City",
+   "station": "Kintetsu Nara Station",
+   "order": "Walk around Sarusawa Pond for the pagoda reflection, then continue to the Ukimido pavilion on the water",
+   "why": "Two postcard ponds: Kofuku-ji's pagoda reflected in one, a hexagonal pavilion floating on the other.",
+   "budgetJPY": 0,
+   "budgetLabel": "Free",
+   "reservation": {
+    "level": "none",
+    "leadDays": null,
+    "opensRule": "",
+    "note": "Walk-in in principle; check official site for hours and queues."
+   },
+   "closed": "Check official site for closing days and hours",
+   "durationMin": 30,
+   "tags": [
+    "pond",
+    "pagoda-view",
+    "photography",
+    "walking"
+   ],
+   "lat": 34.6807,
+   "lng": 135.831,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sarusawa%20Pond%20and%20Ukimido%20Pavilion%20%E7%8C%BF%E6%B2%A2%E6%B1%A0%E3%83%BB%E6%B5%AE%E8%A6%8B%E5%A0%82"
+  }
+ ],
+ "currentCount": 12,
+ "status": "free-sample"
+}

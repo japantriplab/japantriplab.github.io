@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Japan Trip Lab — pick Tokyo restaurants and sights, see booking deadlines, a rough budget, and a sensible visiting order.">
-<title>Tokyo Pick-and-Plan — Japan Trip Lab</title>
+<meta name="description" content="Japan Trip Lab — pick places in all 47 prefectures by cuisine and budget, see booking deadlines, a rough budget, and a sensible visiting order. 12 free spots per prefecture.">
+<title>Japan Pick-and-Plan — Japan Trip Lab</title>
 <style>
   :root{
     --ink:#172033; --muted:#667085; --line:#e5e8f0; --bg:#f6f7fb; --card:#fff;
@@ -72,12 +72,34 @@
   .unlock-row input{flex:1 1 200px;text-transform:uppercase;letter-spacing:.06em;font-weight:700}
   .msg{margin-top:10px;font-weight:700;font-size:14px;min-height:20px}
   .msg.ok{color:var(--green)} .msg.err{color:var(--red-dark)}
-  /* Filters */
-  .filters{display:grid;gap:10px}
-  @media(min-width:760px){.filters{grid-template-columns:1.3fr 1fr 1fr 1fr}}
-  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-  .chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;font-weight:700;cursor:pointer;font-size:14px}
+  /* Filters: multi-select facets (OR within a group, AND across groups) */
+  .filter-toolbar{display:grid;gap:10px}
+  @media(min-width:760px){.filter-toolbar{grid-template-columns:1.5fr .8fr}}
+  .filter-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+  .filter-summary{color:var(--muted);font-weight:700;font-size:14px;margin-right:auto}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font-weight:700;cursor:pointer;font-size:14px;color:var(--ink)}
+  .chip:hover{border-color:#c8cede}
   .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .chip .count{opacity:.62;font-size:12px;margin-left:4px}
+  .chip.small{padding:6px 10px;font-size:13.5px}
+  .facets{display:grid;gap:10px;margin-top:14px}
+  @media(min-width:860px){.facets{grid-template-columns:1fr 1fr}.facet.wide{grid-column:1/-1}}
+  .facet{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:#fbfcfe}
+  .facet summary{cursor:pointer;font-weight:900;list-style:none;display:flex;gap:8px;align-items:center}
+  .facet summary::-webkit-details-marker{display:none}
+  .facet summary::after{content:"＋";margin-left:auto;color:var(--muted)}
+  .facet[open] summary::after{content:"−"}
+  .facet .hint{color:var(--muted);font-size:12.5px;font-weight:600;margin:4px 0 10px}
+  .facet .chips{max-height:190px;overflow:auto;padding:2px 2px 6px}
+  .facet-search{margin:0 0 10px;padding:9px 11px!important}
+  .active-filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .active-filters:empty{display:none}
+  .active-filter{background:var(--indigo-soft);color:var(--indigo);border:0;border-radius:999px;padding:6px 10px;font-weight:800;font-size:13px;cursor:pointer}
+  .import-pack{margin-top:14px;color:var(--muted);font-size:13.5px}
+  .import-pack summary{cursor:pointer;font-weight:800;color:var(--ink)}
+  .import-pack input{margin-top:10px;max-width:100%}
+  .show-more{display:flex;justify-content:center;margin-top:18px}
   /* Spot cards */
   .spots{display:grid;gap:14px;margin-top:16px}
   @media(min-width:700px){.spots{grid-template-columns:1fr 1fr}}
@@ -140,7 +162,7 @@
   .sticky-in .count small{display:block;color:var(--muted);font-weight:600}
   .sticky-in .btn{margin-left:auto}
   .hidden{display:none!important}
-  @media print{.sticky-bar,header .header-cta,.filters,.chips{display:none}.wrap{padding-bottom:20px}}
+  @media print{.sticky-bar,header .header-cta,.filter-toolbar,.filter-actions,.facets,.import-pack,.show-more{display:none}.wrap{padding-bottom:20px}}
 </style>
 </head>
 <body>
@@ -148,7 +170,7 @@
 <header>
   <div class="header-in">
     <div class="logo" aria-hidden="true">JL</div>
-    <div class="brand">Japan Trip Lab<small>Tokyo Pick-and-Plan</small></div>
+    <div class="brand">Japan Trip Lab<small>Japan Pick-and-Plan · 47 prefectures</small></div>
     <button class="header-cta" type="button" onclick="document.getElementById('spots-section').scrollIntoView({behavior:'smooth'})">Pick spots ↓</button>
   </div>
 </header>
@@ -156,7 +178,7 @@
 <div class="wrap">
 
   <div class="hero">
-    <div class="eyebrow">Tokyo · Restaurants &amp; sights</div>
+    <div class="eyebrow" id="hero-eyebrow">All 47 prefectures · Restaurants, cafés &amp; sights</div>
     <h1>Just pick. We&rsquo;ll sort the deadlines, budget &amp; order.</h1>
     <p>Tap the places you like. You get booking deadlines, a rough budget, and a sensible order to visit them — no spreadsheet required.</p>
     <div class="hero-steps"><span>1 · Set your date</span><span>2 · Pick spots</span><span>3 · Get your plan</span></div>
@@ -167,7 +189,7 @@
     <h2>Your trip</h2>
     <p class="sub">Your start date drives every &ldquo;book by&rdquo; and checklist date below.</p>
     <div class="grid2">
-      <label class="field"><span>Trip start date (first day in Tokyo)</span>
+      <label class="field"><span>Trip start date (first day in Japan)</span>
         <input type="date" id="trip-date">
       </label>
       <label class="field"><span>Party size (people)</span>
@@ -187,13 +209,14 @@
 
   <!-- Unlock -->
   <section class="card unlock" id="unlock-section">
-    <h2 id="unlock-title">Unlock all 40 Tokyo spots</h2>
-    <p class="sub" id="unlock-sub">The first 12 spots are free to pick. Enter the code from your Japan Trip Lab purchase to unlock the full list.</p>
+    <h2 id="unlock-title">Get the full 100-spot prefecture packs</h2>
+    <p class="sub" id="unlock-sub">12 spots in every prefecture are free to pick here. Buy a prefecture pack and load its file below to get all 100 spots for that prefecture.</p>
     <div class="unlock-row" id="unlock-row">
       <input type="text" id="unlock-code" placeholder="Enter unlock code" autocomplete="off" aria-label="Unlock code">
       <button class="btn btn-primary" type="button" id="unlock-btn">Unlock</button>
     </div>
     <div class="msg" id="unlock-msg" role="status"></div>
+    <p class="sub" style="margin-top:12px">Full packs: <a href="https://seisaku3.gumroad.com/l/tokyo-bundle" target="_blank" rel="noopener">Prefecture Pack on Gumroad</a> — after purchase we will contact you to ask which prefectures you want, then send your files.</p>
   </section>
 
   <!-- Spots -->
@@ -201,22 +224,46 @@
     <h2>Pick your spots <span class="free-badge" id="spots-free-badge">12 FREE</span></h2>
     <p class="sub" id="spots-sub">Tap a card to select it. Tap again to remove it.</p>
 
-    <div class="filters">
-      <input type="search" id="filter-search" placeholder="Search name, area, station…" aria-label="Search spots">
-      <select id="filter-cat" aria-label="Category">
-        <option value="">All categories</option>
-        <option value="restaurant">Restaurants</option>
-        <option value="sight">Sights</option>
+    <div class="filter-toolbar">
+      <input type="search" id="filter-search" placeholder="Search name, cuisine, area, station…" aria-label="Search spots">
+      <select id="filter-sort" aria-label="Sort spots">
+        <option value="recommended">Sort: Recommended</option>
+        <option value="budget-low">Budget: low to high</option>
+        <option value="budget-high">Budget: high to low</option>
+        <option value="duration-short">Visit time: shortest first</option>
+        <option value="lead-long">Book earliest first</option>
+        <option value="name">Name A–Z</option>
       </select>
-      <select id="filter-area" aria-label="Area"><option value="">All areas</option></select>
-      <select id="filter-tag" aria-label="Tag"><option value="">All tags</option></select>
     </div>
-    <div class="chips" id="quick-chips" aria-label="Quick filters"></div>
+
+    <div class="filter-actions">
+      <span class="filter-summary" id="filter-summary" role="status">Loading…</span>
+      <button type="button" class="chip small" id="toggle-selected-only" aria-pressed="false">★ Selected only</button>
+      <button type="button" class="chip small" id="toggle-free-only" aria-pressed="false">Free picks only</button>
+      <button type="button" class="chip small" id="select-visible">Select all matching</button>
+      <button type="button" class="chip small" id="clear-selection">Clear selection</button>
+      <button type="button" class="chip small" id="clear-filters">Clear filters</button>
+    </div>
+    <div class="active-filters" id="active-filters" aria-label="Active filters"></div>
+
+    <!-- Facet groups are generated from the loaded prefecture-pack data.
+         Every group is multi-select: OR within a group, AND across groups. -->
+    <div class="facets" id="facets"></div>
+
+    <details class="import-pack">
+      <summary>Load prefecture pack data (.json)</summary>
+      <p>For pack files in the Japan Trip Lab prefecture format — for example
+        <code>kyoto.json</code> or <code>osaka.json</code>. You can choose several files at once;
+        they are read on this device only and added to the filters above.</p>
+      <input type="file" id="pack-files" accept="application/json,.json" multiple aria-label="Load prefecture pack JSON files">
+      <div class="msg" id="pack-msg" role="status"></div>
+    </details>
 
     <div id="spots-error" class="hidden" style="margin-top:16px"></div>
-    <div id="spots-loading" class="empty" style="margin-top:16px">Loading Tokyo spots…</div>
+    <div id="spots-loading" class="empty" style="margin-top:16px">Loading spots…</div>
     <div class="spots" id="spots"></div>
-    <div id="spots-empty" class="empty hidden" style="margin-top:16px">No spots match those filters. Try clearing one.</div>
+    <div id="spots-empty" class="empty hidden" style="margin-top:16px">No spots match those filters. Try removing one filter group.</div>
+    <div class="show-more"><button type="button" class="btn btn-ghost hidden" id="show-more">Show more spots</button></div>
   </section>
 
   <!-- Output -->
@@ -261,7 +308,7 @@
     </ul>
   </section>
 
-  <footer>Japan Trip Lab · Tokyo Pick-and-Plan · General information only — always re-check details officially.</footer>
+  <footer>Japan Trip Lab · Japan Pick-and-Plan · General information only — always re-check details officially.</footer>
 </div>
 
 <div class="sticky-bar">
@@ -274,8 +321,11 @@
 <script>
 "use strict";
 /* ============================================================
-   Japan Trip Lab — Tokyo Pick-and-Plan (MVP)
-   Static single file. Data: fetch('spots.json') next to this file.
+   Japan Trip Lab — Pick-and-Plan
+   Static single file. Default data: fetch('spots.json') next to this file.
+   Prefecture-pack data (same schema as prefecture-packs/<slug>.json) can be
+   supplied as data/<slug>.json via ?pack=kyoto,osaka, listed in an optional
+   data/index.json manifest, or loaded with the .json file picker in the UI.
    NOTE (MVP): the unlock code below is a placeholder for the MVP.
    Change UNLOCK_CODE before/without a code release of the paid pack,
    e.g. rotate it per product version. It is a soft gate, not DRM.
@@ -285,7 +335,9 @@ const FREE_LIMIT = 12;
 const USD_RATE = 155; // planning rate: $1 = ¥155
 const PHONE_BOOKING_URL = "https://seisaku3.gumroad.com/l/japan-restaurant-phone-booking";
 const LS = { check:"jtl-tokyo-checklist-v1", unlock:"jtl-tokyo-unlocked-v1",
-             selected:"jtl-tokyo-selected-v1", trip:"jtl-tokyo-trip-v1" };
+             selected:"jtl-tokyo-selected-v1", trip:"jtl-tokyo-trip-v1",
+             filters:"jtl-pick-plan-filters-v2" };
+const RENDER_PAGE_SIZE = 60;
 
 /* ---------- Prep checklist (free) ---------- */
 const CHECKLIST = [
@@ -305,9 +357,121 @@ const CHECKLIST = [
   { id:"day-before",  daysBefore:1,  title:"Day-before check",               detail:"Charge everything, check the weather, confirm airport transfer, and set an alarm with buffer time." }
 ];
 
+/* ---------- Filter taxonomy ----------
+   Prefecture-pack spots do not have a dedicated cuisine field, so cuisine and
+   interest facets are derived deterministically from cat/tags/name/order/why.
+   A spot can belong to several values in the same facet. */
+const CATEGORY_LABELS = {
+  restaurant:"🍜 Restaurants", cafe:"☕ Cafés", sight:"🏯 Sights",
+  experience:"🎟️ Experiences", activity:"🥾 Activities", shop:"🛍️ Shops"
+};
+const CUISINES = [
+  { id:"sushi", label:"🍣 Sushi", tags:["sushi","omakase","kakinoha-sushi"], pattern:/\bsushi\b|omakase|寿司|鮨/i },
+  { id:"ramen", label:"🍜 Ramen", tags:["ramen","tsukemen","tantanmen","tonkotsu","iekei","champon"], pattern:/\bramen\b|tsukemen|tantanmen|tonkotsu|champon|ラーメン|つけ麺|担々麺/i },
+  { id:"noodles", label:"🥢 Soba & udon noodles", tags:["soba","udon","noodles","yakisoba","okinawa-soba","yaeyama-soba","miso-nikomi"], pattern:/\bsoba\b|\budon\b|yakisoba|noodle|そば|蕎麦|うどん|焼きそば/i },
+  { id:"yakiniku", label:"🥩 Yakiniku & BBQ", tags:["yakiniku","bbq","horumon","jingisukan","genghis-khan"], pattern:/yakiniku|barbecue|\bbbq\b|grilled meat|焼肉|ジンギスカン/i },
+  { id:"yakitori", label:"🍢 Yakitori & skewers", tags:["yakitori","kushikatsu"], pattern:/yakitori|skewer|焼き鳥|串カツ/i },
+  { id:"tempura", label:"🍤 Tempura", tags:["tempura"], pattern:/tempura|天ぷら|天麩羅/i },
+  { id:"tonkatsu", label:"🐖 Tonkatsu & katsu", tags:["tonkatsu","katsu"], pattern:/tonkatsu|\bkatsu\b|とんかつ|カツ/i },
+  { id:"izakaya", label:"🏮 Izakaya", tags:["izakaya"], pattern:/izakaya|居酒屋/i },
+  { id:"seafood", label:"🐟 Seafood", tags:["seafood","sashimi","kaisendon","oyster","crab","tuna","uni","shirasu","kinmedai","nodoguro","anago","sea-bream","tai-meshi","river-fish","jakoten"], pattern:/seafood|sashimi|kaisendon|oyster|\bcrab\b|sea bream|tai-meshi|海鮮|刺身|牡蠣|かに|蟹|鯛めし/i },
+  { id:"kaiseki-fine", label:"✨ Kaiseki & fine dining", tags:["kaiseki","fine-dining","tasting-menu","ryotei"], pattern:/kaiseki|fine dining|tasting menu|懐石|会席|料亭/i },
+  { id:"curry", label:"🍛 Curry", tags:["curry","soup-curry"], pattern:/curry|カレー/i },
+  { id:"griddle", label:"🔥 Okonomiyaki, takoyaki & teppan", tags:["okonomiyaki","takoyaki","monja","teppan","teppanyaki","griddle"], pattern:/okonomiyaki|takoyaki|monjayaki|teppanyaki|お好み焼き|たこ焼き|もんじゃ|鉄板/i },
+  { id:"unagi", label:"🐍 Unagi & eel", tags:["unagi","eel","hitsumabushi","anago"], pattern:/unagi|\beel\b|hitsumabushi|うなぎ|鰻|ひつまぶし/i },
+  { id:"beef", label:"🐄 Wagyu & beef", tags:["wagyu","beef","steak","kobe-beef","sukiyaki","shabu-shabu","butadon"], pattern:/wagyu|\bbeef\b|steak|sukiyaki|shabu|和牛|牛肉|すき焼き|しゃぶ/i },
+  { id:"hot-pot", label:"🍲 Hot pot", tags:["hot-pot","motsunabe","mizutaki","sukiyaki","shabu-shabu","kiritanpo"], pattern:/hot pot|nabe|motsunabe|mizutaki|鍋|きりたんぽ/i },
+  { id:"gyoza-chinese", label:"🥟 Gyoza & Chinese", tags:["gyoza","chinese","cantonese","dim-sum","chinatown"], pattern:/gyoza|dim sum|chinese|餃子|中華/i },
+  { id:"western", label:"🍕 Western & yoshoku", tags:["pizza","pasta","italian","french","yoshoku","burger","hamburger-steak","sasebo-burger","turkish-rice"], pattern:/pizza|pasta|italian|french|yoshoku|burger|洋食|ハンバーグ/i },
+  { id:"cafe-coffee", label:"☕ Café & coffee", tags:["cafe","coffee","kissaten","roastery","latte-art","teahouse","tea","matcha"], pattern:/\bcaf[eé]\b|coffee|kissaten|matcha|カフェ|喫茶|抹茶/i },
+  { id:"sweets-bakery", label:"🍰 Sweets & bakery", tags:["sweets","dessert","parfait","cake","wagashi","bakery","bread","castella","soft-serve","cheesecake","pudding","patisserie","hotcakes"], pattern:/sweets|dessert|parfait|\bcake\b|wagashi|bakery|castella|和菓子|ケーキ|パン屋/i },
+  { id:"sake-bars", label:"🍶 Sake, beer & bars", tags:["sake","beer","brewery","nightlife"], pattern:/\bsake\b|brewery|craft beer|日本酒|酒蔵|ビール/i },
+  { id:"breakfast", label:"🌅 Breakfast & morning", tags:["breakfast","morning","morning-set","early-morning"], pattern:/breakfast|morning set|朝食|モーニング/i },
+  { id:"vegetarian", label:"🥬 Vegetarian-friendly", tags:["vegetarian","vegan","shojin","tofu"], pattern:/vegetarian|vegan|shojin|plant-based|精進|ベジタリアン/i },
+  { id:"chicken", label:"🍗 Chicken", tags:["chicken","oyakodon","nagoya-cochin","yakitori"], pattern:/chicken|oyakodon|cochin|鶏|親子丼/i },
+  { id:"pork", label:"🐷 Pork dishes", tags:["pork","tonkatsu","butadon","yakibuta"], pattern:/\bpork\b|butadon|豚/i },
+  { id:"rice-bowls", label:"🍚 Rice bowls & donburi", tags:["donburi","oyakodon","kaisendon","butadon","tai-meshi","kamameshi"], pattern:/donburi|rice bowl|oyakodon|kaisendon|丼|鯛めし|釜飯/i },
+  { id:"set-meals", label:"🍱 Japanese set meals", tags:["set-meal","teishoku","diner","comfort-food","buffet"], pattern:/set meal|teishoku|定食|食堂/i },
+  { id:"local-specialty", label:"📍 Local specialties", tags:["local-food","local-specialty","nagoya-meshi","local-favourite","local-favorite","specialty","local"], pattern:/local special|regional special|郷土|名物/i }
+];
+const INTERESTS = [
+  { id:"temples-shrines", label:"⛩️ Temples & shrines", tags:["temple","shrine","pagoda","torii","zen","pilgrimage"], pattern:/temple|shrine|pagoda|寺|神社|大仏/i },
+  { id:"museums-art", label:"🎨 Museums & art", tags:["museum","art","digital-art","immersive","open-air-museum","literature"], pattern:/museum|gallery|art museum|美術館|博物館/i },
+  { id:"nature-gardens", label:"🌿 Nature & gardens", tags:["nature","garden","park","forest","bamboo","pond","waterfall","cave","cherry-blossom","sakura","maple","autumn-leaves"], pattern:/garden|\bpark\b|forest|waterfall|庭園|公園|滝|桜|紅葉/i },
+  { id:"views", label:"🌇 Views & observatories", tags:["view","views","viewpoint","observatory","rooftop","tower","sunset","night-view","sea-view","fuji-view"], pattern:/observation|observatory|viewpoint|panorama|展望|夜景/i },
+  { id:"history-castles", label:"🏯 History & castles", tags:["history","historic","castle","castle-town","old-town","edo","ruins","kofun","national-treasure","unesco"], pattern:/castle|historic|heritage|城|歴史|遺跡/i },
+  { id:"shopping", label:"🛍️ Shopping & souvenirs", tags:["shopping","souvenir","souvenirs","market","arcade","outlet","mall","vintage","craft","ceramics","pottery"], pattern:/shopping|souvenir|market street|商店街|市場|お土産/i },
+  { id:"anime-pop", label:"🎮 Anime, games & pop culture", tags:["anime","games","otaku","ghibli","harry-potter","theme-park"], pattern:/anime|manga|ghibli|video game|アニメ|ゲーム/i },
+  { id:"onsen", label:"♨️ Onsen & bathing", tags:["onsen","onsen-town"], pattern:/onsen|hot spring|温泉/i },
+  { id:"family", label:"👨‍👩‍👧 Family-friendly", tags:["family","family-friendly","zoo","aquarium","theme-park","animals"], pattern:/family|children|zoo|aquarium|家族|動物園|水族館/i },
+  { id:"rainy-day", label:"☔ Rainy-day / indoor", tags:["rainy-day","indoor","museum","aquarium","shopping"], pattern:/rainy day|indoor|屋内/i },
+  { id:"nightlife", label:"🌃 Nightlife", tags:["nightlife","night","late-night","izakaya","sake","beer"], pattern:/nightlife|night view|夜景|居酒屋/i },
+  { id:"markets-food", label:"🍡 Markets & street food", tags:["market","street-food","street","food","snack","takeaway"], pattern:/street food|food market|食べ歩き|市場/i },
+  { id:"photo", label:"📸 Photo spots", tags:["photo-stop","photo","photography","iconic","landmark"], pattern:/photo|photogenic|写真/i },
+  { id:"hands-on", label:"👐 Hands-on & workshops", tags:["hands-on","workshop","experience","craft","pottery","ceramics","factory-tour","tasting"], pattern:/workshop|hands-on|experience|体験|工房/i },
+  { id:"beaches-islands", label:"🏖️ Beaches & islands", tags:["beach","island","sea","snorkel","boat","cruise","ferry","waterfront","coast"], pattern:/beach|island|snorkel|島|海岸|ビーチ/i },
+  { id:"mountains-outdoors", label:"⛰️ Mountains & outdoors", tags:["mountain","hiking","hike","ropeway","ski","cycling","drive","alps","volcano"], pattern:/mountain|hiking|ropeway|ski|山|登山|ロープウェイ/i },
+  { id:"culture-performance", label:"🎭 Culture & performance", tags:["culture","theatre","kabuki","sumo","sport","baseball","stadium","church","ainu"], pattern:/kabuki|sumo|theatre|theater|culture|歌舞伎|相撲|文化/i }
+];
+const BUDGET_BUCKETS = [
+  { id:"free", label:"Free", test:(n) => n === 0 },
+  { id:"le1500", label:"≤ ¥1,500", test:(n) => n > 0 && n <= 1500 },
+  { id:"1501-3000", label:"¥1,501–3,000", test:(n) => n > 1500 && n <= 3000 },
+  { id:"3001-6000", label:"¥3,001–6,000", test:(n) => n > 3000 && n <= 6000 },
+  { id:"6001-12000", label:"¥6,001–12,000", test:(n) => n > 6000 && n <= 12000 },
+  { id:"12001plus", label:"¥12,001+", test:(n) => n > 12000 }
+];
+const RESERVATION_BUCKETS = [
+  { id:"none", label:"Walk-in / no reservation" },
+  { id:"optional", label:"Reservation optional" },
+  { id:"recommended", label:"Reservation recommended" },
+  { id:"essential", label:"Reservation essential" },
+  { id:"hard", label:"Hard to book" }
+];
+const DURATION_BUCKETS = [
+  { id:"le60", label:"≤ 1 hour", test:(n) => n > 0 && n <= 60 },
+  { id:"61-120", label:"1–2 hours", test:(n) => n > 60 && n <= 120 },
+  { id:"121-240", label:"2–4 hours", test:(n) => n > 120 && n <= 240 },
+  { id:"241plus", label:"Half / full day (4h+)", test:(n) => n > 240 }
+];
+const FACET_GROUPS = [
+  { id:"prefecture", label:"Prefecture", hint:"Loaded prefecture packs. Choose several to plan across prefectures.", open:true },
+  { id:"category", label:"Category", hint:"Restaurants, cafés, sights, experiences and more.", open:true },
+  { id:"cuisine", label:"Cuisine / food type", hint:"Sushi, ramen, yakiniku, café and other food types. A place can have several.", open:true, wide:true },
+  { id:"interest", label:"Interests", hint:"Temples, museums, views, shopping, onsen and other themes.", open:true, wide:true },
+  { id:"area", label:"Area", hint:"Neighbourhood or city area. Search to narrow the list.", searchable:true },
+  { id:"budget", label:"Budget per person", hint:"Rough planning budget for one person.", open:true },
+  { id:"reservation", label:"Reservation", hint:"From walk-in places to hard-to-book counters and tickets.", open:true },
+  { id:"duration", label:"Visit time", hint:"How long to allow at the spot itself.", open:true },
+  { id:"tag", label:"More tags", hint:"Every tag in the loaded data. Search to find one.", searchable:true, wide:true }
+];
+
 /* ---------- State ---------- */
 let spots = [], checkedDate = "", unlocked = false;
+let loadedPacks = []; // [{slug, name, nameJa, checked, count}]
 let selected = new Set();
+let renderLimit = RENDER_PAGE_SIZE;
+let transientFilterNote = "";
+const facetSearch = {};
+const facetOpen = new Set(FACET_GROUPS.filter((g) => g.open).map((g) => g.id));
+let facetLabelCache = new Map();
+let facetOptionsCache = new Map();
+const filters = {
+  q:"", sort:"recommended", selectedOnly:false, freeOnly:false,
+  prefecture:new Set(), category:new Set(), cuisine:new Set(), interest:new Set(),
+  area:new Set(), budget:new Set(), reservation:new Set(), duration:new Set(), tag:new Set()
+};
+try {
+  const savedFilters = JSON.parse(localStorage.getItem(LS.filters) || "{}");
+  if (typeof savedFilters.q === "string") filters.q = savedFilters.q;
+  if (typeof savedFilters.sort === "string") filters.sort = savedFilters.sort;
+  filters.selectedOnly = !!savedFilters.selectedOnly;
+  filters.freeOnly = !!savedFilters.freeOnly;
+  FACET_GROUPS.forEach(({id}) => {
+    if (Array.isArray(savedFilters[id])) filters[id] = new Set(savedFilters[id].map(String));
+  });
+} catch(e) { /* keep defaults */ }
+FACET_GROUPS.forEach(({id}) => { if (filters[id].size) facetOpen.add(id); });
 let checkedItems = {};
 try { checkedItems = JSON.parse(localStorage.getItem(LS.check) || "{}"); } catch(e) { checkedItems = {}; }
 try { selected = new Set(JSON.parse(localStorage.getItem(LS.selected) || "[]")); } catch(e) { selected = new Set(); }
@@ -344,7 +508,10 @@ function reservationBadge(spot) {
   const low = level.toLowerCase();
   const cls = /required|must|essential|hard/.test(low) ? "res-required"
             : /recommend|advis/.test(low) ? "res-recommended" : "res-walkin";
-  return '<span class="badge ' + cls + '">' + esc(level) + "</span>";
+  const label = { none:"Walk-in / no reservation", optional:"Reservation optional",
+    recommended:"Reservation recommended", essential:"Reservation essential",
+    required:"Reservation essential", hard:"Hard to book" }[low] || level;
+  return '<span class="badge ' + cls + '">' + esc(label) + "</span>";
 }
 function haversineKm(a, b) {
   if (![a.lat,a.lng,b.lat,b.lng].every((v) => typeof v === "number")) return null;
@@ -358,6 +525,99 @@ function travelEstimate(km) {
   if (km < 1.2) return "≈" + Math.max(2, Math.round(km * 13)) + " min walk · " + km.toFixed(1) + " km";
   const mins = Math.round(km / 25 * 60) + 10; // rough train + station time
   return "≈" + mins + " min by train · " + km.toFixed(1) + " km";
+}
+
+function slugify(value) {
+  return String(value || "").toLowerCase().trim()
+    .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "japan";
+}
+function prettify(value) {
+  return String(value || "").replace(/[-_]+/g, " ")
+    .replace(/\b\w/g, (c) => c.toUpperCase());
+}
+function spotSearchText(spot) {
+  return [spot.name, spot.ja, spot.area, spot.station, spot.why, spot.order,
+          spot._prefecture, spot._prefectureJa, (spot.tags || []).join(" ")]
+    .join(" ").toLowerCase();
+}
+function deriveTaxonomy(definitions, spot, haystack) {
+  const tags = new Set((spot.tags || []).map((t) => String(t).toLowerCase()));
+  return definitions.filter((def) =>
+    (def.tags || []).some((t) => tags.has(t)) || (def.pattern && def.pattern.test(haystack))
+  ).map((def) => def.id);
+}
+function budgetBucketOf(spot) {
+  const n = Number(spot.budgetJPY);
+  if (!isFinite(n)) return [];
+  const bucket = BUDGET_BUCKETS.find((b) => b.test(n));
+  return bucket ? [bucket.id] : [];
+}
+function reservationBucketOf(spot) {
+  const level = String(reservationOf(spot).level || "").toLowerCase().trim();
+  if (level === "hard") return ["hard"];
+  if (["essential", "required", "must"].includes(level)) return ["essential"];
+  if (level === "recommended") return ["recommended"];
+  if (level === "optional") return ["optional"];
+  return ["none"]; // none / walk-in / unspecified
+}
+function durationBucketOf(spot) {
+  const n = Number(spot.durationMin);
+  if (!isFinite(n) || n <= 0) return [];
+  const bucket = DURATION_BUCKETS.find((b) => b.test(n));
+  return bucket ? [bucket.id] : [];
+}
+/* Normalize either the legacy Tokyo file ({city, spots}) or a prefecture pack
+   ({prefecture, prefectureJa, slug, spots, courses}) into one spot shape.
+   Selection keys are "<prefecture-slug>:<spot-id>" so ids can repeat across
+   prefectures without colliding. */
+function normalizePack(data, source) {
+  if (!data || !Array.isArray(data.spots)) throw new Error("JSON has no \"spots\" array");
+  const name = data.prefecture || data.city || (source && source.name) || "Japan";
+  const slug = slugify(data.slug || (source && source.slug) || name);
+  const pack = { slug, name, nameJa: data.prefectureJa || "",
+                 checked: data.checked || "", count: data.spots.length };
+  const normalized = data.spots.map((raw, index) => {
+    const spot = { ...raw };
+    spot.cat = String(spot.cat || "sight").toLowerCase();
+    spot.tags = Array.isArray(spot.tags) ? spot.tags.map(String) : [];
+    spot._key = slug + ":" + String(spot.id);
+    spot._prefectureSlug = slug;
+    spot._prefecture = name;
+    spot._prefectureJa = pack.nameJa;
+    spot._packIndex = index;
+    spot._free = index < FREE_LIMIT;
+    const haystack = spotSearchText(spot);
+    const isFood = ["restaurant", "cafe", "shop"].includes(spot.cat);
+    // Cuisine uses name/order/tags, not the "why" prose: a ramen shop described
+    // as "a bridge to fine dining" is not a kaiseki restaurant.
+    const cuisineText = [spot.name, spot.ja, spot.order, spot.tags.join(" ")]
+      .join(" ").toLowerCase();
+    spot._cuisines = isFood ? deriveTaxonomy(CUISINES, spot, cuisineText) : [];
+    // Ramen is its own facet; do not also file every ramen shop under soba/udon
+    // just because the dish name contains "soba" or "noodles".
+    if (spot._cuisines.includes("ramen") &&
+        !spot.tags.some((t) => ["soba","udon","okinawa-soba","yaeyama-soba"].includes(t.toLowerCase()))) {
+      spot._cuisines = spot._cuisines.filter((id) => id !== "noodles");
+    }
+    if (spot.cat === "cafe" && !spot._cuisines.includes("cafe-coffee")) spot._cuisines.push("cafe-coffee");
+    spot._interests = deriveTaxonomy(INTERESTS, spot, haystack);
+    spot._areaKey = slug + "||" + String(spot.area || "Unspecified area");
+    spot._facetValues = {
+      prefecture:[slug], category:[spot.cat], cuisine:spot._cuisines,
+      interest:spot._interests, area:[spot._areaKey], budget:budgetBucketOf(spot),
+      reservation:reservationBucketOf(spot), duration:durationBucketOf(spot),
+      tag:spot.tags.map((t) => t.toLowerCase())
+    };
+    spot._searchText = haystack + " " + spot._cuisines.join(" ") + " " + spot._interests.join(" ");
+    return spot;
+  });
+  return { pack, spots: normalized };
+}
+function isLocked(spot) { return !unlocked && !spot._free; }
+function categoryLabel(cat) { return CATEGORY_LABELS[cat] || ("📍 " + prettify(cat)); }
+function taxonomyLabel(definitions, id) {
+  const def = definitions.find((d) => d.id === id);
+  return def ? def.label : prettify(id);
 }
 
 /* ---------- Checklist rendering (free section + plan section, synced) ---------- */
@@ -399,11 +659,12 @@ function renderChecklist() {
 /* ---------- Unlock ---------- */
 function renderUnlock() {
   if (unlocked) {
-    $("unlock-title").textContent = "✓ Full Tokyo list unlocked";
-    $("unlock-sub").textContent = "All spots are open to pick. Thanks for supporting Japan Trip Lab!";
+    $("unlock-title").textContent = "✓ Full loaded list unlocked";
+    $("unlock-sub").textContent = "All loaded spots are open to pick. Thanks for supporting Japan Trip Lab!";
     $("unlock-row").classList.add("hidden");
-    $("unlock-msg").textContent = "";
     $("spots-free-badge").textContent = "ALL UNLOCKED";
+  } else {
+    $("unlock-row").classList.remove("hidden");
   }
 }
 $("unlock-btn").addEventListener("click", tryUnlock);
@@ -414,7 +675,7 @@ function tryUnlock() {
   if (code === UNLOCK_CODE) {
     unlocked = true;
     localStorage.setItem(LS.unlock, "1");
-    renderUnlock(); renderSpots(); renderPlan();
+    renderUnlock(); refreshDataChrome(); renderFacets(); renderSpots(); renderPlan();
     msg.className = "msg ok"; msg.textContent = "Unlocked — all spots are now selectable. 🎉";
     $("spots-section").scrollIntoView({ behavior:"smooth" });
   } else {
@@ -423,12 +684,16 @@ function tryUnlock() {
   }
 }
 
-/* ---------- Spots ---------- */
-function spotCard(spot, index) {
-  const locked = !unlocked && index >= FREE_LIMIT;
-  const isSel = selected.has(spot.id);
+/* ---------- Spots & multi-select filters ---------- */
+function spotCard(spot) {
+  const locked = isLocked(spot);
+  const isSel = selected.has(spot._key);
   const tags = Array.isArray(spot.tags) ? spot.tags : [];
   const budget = spot.budgetLabel || (spot.budgetJPY ? yen(spot.budgetJPY) + " / person" : "");
+  const cuisineBadges = spot._cuisines.slice(0, 3).map((id) =>
+    '<span class="badge">' + esc(taxonomyLabel(CUISINES, id)) + "</span>").join("");
+  const mapsLink = spot.mapsUrl
+    ? ' · <a href="' + esc(spot.mapsUrl) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()">Google Maps ↗</a>' : "";
   const phoneCta = isReservationRequired(spot)
     ? '<a class="phone-cta" href="' + PHONE_BOOKING_URL + '" target="_blank" rel="noopener" ' +
       'onclick="event.stopPropagation()">☎ Reservation required — we can call &amp; book for you ($19) →</a>'
@@ -437,96 +702,302 @@ function spotCard(spot, index) {
     '<div class="spot-body">' +
       '<div class="spot-top"><h3>' + esc(spot.name) + '</h3><span class="pick" aria-hidden="true">✓</span></div>' +
       (spot.ja ? '<div class="ja">' + esc(spot.ja) + "</div>" : "") +
-      '<div class="meta">' + esc([spot.area, spot.station ? spot.station + " Sta." : ""].filter(Boolean).join(" · ")) + "</div>" +
+      '<div class="meta">' + esc([spot._prefecture, spot.area,
+        spot.station ? spot.station + " Sta." : ""].filter(Boolean).join(" · ")) + mapsLink + "</div>" +
       (spot.why ? '<div class="why">' + esc(spot.why) + "</div>" : "") +
-      (spot.order ? '<div class="order"><b>' + (spot.cat === "sight" ? "Don't miss:" : "Order:") + "</b> " + esc(spot.order) + "</div>" : "") +
+      (spot.order ? '<div class="order"><b>' +
+        (["restaurant", "cafe"].includes(spot.cat) ? "Order:" : "Don't miss:") + "</b> " +
+        esc(spot.order) + "</div>" : "") +
       '<div class="badges">' +
-        '<span class="badge">' + (spot.cat === "sight" ? "🏯 Sight" : "🍜 Restaurant") + "</span>" +
+        '<span class="badge">' + esc(categoryLabel(spot.cat)) + "</span>" +
+        cuisineBadges +
         (budget ? '<span class="badge budget">' + esc(budget) + "</span>" : "") +
         reservationBadge(spot) +
         (spot.closed ? '<span class="badge">Closed: ' + esc(spot.closed) + "</span>" : "") +
         (spot.durationMin ? '<span class="badge">≈' + esc(spot.durationMin) + " min</span>" : "") +
+        (spot._free && !unlocked ? '<span class="badge budget">Free pick</span>' : "") +
       "</div>" +
       (tags.length ? '<div class="tags">' + tags.map((t) => '<span class="tag">' + esc(t) + "</span>").join("") + "</div>" : "") +
       phoneCta +
     "</div>";
   const overlay = locked
-    ? '<div class="lock-overlay"><span class="lock">🔒</span>Unlock to pick this spot<small>Free picks: first ' + FREE_LIMIT + " spots · full list with your code</small></div>"
+    ? '<div class="lock-overlay"><span class="lock">🔒</span>Unlock to pick this spot<small>Free picks: first ' +
+      FREE_LIMIT + " spots in each prefecture · full list with your code</small></div>"
     : "";
   return '<article class="spot' + (isSel ? " selected" : "") + (locked ? " locked" : "") + '"' +
-    ' data-spot-id="' + esc(spot.id) + '" data-locked="' + (locked ? "1" : "") + '"' +
+    ' data-spot-key="' + esc(spot._key) + '" data-locked="' + (locked ? "1" : "") + '"' +
     ' role="button" tabindex="0" aria-pressed="' + isSel + '" aria-label="' + esc(spot.name) + '">' +
     body + overlay + "</article>";
 }
 
-function currentFilters() {
-  return { q: $("filter-search").value.trim().toLowerCase(),
-           cat: $("filter-cat").value, area: $("filter-area").value, tag: $("filter-tag").value };
+function saveFilters() {
+  const out = { q:filters.q, sort:filters.sort,
+                selectedOnly:filters.selectedOnly, freeOnly:filters.freeOnly };
+  FACET_GROUPS.forEach(({id}) => { out[id] = [...filters[id]]; });
+  localStorage.setItem(LS.filters, JSON.stringify(out));
 }
-function matches(spot, f) {
-  if (f.cat && spot.cat !== f.cat) return false;
-  if (f.area && spot.area !== f.area) return false;
-  if (f.tag && !(Array.isArray(spot.tags) && spot.tags.includes(f.tag))) return false;
-  if (f.q) {
-    const hay = [spot.name, spot.ja, spot.area, spot.station, spot.why, spot.order,
-                 (spot.tags || []).join(" ")].join(" ").toLowerCase();
-    if (!hay.includes(f.q)) return false;
+function activeFacetCount() {
+  return FACET_GROUPS.filter(({id}) => filters[id].size > 0).length +
+    (filters.q ? 1 : 0) + (filters.selectedOnly ? 1 : 0) + (filters.freeOnly ? 1 : 0);
+}
+/* OR within each facet group, AND across groups/search/toggles. */
+function matchesFilters(spot) {
+  if (filters.selectedOnly && !selected.has(spot._key)) return false;
+  if (filters.freeOnly && isLocked(spot)) return false;
+  for (const {id} of FACET_GROUPS) {
+    const chosen = filters[id];
+    if (!chosen.size) continue;
+    const values = spot._facetValues[id] || [];
+    if (!values.some((v) => chosen.has(v))) return false;
+  }
+  if (filters.q) {
+    const terms = filters.q.toLowerCase().split(/\s+/).filter(Boolean);
+    if (!terms.every((term) => spot._searchText.includes(term))) return false;
   }
   return true;
 }
+function sortSpots(list) {
+  const byName = (a, b) => String(a.name).localeCompare(String(b.name));
+  const lead = (s) => {
+    const n = Number(reservationOf(s).leadDays);
+    return isFinite(n) ? n : -1;
+  };
+  const sorted = [...list];
+  switch (filters.sort) {
+    case "budget-low": sorted.sort((a, b) => (Number(a.budgetJPY) || 0) - (Number(b.budgetJPY) || 0) || byName(a, b)); break;
+    case "budget-high": sorted.sort((a, b) => (Number(b.budgetJPY) || 0) - (Number(a.budgetJPY) || 0) || byName(a, b)); break;
+    case "duration-short": sorted.sort((a, b) => (Number(a.durationMin) || 1e9) - (Number(b.durationMin) || 1e9) || byName(a, b)); break;
+    case "lead-long": sorted.sort((a, b) => lead(b) - lead(a) || byName(a, b)); break;
+    case "name": sorted.sort(byName); break;
+    default: break; // recommended = pack order
+  }
+  return sorted;
+}
+function filteredSpots() { return sortSpots(spots.filter(matchesFilters)); }
+
+function facetOptions(groupId) {
+  if (facetOptionsCache.has(groupId)) return facetOptionsCache.get(groupId);
+  const counts = new Map(), labels = new Map();
+  const addLabel = (value, label) => { if (!labels.has(value)) labels.set(value, label); };
+  if (groupId === "prefecture") loadedPacks.forEach((p) =>
+    addLabel(p.slug, p.name + (p.nameJa ? " " + p.nameJa : "")));
+  if (groupId === "category") Object.entries(CATEGORY_LABELS).forEach(([v, l]) => addLabel(v, l));
+  if (groupId === "cuisine") CUISINES.forEach((d) => addLabel(d.id, d.label));
+  if (groupId === "interest") INTERESTS.forEach((d) => addLabel(d.id, d.label));
+  if (groupId === "budget") BUDGET_BUCKETS.forEach((d) => addLabel(d.id, d.label));
+  if (groupId === "reservation") RESERVATION_BUCKETS.forEach((d) => addLabel(d.id, d.label));
+  if (groupId === "duration") DURATION_BUCKETS.forEach((d) => addLabel(d.id, d.label));
+
+  spots.forEach((spot) => {
+    (spot._facetValues[groupId] || []).forEach((value) => {
+      counts.set(value, (counts.get(value) || 0) + 1);
+      if (groupId === "area") addLabel(value,
+        String(spot.area || "Unspecified area") +
+        (loadedPacks.length > 1 ? " · " + spot._prefecture : ""));
+      if (groupId === "tag") addLabel(value, prettify(value));
+      if (groupId === "category") addLabel(value, categoryLabel(value));
+    });
+  });
+
+  const predefined = {
+    category:Object.keys(CATEGORY_LABELS), cuisine:CUISINES.map((d) => d.id),
+    interest:INTERESTS.map((d) => d.id), budget:BUDGET_BUCKETS.map((d) => d.id),
+    reservation:RESERVATION_BUCKETS.map((d) => d.id), duration:DURATION_BUCKETS.map((d) => d.id),
+    prefecture:loadedPacks.map((p) => p.slug)
+  }[groupId];
+  let options = [...counts.entries()].map(([value, count]) =>
+    ({ value, count, label: labels.get(value) || prettify(value) }));
+  if (predefined) {
+    const rank = new Map(predefined.map((v, i) => [v, i]));
+    options.sort((a, b) => (rank.get(a.value) ?? 999) - (rank.get(b.value) ?? 999));
+  } else {
+    options.sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+  }
+  facetOptionsCache.set(groupId, options);
+  options.forEach((o) => facetLabelCache.set(groupId + "\u0000" + o.value, o.label));
+  return options;
+}
+function facetOptionLabel(groupId, value) {
+  const cacheKey = groupId + "\u0000" + value;
+  if (!facetLabelCache.has(cacheKey)) {
+    facetOptions(groupId).forEach((o) =>
+      facetLabelCache.set(groupId + "\u0000" + o.value, o.label));
+  }
+  return facetLabelCache.get(cacheKey) || prettify(value.split("||").pop());
+}
+function renderFacets() {
+  $("facets").innerHTML = FACET_GROUPS.map((group) => {
+    const allOptions = facetOptions(group.id);
+    if (!allOptions.length) return "";
+    const query = (facetSearch[group.id] || "").toLowerCase();
+    let options = query
+      ? allOptions.filter((o) => o.label.toLowerCase().includes(query) || o.value.toLowerCase().includes(query))
+      : allOptions;
+    const totalMatching = options.length;
+    if (group.searchable) {
+      const chosen = options.filter((o) => filters[group.id].has(o.value));
+      const rest = options.filter((o) => !filters[group.id].has(o.value));
+      options = [...chosen, ...rest].slice(0, 80);
+    }
+    const selectedCount = filters[group.id].size;
+    const search = group.searchable
+      ? '<input type="search" class="facet-search" data-facet-search="' + group.id +
+        '" placeholder="Search ' + esc(group.label.toLowerCase()) + '…" value="' +
+        esc(facetSearch[group.id] || "") + '" aria-label="Search ' + esc(group.label) + ' filters">'
+      : "";
+    const chips = options.map((o) =>
+      '<button type="button" class="chip small" data-facet="' + group.id +
+      '" data-value="' + esc(o.value) + '" aria-pressed="' + filters[group.id].has(o.value) + '">' +
+      esc(o.label) + '<span class="count">' + o.count + "</span></button>").join("");
+    const more = group.searchable && totalMatching > options.length
+      ? '<div class="hint">Showing ' + options.length + " of " + totalMatching + " — search to narrow this list.</div>" : "";
+    return '<details class="facet' + (group.wide ? " wide" : "") + '"' +
+      (facetOpen.has(group.id) ? " open" : "") + ' data-facet-group="' + group.id + '">' +
+      "<summary>" + esc(group.label) +
+      (selectedCount ? ' <span class="count">(' + selectedCount + " selected)</span>" : "") + "</summary>" +
+      '<div class="hint">' + esc(group.hint) + " Multiple choices allowed.</div>" +
+      search + '<div class="chips">' + chips + "</div>" + more + "</details>";
+  }).join("");
+
+  document.querySelectorAll("[data-facet]").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const group = chip.getAttribute("data-facet"), value = chip.getAttribute("data-value");
+      if (filters[group].has(value)) filters[group].delete(value); else filters[group].add(value);
+      renderLimit = RENDER_PAGE_SIZE; transientFilterNote = "";
+      saveFilters(); renderFacets(); renderSpots();
+    });
+  });
+  document.querySelectorAll("[data-facet-group]").forEach((el) => {
+    el.addEventListener("toggle", () => {
+      const group = el.getAttribute("data-facet-group");
+      if (el.open) facetOpen.add(group); else facetOpen.delete(group);
+    });
+  });
+  document.querySelectorAll("[data-facet-search]").forEach((input) => {
+    input.addEventListener("input", () => {
+      const group = input.getAttribute("data-facet-search");
+      facetSearch[group] = input.value;
+      const pos = input.selectionStart;
+      renderFacets();
+      const next = document.querySelector('[data-facet-search="' + group + '"]');
+      if (next) { next.focus(); try { next.setSelectionRange(pos, pos); } catch(e) {} }
+    });
+  });
+}
+function renderActiveFilters() {
+  const items = [];
+  if (filters.q) items.push({ label:'Search: "' + filters.q + '"', clear:() => { filters.q = ""; $("filter-search").value = ""; } });
+  if (filters.selectedOnly) items.push({ label:"Selected only", clear:() => { filters.selectedOnly = false; } });
+  if (filters.freeOnly) items.push({ label:"Free picks only", clear:() => { filters.freeOnly = false; } });
+  FACET_GROUPS.forEach((group) => {
+    filters[group.id].forEach((value) => items.push({
+      label: group.label + ": " + facetOptionLabel(group.id, value),
+      clear: () => filters[group.id].delete(value)
+    }));
+  });
+  $("active-filters").innerHTML = items.map((item, i) =>
+    '<button type="button" class="active-filter" data-active-filter="' + i +
+    '" title="Remove filter">' + esc(item.label) + " ×</button>").join("");
+  document.querySelectorAll("[data-active-filter]").forEach((el) => {
+    el.addEventListener("click", () => {
+      items[Number(el.getAttribute("data-active-filter"))].clear();
+      renderLimit = RENDER_PAGE_SIZE; transientFilterNote = "";
+      saveFilters(); syncFilterControls(); renderFacets(); renderSpots();
+    });
+  });
+}
+function syncFilterControls() {
+  $("filter-search").value = filters.q;
+  $("filter-sort").value = filters.sort;
+  $("toggle-selected-only").setAttribute("aria-pressed", filters.selectedOnly);
+  $("toggle-free-only").setAttribute("aria-pressed", filters.freeOnly);
+}
 function renderSpots() {
-  const f = currentFilters();
-  const visible = spots.map((s, i) => ({ s, i })).filter(({ s }) => matches(s, f));
-  $("spots").innerHTML = visible.map(({ s, i }) => spotCard(s, i)).join("");
+  const visible = filteredSpots();
+  const shown = visible.slice(0, renderLimit);
+  $("spots").innerHTML = shown.map(spotCard).join("");
   $("spots-empty").classList.toggle("hidden", visible.length > 0 || spots.length === 0);
+  const moreBtn = $("show-more");
+  moreBtn.classList.toggle("hidden", visible.length <= shown.length);
+  moreBtn.textContent = "Show more spots (" + shown.length + " of " + visible.length + " shown)";
+  $("filter-summary").textContent = spots.length
+    ? visible.length + " of " + spots.length + " spots match · " + selected.size + " selected" +
+      (activeFacetCount() ? " · " + activeFacetCount() + " filter group" +
+        (activeFacetCount() === 1 ? "" : "s") + " active" : "") +
+      (transientFilterNote ? " · " + transientFilterNote : "")
+    : "No spot data loaded yet.";
+  renderActiveFilters();
+
   document.querySelectorAll(".spot").forEach((el) => {
     const toggle = () => {
       if (el.getAttribute("data-locked")) {
         $("unlock-section").scrollIntoView({ behavior:"smooth" });
         $("unlock-msg").className = "msg err";
-        $("unlock-msg").textContent = "Enter your unlock code to pick spots beyond the free " + FREE_LIMIT + ".";
+        $("unlock-msg").textContent = "Enter your unlock code to pick spots beyond the free " +
+          FREE_LIMIT + " in each prefecture.";
         setTimeout(() => $("unlock-code").focus(), 450);
         return;
       }
-      const id = el.getAttribute("data-spot-id");
-      // ids may be numbers in JSON; match against the real spot id type
-      const spot = spots.find((s) => String(s.id) === id);
-      const key = spot ? spot.id : id;
+      const key = el.getAttribute("data-spot-key");
       if (selected.has(key)) selected.delete(key); else selected.add(key);
       localStorage.setItem(LS.selected, JSON.stringify([...selected]));
+      transientFilterNote = "";
       renderSpots(); renderPlan();
     };
     el.addEventListener("click", toggle);
     el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
   });
 }
-function buildFilterOptions() {
-  const areas = [...new Set(spots.map((s) => s.area).filter(Boolean))].sort();
-  const tags = [...new Set(spots.flatMap((s) => Array.isArray(s.tags) ? s.tags : []))].sort();
-  $("filter-area").innerHTML = '<option value="">All areas</option>' +
-    areas.map((a) => '<option value="' + esc(a) + '">' + esc(a) + "</option>").join("");
-  $("filter-tag").innerHTML = '<option value="">All tags</option>' +
-    tags.map((t) => '<option value="' + esc(t) + '">' + esc(t) + "</option>").join("");
-  const quick = ["", "restaurant", "sight"];
-  $("quick-chips").innerHTML = quick.map((c) =>
-    '<button type="button" class="chip" data-chip-cat="' + c + '" aria-pressed="' + (c === "" ) + '">' +
-    (c === "" ? "All" : c === "restaurant" ? "🍜 Restaurants" : "🏯 Sights") + "</button>").join("");
-  document.querySelectorAll("[data-chip-cat]").forEach((chip) => {
-    chip.addEventListener("click", () => {
-      $("filter-cat").value = chip.getAttribute("data-chip-cat");
-      syncChips(); renderSpots();
-    });
-  });
-}
-function syncChips() {
-  document.querySelectorAll("[data-chip-cat]").forEach((chip) =>
-    chip.setAttribute("aria-pressed", chip.getAttribute("data-chip-cat") === $("filter-cat").value));
-}
-["filter-search","filter-cat","filter-area","filter-tag"].forEach((id) =>
-  $(id).addEventListener("input", () => { syncChips(); renderSpots(); }));
+
+/* Filter toolbar wiring */
+$("filter-search").addEventListener("input", (e) => {
+  filters.q = e.target.value.trim(); renderLimit = RENDER_PAGE_SIZE;
+  transientFilterNote = ""; saveFilters(); renderSpots();
+});
+$("filter-sort").addEventListener("change", (e) => {
+  filters.sort = e.target.value; renderLimit = RENDER_PAGE_SIZE;
+  saveFilters(); renderSpots();
+});
+$("toggle-selected-only").addEventListener("click", () => {
+  filters.selectedOnly = !filters.selectedOnly; renderLimit = RENDER_PAGE_SIZE;
+  saveFilters(); syncFilterControls(); renderSpots();
+});
+$("toggle-free-only").addEventListener("click", () => {
+  filters.freeOnly = !filters.freeOnly; renderLimit = RENDER_PAGE_SIZE;
+  saveFilters(); syncFilterControls(); renderSpots();
+});
+$("select-visible").addEventListener("click", () => {
+  const matching = filteredSpots();
+  const pickable = matching.filter((s) => !isLocked(s));
+  pickable.forEach((s) => selected.add(s._key));
+  localStorage.setItem(LS.selected, JSON.stringify([...selected]));
+  const lockedCount = matching.length - pickable.length;
+  transientFilterNote = pickable.length + " matching spot" + (pickable.length === 1 ? "" : "s") + " selected" +
+    (lockedCount ? " (" + lockedCount + " locked skipped)" : "");
+  renderSpots(); renderPlan();
+});
+$("clear-selection").addEventListener("click", () => {
+  selected.clear();
+  localStorage.setItem(LS.selected, "[]");
+  transientFilterNote = "Selection cleared";
+  renderSpots(); renderPlan();
+});
+$("clear-filters").addEventListener("click", () => {
+  filters.q = ""; filters.sort = "recommended";
+  filters.selectedOnly = false; filters.freeOnly = false;
+  FACET_GROUPS.forEach(({id}) => filters[id].clear());
+  Object.keys(facetSearch).forEach((k) => { facetSearch[k] = ""; });
+  facetOpen.clear();
+  FACET_GROUPS.filter((g) => g.open).forEach((g) => facetOpen.add(g.id));
+  renderLimit = RENDER_PAGE_SIZE; transientFilterNote = "";
+  saveFilters(); syncFilterControls(); renderFacets(); renderSpots();
+});
+$("show-more").addEventListener("click", () => {
+  renderLimit += RENDER_PAGE_SIZE; renderSpots();
+});
 
 /* ---------- Plan output ---------- */
-function selectedSpots() { return spots.filter((s) => selected.has(s.id)); }
+function selectedSpots() { return spots.filter((s) => selected.has(s._key)); }
 
 function renderDeadlines(list) {
   const td = tripDate();
@@ -552,7 +1023,7 @@ function renderDeadlines(list) {
         (lead != null ? '<span class="leg">' + lead + " days before trip</span>" : "") +
         (overdue ? '<span class="overdue">⚠ That date has passed — book ASAP / check for cancellations</span>' : "") +
         "</td><td><strong>" + esc(s.name) + "</strong>" +
-        (s.area ? '<br><span class="leg">' + esc(s.area) + (s.station ? " · " + esc(s.station) + " Sta." : "") + "</span>" : "") +
+        ('<br><span class="leg">' + esc([s._prefecture, s.area, s.station ? s.station + " Sta." : ""].filter(Boolean).join(" · ")) + "</span>") +
         phone + "</td><td>" +
         (r.level ? "<strong>" + esc(r.level) + "</strong><br>" : "") +
         (r.opensRule ? esc(r.opensRule) + "<br>" : "") +
@@ -585,7 +1056,7 @@ function renderBudget(list) {
 function orderedRoute(list) {
   const groups = new Map();
   list.forEach((s) => {
-    const area = s.area || "Tokyo";
+    const area = [s._prefecture, s.area || "Unspecified area"].filter(Boolean).join(" · ");
     if (!groups.has(area)) groups.set(area, []);
     groups.get(area).push(s);
   });
@@ -691,20 +1162,20 @@ $("ics-btn").addEventListener("click", () => {
       (isReservationRequired(s) ? " Phone booking help ($19): " + PHONE_BOOKING_URL : "")]
       .filter(Boolean).join("\n");
     return ["BEGIN:VEVENT",
-      "UID:japan-trip-lab-tokyo-" + icsEscape(String(s.id)) + "-" + i + "@japantriplab",
+      "UID:japan-trip-lab-" + icsEscape(String(s._key)) + "-" + i + "@japantriplab",
       "DTSTAMP:" + stamp,
       "DTSTART;VALUE=DATE:" + icsDate(bookBy),
       "DTEND;VALUE=DATE:" + icsDate(addDays(bookBy, 1)),
-      "SUMMARY:" + icsEscape("Book by today: " + s.name + " (Tokyo)"),
+      "SUMMARY:" + icsEscape("Book by today: " + s.name + " (" + s._prefecture + ")"),
       "DESCRIPTION:" + icsEscape(desc),
-      "LOCATION:" + icsEscape([s.area, s.station ? s.station + " Station" : "", "Tokyo"].filter(Boolean).join(", ")),
+      "LOCATION:" + icsEscape([s.area, s.station ? s.station + " Station" : "", s._prefecture].filter(Boolean).join(", ")),
       "END:VEVENT"].join("\r\n");
   });
   const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Japan Trip Lab//Tokyo Pick-and-Plan//EN",
                ...events, "END:VCALENDAR"].join("\r\n");
   const url = URL.createObjectURL(new Blob([ics], { type:"text/calendar" }));
   const a = document.createElement("a");
-  a.href = url; a.download = "tokyo-booking-deadlines.ics";
+  a.href = url; a.download = "japan-booking-deadlines.ics";
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 2000);
 });
@@ -721,41 +1192,193 @@ try {
 ["trip-date", "party-size"].forEach((id) =>
   $(id).addEventListener("input", () => { saveTrip(); renderPlan(); }));
 
-/* ---------- Load data ---------- */
+/* ---------- Load data ----------
+   Supported inputs, all in the prefecture-pack schema:
+   1. Default: spots.json next to this file (legacy Tokyo pack).
+   2. ?pack=kyoto,osaka  -> data/kyoto.json + data/osaka.json
+      (?prefecture= and ?packs= are accepted aliases.)
+   3. ?data=data/kyoto.json,data/osaka.json for explicit relative paths.
+   4. Optional data/index.json manifest. Either an array of
+      {slug,url|file} or the prefecture-packs index shape
+      {prefectures:[{slug,file,currentCount}]}; files resolve under data/.
+   5. The .json file picker in the UI (multiple files, read locally).
+   Paid pack files are not bundled by this code; publication decides which
+   data files sit next to the app. */
+function refreshDataChrome() {
+  const names = loadedPacks.map((p) => p.name);
+  const freeCount = spots.filter((s) => s._free).length;
+  checkedDate = loadedPacks.map((p) => p.checked).filter(Boolean).sort().pop() || "";
+  if (checkedDate) $("checked-date").textContent = checkedDate;
+  const scopeLabel = names.length > 3 ? "All " + names.length + " prefectures"
+    : (names.length ? names.join(" · ") : "Japan");
+  $("hero-eyebrow").textContent = scopeLabel + " · Restaurants, cafés & sights";
+  $("spots-sub").textContent = "Tap cards to select several spots. Filter groups are multi-select: " +
+    "choices inside one group are OR, different groups are AND. " +
+    spots.length + " spots loaded" + (names.length && names.length <= 3 ? " (" + names.join(", ") + ")" : names.length ? " across " + names.length + " prefectures" : "") +
+    (checkedDate ? " · details checked " + checkedDate : "") +
+    (unlocked ? "." : " · first " + FREE_LIMIT + " in each prefecture are free to pick.");
+  $("spots-free-badge").textContent = unlocked ? "ALL UNLOCKED" : freeCount + " FREE";
+  if (!unlocked && spots.some((sp) => sp._free === false)) {
+    $("unlock-title").textContent = "Unlock all " + spots.length + " loaded spots";
+    $("unlock-sub").textContent = "The first " + FREE_LIMIT +
+      " spots in each prefecture are free to pick. Enter the code from your Japan Trip Lab purchase to unlock the full loaded list.";
+  }
+  renderUnlock();
+}
+function pruneStateToLoadedData() {
+  // Migrate legacy Tokyo selections ("fuunji") to namespaced keys ("tokyo:fuunji").
+  const validKeys = new Set(spots.map((s) => s._key));
+  const byLegacyId = new Map();
+  spots.forEach((s) => { if (!byLegacyId.has(String(s.id))) byLegacyId.set(String(s.id), s._key); });
+  const spotByKey = new Map(spots.map((s) => [s._key, s]));
+  selected = new Set([...selected].map((key) => {
+    const k = String(key);
+    return validKeys.has(k) ? k : byLegacyId.get(k);
+  }).filter((key) => key && validKeys.has(key) &&
+    (unlocked || spotByKey.get(key)._free)));
+  localStorage.setItem(LS.selected, JSON.stringify([...selected]));
+
+  // Drop saved filter values that do not exist in the loaded data, so a
+  // previous prefecture's area/tag cannot silently hide everything.
+  FACET_GROUPS.forEach(({id}) => {
+    const valid = new Set(facetOptions(id).map((o) => o.value));
+    filters[id] = new Set([...filters[id]].filter((v) => valid.has(v)));
+  });
+  saveFilters();
+}
+function applyLoadedPacks(packs, normalizedSpots) {
+  facetLabelCache = new Map();
+  facetOptionsCache = new Map();
+  loadedPacks = packs;
+  spots = normalizedSpots;
+  renderLimit = RENDER_PAGE_SIZE;
+  pruneStateToLoadedData();
+  $("spots-loading").classList.add("hidden");
+  $("spots-error").classList.add("hidden");
+  refreshDataChrome();
+  syncFilterControls();
+  renderFacets();
+  renderSpots();
+  renderPlan();
+}
+function mergePacks(entries) {
+  const normalized = entries.map(({data, source}) => normalizePack(data, source));
+  const replaced = new Set(normalized.map(({pack}) => pack.slug));
+  const packs = loadedPacks.filter((p) => !replaced.has(p.slug));
+  const kept = spots.filter((s) => !replaced.has(s._prefectureSlug));
+  applyLoadedPacks([...packs, ...normalized.map(({pack}) => pack)],
+                   [...kept, ...normalized.flatMap(({spots: incoming}) => incoming)]);
+  return normalized.map(({pack}) => pack);
+}
+function mergePack(data, source) {
+  return mergePacks([{data, source}])[0];
+}
+async function fetchJson(url) {
+  const res = await fetch(url, { cache:"no-cache" });
+  if (!res.ok) throw new Error(url + " HTTP " + res.status);
+  return res.json();
+}
+function sourcesFromQuery() {
+  const params = new URLSearchParams(location.search);
+  const split = (v) => (v || "").split(",").map((x) => x.trim()).filter(Boolean);
+  const explicit = split(params.get("data"));
+  if (explicit.length) {
+    // Relative paths only: the app should not fetch arbitrary third-party JSON.
+    return explicit.filter((u) => !/^[a-z][a-z0-9+.-]*:/i.test(u) && !u.startsWith("//"))
+      .map((url) => ({ url }));
+  }
+  const slugs = split(params.get("pack") || params.get("packs") || params.get("prefecture"));
+  if (slugs.length) return slugs.map((slug) => {
+    const clean = slugify(slug);
+    return { slug: clean, url: "data/" + clean + ".json" };
+  });
+  return null;
+}
+async function sourcesFromManifest() {
+  try {
+    const manifest = await fetchJson("data/index.json");
+    const entries = Array.isArray(manifest) ? manifest
+      : (manifest.prefectures || manifest.packs || []);
+    const sources = entries
+      .filter((e) => e && (e.url || e.file) &&
+        (e.currentCount == null || Number(e.currentCount) > 0) &&
+        e.status !== "planned")
+      .map((e) => ({ slug: e.slug, name: e.prefecture || e.name,
+                     url: e.url || ("data/" + e.file) }));
+    return sources.length ? sources : null;
+  } catch(e) {
+    return null; // no manifest is the normal default deployment
+  }
+}
 async function loadSpots() {
   try {
-    const res = await fetch("spots.json", { cache:"no-cache" });
-    if (!res.ok) throw new Error("HTTP " + res.status);
-    const data = await res.json();
-    if (!data || !Array.isArray(data.spots)) throw new Error("spots.json has no \"spots\" array");
-    spots = data.spots;
-    checkedDate = data.checked || "";
-    if (checkedDate) $("checked-date").textContent = checkedDate;
-    $("spots-sub").textContent = "Tap a card to select it. " + spots.length + " Tokyo spots" +
-      (checkedDate ? " · details checked " + checkedDate : "") +
-      (unlocked ? "." : " · first " + FREE_LIMIT + " free to pick.");
-    if (spots.length && spots.length !== 40 && !unlocked) {
-      $("unlock-title").textContent = "Unlock all " + spots.length + " Tokyo spots";
+    const sources = sourcesFromQuery() || await sourcesFromManifest() ||
+      [{ slug:"tokyo", name:"Tokyo", url:"spots.json" }];
+    const results = await Promise.allSettled(sources.map(async (source) => {
+      const data = await fetchJson(source.url);
+      return normalizePack(data, source);
+    }));
+    const packs = [], allSpots = [], failures = [];
+    results.forEach((result, i) => {
+      if (result.status === "fulfilled") {
+        packs.push(result.value.pack);
+        allSpots.push(...result.value.spots);
+      } else {
+        failures.push(sources[i].url + " (" + result.reason.message + ")");
+      }
+    });
+    if (!packs.length) throw new Error(failures.join("; ") || "No data sources loaded");
+    applyLoadedPacks(packs, allSpots);
+    if (failures.length) {
+      const box = $("spots-error");
+      box.classList.remove("hidden");
+      box.innerHTML = '<div class="error-box"><strong>Some prefecture data could not be loaded:</strong> ' +
+        esc(failures.join("; ")) + ". The loaded prefectures still work.</div>";
     }
-    // Drop selections that no longer exist (and respect the free gate if re-locked)
-    const valid = new Set(spots.map((s, i) => (!unlocked && i >= FREE_LIMIT) ? null : s.id));
-    selected = new Set([...selected].filter((id) => valid.has(id)));
-    $("spots-loading").classList.add("hidden");
-    buildFilterOptions(); renderSpots(); renderPlan();
   } catch (err) {
     $("spots-loading").classList.add("hidden");
     const box = $("spots-error");
     box.classList.remove("hidden");
-    box.innerHTML = '<div class="error-box"><strong>Couldn&rsquo;t load the Tokyo spot list.</strong><br>' +
-      "The data file <code>spots.json</code> is missing or unreadable next to this page (" + esc(err.message) + "). " +
-      "If you opened this file directly from your device, please use the hosted version instead — " +
-      "the checklist above still works. " +
+    box.innerHTML = '<div class="error-box"><strong>Couldn&rsquo;t load the spot list.</strong><br>' +
+      "Expected <code>spots.json</code>, prefecture files under <code>data/</code>, or a " +
+      "<code>?pack=kyoto,osaka</code> URL (" + esc(err.message) + "). " +
+      "If you opened this file directly from your device, please use the hosted version, " +
+      "or load prefecture pack .json files with the picker below — the checklist above still works. " +
       '<br><button class="btn btn-ghost" type="button" onclick="location.reload()" style="margin-top:10px">Try again</button></div>';
-    renderPlan();
+    syncFilterControls(); renderFacets(); renderSpots(); renderPlan();
   }
 }
+$("pack-files").addEventListener("change", async (event) => {
+  const files = [...event.target.files];
+  const msg = $("pack-msg");
+  if (!files.length) return;
+  const entries = [], failures = [];
+  for (const file of files) {
+    try {
+      const data = JSON.parse(await file.text());
+      entries.push({ data, source:{ slug: slugify(file.name.replace(/\.json$/i, "")) } });
+    } catch(e) {
+      failures.push(file.name + ": " + e.message);
+    }
+  }
+  let loaded = [];
+  if (entries.length) {
+    try {
+      loaded = mergePacks(entries).map((pack) => pack.name + " (" + pack.count + ")");
+    } catch(e) {
+      failures.push(e.message);
+    }
+  }
+  msg.className = "msg " + (failures.length && !loaded.length ? "err" : "ok");
+  msg.textContent = [
+    loaded.length ? "Loaded " + loaded.join(", ") + "." : "",
+    failures.length ? "Could not load " + failures.join("; ") + "." : ""
+  ].filter(Boolean).join(" ");
+  event.target.value = "";
+});
 
 /* ---------- Init ---------- */
+syncFilterControls();
 renderUnlock();
 renderChecklist();
 renderPlan();

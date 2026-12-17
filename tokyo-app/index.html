@@ -1,6 +1,4 @@
 <!doctype html>
-
-<script data-goatcounter="https://japantriplab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -157,6 +155,17 @@
   .legal{color:var(--muted);font-size:13.5px}
   .legal li{margin-bottom:6px}
   footer{color:var(--muted);font-size:13.5px;text-align:center;padding:10px 16px 30px}
+
+  /* v2: presets, share, locked screen, result CTA, tools */
+  .hero-cta{margin-top:16px;background:#fff;color:var(--ink);border:0;border-radius:999px;padding:12px 20px;font-weight:800;cursor:pointer}
+  .presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .preset{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:7px 12px;font-weight:700;cursor:pointer;font-size:13.5px}
+  .blur-preview{filter:blur(5px);opacity:.6;pointer-events:none;user-select:none;border:1px dashed var(--line);border-radius:14px;padding:14px;margin:12px 0}
+  .locked-cta-note{color:var(--muted);font-size:13.5px}
+  .share-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+  .cta-card{margin-top:18px;border:1.5px solid #f3ddab;background:linear-gradient(135deg,#fff8e8,#fff);border-radius:var(--radius);padding:18px}
+  .relax-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px 0 2px}
+  .tools{margin-top:8px}
   /* Sticky selection bar */
   .sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
   .sticky-in{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:12px}
@@ -166,6 +175,7 @@
   .hidden{display:none!important}
   @media print{.sticky-bar,header .header-cta,.filter-toolbar,.filter-actions,.facets,.import-pack,.show-more{display:none}.wrap{padding-bottom:20px}}
 </style>
+<script data-goatcounter="https://japantriplab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 
@@ -173,7 +183,7 @@
   <div class="header-in">
     <div class="logo" aria-hidden="true">JL</div>
     <div class="brand">Japan Trip Lab<small>Japan Pick-and-Plan · 4 free prefectures</small></div>
-    <button class="header-cta" type="button" onclick="document.getElementById('spots-section').scrollIntoView({behavior:'smooth'})">Pick spots ↓</button>
+    <button class="header-cta" type="button" onclick="document.getElementById('spots-section').scrollIntoView({behavior:'smooth'})">Try the app free</button>
   </div>
 </header>
 
@@ -181,9 +191,16 @@
 
   <div class="hero">
     <div class="eyebrow" id="hero-eyebrow">Free: Hokkaido · Tokyo · Okinawa · Kyoto</div>
-    <h1>Just pick. We&rsquo;ll sort the deadlines, budget &amp; order.</h1>
-    <p>Tap the places you like. You get booking deadlines, a rough budget, and a sensible order to visit them — no spreadsheet required.</p>
+    <h1>Know what your Japan day will cost before you go.</h1>
+    <p>Pick where, what and how much. See the real total, the best route and which spots need a reservation. Free to try.</p>
     <div class="hero-steps"><span>1 · Set your date</span><span>2 · Pick spots</span><span>3 · Get your plan</span></div>
+    <button class="hero-cta" type="button" id="hero-cta">See my day&rsquo;s cost</button>
+    <div class="presets" id="presets" aria-label="One-tap presets">
+      <button type="button" class="preset" data-preset="tokyo-ramen">Tokyo · Ramen · ≤ ¥1,500</button>
+      <button type="button" class="preset" data-preset="kyoto-soba">Kyoto · Soba &amp; udon</button>
+      <button type="button" class="preset" data-preset="hokkaido-ramen">Hokkaido · Ramen</button>
+      <button type="button" class="preset" data-preset="okinawa-budget">Okinawa · Walk-in · ≤ ¥1,500</button>
+    </div>
   </div>
 
   <!-- Trip settings -->
@@ -212,13 +229,24 @@
   <!-- Unlock -->
   <section class="card unlock" id="unlock-section">
     <h2 id="unlock-title">Other prefectures are in the paid packs</h2>
-    <p class="sub" id="unlock-sub">Free here: 12 spots each in Hokkaido, Tokyo, Okinawa and Kyoto (48 total). Every other prefecture — and the full 100 spots in those four — is available in the paid Prefecture Packs. After purchase, load your pack file in the &ldquo;Pick your spots&rdquo; section below and its spots become selectable.</p>
+    <p class="sub" id="unlock-sub">Free here: 12 spots each in Hokkaido, Tokyo, Okinawa and Kyoto (48 total). Every other prefecture — and the full 100 spots in those four — is in the paid Prefecture Packs. Buy a pack on Gumroad, copy the unlock code from your receipt / library download, and enter it here — your prefectures unlock instantly, no waiting for files.</p>
     <div class="unlock-row" id="unlock-row">
       <input type="text" id="unlock-code" placeholder="Enter unlock code" autocomplete="off" aria-label="Unlock code">
       <button class="btn btn-primary" type="button" id="unlock-btn">Unlock</button>
     </div>
     <div class="msg" id="unlock-msg" role="status"></div>
-    <p class="sub" style="margin-top:12px">Full packs: <a href="https://seisaku3.gumroad.com/l/tokyo-bundle" target="_blank" rel="noopener">Prefecture Pack on Gumroad</a> — after purchase we will contact you to ask which prefectures you want, then send your files.</p>
+    <p class="sub" style="margin-top:12px">Full packs: <a href="https://seisaku3.gumroad.com/l/tokyo-bundle" target="_blank" rel="noopener">Prefecture Pack on Gumroad</a> — your unlock code arrives with your purchase (receipt &amp; library). Enter it above and the spots open right away. You can also load a purchased pack .json file in the &ldquo;Pick your spots&rdquo; section below.</p>
+    <div style="margin-top:14px">
+      <label class="field"><span>Paid prefectures — pick one to see what&rsquo;s inside</span>
+        <select id="paid-pref-select" aria-label="Paid prefectures"><option value="">Choose a paid prefecture…</option></select>
+      </label>
+    </div>
+  </section>
+
+
+  <!-- Locked prefecture screen (v2) -->
+  <section class="card hidden" id="locked-section" aria-live="polite">
+    <div id="locked-content"></div>
   </section>
 
   <!-- Spots -->
@@ -263,8 +291,8 @@
 
     <div id="spots-error" class="hidden" style="margin-top:16px"></div>
     <div id="spots-loading" class="empty" style="margin-top:16px">Loading spots…</div>
-    <div class="spots" id="spots"></div>
     <div id="spots-empty" class="empty hidden" style="margin-top:16px">No spots match those filters. Try removing one filter group.</div>
+    <div class="spots" id="spots"></div>
     <div class="show-more"><button type="button" class="btn btn-ghost hidden" id="show-more">Show more spots</button></div>
   </section>
 
@@ -272,6 +300,7 @@
   <section class="card" id="plan-section">
     <h2>Your plan</h2>
     <p class="sub" id="plan-sub">Select at least one spot above and your plan appears here.</p>
+    <div class="share-row"><button class="btn btn-ghost" type="button" id="share-btn">🔗 Share my plan</button><span class="msg" id="share-msg" role="status"></span></div>
 
     <div class="output-grid" id="plan-grid">
       <div class="panel wide" id="panel-deadlines">
@@ -301,6 +330,13 @@
       </div>
     </div>
 
+
+    <div class="cta-card hidden" id="result-cta">
+      <h3>Planning more of Japan?</h3>
+      <p class="sub">Full Tokyo or Kyoto (all 100 spots) and every other prefecture are in the paid packs. Launch pricing is shown on Gumroad.</p>
+      <button class="btn btn-primary" type="button" id="result-cta-btn">See what&rsquo;s unlocked</button>
+      <p class="hidden" id="result-cta-phone" style="margin-top:10px">Need it booked in Japanese? <a href="https://seisaku3.gumroad.com/l/japan-restaurant-phone-booking" target="_blank" rel="noopener">Phone reservation $19</a></p>
+    </div>
     <h3 style="margin-top:26px">Please read</h3>
     <ul class="legal">
       <li>This is a <strong>general information tool</strong>. It is not personalised travel advice and it does not make reservations for you.</li>
@@ -310,7 +346,8 @@
     </ul>
   </section>
 
-  <footer>Japan Trip Lab · Japan Pick-and-Plan · General information only — always re-check details officially.</footer>
+  <footer>Japan Trip Lab · Japan Pick-and-Plan · General information only — always re-check details officially.
+    <div class="tools">Tools: <a href="https://japantriplab.github.io/jr-pass-calculator.html" target="_blank" rel="noopener">JR Pass Calculator</a> · <a href="https://japantriplab.github.io/tax-free-calculator.html" target="_blank" rel="noopener">Tax-Free Calculator</a> · <a href="https://japantriplab.github.io/japan-trip-budget-calculator.html" target="_blank" rel="noopener">Trip Budget Calculator</a> · <a href="https://japantriplab.github.io/booking-start-date-calculator.html" target="_blank" rel="noopener">Booking Start Date Calculator</a></div></footer>
 </div>
 
 <div class="sticky-bar">
@@ -328,22 +365,48 @@
    Prefecture-pack data (same schema as prefecture-packs/<slug>.json) can be
    supplied as data/<slug>.json via ?pack=kyoto,osaka, listed in an optional
    data/index.json manifest, or loaded with the .json file picker in the UI.
-   NOTE (MVP): the unlock code below is a placeholder for the MVP.
-   Change UNLOCK_CODE before/without a code release of the paid pack,
-   e.g. rotate it per product version. It is a soft gate, not DRM.
+   Unlock (production, 2026-12-17): paid prefecture data is published only
+   as AES-256-GCM encrypted files (data/<unit>.enc.json; PBKDF2 600k).
+   data/unlock-index.json maps SHA-256(normalized code) -> unit, so a code
+   finds its file instantly; the code itself then decrypts that file.
+   Units: 47 single prefectures, 7 regional bundles, All-47 Personal /
+   Commercial. Codes are issued per unit by code-delivery/build-production.mjs
+   and delivered automatically via Gumroad (see gumroad-code-delivery-setup.md).
+   Entered codes are kept in localStorage on this device only, so unlocks
+   survive reloads; decrypted spots live in memory / merged pack state.
    ============================================================ */
-const UNLOCK_CODE = "TOKYO2026"; // <-- MVP unlock code; change for release
 const FREE_LIMIT = 12;
 const FREE_PREFECTURES = new Set(["hokkaido", "tokyo", "okinawa", "kyoto"]);
 const FREE_PREFECTURE_LABEL = "Hokkaido, Tokyo, Okinawa and Kyoto";
 const USD_RATE = 155; // planning rate: $1 = ¥155
 const PHONE_BOOKING_URL = "https://seisaku3.gumroad.com/l/japan-restaurant-phone-booking";
+const GUMROAD_PACK_URL = "https://seisaku3.gumroad.com/l/tokyo-bundle";
+const GUMROAD_SHOP_URL = "https://seisaku3.gumroad.com";
+const CALC_URLS = { jr:"https://japantriplab.github.io/jr-pass-calculator.html",
+  tax:"https://japantriplab.github.io/tax-free-calculator.html",
+  budget:"https://japantriplab.github.io/japan-trip-budget-calculator.html",
+  booking:"https://japantriplab.github.io/booking-start-date-calculator.html" };
+const PAID_PREFECTURES = [["aichi","Aichi"],["akita","Akita"],["aomori","Aomori"],["chiba","Chiba"],["ehime","Ehime"],["fukui","Fukui"],["fukuoka","Fukuoka"],["fukushima","Fukushima"],["gifu","Gifu"],["gunma","Gunma"],["hiroshima","Hiroshima"],["hyogo","Hyogo"],["ibaraki","Ibaraki"],["ishikawa","Ishikawa"],["iwate","Iwate"],["kagawa","Kagawa"],["kagoshima","Kagoshima"],["kanagawa","Kanagawa"],["kochi","Kochi"],["kumamoto","Kumamoto"],["mie","Mie"],["miyagi","Miyagi"],["miyazaki","Miyazaki"],["nagano","Nagano"],["nagasaki","Nagasaki"],["nara","Nara"],["niigata","Niigata"],["oita","Oita"],["okayama","Okayama"],["osaka","Osaka"],["saga","Saga"],["saitama","Saitama"],["shiga","Shiga"],["shimane","Shimane"],["shizuoka","Shizuoka"],["tochigi","Tochigi"],["tokushima","Tokushima"],["tottori","Tottori"],["toyama","Toyama"],["wakayama","Wakayama"],["yamagata","Yamagata"],["yamaguchi","Yamaguchi"],["yamanashi","Yamanashi"]]
+  .map(([slug, name]) => ({ slug, name }));
+const PRESETS = {
+  "tokyo-ramen": { prefecture:["tokyo"], cuisine:["ramen"], budget:["le1500"] },
+  "kyoto-soba": { prefecture:["kyoto"], cuisine:["noodles"] },
+  "hokkaido-ramen": { prefecture:["hokkaido"], cuisine:["ramen"] },
+  "okinawa-budget": { prefecture:["okinawa"], budget:["le1500"], reservation:["none"] }
+};
+
 const LS = { check:"jtl-tokyo-checklist-v1", unlock:"jtl-tokyo-unlocked-v1",
+             codes:"jtl-unlock-codes-v2",
              selected:"jtl-tokyo-selected-v1", trip:"jtl-tokyo-trip-v1",
              filters:"jtl-pick-plan-filters-v2" };
 const RENDER_PAGE_SIZE = 60;
 
 /* ---------- Prep checklist (free) ---------- */
+const CHECK_LINKS = {
+  "restaurants": ["Check booking start dates →", CALC_URLS.booking],
+  "cash-card": ["Tax-free rules & refund estimator →", CALC_URLS.tax],
+  "flights-hotel": ["Estimate your trip budget →", CALC_URLS.budget]
+};
 const CHECKLIST = [
   { id:"passport",    daysBefore:60, title:"Check passport validity",        detail:"Valid for your whole stay (Japan does not require 6 months, but airlines may check). Photograph the photo page as a backup." },
   { id:"flights-hotel",daysBefore:45,title:"Book flights & hotel",           detail:"Free-cancellation rooms let you lock a price now and decide later. Note the cancellation deadline." },
@@ -479,13 +542,41 @@ FACET_GROUPS.forEach(({id}) => { if (filters[id].size) facetOpen.add(id); });
 let checkedItems = {};
 try { checkedItems = JSON.parse(localStorage.getItem(LS.check) || "{}"); } catch(e) { checkedItems = {}; }
 try { selected = new Set(JSON.parse(localStorage.getItem(LS.selected) || "[]")); } catch(e) { selected = new Set(); }
-unlocked = localStorage.getItem(LS.unlock) === "1";
+unlocked = false; // production: derived from decrypted units in restoreUnlocks()
 
 /* ---------- Helpers ---------- */
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) =>
   ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 const yen = (n) => "¥" + Math.round(Number(n) || 0).toLocaleString("en-US");
+/* ---------- v2 analytics (GoatCounter; site code is a placeholder) ---------- */
+const _q = new URLSearchParams(location.search);
+if (_q.get('utm_campaign')) sessionStorage.setItem('utm_campaign', _q.get('utm_campaign'));
+if (_q.get('utm_source'))   sessionStorage.setItem('utm_source', _q.get('utm_source'));
+function track(name, extra) {
+  try {
+    const path = extra ? `${name}/${extra}` : name;
+    const src  = sessionStorage.getItem('utm_source') || 'direct';
+    const camp = sessionStorage.getItem('utm_campaign') || '-';
+    const send = () => { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({
+      path, title: `${name} | ${src} | ${camp}`, event: true }); };
+    if (window.goatcounter && window.goatcounter.count) send();
+    else window.addEventListener('load', send);
+  } catch(e) { /* analytics must never break the app */ }
+}
+function currentPrefSlug() {
+  if (filters.prefecture.size) return [...filters.prefecture][0];
+  const sel = selectedSpots();
+  if (sel.length) return sel[0]._prefectureSlug;
+  return lockedPref.slug || "";
+}
+document.addEventListener("click", (e) => {
+  const a = e.target && e.target.closest ? e.target.closest("a") : null;
+  if (!a || !a.href) return;
+  if (a.href.indexOf("japan-restaurant-phone-booking") >= 0) track("phone_click");
+  else if (a.href.indexOf("gumroad.com") >= 0) track("gumroad_click", a.getAttribute("data-gumroad-pref") || currentPrefSlug());
+});
+
 
 function tripDate() {
   const v = $("trip-date").value;
@@ -641,7 +732,9 @@ function checklistHTML() {
       '<input type="checkbox" data-check="' + esc(item.id) + '"' + (done ? " checked" : "") +
         ' aria-label="' + esc(item.title) + '">' +
       '<div><div class="check-title">' + esc(item.title) + '</div>' +
-      '<div class="check-detail">' + esc(item.detail) + "</div>" + due + "</div></li>";
+      '<div class="check-detail">' + esc(item.detail) +
+      (CHECK_LINKS[item.id] ? ' <a href="' + CHECK_LINKS[item.id][1] + '" target="_blank" rel="noopener">' +
+        esc(CHECK_LINKS[item.id][0]) + "</a>" : "") + "</div>" + due + "</div></li>";
   }).join("");
 }
 function renderChecklist() {
@@ -662,32 +755,263 @@ function renderChecklist() {
   });
 }
 
-/* ---------- Unlock ---------- */
+/* ---------- Unlock (production: encrypted packs + per-unit codes) ---------- */
+const ALL_UNITS = new Set(["all-personal", "all-commercial"]);
+let unlockedUnits = new Map(); // unitId -> label
+let savedCodes = {};
+try { savedCodes = JSON.parse(localStorage.getItem(LS.codes) || "{}"); } catch(e) { savedCodes = {}; }
+let unlockIndexCache = null;
+
+const normCode = (s) => String(s || "").normalize("NFKC").replace(/[\s-]/g, "").toUpperCase();
+const b64d = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+async function sha256hex(s) {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+async function loadUnlockIndex() {
+  if (unlockIndexCache) return unlockIndexCache;
+  const res = await fetch("data/unlock-index.json", { cache:"no-cache" });
+  if (!res.ok) throw new Error("unlock index HTTP " + res.status);
+  unlockIndexCache = await res.json();
+  return unlockIndexCache;
+}
+async function decryptUnit(unit, code) {
+  const res = await fetch("data/" + unit.file, { cache:"no-cache" });
+  if (!res.ok) throw new Error("pack HTTP " + res.status);
+  const p = await res.json();
+  const base = await crypto.subtle.importKey("raw",
+    new TextEncoder().encode(normCode(code)), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey(
+    { name:"PBKDF2", salt:b64d(p.salt), iterations:p.iter, hash:"SHA-256" },
+    base, { name:"AES-GCM", length:256 }, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({ name:"AES-GCM", iv:b64d(p.iv) }, key, b64d(p.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+function applyUnlockedData(data) {
+  const packs = Array.isArray(data.packs) ? data.packs : [data];
+  packs.forEach((pack) => mergePack(pack, { slug: slugify(pack.slug || pack.prefecture || ""),
+                                             imported: true }));
+}
+async function unlockWithCode(rawCode, opts) {
+  const code = normCode(rawCode);
+  if (!code) throw new Error("empty");
+  const index = await loadUnlockIndex();
+  const hash = await sha256hex(code);
+  const unit = (index.units || []).find((u) => u.hash === hash);
+  if (!unit) throw new Error("unknown-code");
+  if (unlockedUnits.has(unit.id) && !(opts && opts.force)) return unit;
+  const data = await decryptUnit(unit, code); // throws on a bad code
+  applyUnlockedData(data);
+  unlockedUnits.set(unit.id, unit.label);
+  if (ALL_UNITS.has(unit.id)) unlocked = true;
+  savedCodes[unit.id] = code;
+  localStorage.setItem(LS.codes, JSON.stringify(savedCodes));
+  return unit;
+}
+async function restoreUnlocks() {
+  const entries = Object.entries(savedCodes || {});
+  if (!entries.length) { renderUnlock(); return; }
+  const index = await loadUnlockIndex().catch(() => null);
+  if (!index) return;
+  for (const [unitId, code] of entries) {
+    const unit = (index.units || []).find((u) => u.id === unitId);
+    if (!unit) continue;
+    try {
+      const data = await decryptUnit(unit, code);
+      applyUnlockedData(data);
+      unlockedUnits.set(unit.id, unit.label);
+      if (ALL_UNITS.has(unit.id)) unlocked = true;
+    } catch(e) { /* stale code: drop it so it is not retried forever */
+      delete savedCodes[unitId];
+      localStorage.setItem(LS.codes, JSON.stringify(savedCodes));
+    }
+  }
+  renderUnlock(); refreshDataChrome(); renderFacets(); renderSpots(); renderPlan();
+}
 function renderUnlock() {
-  if (unlocked) {
-    $("unlock-title").textContent = "✓ Full loaded list unlocked";
-    $("unlock-sub").textContent = "All loaded spots are open to pick. Thanks for supporting Japan Trip Lab!";
-    $("unlock-row").classList.add("hidden");
-    $("spots-free-badge").textContent = "ALL UNLOCKED";
-  } else {
-    $("unlock-row").classList.remove("hidden");
+  $("unlock-row").classList.remove("hidden");
+  if (unlockedUnits.size) {
+    const labels = [...unlockedUnits.values()].join(", ");
+    $("unlock-title").textContent = "✓ Unlocked: " + labels;
+    $("unlock-sub").textContent = "Those spots are open to pick below. " +
+      "Have another code (another prefecture or a bundle)? Enter it here to add more. " +
+      "Codes stay saved on this device.";
+    if (unlocked) $("spots-free-badge").textContent = "ALL UNLOCKED";
   }
 }
 $("unlock-btn").addEventListener("click", tryUnlock);
 $("unlock-code").addEventListener("keydown", (e) => { if (e.key === "Enter") tryUnlock(); });
-function tryUnlock() {
-  const code = $("unlock-code").value.trim().toUpperCase();
+async function tryUnlock() {
   const msg = $("unlock-msg");
-  if (code === UNLOCK_CODE) {
-    unlocked = true;
-    localStorage.setItem(LS.unlock, "1");
+  const btn = $("unlock-btn");
+  btn.disabled = true;
+  msg.className = "msg"; msg.textContent = "Checking your code…";
+  try {
+    const unit = await unlockWithCode($("unlock-code").value);
+    track("code_unlock", unit.id);
     renderUnlock(); refreshDataChrome(); renderFacets(); renderSpots(); renderPlan();
-    msg.className = "msg ok"; msg.textContent = "Unlocked — all spots are now selectable. 🎉";
+    msg.className = "msg ok";
+    msg.textContent = "Unlocked: " + unit.label + " — its spots are now selectable. 🎉";
+    $("unlock-code").value = "";
     $("spots-section").scrollIntoView({ behavior:"smooth" });
-  } else {
+  } catch(e) {
     msg.className = "msg err";
-    msg.textContent = "That code doesn't match. Check the code from your purchase email and try again.";
+    msg.textContent = "That code doesn't match. Check the code in your Gumroad receipt / library and try again.";
+  } finally {
+    btn.disabled = false;
   }
+}
+
+
+/* ---------- v2 share: selection state in the URL ---------- */
+function currentShareState() {
+  return { pref: currentPrefSlug(),
+           cuisine: [...filters.cuisine],
+           budget: [...filters.budget][0] || null,
+           selected: [...selected] };
+}
+function buildShareUrl(state) {
+  const p = new URLSearchParams();
+  if (state.pref) p.set('pref', state.pref);
+  if (state.cuisine && state.cuisine.length) p.set('cuisine', state.cuisine.join(','));
+  if (state.budget) p.set('budget', state.budget);
+  if (state.selected && state.selected.length) p.set('sel', state.selected.join(','));
+  p.set('utm_source', 'share');
+  p.set('utm_medium', 'plan');
+  return location.origin + location.pathname + '?' + p.toString();
+}
+async function sharePlan() {
+  const state = currentShareState();
+  const list = selectedSpots();
+  const per = list.reduce((sum, s) => sum + (Number(s.budgetJPY) || 0), 0);
+  const req = list.filter(isReservationRequired).length;
+  const prefName = state.pref ? prettify(state.pref) : "Japan";
+  const summaryText = "My " + prefName + " food day: " + list.length + " spots, ~" + yen(per) +
+    " per person. " + req + " need reservations. Route order + checklist here:";
+  const url = buildShareUrl(state);
+  track('share_click', state.pref || undefined);
+  if (navigator.share) {
+    try { await navigator.share({ title: 'My Japan plan', text: summaryText, url }); return; }
+    catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  try {
+    await navigator.clipboard.writeText(summaryText + "\n" + url);
+    $("share-msg").textContent = "Copied! Paste it to your travel buddy.";
+  } catch(e) { $("share-msg").textContent = url; }
+}
+function restoreFromUrl() {
+  const q = new URLSearchParams(location.search);
+  if (!q.get('pref')) return null;
+  return { pref: q.get('pref'),
+           cuisine: q.get('cuisine') ? q.get('cuisine').split(',') : [],
+           budget: q.get('budget') || null,
+           sel: q.get('sel') ? q.get('sel').split(',') : [] };
+}
+let pendingUrlState = restoreFromUrl();
+
+/* ---------- v2 locked-prefecture screen ---------- */
+let lockedPref = { slug: "osaka", name: "Osaka" };
+function sampleSpotsForLocked() {
+  const free = spots.filter((s) => s._free && !isLocked(s));
+  const same = free.filter((s) => s._prefectureSlug === lockedPref.slug);
+  return (same.length >= 3 ? same : free).slice(0, 3);
+}
+function showLockedScreen(slug, name) {
+  lockedPref = { slug, name };
+  const samples = sampleSpotsForLocked();
+  $("locked-content").innerHTML =
+    "<h2>" + esc(name) + " is in the paid pack</h2>" +
+    '<p class="sub">See 3 free spots below — full details, from the free prefectures. Unlock all 100 ' +
+      esc(name) + " spots to get the full plan.</p>" +
+    '<div class="spots">' + samples.map(spotCard).join("") + "</div>" +
+    '<div class="blur-preview" aria-hidden="true"><strong>Your ' + esc(name) + " day</strong><br>" +
+      "Estimated cost · best route order · prep checklist<br>" +
+      samples.map((s) => esc(s.name)).join(" → ") + "</div>" +
+    "<h3>Unlock " + esc(name) + " gives you:</h3>" +
+    "<ul><li>100 spots with reservation guidance</li>" +
+    "<li>Estimated cost and the best route order</li>" +
+    "<li>A prep checklist for your day</li></ul>" +
+    '<p><a class="btn btn-primary" href="' + GUMROAD_PACK_URL + '" target="_blank" rel="noopener" data-gumroad-pref="' +
+      esc(slug) + '">Unlock ' + esc(name) + " on Gumroad</a></p>" +
+    '<p class="locked-cta-note">Launch pricing is shown on Gumroad.</p>' +
+    '<p>Doing more of Japan? <a href="' + GUMROAD_SHOP_URL + '" target="_blank" rel="noopener" data-gumroad-pref="' +
+      esc(slug) + '">Regional bundles &amp; all 47 prefectures on Gumroad</a></p>' +
+    '<p><a href="#unlock-section" id="locked-code-link">Have a code? Enter it</a> · ' +
+    '<a href="#spots-section" id="locked-back-link">Back to free prefectures</a></p>';
+  $("locked-section").classList.remove("hidden");
+  document.querySelectorAll("#locked-content .spot").forEach((el) => {
+    el.addEventListener("click", () => {
+      const key = el.getAttribute("data-spot-key");
+      if (selected.has(key)) selected.delete(key); else selected.add(key);
+      localStorage.setItem(LS.selected, JSON.stringify([...selected]));
+      el.classList.toggle("selected", selected.has(key));
+      renderPlan();
+    });
+  });
+  const codeLink = $("locked-code-link");
+  if (codeLink) codeLink.addEventListener("click", (e) => {
+    e.preventDefault();
+    $("unlock-section").scrollIntoView({ behavior: "smooth" });
+    setTimeout(() => $("unlock-code").focus(), 450);
+  });
+  const backLink = $("locked-back-link");
+  if (backLink) backLink.addEventListener("click", (e) => {
+    e.preventDefault();
+    $("locked-section").classList.add("hidden");
+    $("spots-section").scrollIntoView({ behavior: "smooth" });
+  });
+  $("locked-section").scrollIntoView({ behavior: "smooth" });
+}
+
+/* ---------- v2 zero-result fallback: relaxation first, then closest picks ---------- */
+function fallbackSpots() {
+  const activeGroups = FACET_GROUPS.map((g) => g.id).filter((id) => filters[id].size);
+  const snapshot = {};
+  FACET_GROUPS.forEach(({id}) => { snapshot[id] = new Set(filters[id]); });
+  const savedQ = filters.q, savedSel = filters.selectedOnly, savedFree = filters.freeOnly;
+  const restore = () => {
+    FACET_GROUPS.forEach(({id}) => { filters[id] = snapshot[id]; });
+    filters.q = savedQ; filters.selectedOnly = savedSel; filters.freeOnly = savedFree;
+  };
+  let best = [];
+  for (const groupId of activeGroups) {
+    FACET_GROUPS.forEach(({id}) => { filters[id] = new Set(snapshot[id]); });
+    filters[groupId].clear();
+    const cand = spots.filter(matchesFilters);
+    if (cand.length > best.length) best = cand;
+    if (best.length) break;
+  }
+  if (!best.length) {
+    FACET_GROUPS.forEach(({id}) => { filters[id].clear(); });
+    filters.q = ""; filters.selectedOnly = false; filters.freeOnly = false;
+    best = spots.filter(matchesFilters);
+  }
+  restore();
+  return sortSpots(best);
+}
+function emptyStateHTML() {
+  const buttons = [];
+  FACET_GROUPS.forEach((group) => {
+    if (filters[group.id].size) buttons.push('<button type="button" class="chip small" data-relax="' +
+      group.id + '">Any ' + esc(group.label.toLowerCase()) + " ×</button>");
+  });
+  if (filters.q) buttons.push('<button type="button" class="chip small" data-relax="__q">Clear search ×</button>');
+  buttons.push('<button type="button" class="chip small" data-relax="__all">Clear all filters</button>');
+  return "<strong>No free match for those filters.</strong><br>" +
+    "Loosen a condition first — the closest free picks are shown below, so there is always something to plan with." +
+    '<div class="relax-row">' + buttons.join("") + "</div>";
+}
+function wireRelaxButtons() {
+  document.querySelectorAll("[data-relax]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = btn.getAttribute("data-relax");
+      if (target === "__all") { $("clear-filters").click(); return; }
+      if (target === "__q") { filters.q = ""; $("filter-search").value = ""; }
+      else if (filters[target]) filters[target].clear();
+      renderLimit = RENDER_PAGE_SIZE; transientFilterNote = "";
+      saveFilters(); syncFilterControls(); renderFacets(); renderSpots();
+    });
+  });
 }
 
 /* ---------- Spots & multi-select filters ---------- */
@@ -702,7 +1026,7 @@ function spotCard(spot) {
     ? ' · <a href="' + esc(spot.mapsUrl) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()">Google Maps ↗</a>' : "";
   const phoneCta = isReservationRequired(spot)
     ? '<a class="phone-cta" href="' + PHONE_BOOKING_URL + '" target="_blank" rel="noopener" ' +
-      'onclick="event.stopPropagation()">☎ Reservation required — we can call &amp; book for you ($19) →</a>'
+      'onclick="event.stopPropagation();track(\'phone_click\')">☎ Reservation required — we can call &amp; book for you ($19) →</a>'
     : "";
   const body =
     '<div class="spot-body">' +
@@ -869,6 +1193,7 @@ function renderFacets() {
     chip.addEventListener("click", () => {
       const group = chip.getAttribute("data-facet"), value = chip.getAttribute("data-value");
       if (filters[group].has(value)) filters[group].delete(value); else filters[group].add(value);
+      if (group === "prefecture" && filters[group].has(value)) track("pref_select", value);
       renderLimit = RENDER_PAGE_SIZE; transientFilterNote = "";
       saveFilters(); renderFacets(); renderSpots();
     });
@@ -920,14 +1245,23 @@ function syncFilterControls() {
 }
 function renderSpots() {
   const visible = filteredSpots();
-  const shown = visible.slice(0, renderLimit);
+  const fallback = (!visible.length && spots.length) ? fallbackSpots() : [];
+  const displayList = visible.length ? visible : fallback;
+  const shown = displayList.slice(0, renderLimit);
   $("spots").innerHTML = shown.map(spotCard).join("");
-  $("spots-empty").classList.toggle("hidden", visible.length > 0 || spots.length === 0);
+  if (!visible.length && spots.length) {
+    $("spots-empty").classList.remove("hidden");
+    $("spots-empty").innerHTML = emptyStateHTML();
+    wireRelaxButtons();
+  } else {
+    $("spots-empty").classList.add("hidden");
+  }
   const moreBtn = $("show-more");
-  moreBtn.classList.toggle("hidden", visible.length <= shown.length);
-  moreBtn.textContent = "Show more spots (" + shown.length + " of " + visible.length + " shown)";
+  moreBtn.classList.toggle("hidden", displayList.length <= shown.length);
+  moreBtn.textContent = "Show more spots (" + shown.length + " of " + displayList.length + " shown)";
   $("filter-summary").textContent = spots.length
-    ? visible.length + " of " + spots.length + " spots match · " + selected.size + " selected" +
+    ? (visible.length ? visible.length + " of " + spots.length + " spots match"
+        : "0 matches · showing " + fallback.length + " closest free picks") + " · " + selected.size + " selected" +
       (activeFacetCount() ? " · " + activeFacetCount() + " filter group" +
         (activeFacetCount() === 1 ? "" : "s") + " active" : "") +
       (transientFilterNote ? " · " + transientFilterNote : "")
@@ -937,11 +1271,11 @@ function renderSpots() {
   document.querySelectorAll(".spot").forEach((el) => {
     const toggle = () => {
       if (el.getAttribute("data-locked")) {
-        $("unlock-section").scrollIntoView({ behavior:"smooth" });
-        $("unlock-msg").className = "msg err";
-        $("unlock-msg").textContent = "Free picks are " + FREE_LIMIT + " spots each in " +
-          FREE_PREFECTURE_LABEL + ". Load your purchased pack file below, or enter your unlock code.";
-        setTimeout(() => $("unlock-code").focus(), 450);
+        const lockedSpot = spots.find((s) => s._key === el.getAttribute("data-spot-key"));
+        if (lockedSpot) {
+          track("locked_pref_click", lockedSpot._prefectureSlug);
+          showLockedScreen(lockedSpot._prefectureSlug, lockedSpot._prefecture);
+        }
         return;
       }
       const key = el.getAttribute("data-spot-key");
@@ -1051,6 +1385,7 @@ function renderBudget(list) {
     '<p class="sub" style="margin-top:10px">' + yen(perPerson) + " per person across " + list.length +
       " selected spot" + (list.length === 1 ? "" : "s") +
       ". Rough planning figures only ($1 = ¥" + USD_RATE + "); drinks, transport and shopping are extra.</p>" +
+    '<p class="sub"><a href="' + CALC_URLS.jr + '" target="_blank" rel="noopener">Is a JR Pass worth it for this route? →</a></p>' +
     "<table><tbody>" + list.map((s) =>
       "<tr><td>" + esc(s.name) + '</td><td style="text-align:right"><strong>' +
       (s.budgetJPY ? yen(s.budgetJPY) : "—") + "</strong> / person</td></tr>").join("") +
@@ -1128,8 +1463,17 @@ function renderRoute(list) {
   $("route").innerHTML = html;
 }
 
+let lastResultSig = "";
 function renderPlan() {
   const list = selectedSpots();
+  const sig = list.map((s) => s._key).sort().join(",");
+  if (list.length && sig !== lastResultSig) { lastResultSig = sig; track("result_view", list[0]._prefectureSlug); }
+  if (!list.length) lastResultSig = "";
+  const cta = $("result-cta");
+  if (cta) {
+    cta.classList.toggle("hidden", !list.length);
+    $("result-cta-phone").classList.toggle("hidden", !list.some(isReservationRequired));
+  }
   $("selected-count").textContent = list.length + " selected";
   $("selected-hint").textContent = list.length
     ? list.slice(0, 3).map((s) => s.name).join(" · ") + (list.length > 3 ? " …" : "")
@@ -1229,7 +1573,7 @@ function refreshDataChrome() {
   if (!unlocked && spots.some((sp) => isLocked(sp))) {
     $("unlock-title").textContent = "Other prefectures are in the paid packs";
     $("unlock-sub").textContent = "Free picks are " + FREE_LIMIT + " spots each in " +
-      FREE_PREFECTURE_LABEL + ". Load a purchased pack file below to use its spots, or enter the code from your Japan Trip Lab purchase.";
+      FREE_PREFECTURE_LABEL + ". Enter the unlock code from your Gumroad receipt / library, or load a purchased pack file below.";
   }
   renderUnlock();
 }
@@ -1261,6 +1605,27 @@ function applyLoadedPacks(packs, normalizedSpots) {
   spots = normalizedSpots;
   renderLimit = RENDER_PAGE_SIZE;
   pruneStateToLoadedData();
+  if (pendingUrlState) {
+    const st = pendingUrlState; pendingUrlState = null;
+    const loadedSlugs = new Set(loadedPacks.map((p) => p.slug));
+    if (st.pref && loadedSlugs.has(st.pref)) {
+      filters.prefecture = new Set([st.pref]);
+      track("pref_select", st.pref);
+    } else if (st.pref) {
+      track("locked_pref_click", st.pref);
+      setTimeout(() => showLockedScreen(st.pref, prettify(st.pref)), 0);
+    }
+    if (st.cuisine && st.cuisine.length)
+      filters.cuisine = new Set(st.cuisine.filter((v) => facetOptions("cuisine").some((o) => o.value === v)));
+    if (st.budget)
+      filters.budget = new Set([st.budget].filter((v) => facetOptions("budget").some((o) => o.value === v)));
+    if (st.sel && st.sel.length) {
+      const valid = new Set(spots.map((s) => s._key));
+      st.sel.forEach((k) => { if (valid.has(k)) selected.add(k); });
+      localStorage.setItem(LS.selected, JSON.stringify([...selected]));
+    }
+    saveFilters();
+  }
   $("spots-loading").classList.add("hidden");
   $("spots-error").classList.add("hidden");
   refreshDataChrome();
@@ -1337,6 +1702,7 @@ async function loadSpots() {
     });
     if (!packs.length) throw new Error(failures.join("; ") || "No data sources loaded");
     applyLoadedPacks(packs, allSpots);
+    await restoreUnlocks();
     if (failures.length) {
       const box = $("spots-error");
       box.classList.remove("hidden");
@@ -1385,7 +1751,45 @@ $("pack-files").addEventListener("change", async (event) => {
   event.target.value = "";
 });
 
+
+/* ---------- v2 wiring ---------- */
+$("hero-cta").addEventListener("click", () =>
+  $("spots-section").scrollIntoView({ behavior: "smooth" }));
+document.querySelectorAll("[data-preset]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const preset = PRESETS[btn.getAttribute("data-preset")];
+    if (!preset) return;
+    FACET_GROUPS.forEach(({id}) => filters[id].clear());
+    filters.q = ""; filters.selectedOnly = false; filters.freeOnly = false;
+    Object.entries(preset).forEach(([group, values]) => { filters[group] = new Set(values); });
+    renderLimit = RENDER_PAGE_SIZE; transientFilterNote = "";
+    saveFilters(); syncFilterControls(); renderFacets(); renderSpots();
+    if (preset.prefecture) track("pref_select", preset.prefecture[0]);
+    $("spots-section").scrollIntoView({ behavior: "smooth" });
+  });
+});
+$("share-btn").addEventListener("click", sharePlan);
+$("result-cta-btn").addEventListener("click", () => {
+  track("locked_pref_click", "osaka");
+  showLockedScreen("osaka", "Osaka");
+});
+const paidSel = $("paid-pref-select");
+if (paidSel) {
+  PAID_PREFECTURES.forEach((p) => {
+    const opt = document.createElement("option");
+    opt.value = p.slug; opt.textContent = p.name;
+    paidSel.appendChild(opt);
+  });
+  paidSel.addEventListener("change", () => {
+    if (!paidSel.value) return;
+    const p = PAID_PREFECTURES.find((x) => x.slug === paidSel.value);
+    track("locked_pref_click", p.slug);
+    showLockedScreen(p.slug, p.name);
+  });
+}
+
 /* ---------- Init ---------- */
+track("app_open");
 syncFilterControls();
 renderUnlock();
 renderChecklist();

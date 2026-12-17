@@ -1,0 +1,342 @@
+{
+ "v": 1,
+ "generated": "2026-12-17",
+ "units": [
+  {
+   "id": "hokkaido",
+   "label": "Hokkaido",
+   "file": "hokkaido.enc.json",
+   "hash": "4a9b1bbdb132077851c74c1dc107e026956db3899f2da2d679fc0a4412eaa33f"
+  },
+  {
+   "id": "aomori",
+   "label": "Aomori",
+   "file": "aomori.enc.json",
+   "hash": "f41a050feeb3aefb9e3ea29b66a219e655338842056d38cc30bbfa8bbd31a5ad"
+  },
+  {
+   "id": "iwate",
+   "label": "Iwate",
+   "file": "iwate.enc.json",
+   "hash": "d45e177888ef94a59d14c638e6aa22e472dfe971a36bf576317869aa129b3cf0"
+  },
+  {
+   "id": "miyagi",
+   "label": "Miyagi",
+   "file": "miyagi.enc.json",
+   "hash": "b0183433749ed28da7cd0cf2c4d09888e1085009e6a0cafa44ce80f95609144c"
+  },
+  {
+   "id": "akita",
+   "label": "Akita",
+   "file": "akita.enc.json",
+   "hash": "f170fc7ba3697e234d46ed5982162412f237d5e96d4aabacbc8c1ecf065989f6"
+  },
+  {
+   "id": "yamagata",
+   "label": "Yamagata",
+   "file": "yamagata.enc.json",
+   "hash": "76b9afdf32d7181b160a08111b355ea920a4ba021e9be9bf3f7abb8c2307cf81"
+  },
+  {
+   "id": "fukushima",
+   "label": "Fukushima",
+   "file": "fukushima.enc.json",
+   "hash": "73b0b91a37ea1428c3f5f974b8ff06101b88787812c276e356300965d130ee98"
+  },
+  {
+   "id": "ibaraki",
+   "label": "Ibaraki",
+   "file": "ibaraki.enc.json",
+   "hash": "a768c9ed03e35ded261ba64949a7bea8f1cb3f4aa95918a666d4fa09955cf069"
+  },
+  {
+   "id": "tochigi",
+   "label": "Tochigi",
+   "file": "tochigi.enc.json",
+   "hash": "42a9f8f97814bae4f8577c2c96aeca072806b2949658069b4fcc0e723dc63be2"
+  },
+  {
+   "id": "gunma",
+   "label": "Gunma",
+   "file": "gunma.enc.json",
+   "hash": "f32ecba5133e5e9e3a4f6e0298bcfe8d94f7b02815b0572f6c7aa0e5134b9845"
+  },
+  {
+   "id": "saitama",
+   "label": "Saitama",
+   "file": "saitama.enc.json",
+   "hash": "0cec037f7f0627befd3b872ff332ad0fff7bf15eb1690d1c40fde90eaa3ba39d"
+  },
+  {
+   "id": "chiba",
+   "label": "Chiba",
+   "file": "chiba.enc.json",
+   "hash": "25f12340ece71db733440808548beac154f5b15896ed4f735f079d2fc3369682"
+  },
+  {
+   "id": "tokyo",
+   "label": "Tokyo",
+   "file": "tokyo.enc.json",
+   "hash": "e70f595a14bc46b831bcf491ec9b43df5cf194a54f9f123d59508fb39e696d1f"
+  },
+  {
+   "id": "kanagawa",
+   "label": "Kanagawa",
+   "file": "kanagawa.enc.json",
+   "hash": "870ecb485f4a2e7aaaffeabc699c1cfb4525d99c61f7689567a56c382b856480"
+  },
+  {
+   "id": "niigata",
+   "label": "Niigata",
+   "file": "niigata.enc.json",
+   "hash": "9b44bce17fe1e867b885714d98e95a1ce9f2c8dced3d9a7414d594857c71541c"
+  },
+  {
+   "id": "toyama",
+   "label": "Toyama",
+   "file": "toyama.enc.json",
+   "hash": "0b1f31fb8a0fac06da475198c8a7be66e3aae682476de96f03306e151bb612d2"
+  },
+  {
+   "id": "ishikawa",
+   "label": "Ishikawa",
+   "file": "ishikawa.enc.json",
+   "hash": "f3273a3817e2509cf907225e11291aa9f2e021948134f255ccb2c534db6f8afe"
+  },
+  {
+   "id": "fukui",
+   "label": "Fukui",
+   "file": "fukui.enc.json",
+   "hash": "c454e4dea49ff33a56cc858f9af1c39738048dd94e191fe04300d3bc9a36b803"
+  },
+  {
+   "id": "yamanashi",
+   "label": "Yamanashi",
+   "file": "yamanashi.enc.json",
+   "hash": "5fc179de0b6d102ad62a3211a1cc82e3d97f5db9abfafd17bda428d67769a752"
+  },
+  {
+   "id": "nagano",
+   "label": "Nagano",
+   "file": "nagano.enc.json",
+   "hash": "3cdc28291f6599c5688c7963a4145b61e579563d838d3fe99ffa50c729d0a313"
+  },
+  {
+   "id": "gifu",
+   "label": "Gifu",
+   "file": "gifu.enc.json",
+   "hash": "b99cf57e44b1f12fd312038999c1a774448357f825db089e791a6f45c2a3cb45"
+  },
+  {
+   "id": "shizuoka",
+   "label": "Shizuoka",
+   "file": "shizuoka.enc.json",
+   "hash": "06500b950d38a7dad542ea23a8474a7215ef3d21e867bd9eda853087caa3367e"
+  },
+  {
+   "id": "aichi",
+   "label": "Aichi",
+   "file": "aichi.enc.json",
+   "hash": "3e4b23ae10bb229b03e2f95b72c924ca9b80c9467ca29e5b572e0f137518296a"
+  },
+  {
+   "id": "mie",
+   "label": "Mie",
+   "file": "mie.enc.json",
+   "hash": "c678edc050f91eddea4d8bb87fb56fc0906751f07e1b1be50b4b58302313ea6f"
+  },
+  {
+   "id": "shiga",
+   "label": "Shiga",
+   "file": "shiga.enc.json",
+   "hash": "36a45608a0561ce5b8a471931583cf5e848e753a8ccc183d207bf349f99058a1"
+  },
+  {
+   "id": "kyoto",
+   "label": "Kyoto",
+   "file": "kyoto.enc.json",
+   "hash": "55c473e9b0fb88e86ea120cbf22c1fec1b2a38695e414e7d8b3df977b0b88a8e"
+  },
+  {
+   "id": "osaka",
+   "label": "Osaka",
+   "file": "osaka.enc.json",
+   "hash": "e146f261354b4b9aca312a4f68dc7ce40e143957a3d7ddb19ce02549c15ee4a3"
+  },
+  {
+   "id": "hyogo",
+   "label": "Hyogo",
+   "file": "hyogo.enc.json",
+   "hash": "42dda6b58580c535c5bcb2ebf582752c2b6964b27dd11350ac606bfa83672ecb"
+  },
+  {
+   "id": "nara",
+   "label": "Nara",
+   "file": "nara.enc.json",
+   "hash": "c6b81d719a6785cc0c08dfba5ed940b6e3cef0f2c5e303c9447a1de9afbecf71"
+  },
+  {
+   "id": "wakayama",
+   "label": "Wakayama",
+   "file": "wakayama.enc.json",
+   "hash": "8d14acc3ac11a1cfa8f2093ab18c84356a468d277943f82cb5cba4536cbfec58"
+  },
+  {
+   "id": "tottori",
+   "label": "Tottori",
+   "file": "tottori.enc.json",
+   "hash": "7c6d44bbf6c5edcfa439cf2d67dad675a701e9b85855aa73916a3f80a893688b"
+  },
+  {
+   "id": "shimane",
+   "label": "Shimane",
+   "file": "shimane.enc.json",
+   "hash": "c3de93a136969d8463e032d01646e79318743b387ed846a4217f30aa308590c4"
+  },
+  {
+   "id": "okayama",
+   "label": "Okayama",
+   "file": "okayama.enc.json",
+   "hash": "f162e043950f6bf7bf4e86b88657ae7620564a6e4daacf7e1147d32bbfc7375d"
+  },
+  {
+   "id": "hiroshima",
+   "label": "Hiroshima",
+   "file": "hiroshima.enc.json",
+   "hash": "0c3d2e2bfda0ad87aae260264a8fe26dd601c9e44ff4a7ed8cd89869efb72905"
+  },
+  {
+   "id": "yamaguchi",
+   "label": "Yamaguchi",
+   "file": "yamaguchi.enc.json",
+   "hash": "f0af73f79e338a83b3d7b295617826d4814c0123b8ef48bccf8a3bc2c6de48e0"
+  },
+  {
+   "id": "tokushima",
+   "label": "Tokushima",
+   "file": "tokushima.enc.json",
+   "hash": "225a804b57e6896179d88eb3bdaf26ffd0791b31def4dc5e8452147a16c9a0dc"
+  },
+  {
+   "id": "kagawa",
+   "label": "Kagawa",
+   "file": "kagawa.enc.json",
+   "hash": "1b1d14cadae8e2110225de6ce285d91c7824135898997bf05d140f0a4aae63e9"
+  },
+  {
+   "id": "ehime",
+   "label": "Ehime",
+   "file": "ehime.enc.json",
+   "hash": "c3783cd80ba4fe305c1a26f773597ab61194095cd7e9ce9f199d0a7759fff9ca"
+  },
+  {
+   "id": "kochi",
+   "label": "Kochi",
+   "file": "kochi.enc.json",
+   "hash": "d935538fc0239dd9b46a6e8262fb2c34ecb44256cc17fbbc01aa82ddb737911c"
+  },
+  {
+   "id": "fukuoka",
+   "label": "Fukuoka",
+   "file": "fukuoka.enc.json",
+   "hash": "5640b03d8e940bc069dc8ff184db27b1b41cd489c442f24e75184c1c8b224d17"
+  },
+  {
+   "id": "saga",
+   "label": "Saga",
+   "file": "saga.enc.json",
+   "hash": "8aec445d87088cfc7ae3fbb9ce432077fe6578ce05fee34bbeb6b8617f2f3171"
+  },
+  {
+   "id": "nagasaki",
+   "label": "Nagasaki",
+   "file": "nagasaki.enc.json",
+   "hash": "e4ac71ecc1c6cef68efe3042a42b09227e796a3193d24df139db238c514173fa"
+  },
+  {
+   "id": "kumamoto",
+   "label": "Kumamoto",
+   "file": "kumamoto.enc.json",
+   "hash": "2f55b3928ba0f1eee18a3b778ca7ab3e897c39246112dfc5b18ad92979a45b30"
+  },
+  {
+   "id": "oita",
+   "label": "Oita",
+   "file": "oita.enc.json",
+   "hash": "c3c9baee8e0d1599c13288399fe959d64292f74b2f25bcc581a660122c92b0e8"
+  },
+  {
+   "id": "miyazaki",
+   "label": "Miyazaki",
+   "file": "miyazaki.enc.json",
+   "hash": "b7d7fe92381046faed74eefec5a86942d686c1798cbbdb6dcd3aeeb59ec7c2b5"
+  },
+  {
+   "id": "kagoshima",
+   "label": "Kagoshima",
+   "file": "kagoshima.enc.json",
+   "hash": "0023a06d2c4364e4ad7b5e345d12479aab10da2b8cb701ef74930204a81864fb"
+  },
+  {
+   "id": "okinawa",
+   "label": "Okinawa",
+   "file": "okinawa.enc.json",
+   "hash": "7ca133f179a047157d0caa51506b70b0e18e3fe5d319df1928199b16d6e2a183"
+  },
+  {
+   "id": "bundle-tohoku",
+   "label": "Tohoku Bundle (6 prefectures)",
+   "file": "bundle-tohoku.enc.json",
+   "hash": "92a9c510b56517e9baeb042ea9f4642690a91f98ee572a5c7e4ffbad2dfdce08"
+  },
+  {
+   "id": "bundle-chugoku",
+   "label": "Chugoku Bundle (5 prefectures)",
+   "file": "bundle-chugoku.enc.json",
+   "hash": "757dc4399456e47f7ba2213f09e6ea0fcb5042eb27842b6b4398ab2bd6beec0b"
+  },
+  {
+   "id": "bundle-shikoku",
+   "label": "Shikoku Bundle (4 prefectures)",
+   "file": "bundle-shikoku.enc.json",
+   "hash": "f6cfd574cebae946d52f797f4530cfea7fe3350e1fe197d81413c496e7d7de59"
+  },
+  {
+   "id": "bundle-kanto",
+   "label": "Kanto Bundle (7 prefectures)",
+   "file": "bundle-kanto.enc.json",
+   "hash": "07f01dd81c7cafd0c9ac0a10cf57acefc80098b658fd219ecddd4e06c4d28d1c"
+  },
+  {
+   "id": "bundle-chubu",
+   "label": "Chubu Bundle (9 prefectures)",
+   "file": "bundle-chubu.enc.json",
+   "hash": "93dcae46ffbffe02387a59fb4ac4e60061c99fd961d273521cda2b07e978c34f"
+  },
+  {
+   "id": "bundle-kansai",
+   "label": "Kansai Bundle (7 prefectures)",
+   "file": "bundle-kansai.enc.json",
+   "hash": "a4906ab554746288a68fdc43f8e40c2b894c52f8891bef1187da2f6911f7b6da"
+  },
+  {
+   "id": "bundle-kyushu-okinawa",
+   "label": "Kyushu & Okinawa Bundle (8 prefectures)",
+   "file": "bundle-kyushu-okinawa.enc.json",
+   "hash": "630c125036f43f1cf7f3373cfc974cd3a2f98ef023222b8f4558d0d459b4ccd3"
+  },
+  {
+   "id": "all-personal",
+   "label": "All 47 Prefectures - Personal",
+   "file": "all-personal.enc.json",
+   "hash": "82a8e655e57f642e1b3ecb6395c48b20614e5f720d25248e49d93c1a44b08db0"
+  },
+  {
+   "id": "all-commercial",
+   "label": "All 47 Prefectures - Commercial",
+   "file": "all-commercial.enc.json",
+   "hash": "437d7933168f17e53790b70220fc32678947b8b9be48cb81ab6590f56dd7e987"
+  }
+ ]
+}

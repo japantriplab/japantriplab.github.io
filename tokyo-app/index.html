@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Japan Trip Lab — pick places in all 47 prefectures by cuisine and budget, see booking deadlines, a rough budget, and a sensible visiting order. 12 free spots per prefecture.">
+<meta name="description" content="Japan Trip Lab — free picks in Hokkaido, Tokyo, Okinawa and Kyoto (12 spots each). Pick places by cuisine and budget, see booking deadlines, a rough budget, and a sensible visiting order. Full 100-spot packs for all 47 prefectures are paid.">
 <title>Japan Pick-and-Plan — Japan Trip Lab</title>
 <style>
   :root{
@@ -170,7 +170,7 @@
 <header>
   <div class="header-in">
     <div class="logo" aria-hidden="true">JL</div>
-    <div class="brand">Japan Trip Lab<small>Japan Pick-and-Plan · 47 prefectures</small></div>
+    <div class="brand">Japan Trip Lab<small>Japan Pick-and-Plan · 4 free prefectures</small></div>
     <button class="header-cta" type="button" onclick="document.getElementById('spots-section').scrollIntoView({behavior:'smooth'})">Pick spots ↓</button>
   </div>
 </header>
@@ -178,7 +178,7 @@
 <div class="wrap">
 
   <div class="hero">
-    <div class="eyebrow" id="hero-eyebrow">All 47 prefectures · Restaurants, cafés &amp; sights</div>
+    <div class="eyebrow" id="hero-eyebrow">Free: Hokkaido · Tokyo · Okinawa · Kyoto</div>
     <h1>Just pick. We&rsquo;ll sort the deadlines, budget &amp; order.</h1>
     <p>Tap the places you like. You get booking deadlines, a rough budget, and a sensible order to visit them — no spreadsheet required.</p>
     <div class="hero-steps"><span>1 · Set your date</span><span>2 · Pick spots</span><span>3 · Get your plan</span></div>
@@ -209,8 +209,8 @@
 
   <!-- Unlock -->
   <section class="card unlock" id="unlock-section">
-    <h2 id="unlock-title">Get the full 100-spot prefecture packs</h2>
-    <p class="sub" id="unlock-sub">12 spots in every prefecture are free to pick here. Buy a prefecture pack and load its file below to get all 100 spots for that prefecture.</p>
+    <h2 id="unlock-title">Other prefectures are in the paid packs</h2>
+    <p class="sub" id="unlock-sub">Free here: 12 spots each in Hokkaido, Tokyo, Okinawa and Kyoto (48 total). Every other prefecture — and the full 100 spots in those four — is available in the paid Prefecture Packs. After purchase, load your pack file in the &ldquo;Pick your spots&rdquo; section below and its spots become selectable.</p>
     <div class="unlock-row" id="unlock-row">
       <input type="text" id="unlock-code" placeholder="Enter unlock code" autocomplete="off" aria-label="Unlock code">
       <button class="btn btn-primary" type="button" id="unlock-btn">Unlock</button>
@@ -221,7 +221,7 @@
 
   <!-- Spots -->
   <section class="card" id="spots-section">
-    <h2>Pick your spots <span class="free-badge" id="spots-free-badge">12 FREE</span></h2>
+    <h2>Pick your spots <span class="free-badge" id="spots-free-badge">48 FREE</span></h2>
     <p class="sub" id="spots-sub">Tap a card to select it. Tap again to remove it.</p>
 
     <div class="filter-toolbar">
@@ -252,9 +252,9 @@
 
     <details class="import-pack">
       <summary>Load prefecture pack data (.json)</summary>
-      <p>For pack files in the Japan Trip Lab prefecture format — for example
-        <code>kyoto.json</code> or <code>osaka.json</code>. You can choose several files at once;
-        they are read on this device only and added to the filters above.</p>
+      <p>For purchased pack files in the Japan Trip Lab prefecture format — for example
+        <code>osaka.json</code>. You can choose several files at once;
+        they are read on this device only, added to the filters above, and their spots become selectable.</p>
       <input type="file" id="pack-files" accept="application/json,.json" multiple aria-label="Load prefecture pack JSON files">
       <div class="msg" id="pack-msg" role="status"></div>
     </details>
@@ -332,6 +332,8 @@
    ============================================================ */
 const UNLOCK_CODE = "TOKYO2026"; // <-- MVP unlock code; change for release
 const FREE_LIMIT = 12;
+const FREE_PREFECTURES = new Set(["hokkaido", "tokyo", "okinawa", "kyoto"]);
+const FREE_PREFECTURE_LABEL = "Hokkaido, Tokyo, Okinawa and Kyoto";
 const USD_RATE = 155; // planning rate: $1 = ¥155
 const PHONE_BOOKING_URL = "https://seisaku3.gumroad.com/l/japan-restaurant-phone-booking";
 const LS = { check:"jtl-tokyo-checklist-v1", unlock:"jtl-tokyo-unlocked-v1",
@@ -574,7 +576,8 @@ function normalizePack(data, source) {
   if (!data || !Array.isArray(data.spots)) throw new Error("JSON has no \"spots\" array");
   const name = data.prefecture || data.city || (source && source.name) || "Japan";
   const slug = slugify(data.slug || (source && source.slug) || name);
-  const pack = { slug, name, nameJa: data.prefectureJa || "",
+  const imported = !!(source && source.imported); // purchased pack file loaded by the user
+  const pack = { slug, name, nameJa: data.prefectureJa || "", imported,
                  checked: data.checked || "", count: data.spots.length };
   const normalized = data.spots.map((raw, index) => {
     const spot = { ...raw };
@@ -585,7 +588,8 @@ function normalizePack(data, source) {
     spot._prefecture = name;
     spot._prefectureJa = pack.nameJa;
     spot._packIndex = index;
-    spot._free = index < FREE_LIMIT;
+    spot._free = FREE_PREFECTURES.has(slug) && index < FREE_LIMIT;
+    spot._paidPack = imported;
     const haystack = spotSearchText(spot);
     const isFood = ["restaurant", "cafe", "shop"].includes(spot.cat);
     // Cuisine uses name/order/tags, not the "why" prose: a ramen shop described
@@ -613,7 +617,7 @@ function normalizePack(data, source) {
   });
   return { pack, spots: normalized };
 }
-function isLocked(spot) { return !unlocked && !spot._free; }
+function isLocked(spot) { return !unlocked && !spot._free && !spot._paidPack; }
 function categoryLabel(cat) { return CATEGORY_LABELS[cat] || ("📍 " + prettify(cat)); }
 function taxonomyLabel(definitions, id) {
   const def = definitions.find((d) => d.id === id);
@@ -721,8 +725,8 @@ function spotCard(spot) {
       phoneCta +
     "</div>";
   const overlay = locked
-    ? '<div class="lock-overlay"><span class="lock">🔒</span>Unlock to pick this spot<small>Free picks: first ' +
-      FREE_LIMIT + " spots in each prefecture · full list with your code</small></div>"
+    ? '<div class="lock-overlay"><span class="lock">🔒</span>Paid prefecture pack<small>Free picks: ' +
+      FREE_LIMIT + " spots each in " + FREE_PREFECTURE_LABEL + " · load your purchased pack file to pick this spot</small></div>"
     : "";
   return '<article class="spot' + (isSel ? " selected" : "") + (locked ? " locked" : "") + '"' +
     ' data-spot-key="' + esc(spot._key) + '" data-locked="' + (locked ? "1" : "") + '"' +
@@ -743,7 +747,7 @@ function activeFacetCount() {
 /* OR within each facet group, AND across groups/search/toggles. */
 function matchesFilters(spot) {
   if (filters.selectedOnly && !selected.has(spot._key)) return false;
-  if (filters.freeOnly && isLocked(spot)) return false;
+  if (filters.freeOnly && !spot._free) return false;
   for (const {id} of FACET_GROUPS) {
     const chosen = filters[id];
     if (!chosen.size) continue;
@@ -933,8 +937,8 @@ function renderSpots() {
       if (el.getAttribute("data-locked")) {
         $("unlock-section").scrollIntoView({ behavior:"smooth" });
         $("unlock-msg").className = "msg err";
-        $("unlock-msg").textContent = "Enter your unlock code to pick spots beyond the free " +
-          FREE_LIMIT + " in each prefecture.";
+        $("unlock-msg").textContent = "Free picks are " + FREE_LIMIT + " spots each in " +
+          FREE_PREFECTURE_LABEL + ". Load your purchased pack file below, or enter your unlock code.";
         setTimeout(() => $("unlock-code").focus(), 450);
         return;
       }
@@ -1209,19 +1213,21 @@ function refreshDataChrome() {
   const freeCount = spots.filter((s) => s._free).length;
   checkedDate = loadedPacks.map((p) => p.checked).filter(Boolean).sort().pop() || "";
   if (checkedDate) $("checked-date").textContent = checkedDate;
-  const scopeLabel = names.length > 3 ? "All " + names.length + " prefectures"
+  const scopeLabel = names.length > 6 ? names.length + " prefectures loaded"
     : (names.length ? names.join(" · ") : "Japan");
-  $("hero-eyebrow").textContent = scopeLabel + " · Restaurants, cafés & sights";
+  $("hero-eyebrow").textContent = "Free: " + FREE_PREFECTURE_LABEL +
+    (names.length > 4 ? " · " + scopeLabel : "");
   $("spots-sub").textContent = "Tap cards to select several spots. Filter groups are multi-select: " +
     "choices inside one group are OR, different groups are AND. " +
-    spots.length + " spots loaded" + (names.length && names.length <= 3 ? " (" + names.join(", ") + ")" : names.length ? " across " + names.length + " prefectures" : "") +
+    spots.length + " spots loaded" + (names.length && names.length <= 6 ? " (" + names.join(", ") + ")" : names.length ? " across " + names.length + " prefectures" : "") +
     (checkedDate ? " · details checked " + checkedDate : "") +
-    (unlocked ? "." : " · first " + FREE_LIMIT + " in each prefecture are free to pick.");
+    (unlocked ? "." : " · free picks are " + FREE_LIMIT + " spots each in " + FREE_PREFECTURE_LABEL +
+      "; other prefectures need a paid pack.");
   $("spots-free-badge").textContent = unlocked ? "ALL UNLOCKED" : freeCount + " FREE";
-  if (!unlocked && spots.some((sp) => sp._free === false)) {
-    $("unlock-title").textContent = "Unlock all " + spots.length + " loaded spots";
-    $("unlock-sub").textContent = "The first " + FREE_LIMIT +
-      " spots in each prefecture are free to pick. Enter the code from your Japan Trip Lab purchase to unlock the full loaded list.";
+  if (!unlocked && spots.some((sp) => isLocked(sp))) {
+    $("unlock-title").textContent = "Other prefectures are in the paid packs";
+    $("unlock-sub").textContent = "Free picks are " + FREE_LIMIT + " spots each in " +
+      FREE_PREFECTURE_LABEL + ". Load a purchased pack file below to use its spots, or enter the code from your Japan Trip Lab purchase.";
   }
   renderUnlock();
 }
@@ -1235,7 +1241,7 @@ function pruneStateToLoadedData() {
     const k = String(key);
     return validKeys.has(k) ? k : byLegacyId.get(k);
   }).filter((key) => key && validKeys.has(key) &&
-    (unlocked || spotByKey.get(key)._free)));
+    (unlocked || spotByKey.get(key)._free || spotByKey.get(key)._paidPack)));
   localStorage.setItem(LS.selected, JSON.stringify([...selected]));
 
   // Drop saved filter values that do not exist in the loaded data, so a
@@ -1356,7 +1362,7 @@ $("pack-files").addEventListener("change", async (event) => {
   for (const file of files) {
     try {
       const data = JSON.parse(await file.text());
-      entries.push({ data, source:{ slug: slugify(file.name.replace(/\.json$/i, "")) } });
+      entries.push({ data, source:{ slug: slugify(file.name.replace(/\.json$/i, "")), imported:true } });
     } catch(e) {
       failures.push(file.name + ": " + e.message);
     }

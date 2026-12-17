@@ -93,6 +93,16 @@ details.fold .sub{color:var(--mut);font-size:14px}
 .alt img{width:56px;height:56px;border-radius:10px;object-fit:cover;background:#ddd;flex:none}
 .alt .nm{font-weight:700}
 .alt .meta{font-size:13px;color:var(--mut)}
+.shops{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.shop{background:var(--card);border-radius:14px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.07);display:flex;flex-direction:column}
+.shop img{width:100%;height:92px;object-fit:cover;background:#ddd;display:block}
+.shop .sb{padding:9px 11px 11px;display:flex;flex-direction:column;gap:2px;flex:1}
+.shop .nm{font-weight:700;font-size:15px;line-height:1.25}
+.shop .cz{font-size:13px;color:var(--red-d);font-weight:700}
+.shop .od{font-size:13px;color:#333;line-height:1.35}
+.shop .mt{font-size:13px;color:var(--mut);margin-top:auto;padding-top:4px}
+.shop .mt strong{color:var(--ink)}
+.shop .free-mini{align-self:flex-start;background:#eef7ee;color:#177245;font-size:11px;font-weight:800;padding:2px 7px;border-radius:999px}
 .hidden{display:none!important}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;z-index:50;display:none;max-width:90vw;text-align:center}
 </style>
@@ -445,6 +455,37 @@ function setCTA(label, fn, disabled) {
   const c = $("cta"); c.textContent = label; c.disabled = !!disabled; c.onclick = fn;
 }
 
+/* ---------- spot list (browsable shops for the picked prefecture) ---------- */
+function cuisineLabel(spot) {
+  const labels = (spot._cuisines || []).map((id) => (CUISINES.find((c) => c.id === id) || {}).label).filter(Boolean);
+  if (labels.length) return labels.slice(0, 2).join(" · ");
+  if (spot.cat === "sight") return "Sight";
+  const tag = (spot.tags || []).find((t) => t && !/^(free|paid)/.test(String(t)));
+  if (tag) return String(tag).replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+  return spot.cat ? String(spot.cat).replace(/\b\w/g, (c) => c.toUpperCase()) : "Restaurant";
+}
+function renderSpotList() {
+  const el = $("spot-list");
+  if (!el) return;
+  if (!W.pref) { el.innerHTML = ""; return; }
+  const pool = poolFor(W.pref);
+  if (!pool.length) { el.innerHTML = ""; return; }
+  const name = (prefMeta[W.pref] || {}).name || "";
+  const freeN = pool.filter((s) => s._free).length;
+  el.innerHTML =
+    '<div class="step-label">Shops & spots in ' + esc(name) + '</div>' +
+    '<p class="sub" style="color:var(--mut);font-size:14px;margin:0 0 10px">' + pool.length + ' places' + (freeN && freeN < pool.length ? ' (' + freeN + ' free)' : ' — all free to browse') + '. This is the list your plan is built from.</p>' +
+    '<div class="shops">' + pool.map((s) =>
+      '<div class="shop">' + imgTag(s) +
+      '<div class="sb"><span class="nm">' + esc(s.name) + '</span>' +
+      '<span class="cz">' + esc(cuisineLabel(s)) + '</span>' +
+      (s.order ? '<span class="od">' + esc(s.order) + '</span>' : "") +
+      '<span class="mt">' + (s.area ? esc(String(s.area).split(",")[0]) + ' · ' : "") + '<strong>≈ ¥' + (s.budgetJPY || 0).toLocaleString() + '</strong></span>' +
+      (s._free ? '<span class="free-mini">FREE</span>' : "") +
+      '</div></div>'
+    ).join("") + '</div>';
+}
+
 /* ---------- step 1: where & when ---------- */
 function renderStep1() {
   setStep(1);
@@ -463,12 +504,14 @@ function renderStep1() {
     '<div class="step-label">3 · How many days?</div><div class="chips" id="day-chips">' +
     [1,2,3,4,5].map((n) => '<button type="button" class="chip' + (W.days === n ? " sel" : "") + '" data-days="' + n + '">' + n + (n === 1 ? " day" : " days") + '</button>').join("") + '</div>' +
     '<p class="echo" id="echo"></p>' +
+    '<div id="spot-list"></div>' +
     '<button type="button" class="locked-strip" id="locked-strip">🔒 Also in the full app: <strong>' + LOCKED_NAMES.join(", ") + ' + 35 more prefectures</strong> — 100 spots each, from $12. Tap if you have a code.</button>';
   const echo = () => {
     const name = W.pref ? (prefMeta[W.pref] || {}).name : "";
     $("echo").innerHTML = W.pref && W.start
       ? "<strong>" + fmtFull(W.start) + " – " + fmtD(addDays(W.start, W.days - 1)) + "</strong> · " + W.days + (W.days === 1 ? " day" : " days") + " in " + esc(name) + "."
       : "Pick a place to continue.";
+    renderSpotList();
     setCTA("Next →", goStep2, !(W.pref && W.start));
   };
   document.querySelectorAll("[data-pref]").forEach((b) => b.addEventListener("click", () => {

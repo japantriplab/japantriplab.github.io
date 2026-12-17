@@ -1,0 +1,50 @@
+name: Publish tokyo-app v4
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: List zip contents
+        run: |
+          ls -lh app-publish-free.zip
+          unzip -l app-publish-free.zip | head -n 120
+      - name: Extract zip directly under tokyo-app
+        run: |
+          set -e
+          rm -rf /tmp/extract tokyo-app
+          mkdir -p /tmp/extract tokyo-app
+          unzip -o -q app-publish-free.zip -d /tmp/extract
+          echo '--- top level ---'
+          ls -la /tmp/extract
+          if [ -d "/tmp/extract/app-publish-free" ] && [ "$(ls -A /tmp/extract | wc -l)" = "1" ]; then
+            SRC=/tmp/extract/app-publish-free
+          else
+            SRC=/tmp/extract
+          fi
+          echo "SRC=$SRC"
+          rm -rf "$SRC/__MACOSX" "$SRC/.DS_Store"
+          ls -la "$SRC"
+          cp -a "$SRC"/. tokyo-app/
+          rm -rf tokyo-app/__MACOSX
+          find tokyo-app -name '.DS_Store' -delete || true
+          echo '--- tokyo-app files ---'
+          find tokyo-app -type f | sort
+          echo "file count: $(find tokyo-app -type f | wc -l)"
+          test -f tokyo-app/index.html
+          grep -m1 -i 'Step 1' tokyo-app/index.html || true
+      - name: Commit published files and remove zip
+        run: |
+          set -e
+          rm -f app-publish-free.zip
+          git config user.name 'japantriplab'
+          git config user.email 'tomyum.seisaku@gmail.com'
+          git add -A
+          git status --short
+          if git diff --cached --quiet; then echo 'No changes to commit'; else git commit -m 'Publish tokyo-app v4 directly under tokyo-app/ (65 files, Step 1 Where & when)'; git push; fi

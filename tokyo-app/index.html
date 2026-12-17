@@ -115,6 +115,18 @@ details.fold .sub{color:var(--mut);font-size:14px}
 .d-actions .btn{flex:1;text-align:center;padding:12px}
 .pick-badge{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:2px 7px;border-radius:999px;vertical-align:2px;margin-left:6px}
 .spot .nm,.bk-row .nm{cursor:pointer}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid #f0f0f0;cursor:pointer;font-size:15px}
+.chk input{width:22px;height:22px;flex:none;margin:1px 0 0;accent-color:var(--red);cursor:pointer}
+.chk.done span{color:var(--mut);text-decoration:line-through}
+.pack-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 4px}
+.pack-grid a.btn{text-align:center;padding:11px 8px;font-size:14px;white-space:normal}
+.pack-grid a.btn.major{border-color:var(--red);color:var(--red-d);font-weight:800}
+.pack-note{font-size:13px;color:var(--mut);margin:6px 0 0}
+.pick-search{width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;font-size:15px;font-family:inherit;margin:4px 0 6px}
+.alt.closed-alt{opacity:.55;cursor:not-allowed}
+.alt .tag-closed{font-size:11px;font-weight:800;color:#b00}
+.free-mini{background:#eef7ee;color:#177245;font-size:11px;font-weight:800;padding:2px 7px;border-radius:999px}
+.spot .acts{display:flex;flex-direction:column;gap:6px;flex:none}
 .hidden{display:none!important}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;z-index:50;display:none;max-width:90vw;text-align:center}
 </style>
@@ -150,7 +162,27 @@ const FREE_LIMIT = 12;
 const FREE_PREFECTURES = new Set(["hokkaido", "tokyo", "okinawa", "kyoto"]);
 const GUMROAD_PACK_URL = "https://seisaku3.gumroad.com/l/tokyo-bundle";
 const PHONE_BOOKING_URL = "https://seisaku3.gumroad.com/l/japan-restaurant-phone-booking";
-const LS = { codes:"jtl-unlock-codes-v2", wiz:"jtl-wizard-v4" };
+const LS = { codes:"jtl-unlock-codes-v2", wiz:"jtl-wizard-v4", prep:"jtl-prep-checklist-v1" };
+/* Gumroad Prefecture Pack versions (one product page, pick the version there):
+   47 single prefectures $12 · regional bundles $29–39 · All 47 Personal $79 / Commercial $149 */
+const MAJOR_PACKS = [["tokyo","Tokyo"],["kyoto","Kyoto"],["osaka","Osaka"],["hokkaido","Hokkaido"],["okinawa","Okinawa"],["fukuoka","Fukuoka"],["nara","Nara"],["hiroshima","Hiroshima"]];
+const BUNDLE_PACKS = [["Tohoku Bundle (6 prefectures)","$29"],["Chugoku Bundle (5)","$29"],["Shikoku Bundle (4)","$29"],["Kanto Bundle (7)","$39"],["Chubu Bundle (9)","$39"],["Kansai Bundle (7)","$39"],["Kyushu & Okinawa Bundle (8)","$39"]];
+function packLinksHtml(currentSlug) {
+  const cur = MAJOR_PACKS.find(([s]) => s === currentSlug);
+  const curName = (prefMeta[currentSlug] || {}).name || "";
+  const majors = (cur || !currentSlug) ? MAJOR_PACKS : [[currentSlug, curName]].concat(MAJOR_PACKS);
+  return '<div class="step-label" style="margin-top:14px">Popular prefecture packs — $12 each</div>' +
+    '<div class="pack-grid">' + majors.map(([slug, nm]) =>
+      '<a class="btn' + (slug === currentSlug ? " call" : " major") + '" href="' + GUMROAD_PACK_URL + '" target="_blank" rel="noopener">' + (slug === currentSlug ? "★ " : "") + esc(nm) + ' — $12</a>').join("") + '</div>' +
+    '<div class="step-label">Regional bundles — save vs singles</div>' +
+    '<div class="pack-grid">' + BUNDLE_PACKS.map(([nm, pr]) =>
+      '<a class="btn" href="' + GUMROAD_PACK_URL + '" target="_blank" rel="noopener">' + esc(nm) + ' — ' + pr + '</a>').join("") + '</div>' +
+    '<div class="step-label">Everything</div>' +
+    '<div class="pack-grid">' +
+    '<a class="btn major" href="' + GUMROAD_PACK_URL + '" target="_blank" rel="noopener">All 47 Prefectures — $79</a>' +
+    '<a class="btn" href="' + GUMROAD_PACK_URL + '" target="_blank" rel="noopener">All 47 — Commercial $149</a></div>' +
+    '<p class="pack-note">Every button opens the Prefecture Pack page on Gumroad — choose the version with the same name there (singles are listed as “1 Prefecture — &lt;name&gt;”). Your unlock code arrives with the download; enter it below and the spots open instantly.</p>';
+}
 const PREF_ORDER = ["tokyo", "kyoto", "hokkaido", "okinawa"];
 const PREF_PHOTO = {
   tokyo:"https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -586,6 +618,19 @@ function goStep2() {
   setCTA("Build my " + W.days + "-day plan ✨", goStep3, false);
 }
 
+/* ---------- prep checklist (tickable, saved on this device) ---------- */
+const PREP_ITEMS = [
+  ["book-first", "Book the red/amber spots in “Book by…” first — the rest can wait"],
+  ["trains", "Reserve trains between cities once dates are fixed"],
+  ["cash", "Carry some cash: small restaurants are often cash-only"],
+  ["esim", "Get an eSIM or pocket Wi-Fi before you land"],
+  ["maps", "Download offline maps for each city"],
+  ["hotel", "Screenshot your hotel address in Japanese for taxi drivers"]
+];
+let prepDone = new Set();
+try { prepDone = new Set(JSON.parse(localStorage.getItem(LS.prep) || "[]")); } catch(e) { prepDone = new Set(); }
+function savePrep() { try { localStorage.setItem(LS.prep, JSON.stringify([...prepDone])); } catch(e) {} }
+
 /* ---------- step 3: your plan ---------- */
 function goStep3() {
   track("result_view");
@@ -607,9 +652,10 @@ function renderPlan() {
   const rows = deadlineRows();
   let total = 0;
   let html = '<h1>Your ' + esc(name) + ' plan</h1>' +
-    '<p class="lede">' + fmtFull(W.start) + ' – ' + fmtD(addDays(W.start, W.days - 1)) + ' · built around what you tapped. Tap any spot for full details, swap anything you don\'t love.</p>';
+    '<p class="lede">' + fmtFull(W.start) + ' – ' + fmtD(addDays(W.start, W.days - 1)) + ' · your route comes first, booking deadlines after. Tap any spot for full details — Swap for quick alternatives, or Choose to pick the replacement yourself.</p>';
+  let bookByHtml = "";
   if (rows.length) {
-    html += '<section class="box"><h2>⏰ Book by…</h2><p class="sub">Worked out from your dates. Red = act now.</p>' +
+    bookByHtml = '<section class="box"><h2>⏰ Book by…</h2><p class="sub">Worked out from your dates. Red = act now.</p>' +
       rows.map(({ spot, date, dl }) => {
         const [label, cls] = STATE_BADGE[dl.state];
         let action = "";
@@ -646,25 +692,34 @@ function renderPlan() {
           '<span class="grow"><span class="nm" data-detail="' + esc(s._key) + '">' + esc(s.name) + ((W.picks || []).includes(s._key) ? '<span class="pick-badge">★ Your pick</span>' : '') + '</span><br><span class="order">' + esc(s.order || "") + '</span><br>' +
           '<span class="meta">' + esc(s.area || "") + ' · ≈ ¥' + (s.budgetJPY || 0).toLocaleString() + ' · ' + (s.durationMin || 60) + ' min' +
           (dl ? ' · <strong>Book by ' + fmtD(dl.bookBy) + '</strong>' : '') + '</span></span>' +
-          '<button type="button" class="btn swap" data-swap="' + esc(s._key) + '" data-day="' + i + '">Swap</button></div>';
+          '<span class="acts"><button type="button" class="btn swap" data-swap="' + esc(s._key) + '" data-day="' + i + '">Swap</button>' +
+          '<button type="button" class="btn" data-choose="' + esc(s._key) + '" data-day="' + i + '">Choose</button></span></div>';
       }).join("") +
       '<p style="margin:12px 0 0"><a class="btn" href="' + esc(mapsUrl(dy)) + '" target="_blank" rel="noopener">Open route in Google Maps →</a></p>';
     }
     html += '</section>';
     if (i === 0 && W.plan.days.length > 1) {
       html += '<section class="box paywall"><h2>Want more choice in ' + esc(name) + '?</h2>' +
-        '<p class="sub">This plan uses the ' + poolFor(W.pref).filter((s) => s._free).length + ' free spots. The full pack has 100 — swap in far more, and every other prefecture unlocks the same way.</p>' +
+        '<p class="sub">This plan uses the ' + poolFor(W.pref).filter((s) => s._free).length + ' free spots. The full pack has 100 — swap in far more. Packs for Tokyo, Kyoto, Osaka, Fukuoka, regional bundles and all 47 prefectures are all in the pack list.</p>' +
         '<button type="button" class="btn call" data-unlock="pref">Unlock ' + esc(name) + ' — $12</button> ' +
-        '<button type="button" class="btn" data-unlock="all">All 47 prefectures — $79</button></section>';
+        '<button type="button" class="btn" data-unlock="all">All packs: Tokyo · Osaka · bundles · All 47</button></section>';
     }
   });
+  html += bookByHtml;
   html += '<section class="box"><h2>Total food budget</h2><p class="sub" style="margin:0">≈ <strong>¥' + total.toLocaleString() + ' per person</strong> for the spots above (food & entry only).</p></section>';
-  html += '<details class="fold"><summary>🧳 Japan prep checklist</summary><p class="sub">The boring-but-important list, kept out of your way.</p><ul class="check">' +
-    ["Book the red/amber spots above first — the rest can wait","Reserve trains between cities once dates are fixed","Carry some cash: small restaurants are often cash-only","Get an eSIM or pocket Wi-Fi before you land","Download offline maps for each city","Screenshot your hotel address in Japanese for taxi drivers"].map((t) => "<li>" + t + "</li>").join("") + '</ul></details>';
+  html += '<details class="fold"><summary>🧳 Japan prep checklist — <span id="prep-progress">' + PREP_ITEMS.filter(([id]) => prepDone.has(id)).length + ' of ' + PREP_ITEMS.length + ' done</span></summary><p class="sub">Tap an item to tick it off — your ticks are saved on this device.</p>' +
+    PREP_ITEMS.map(([id, t]) => '<label class="chk' + (prepDone.has(id) ? " done" : "") + '"><input type="checkbox" data-chk="' + id + '"' + (prepDone.has(id) ? " checked" : "") + '><span>' + t + '</span></label>').join("") + '</details>';
   html += '<div class="pagefoot">Photos show each spot\'s real food or place where available (sources kept with the data). Prices are planning estimates — always confirm with the venue.<br>' +
     'Unlocked so far: ' + (unlockedUnits.size ? esc([...unlockedUnits.values()].join(", ")) : "free tier only") + ' · <a href="' + GUMROAD_PACK_URL + '" target="_blank" rel="noopener">Prefecture Packs on Gumroad</a> · <a href="' + PHONE_BOOKING_URL + '" target="_blank" rel="noopener">Phone booking in Japanese — $19</a></div>';
   $("app").innerHTML = html;
   document.querySelectorAll("[data-swap]").forEach((b) => b.addEventListener("click", () => openSwap(Number(b.dataset.day), b.dataset.swap)));
+  document.querySelectorAll("[data-choose]").forEach((b) => b.addEventListener("click", () => openPicker(Number(b.dataset.day), b.dataset.choose)));
+  document.querySelectorAll("[data-chk]").forEach((cb) => cb.addEventListener("change", () => {
+    if (cb.checked) { prepDone.add(cb.dataset.chk); track("prep_check"); } else { prepDone.delete(cb.dataset.chk); }
+    savePrep();
+    const lab = cb.closest(".chk"); if (lab) lab.classList.toggle("done", cb.checked);
+    const p = $("prep-progress"); if (p) p.textContent = prepDone.size + " of " + PREP_ITEMS.length + " done";
+  }));
   document.querySelectorAll("[data-detail]").forEach((el) => el.addEventListener("click", () => openSpotDetail(el.dataset.detail)));
   document.querySelectorAll("[data-unlock]").forEach((b) => b.addEventListener("click", () => openUnlockSheet(b.dataset.unlock)));
   document.querySelectorAll("[data-remind]").forEach((b) => b.addEventListener("click", () => {
@@ -755,6 +810,7 @@ function openSwap(dayIdx, key) {
   } else {
     html += '<p>No free alternatives left for this day.</p>';
   }
+  html += '<p style="margin:12px 0 0"><button type="button" class="btn" id="sheet-choose">See all spots — pick your own replacement →</button></p>';
   const lockedCount = 100 - poolFor(W.pref).length;
   if (lockedCount > 0) {
     html += '<section class="box paywall"><h2>' + lockedCount + ' more spots in ' + esc((prefMeta[W.pref] || {}).name || "") + '</h2>' +
@@ -768,6 +824,51 @@ function openSwap(dayIdx, key) {
     if (alt && i >= 0) { day.spots[i] = alt; closeSheet(); renderPlan(); toast("Swapped in " + alt.name); }
   }));
   const su = $("sheet-unlock"); if (su) su.addEventListener("click", () => openUnlockSheet("pref"));
+  const sc = $("sheet-choose"); if (sc) sc.addEventListener("click", () => openPicker(dayIdx, key));
+}
+
+/* ---------- picker sheet: choose any spot as the replacement ---------- */
+function openPicker(dayIdx, key) {
+  const day = W.plan.days[dayIdx];
+  const cur = day.spots.find((s) => s._key === key);
+  if (!cur) return;
+  track("picker_open");
+  const name = (prefMeta[W.pref] || {}).name || "";
+  const inPlan = new Set(W.plan.days.flatMap((d) => d.spots.map((s) => s._key)));
+  const wd = parseD(day.date).getUTCDay();
+  const wanted = new Set(W.cuisines);
+  const cands = poolFor(W.pref).filter((s) => !inPlan.has(s._key))
+    .sort((a, b) => (scoreSpot(b, wanted) - scoreSpot(a, wanted)) || a.name.localeCompare(b.name));
+  const lockedCount = 100 - poolFor(W.pref).length;
+  openSheet(
+    '<h2>Pick a replacement for ' + esc(cur.name) + '</h2>' +
+    '<p class="sub">' + fmtD(day.date) + ' · all ' + cands.length + ' other loaded spots in ' + esc(name) + ' — tap the one you want. Spots closed that day are marked and can\'t be picked.</p>' +
+    '<input type="search" class="pick-search" id="pick-q" placeholder="Search by name, food or area…" aria-label="Search spots">' +
+    '<div id="pick-list"></div>' +
+    (lockedCount > 0 ? '<section class="box paywall"><h2>' + lockedCount + ' more spots in ' + esc(name) + '</h2>' +
+      '<p class="sub">Unlock the full pack and every one of them becomes pickable here.</p>' +
+      '<button type="button" class="btn call" id="picker-unlock">See the packs — from $12</button></section>' : ""));
+  const renderList = () => {
+    const q = ($("pick-q").value || "").trim().toLowerCase();
+    const list = q ? cands.filter((s) => [s.name, s.ja || "", cuisineLabel(s), s.order || "", s.area || ""].join(" ").toLowerCase().includes(q)) : cands;
+    const box = $("pick-list");
+    if (!list.length) { box.innerHTML = '<p class="sub">No spots match that search.</p>'; return; }
+    box.innerHTML = list.map((s) => {
+      const closed = s._closed.has(wd);
+      return '<button type="button" class="alt' + (closed ? " closed-alt" : "") + '" data-pick-alt="' + esc(s._key) + '"' + (closed ? " disabled" : "") + '>' + imgTag(s) +
+        '<span><span class="nm">' + esc(s.name) + '</span>' + (s._free ? ' <span class="free-mini">FREE</span>' : "") + '<br>' +
+        '<span class="meta">' + esc(cuisineLabel(s)) + (s.order ? ' · ' + esc(s.order) : "") + ' · ≈ ¥' + (s.budgetJPY || 0).toLocaleString() + '</span>' +
+        (closed ? '<br><span class="tag-closed">Closed on ' + WD[wd] + 's</span>' : "") + '</span></button>';
+    }).join("");
+    box.querySelectorAll("[data-pick-alt]").forEach((b) => b.addEventListener("click", () => {
+      const alt = poolFor(W.pref).find((s) => s._key === b.dataset.pickAlt);
+      const i = day.spots.indexOf(cur);
+      if (alt && i >= 0) { day.spots[i] = alt; closeSheet(); renderPlan(); track("picker_replace"); toast(alt.name + " is in — your pick"); }
+    }));
+  };
+  renderList();
+  $("pick-q").addEventListener("input", renderList);
+  const pu = $("picker-unlock"); if (pu) pu.addEventListener("click", () => openUnlockSheet("pref"));
 }
 
 /* ---------- unlock sheet ---------- */
@@ -776,8 +877,8 @@ function openUnlockSheet(scope) {
   const name = (prefMeta[W.pref] || {}).name || "this prefecture";
   openSheet(
     '<h2>Unlock more of Japan</h2>' +
-    '<p class="sub">' + (scope === "pref" ? 'The full ' + esc(name) + ' pack: 100 spots, $12.' : 'One prefecture $12 · regional bundles $29–39 · all 47 prefectures $79.') + ' Buy on Gumroad and your code arrives on the receipt — enter it here and the spots open instantly.</p>' +
-    '<p><a class="btn call" href="' + GUMROAD_PACK_URL + '" target="_blank" rel="noopener">Get a pack on Gumroad →</a></p>' +
+    '<p class="sub">' + (scope === "pref" ? 'The full ' + esc(name) + ' pack: 100 spots, $12.' : 'One prefecture $12 · regional bundles $29–39 · all 47 prefectures $79.') + ' Pick a pack below — your unlock code arrives with the Gumroad download.</p>' +
+    packLinksHtml(W.pref) +
     (unlockedUnits.size ? '<p class="sub">✓ Unlocked so far: ' + esc([...unlockedUnits.values()].join(", ")) + '</p>' : "") +
     '<div class="unlock-row"><input type="text" id="unlock-code" placeholder="Enter unlock code" autocomplete="off" aria-label="Unlock code">' +
     '<button class="btn call" type="button" id="unlock-btn">Unlock</button></div>' +

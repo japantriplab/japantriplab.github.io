@@ -1,0 +1,36 @@
+name: Publish unlock-ready app
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip app-publish-free.zip into tokyo-app
+        run: |
+          set -euo pipefail
+          test -f app-publish-free.zip
+          rm -rf /tmp/app-publish-free tokyo-app/data tokyo-app/index.html
+          mkdir -p /tmp/app-publish-free
+          unzip -q app-publish-free.zip -d /tmp/app-publish-free
+          cp -r /tmp/app-publish-free/app-publish-free/. tokyo-app/
+          test -f tokyo-app/index.html
+          test -f tokyo-app/data/unlock-index.json
+          test -f tokyo-app/data/osaka.enc.json
+          test "$(ls tokyo-app/data/*.json | wc -l)" -eq 62
+          test "$(ls tokyo-app/data/*.enc.json | wc -l)" -eq 56
+          ls tokyo-app/data | head
+      - name: Commit published files and remove zip + workflow
+        run: |
+          git config user.name "japantriplab"
+          git config user.email "tomyum.seisaku@gmail.com"
+          git add tokyo-app
+          git rm -q app-publish-free.zip .github/workflows/publish-free.yml
+          git status --short
+          git commit -m "Publish unlock-ready app (48 spots, encrypted data)"
+          git push

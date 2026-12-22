@@ -302,6 +302,17 @@ function sendGcEvent(pathSuffix, title) {
   } catch(e) {}
 }
 function track(name) { sendGcEvent(name, name); }
+/* Gumroad outbound clicks: previously no track() call existed for these
+   links at all, so gumroad_click stayed 0 even when a purchase happened
+   (weekly review 2026-12-21). Delegated listener covers every current and
+   future gumroad.com link; links open in a new tab, so the page does not
+   unload before GoatCounter sends. Added 2026-12-21, pending publish. */
+document.addEventListener("click", (e) => {
+  try {
+    const a = e.target && e.target.closest ? e.target.closest('a[href*="gumroad.com"]') : null;
+    if (a) track("gumroad_click");
+  } catch(err) {}
+}, true);
 /* ---------- unique visitor counting (人数) ----------
    GoatCounter only totals visits, so on its own it cannot say how many
    PEOPLE came. Fix: on the first visit on a device we generate a purely

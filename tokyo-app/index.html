@@ -1420,7 +1420,10 @@ function renderPlan() {
     }
     html += '<button type="button" class="addbtn" data-add="' + i + '">＋ Add a spot to Day ' + (i + 1) + '</button>';
     html += '</section>';
-    if (i === 0 && W.plan.days.length > 1) {
+    if (i === 0) {
+      // Weekly review 2026-12-28 (Opus P1): also show this upsell card for
+      // single-day plans — previously it only appeared when days.length > 1,
+      // so the most common (1-day) plans had no mid-plan upsell at all.
       html += '<section class="box paywall"><h2>Want more choice in ' + esc(name) + '?</h2>' +
         '<p class="sub">This plan uses the ' + poolFor(W.pref).filter((s) => s._free).length + ' free spots. The full pack has 100 — far more to change into. Packs for Tokyo, Kyoto, Osaka, Fukuoka, regional bundles and all 47 prefectures are all in the pack list.</p>' +
         '<button type="button" class="btn call" data-unlock="pref">Unlock ' + esc(name) + ' — $12</button> ' +
